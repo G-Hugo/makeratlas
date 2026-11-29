@@ -8,7 +8,7 @@ import type { FaqItem } from "@/components/seo/SeoFaqSection";
  * the sale season. The saving shown on the page is measured against it, never
  * against the store's own crossed-out "was" price, which is often inflated.
  */
-export const DEALS_CHECKED_ON = "2026-11-22";
+export const DEALS_CHECKED_ON = "2026-11-29";
 
 export interface Deal {
   slug: string;
@@ -24,6 +24,15 @@ export interface Deal {
 }
 
 export const DEALS: Deal[] = [
+  {
+    slug: "algolaser-diy-kit-mk3-8w",
+    price: 189,
+    usualPrice: 259,
+    storeWasPrice: 299,
+    store: "AlgoLaser",
+    storeUrl: "https://algolaser.com/products/algolaser-diy-kit-mk3-diode-laser-engraver",
+    configuration: { en: "8W, machine only", fr: "8 W, machine seule" },
+  },
   {
     slug: "creality-falcon-a1-pro-20w",
     price: 835,
@@ -52,12 +61,12 @@ export const DEALS: Deal[] = [
     configuration: { en: "20W diode, complete machine", fr: "Diode 20 W, machine complète" },
   },
   {
-    slug: "omtech-90w-co2",
-    price: 2399.99,
-    usualPrice: 2999.99,
-    store: "OMTech",
-    storeUrl: "https://omtechlaser.com/products/co2-laser-engraver-cutter-usb-8r57-ul",
-    configuration: { en: "MF2028-80 manual focus with the Essentials Kit, the cheapest option", fr: "MF2028-80 à mise au point manuelle avec le kit Essentials, l’option la moins chère" },
+    slug: "longer-nano-duo-ai",
+    price: 1219.99,
+    usualPrice: 1519.99,
+    store: "Longer",
+    storeUrl: "https://www.longer3d.com/products/longer-nano-duo-ai-laser-engraver",
+    configuration: { en: "Basic set", fr: "Version de base" },
   },
   {
     slug: "creality-falcon-a1c-10w",
@@ -72,18 +81,10 @@ export const DEALS: Deal[] = [
     slug: "xtool-f1-ultra",
     price: 2549,
     usualPrice: 2999,
-    storeWasPrice: 2999,
+    storeWasPrice: 3599,
     store: "xTool",
     storeUrl: "https://www.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver",
     configuration: { en: "Standalone machine", fr: "Machine seule" },
-  },
-  {
-    slug: "longer-nano-duo-ai",
-    price: 1319.99,
-    usualPrice: 1519.99,
-    store: "Longer",
-    storeUrl: "https://www.longer3d.com/products/longer-nano-duo-ai-laser-engraver",
-    configuration: { en: "Basic set", fr: "Version de base" },
   },
   {
     slug: "acmer-s2-pro-48w",
@@ -95,6 +96,14 @@ export const DEALS: Deal[] = [
     configuration: { en: "48W Basic Pack", fr: "Pack Basic 48 W" },
   },
   {
+    slug: "longer-ray5-40w",
+    price: 599,
+    usualPrice: 680,
+    store: "Longer",
+    storeUrl: "https://www.longer3d.com/products/longer-ray5-40w-laser-engraver",
+    configuration: { en: "Basic set", fr: "Version de base" },
+  },
+  {
     slug: "creality-falcon-a1c-5w",
     price: 242,
     usualPrice: 269,
@@ -104,6 +113,14 @@ export const DEALS: Deal[] = [
     configuration: { en: "5W, machine only, without AI camera", fr: "5 W, machine seule, sans caméra IA" },
   },
   {
+    slug: "longer-nano-6w",
+    price: 359.99,
+    usualPrice: 400,
+    store: "Longer",
+    storeUrl: "https://www.longer3d.com/products/longer-nano-6w-12w-laser-engraving-machine",
+    configuration: { en: "Nano 6W, Basic set", fr: "Nano 6 W, version de base" },
+  },
+  {
     slug: "monport-gt-50w-fiber",
     price: 3199,
     usualPrice: 3530,
@@ -111,24 +128,6 @@ export const DEALS: Deal[] = [
     store: "Monport",
     storeUrl: "https://monportlaser.com/products/gt-50w-autofocus-fiber-laser-engraver",
     configuration: { en: "GT 50W with autofocus, machine only", fr: "GT 50 W autofocus, machine seule" },
-  },
-  {
-    slug: "acmer-s2-pro-36w",
-    price: 549,
-    usualPrice: 599,
-    storeWasPrice: 799,
-    store: "Acmer",
-    storeUrl: "https://www.acmerlaser.com/products/acmer-s2-pro-laser-engraver",
-    configuration: { en: "36W Basic Pack", fr: "Pack Basic 36 W" },
-  },
-  {
-    slug: "monport-reno-65-2026",
-    price: 2064.99,
-    usualPrice: 2249.99,
-    storeWasPrice: 3199.99,
-    store: "Monport",
-    storeUrl: "https://monportlaser.com/products/reno65-pro",
-    configuration: { en: "Reno 65 Pro without camera, machine only", fr: "Reno 65 Pro sans caméra, machine seule" },
   },
 ];
 

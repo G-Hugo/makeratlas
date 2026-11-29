@@ -1,0 +1,102 @@
+{
+  "tagline": "Fibre galvo MOPA 60 W sur pied ouvert : marquage couleur, relief profond et dérouillage pour 3 599 $",
+  "tldr": "La Sculpfun G60 est une fibre galvo MOPA 60 W à 1064 nm montée sur pied ouvert, mise en vente sur la boutique Sculpfun le 24 novembre 2026 à 3 599 $. Sculpfun annonce 15 000 mm/s, un point de 0,01 mm, une gravure jusqu’à 3 mm de profondeur, plus de 100 couleurs sur inox et titane, et le dérouillage au laser. La marque indique deux champs de travail, 110 × 110 mm et 200 × 200 mm, une colonne Z motorisée avec mise au point à double faisceau, le Wi-Fi et la compatibilité LightBurn. Aucun test indépendant pour l’instant ; la structure ouverte laisse la sécurité 1064 nm à votre charge.",
+  "mainObjective": "Marquage couleur, gravure profonde et relief sur métal, pour petites séries et ateliers",
+  "primaryUse": "Fibre galvo MOPA 60 W pour le marquage couleur, la gravure profonde, le relief et le dérouillage du métal",
+  "beginnerNotes": "Une fibre MOPA marque, grave et colore le métal : elle ne découpe ni le bois ni l’acrylique, et à 3 599 $ c’est un outil pour ceux qui vendent déjà des objets en métal. Si vous n’avez besoin que de marquages noirs sur des plaques et des outils, la G20 de 20 W coûte moins de la moitié. La G60 se justifie quand vos clients paient pour la couleur sur inox ou titane, le relief profond ou la cadence.",
+  "proTips": "La couleur sur inox dépend à la fois de la fréquence, de la durée d’impulsion, de la vitesse et de l’interligne : faites une grille d’essai sur l’acier que vous vendez et gardez les réglages avec le lot. Pour le relief, enchaînez de nombreuses passes rapides et nettoyez la surface entre deux étapes. Le dérouillage dégage poussières et fumées : prévoyez le caisson de la série G et un purificateur d’air, ainsi que des lunettes certifiées pour 1064 nm.",
+  "bestFor": [
+    "Marquage couleur sur acier et titane",
+    "Gravure profonde et relief",
+    "Couteaux, pièces et bijoux",
+    "Petites séries en métal"
+  ],
+  "pros": [
+    "Source MOPA 60 W : durée d’impulsion et fréquence se règlent séparément, ce qu’il faut pour la couleur et les noirs nets",
+    "Jusqu’à 200 × 200 mm de champ et 15 000 mm/s, avec colonne Z motorisée et mise au point à double faisceau",
+    "Compatible avec l’extension coulissante G9 SE et le rouleau rotatif RA Pro Max, comme la G20"
+  ],
+  "cons": [
+    "Pied ouvert : pas de caisson fourni, et la lumière à 1064 nm exige des lunettes à densité optique adaptée",
+    "La liste du colis ne cite qu’une lentille de 110 × 110 mm : vérifiez ce que demande le champ de 200 × 200 mm avant de commander",
+    "Mise en vente en novembre 2026 : vitesse, profondeur et couleurs ne sont pas encore confirmées par un test indépendant"
+  ],
+  "materials": {
+    "engrave": [
+      "Acier inoxydable (marquage noir, blanc et couleur)",
+      "Aluminium (nu et anodisé)",
+      "Laiton",
+      "Titane",
+      "Plastiques",
+      "Cuir, verre foncé, acrylique noir, carrelage coloré, pierre (selon Sculpfun)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Découper du bois ou de l’acrylique transparent",
+      "Surfaces très réfléchissantes (exclues par Sculpfun)",
+      "Verre transparent"
+    ]
+  },
+  "priceRange": {
+    "note": "Boutique officielle Sculpfun, nov. 2026 : 3 599 $, même tarif en prise US, UE, UK ou AU"
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Logo rempli sur plaque en acier inoxydable"
+      },
+      "cutExample": {
+        "description": "Découpe laser"
+      }
+    }
+  },
+  "faq": [
+    {
+      "question": "Que change le MOPA par rapport à la Sculpfun G20 ?",
+      "answer": "La G20 est une fibre 20 W dont le marquage couleur repose sur une plage de fréquence de 30 à 60 kHz. La G60 est une source MOPA 60 W : durée d’impulsion et fréquence se règlent séparément, et Sculpfun annonce plus de 100 couleurs sur inox et titane, une gravure jusqu’à 3 mm de profondeur et 15 000 mm/s au lieu de 10 000 mm/s. Elle coûte aussi 3 599 $ contre 1 499 $."
+    },
+    {
+      "question": "Quel est le champ de travail de la Sculpfun G60 ?",
+      "answer": "Sculpfun indique deux champs, 110 × 110 mm et 200 × 200 mm. La liste du colis cite une seule lentille galvo de 110 × 110 mm : demandez à Sculpfun comment s’obtient le champ de 200 × 200 mm. L’extension coulissante G9 SE, en option, déplace les pièces longues sous la tête pour les grands travaux."
+    },
+    {
+      "question": "La G60 a-t-elle besoin d’un caisson ?",
+      "answer": "Elle est livrée en pied ouvert avec une paire de lunettes et une clé de sécurité. Sculpfun vend en option un caisson contre les fumées et les poussières pour la série G. Sans lui, installez la machine dans une pièce fermée et portez des lunettes certifiées pour 1064 nm : la lumière fibre est invisible et se réfléchit sur le métal."
+    }
+  ],
+  "images": [
+    {
+      "alt": "Graveuse laser fibre MOPA Sculpfun G60 60 W : Sculpfun"
+    },
+    {
+      "alt": "Source fibre MOPA 60 W de la Sculpfun G60 et exemples de gravure sur métal : Sculpfun"
+    },
+    {
+      "alt": "Gravure en relief profond sur une pièce en laiton par la Sculpfun G60 : Sculpfun"
+    },
+    {
+      "alt": "Exemples de marquage couleur sur inox et titane par la Sculpfun G60 : Sculpfun"
+    },
+    {
+      "alt": "Dérouillage au laser d’une lame de couteau par la Sculpfun G60 : Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "La G60 met une source MOPA 60 W sur le même principe de pied compact que la G20, à 3 599 $ : le prix des marqueuses MOPA 60 W les moins chères, avec le Wi-Fi, une colonne Z motorisée et les accessoires coulissant et rotatif de Sculpfun. Elle convient aux vendeurs de couteaux, de pièces, de bijoux et de gobelets qui veulent la couleur, le relief et des cycles courts.",
+    "limitations": "C’est une marqueuse, pas une découpeuse, et elle est livrée en pied ouvert : caisson, extraction et lunettes vous reviennent. Les chiffres de couleur, de profondeur et de vitesse restent ceux de Sculpfun en attendant des tests indépendants, et la lentille fournie pour le grand champ est à confirmer avant l’achat."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Source MOPA 60 W",
+      "body": "Durée d’impulsion et fréquence réglables séparément : Sculpfun annonce plus de 100 couleurs sur inox et titane, ainsi que des blancs et des noirs profonds sur aluminium anodisé."
+    },
+    {
+      "title": "Gravure jusqu’à 3 mm de profondeur",
+      "body": "Sculpfun annonce le relief et la gravure profonde sur inox, aluminium, laiton, titane et pierre, jusqu’à 3 mm."
+    },
+    {
+      "title": "Dérouillage au laser",
+      "body": "La même tête retire rouille, oxydes et résidus des pièces en métal, sans produit chimique ni ponçage."
+    }
+  ]
+}

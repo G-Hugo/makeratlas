@@ -1,0 +1,184 @@
+{
+  "id": "sculpfun-g60",
+  "slug": "sculpfun-g60",
+  "name": "Sculpfun G60",
+  "brand": "Sculpfun",
+  "category": "laser-engraver",
+  "laserType": "fiber",
+  "tagline": "60W MOPA fiber galvo on an open stand: colour marking, deep relief and rust removal for $3,599",
+  "tldr": "The Sculpfun G60 is a 60W 1064 nm MOPA fiber galvo on an open stand, listed on Sculpfun's store on November 24, 2026 at $3,599. Sculpfun quotes 15,000 mm/s, a 0.01 mm spot, engraving up to 3 mm deep, more than 100 colours on stainless steel and titanium, and laser rust removal. It lists 110 × 110 mm and 200 × 200 mm working areas, a motorized Z column with dual-light focusing, Wi-Fi and LightBurn support. No independent review yet; the open frame means you handle 1064 nm safety yourself.",
+  "mainObjective": "Colour marking, deep engraving and relief on metal for small-batch and studio work",
+  "bestFor": [
+    "Colour marking on steel and titanium",
+    "Deep engraving and relief",
+    "Knives, coins and jewellery",
+    "Small-batch metal orders"
+  ],
+  "priceRange": {
+    "min": 3599,
+    "max": 3599,
+    "currency": "USD",
+    "note": "Official Sculpfun store, Nov 2026: $3,599, same price with US, EU, UK or AU plug"
+  },
+  "specs": {
+    "power": "60W MOPA fiber (galvo)",
+    "workArea": "200 × 200 mm / 110 × 110 mm",
+    "dimensions": "420 × 320 × 528 mm",
+    "weight": "13 kg",
+    "software": [
+      "SGD Laser",
+      "LightBurn"
+    ],
+    "connectivity": [
+      "Wi-Fi",
+      "USB"
+    ],
+    "performance": {
+      "precision": "—",
+      "engraveExample": {
+        "description": "Filled logo on stainless steel plate",
+        "size": "10 × 10 cm (4 × 4 in)",
+        "time": "~1–3 min"
+      },
+      "cutExample": {
+        "description": "Laser cutting",
+        "size": "—",
+        "time": "Not a cutter"
+      },
+      "technical": {
+        "spotSize": "~0.01 mm",
+        "maxSpeed": "15 000 mm/s",
+        "avgEngraveSpeed": "~1 000–5 000 mm/s",
+        "avgCutSpeed": "N/A"
+      }
+    }
+  },
+  "materials": {
+    "engrave": [
+      "Stainless steel (black, white and colour marking)",
+      "Aluminium (bare and anodized)",
+      "Brass",
+      "Titanium",
+      "Plastics",
+      "Leather, dark glass, black acrylic, coloured tiles, stone (per Sculpfun)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Cutting wood or clear acrylic",
+      "Highly reflective surfaces (excluded by Sculpfun)",
+      "Clear glass"
+    ]
+  },
+  "pros": [
+    "60W MOPA source: pulse width and frequency are set independently, which is what colour marking and clean black marks need",
+    "Up to 200 × 200 mm of working area and 15,000 mm/s, with a motorized Z column and dual-light focusing",
+    "Accepts the G9 SE slide extension and the RA Pro Max rotary roller, like the G20"
+  ],
+  "cons": [
+    "Open stand: no enclosure in the box, and 1064 nm light needs proper OD-rated glasses",
+    "The packing list names a single 110 × 110 mm lens: check what the 200 × 200 mm field requires before ordering",
+    "Listed in November 2026: speed, depth and colour claims are not yet confirmed by an independent review"
+  ],
+  "beginnerNotes": "A MOPA fiber marks, engraves and colours metal: it does not cut wood or acrylic, and at $3,599 it is a tool for people who already sell metal goods. If you only need black marks on tags and tools, the 20W G20 costs less than half. The G60 makes sense when colour on stainless or titanium, deep relief or throughput is what your customers pay for.",
+  "proTips": "Colour on stainless depends on frequency, pulse width, speed and line spacing together: build a test grid on the exact steel you sell and keep the settings with the batch. For relief, use many fast passes and clean the surface between stages. Rust removal throws dust and fumes, so plan the G-series enclosure and an air purifier, and buy glasses rated for 1064 nm.",
+  "primaryUse": "60W MOPA fiber galvo for colour marking, deep engraving, relief and rust removal on metal",
+  "rating": {
+    "overall": 8.2,
+    "value": 8.3,
+    "easeOfUse": 8.2,
+    "capability": 8.2,
+    "buildQuality": 8
+  },
+  "similarModels": [
+    "monport-gm-pro-60w-mopa",
+    "creality-falcon-t1-60w-mopa",
+    "sculpfun-g20"
+  ],
+  "faq": [
+    {
+      "question": "What does MOPA change compared with the Sculpfun G20?",
+      "answer": "The G20 is a 20W fiber whose colour marking relies on a 30–60 kHz frequency range. The G60 is a 60W MOPA source: pulse width and frequency are adjusted independently, and Sculpfun rates it for more than 100 colours on stainless steel and titanium, engraving up to 3 mm deep and 15,000 mm/s instead of 10,000 mm/s. It also costs $3,599 against $1,499."
+    },
+    {
+      "question": "What is the working area of the Sculpfun G60?",
+      "answer": "Sculpfun lists two working areas, 110 × 110 mm and 200 × 200 mm. The packing list names one 110 × 110 mm galvo lens, so confirm with Sculpfun how the 200 × 200 mm field is obtained. The optional G9 SE slide extension moves long parts under the head for bigger jobs."
+    },
+    {
+      "question": "Does the G60 need an enclosure?",
+      "answer": "It ships as an open stand with one pair of safety goggles and a USB security key. Sculpfun sells an optional fume and dust enclosure for the G series. Without it, keep the machine in a closed room and wear glasses rated for 1064 nm: fiber light is invisible and reflects off metal."
+    }
+  ],
+  "accessories": [
+    {
+      "id": "enclosure",
+      "availability": "optional"
+    },
+    {
+      "id": "safety-glasses",
+      "availability": "included"
+    },
+    {
+      "id": "rotary-roller",
+      "availability": "optional"
+    },
+    {
+      "id": "extension-rail",
+      "availability": "optional"
+    },
+    {
+      "id": "fume-extractor",
+      "availability": "recommended"
+    }
+  ],
+  "status": "published",
+  "lastUpdated": "2026-11-29",
+  "image": "/machines/sculpfun-g60/01.webp",
+  "images": [
+    {
+      "src": "/machines/sculpfun-g60/01.webp",
+      "alt": "Sculpfun G60 60W MOPA fiber laser engraver: Sculpfun"
+    },
+    {
+      "src": "/machines/sculpfun-g60/02.webp",
+      "alt": "Sculpfun G60 60W MOPA fiber source and metal engraving samples: Sculpfun"
+    },
+    {
+      "src": "/machines/sculpfun-g60/03.webp",
+      "alt": "Sculpfun G60 deep relief engraving on a brass coin: Sculpfun"
+    },
+    {
+      "src": "/machines/sculpfun-g60/04.webp",
+      "alt": "Sculpfun G60 colour marking samples on stainless steel and titanium: Sculpfun"
+    },
+    {
+      "src": "/machines/sculpfun-g60/05.webp",
+      "alt": "Sculpfun G60 laser rust removal on a knife blade: Sculpfun"
+    }
+  ],
+  "modelLine": "sculpfun-g60",
+  "powerRating": "60W",
+  "catalogPrimary": true,
+  "releaseDate": "2026-11",
+  "tierEditorialOverride": true,
+  "editorialDepth": {
+    "advantages": "The G60 puts a 60W MOPA source on the same compact stand idea as the G20, at $3,599: the price of the cheapest 60W MOPA markers, with Wi-Fi, a motorized Z column and Sculpfun's slide and rotary accessories. It suits sellers of knives, coins, jewellery and tumblers who want colour, relief and short cycle times.",
+    "limitations": "It is a marker, not a cutter, and it ships as an open stand: enclosure, extraction and glasses are on you. The colour, depth and speed figures are Sculpfun's until independent tests appear, and the lens supplied for the larger field should be confirmed before buying."
+  },
+  "standoutFeatures": [
+    {
+      "id": "g60-mopa",
+      "title": "60W MOPA source",
+      "body": "Independent pulse width and frequency control: Sculpfun rates it for more than 100 colours on stainless steel and titanium, plus white and deep-black marks on anodized aluminium."
+    },
+    {
+      "id": "g60-deep",
+      "title": "Engraving up to 3 mm deep",
+      "body": "Sculpfun quotes relief and deep engraving on stainless steel, aluminium, brass, titanium and stone, down to 3 mm."
+    },
+    {
+      "id": "g60-cleaning",
+      "title": "Laser rust removal",
+      "body": "The same head strips rust, oxide and residue from metal parts without chemicals or grinding."
+    }
+  ]
+}
