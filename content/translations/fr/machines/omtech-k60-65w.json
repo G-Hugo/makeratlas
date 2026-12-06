@@ -1,0 +1,108 @@
+{
+  "tagline": "CO₂ de bureau de 65 W avec surface de 600 × 400 mm, trappe traversante, assistance d’air et extraction intégrée, dès 1 299,99 $",
+  "tldr": "La K60 est le nouveau CO₂ de bureau à petit prix d’OMTech, mis en vente sur sa boutique le 26 novembre 2026 : un tube en verre de 65 W refroidi à l’eau, une surface de 600 × 400 mm, une trappe traversante de l’avant vers l’arrière, une assistance d’air et un ventilateur d’extraction intégré, à 1 299,99 $ avec LaserGRBL. OMTech annonce 400 mm/s et jusqu’à 20 mm de bois ou d’acrylique en découpe. Elle garde les bases d’un CO₂ classique : mise au point manuelle, pointeur laser rouge, ampèremètre numérique et pompe à eau à plonger dans votre propre réservoir. Pas encore de test indépendant.",
+  "mainObjective": "Découper et graver bois et acrylique avec un CO₂ de 65 W sur une surface de 600 × 400 mm, au prix d’une grande machine à diode",
+  "primaryUse": "Tube verre 65 W · OMTech K60",
+  "beginnerNotes": "La K60 est un CO₂ classique dans un boîtier moderne : on règle la mise au point à la main avec la cale, on remplit un seau pour la pompe et on évacue les fumées dehors. Comparez-la à la Monport Reno 65 (même puissance de 65 W, même surface, réservoir d’eau intégré, 1 599,99 $) si vous préférez vous passer du seau.",
+  "proTips": "Utilisez de l’eau distillée et gardez-la fraîche : OMTech demande un refroidisseur au-delà d’environ 5 heures de découpe continue. LaserGRBL est gratuit et simple ; LightBurn, dans le pack à 1 499,99 $, gère mieux les travaux qui mêlent découpe et gravure. Surveillez l’ampèremètre pendant les longues découpes et ne faites pas tourner le tube à pleine intensité toute la journée.",
+  "bestFor": [
+    "Passer de la diode au CO₂",
+    "CO₂ à petit budget",
+    "Découpe d’acrylique et de bois",
+    "Matériaux longs"
+  ],
+  "pros": [
+    "Tube de 65 W et surface de 600 × 400 mm pour 1 299,99 $ : le prix le plus bas pour un CO₂ de 60 W et plus de notre catalogue (OMTech, déc. 2026)",
+    "Trappe traversante de l’avant vers l’arrière, large de 600 mm, pour les planches plus longues que le plateau",
+    "Assistance d’air et ventilateur d’extraction intégrés, pompe à eau et tuyaux fournis",
+    "Ampèremètre numérique et affichage de la température pour surveiller le tube"
+  ],
+  "cons": [
+    "Mise au point manuelle et pointeur laser rouge : ni caméra ni autofocus",
+    "Le réservoir d’eau est à votre charge, et OMTech indique qu’un refroidisseur devient nécessaire après environ 5 heures de travail continu",
+    "LightBurn coûte 200 $ de plus (le logiciel fourni est LaserGRBL), et pas encore de test indépendant",
+    "L’ouverture de la trappe traversante ne fait qu’environ 5 mm de haut"
+  ],
+  "materials": {
+    "engrave": [
+      "Bois",
+      "Acrylique",
+      "Cuir",
+      "Verre",
+      "Céramique",
+      "Métal revêtu ou peint"
+    ],
+    "cut": [
+      "Acrylique jusqu’à 20 mm (chiffre OMTech)",
+      "Bois jusqu’à 20 mm (chiffre OMTech)",
+      "Cuir",
+      "Tissu et feutre",
+      "Papier et carton"
+    ],
+    "cannot": [
+      "Métal nu",
+      "PVC et vinyle (fumées chlorées)",
+      "Usage sans évacuation des fumées vers l’extérieur"
+    ]
+  },
+  "priceRange": {
+    "note": "Boutique officielle OMTech, déc. 2026 : 1 299,99 $ le pack de base (LaserGRBL), 1 499,99 $ avec LightBurn, 1 659,99 $ avec LightBurn et module rotatif"
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Pas encore mesuré"
+      },
+      "cutExample": {
+        "description": "Pas encore mesuré"
+      }
+    }
+  },
+  "faq": [
+    {
+      "question": "Combien coûte l’OMTech K60 ?",
+      "answer": "En décembre 2026, la boutique OMTech propose trois packs : 1 299,99 $ avec le logiciel LaserGRBL, 1 499,99 $ avec LightBurn, et 1 659,99 $ avec LightBurn et un module rotatif à rouleaux."
+    },
+    {
+      "question": "La K60 a-t-elle besoin d’un refroidisseur ?",
+      "answer": "Pas pour commencer : une pompe à eau et des tuyaux sont fournis, le réservoir est à votre charge. OMTech précise qu’un refroidisseur est nécessaire à partir d’environ 5 heures de fonctionnement continu, ce qui compte pour les longues séries."
+    },
+    {
+      "question": "OMTech K60 ou Monport Reno 65 ?",
+      "answer": "Les deux ont un tube de 65 W et une surface de 600 × 400 mm. La K60 coûte 300 $ de moins (1 299,99 $ contre 1 599,99 $ pour la Reno 65 Basic sur la boutique Monport, décembre 2026) et inclut une assistance d’air et un ventilateur d’extraction. La Reno 65 a un réservoir d’eau intégré de 3 L au lieu d’une pompe dans un seau, une version Basic plus rapide à 500 mm/s et une fente traversante de 640 × 7 mm."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "k60-price-per-watt",
+      "title": "65 W et 600 × 400 mm pour 1 299,99 $",
+      "body": "La puissance de tube et la surface des CO₂ de bureau de milieu de gamme, avec assistance d’air et ventilateur d’extraction déjà montés, au prix d’une grande machine à diode."
+    },
+    {
+      "id": "k60-pass-through",
+      "title": "Une trappe traversante de l’avant vers l’arrière",
+      "body": "Une fente de 600 mm de large laisse passer les planches fines plus longues que le plateau, pour les enseignes et les grands panneaux."
+    }
+  ],
+  "images": [
+    {
+      "alt": "Laser CO₂ de bureau OMTech K60 65 W : OMTech"
+    },
+    {
+      "alt": "OMTech K60 capot ouvert sur la surface de 600 × 400 mm : OMTech"
+    },
+    {
+      "alt": "OMTech K60 vue de dessus, capot fermé : OMTech"
+    },
+    {
+      "alt": "OMTech K60, trappe traversante avec une longue planche : OMTech"
+    },
+    {
+      "alt": "OMTech K60 vue de dessus capot ouvert, sur le plateau en nid d’abeille : OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "La K60 met un tube de 65 W, une surface de 600 × 400 mm et une trappe traversante à la portée d’un budget de diode, avec assistance d’air et extraction déjà montées. Pour les enseignes en bois et en acrylique, un CO₂ de 65 W découpe des plaques plus épaisses et grave l’acrylique transparent, ce qu’une diode ne sait pas faire.",
+    "limitations": "Tout ce qui rend un CO₂ facile manque ou coûte en plus : pas de caméra, pas d’autofocus, LightBurn vendu dans un pack plus cher, et une pompe dans un seau au lieu d’un refroidissement intégré. Tous les chiffres sont ceux d’OMTech, sans test indépendant pour l’instant."
+  }
+}

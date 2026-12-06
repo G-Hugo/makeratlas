@@ -1,6 +1,6 @@
 {
   "tagline": "CO₂ de bureau avec surface de 600 × 305 mm, tube 55 W, refroidissement à eau intégré et trappe traversante",
-  "tldr": "La Polar S est le nouveau CO₂ de bureau compact d’OMTech : un tube de 55 W refroidi par un circuit d’eau interne de 4,3 L, une surface de 600 × 305 mm, une caméra 16 Mpx, une mise au point automatique et une trappe traversante de l’avant vers l’arrière, à 2 399,99 $ avec LightBurn. Elle se place sous la Polar 2 70 W et vise directement la Bambu Lab R1 et la xTool P2S. Expédition annoncée pour le 3 décembre 2026 ; pas encore de test indépendant.",
+  "tldr": "La Polar S est le nouveau CO₂ de bureau compact d’OMTech : un tube de 55 W refroidi par un circuit d’eau interne de 4,3 L, une surface de 600 × 305 mm, une caméra 16 Mpx, une mise au point automatique et une trappe traversante de l’avant vers l’arrière, à 2 599,99 $ depuis la fin du prix de précommande à 2 399,99 $. Elle se place sous la Polar 2 70 W et vise directement la Bambu Lab R1 et la xTool P2S. OMTech a annoncé l’expédition pour le 3 décembre 2026 ; pas encore de test indépendant.",
   "mainObjective": "Découper et graver bois et acrylique au CO₂ sur un bureau, sans refroidisseur externe, pour moins cher que la Polar 2",
   "primaryUse": "Tube verre 55 W · OMTech Polar S",
   "beginnerNotes": "La Polar S est la porte d’entrée de la gamme OMTech de CO₂ de bureau refroidis à l’eau. Comparez-la à la Bambu Lab R1 (même classe de 55 W, même taille de plateau) et à la Polar 2 70 W si vous avez besoin d’un plateau plus grand et de plus de puissance de découpe.",
@@ -14,11 +14,11 @@
   "pros": [
     "Circuit d’eau fermé interne de 4,3 L : pas de refroidisseur séparé ni de seau à raccorder",
     "Trappe traversante de l’avant vers l’arrière pour les planches plus longues que le plateau",
-    "Caméra 16 Mpx, mise au point automatique et LightBurn inclus pour 2 399,99 $",
+    "Caméra 16 Mpx et mise au point automatique incluses pour 2 599,99 $",
     "Détection de flamme, arrêt d’urgence et deux plateaux (nid d’abeille et lames) fournis"
   ],
   "cons": [
-    "Pas d’expédition avant le 3 décembre 2026 : les caractéristiques sont celles d’OMTech, sans test indépendant",
+    "Expédition annoncée pour le 3 décembre 2026 : les caractéristiques sont celles d’OMTech, sans test indépendant",
     "Plateau plus petit que celui de la Polar 2 70 W (710 × 360 mm)",
     "Tube en verre : une pièce d’usure à remplacer après quelques milliers d’heures"
   ],
@@ -43,7 +43,7 @@
     ]
   },
   "priceRange": {
-    "note": "Boutique officielle OMTech, nov. 2026 : 2 399,99 $ avec LightBurn, 2 529,99 $ avec LightBurn et module rotatif ; précommande, expédition annoncée pour le 3 décembre 2026"
+    "note": "Boutique officielle OMTech, déc. 2026 : 2 599,99 $ la machine ou le pack standard, 2 729,99 $ avec le module rotatif ; le prix de précommande de novembre était de 2 399,99 $, expédition annoncée pour le 3 décembre 2026"
   },
   "specs": {
     "performance": {
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Quand l’OMTech Polar S sera-t-elle expédiée ?",
-      "answer": "OMTech vend la Polar S 55 W en précommande, avec une expédition annoncée pour le 3 décembre 2026, à 2 399,99 $ avec LightBurn ou 2 529,99 $ avec le module rotatif en plus."
+      "answer": "OMTech a annoncé l’expédition pour le 3 décembre 2026. En décembre 2026, sa boutique affiche la Polar S 55 W à 2 599,99 $, ou 2 729,99 $ avec le module rotatif ; le prix de précommande à 2 399,99 $ est terminé."
     },
     {
       "question": "La Polar S a-t-elle besoin d’un refroidisseur ?",
@@ -99,7 +99,7 @@
     }
   ],
   "editorialDepth": {
-    "advantages": "La Polar S apporte le refroidissement à eau intégré et la caméra 16 Mpx de la Polar 2 à 2 399,99 $, ajoute la trappe traversante qui manque à la Polar 2 et inclut LightBurn. Sur le papier, elle concurrence directement la Bambu Lab R1, avec l’avantage du logiciel LightBurn, très répandu.",
+    "advantages": "La Polar S apporte le refroidissement à eau intégré et la caméra 16 Mpx de la Polar 2 à 2 599,99 $, ajoute la trappe traversante qui manque à la Polar 2 et inclut LightBurn. Sur le papier, elle concurrence directement la Bambu Lab R1, avec l’avantage du logiciel LightBurn, très répandu.",
     "limitations": "Rien n’est encore livré : tous les chiffres sont ceux d’OMTech. Le plateau est plus petit que celui de la Polar 2, le tube en verre devra être remplacé un jour et les fumées doivent sortir à l’extérieur."
   }
 }

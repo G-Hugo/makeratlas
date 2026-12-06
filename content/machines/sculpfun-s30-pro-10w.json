@@ -14,10 +14,10 @@
     "S30 accessories"
   ],
   "priceRange": {
-    "min": 299.99,
-    "max": 577.99,
+    "min": 329.99,
+    "max": 609.99,
     "currency": "USD",
-    "note": "Official Sculpfun store (US clearance), Oct 2026: $299.99 to $577.99 depending on bundle"
+    "note": "Official Sculpfun store (US clearance), Dec 2026: $329.99 machine only, $449.99 with honeycomb and rotary roller, $609.99 with H3 air pump and RA Pro Max rotary"
   },
   "specs": {
     "power": "10W diode",
@@ -88,7 +88,7 @@
     "sculpfun-s30-pro-max-20w"
   ],
   "status": "published",
-  "lastUpdated": "2026-10-12",
+  "lastUpdated": "2026-12-06",
   "image": "/machines/sculpfun-s30-pro-10w/01.webp",
   "modelLine": "sculpfun-s30-pro",
   "powerRating": "10W",

@@ -1,0 +1,197 @@
+{
+  "id": "omtech-k60-65w",
+  "slug": "omtech-k60-65w",
+  "name": "OMTech K60 65W",
+  "brand": "OMTech",
+  "category": "laser-engraver",
+  "laserType": "co2",
+  "tagline": "Desktop 65W CO₂ with a 600 × 400 mm bed, front-to-back pass-through, air assist and built-in exhaust, from $1,299.99",
+  "tldr": "The K60 is OMTech's new budget desktop CO₂, listed on its store on November 26, 2026: a water-cooled 65W glass tube, a 600 × 400 mm bed, a front-to-back pass-through, air assist and a built-in exhaust fan, at $1,299.99 with LaserGRBL. OMTech rates it at 400 mm/s and up to 20 mm of wood or acrylic in a cut. It keeps the basics of a classic blue-box CO₂: manual focus, red-dot positioning, a digital ammeter, and a water pump you put in your own reservoir. No independent review yet.",
+  "mainObjective": "Cutting and engraving wood and acrylic with a 65W CO₂ on a 600 × 400 mm bed, at the price of a large diode machine",
+  "bestFor": [
+    "Upgrading from diode",
+    "Budget CO₂",
+    "Acrylic & wood cutting",
+    "Long materials"
+  ],
+  "priceRange": {
+    "min": 1299.99,
+    "max": 1659.99,
+    "currency": "USD",
+    "note": "Official OMTech store, Dec 2026: $1,299.99 Essentials package (LaserGRBL), $1,499.99 with LightBurn, $1,659.99 with LightBurn and rotary axis"
+  },
+  "specs": {
+    "power": "65W CO₂ glass tube",
+    "workArea": "600 × 400 mm (23.6 × 15.7 in)",
+    "dimensions": "—",
+    "software": [
+      "LaserGRBL",
+      "LightBurn"
+    ],
+    "connectivity": [
+      "USB"
+    ],
+    "performance": {
+      "precision": "—",
+      "engraveExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "technical": {
+        "spotSize": "—",
+        "maxSpeed": "400 mm/s",
+        "avgEngraveSpeed": "—",
+        "avgCutSpeed": "—"
+      }
+    }
+  },
+  "materials": {
+    "engrave": [
+      "Wood",
+      "Acrylic",
+      "Leather",
+      "Glass",
+      "Ceramic",
+      "Coated or painted metal"
+    ],
+    "cut": [
+      "Acrylic up to 20 mm (OMTech figure)",
+      "Wood up to 20 mm (OMTech figure)",
+      "Leather",
+      "Fabric & felt",
+      "Paper & card"
+    ],
+    "cannot": [
+      "Bare metal",
+      "PVC and vinyl (chlorine fumes)",
+      "Use without venting smoke outside"
+    ]
+  },
+  "pros": [
+    "65W tube and 600 × 400 mm bed for $1,299.99: the lowest price for a 60W-plus CO₂ in our catalog (OMTech, Dec 2026)",
+    "Front-to-back pass-through, 600 mm wide, for boards longer than the bed",
+    "Air assist and exhaust fan built in, water pump and hoses in the box",
+    "Digital ammeter and temperature display to watch the tube"
+  ],
+  "cons": [
+    "Manual focus and red-dot positioning: no camera, no autofocus",
+    "You provide the water reservoir, and OMTech says a chiller is needed after about 5 hours of continuous work",
+    "LightBurn costs $200 more (LaserGRBL is the software provided), and no independent test yet",
+    "The pass-through opening is only about 5 mm (0.19 in) high"
+  ],
+  "beginnerNotes": "The K60 is a classic CO₂ in a modern case: you set the focus by hand with the ruler, fill a bucket for the pump and duct the exhaust outside. Compare it with the Monport Reno 65 (same 65W and bed size, built-in water tank, $1,599.99) if you would rather skip the bucket.",
+  "proTips": "Use distilled water and keep it cool: OMTech asks for a chiller beyond about 5 hours of continuous cutting. LaserGRBL is free and simple; LightBurn, in the ,499.99 package, handles layered cut and engrave jobs better. Check the ammeter on long cuts and do not run the tube at full current all day.",
+  "primaryUse": "65W glass tube · OMTech K60",
+  "rating": {
+    "overall": 8.1,
+    "value": 8.8,
+    "easeOfUse": 7,
+    "capability": 8.3,
+    "buildQuality": 7.5
+  },
+  "similarModels": [
+    "monport-reno-65-2026",
+    "omtech-40w-co2",
+    "omtech-polar-s-55w"
+  ],
+  "faq": [
+    {
+      "question": "How much does the OMTech K60 cost?",
+      "answer": "In December 2026, OMTech's store lists three packages: $1,299.99 with the LaserGRBL software, $1,499.99 with LightBurn, and $1,659.99 with LightBurn and a roller rotary."
+    },
+    {
+      "question": "Does the K60 need a water chiller?",
+      "answer": "Not to start: a water pump and hoses come in the box and you provide the reservoir. OMTech notes that a chiller is required at around 5 hours of continuous operation, which matters for long production runs."
+    },
+    {
+      "question": "OMTech K60 or Monport Reno 65?",
+      "answer": "Both have a 65W tube and a 600 × 400 mm bed. The K60 costs $300 less ($1,299.99 against $1,599.99 for the Reno 65 Basic on Monport's store, December 2026) and comes with air assist and an exhaust fan. The Reno 65 has a built-in 3 L water tank instead of a pump and bucket, a faster 500 mm/s Basic version and a 640 × 7 mm pass-through."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "k60-price-per-watt",
+      "title": "65W and 600 × 400 mm for $1,299.99",
+      "body": "The tube power and bed size of mid-range desktop CO₂ machines, with air assist and an exhaust fan already fitted, at the price of a large diode machine."
+    },
+    {
+      "id": "k60-pass-through",
+      "title": "Front-to-back pass-through",
+      "body": "A 600 mm wide slot lets thin boards longer than the bed slide through, for signs and long panels."
+    }
+  ],
+  "accessories": [
+    {
+      "id": "enclosure",
+      "availability": "included"
+    },
+    {
+      "id": "air-assist",
+      "availability": "included"
+    },
+    {
+      "id": "exhaust-vent",
+      "availability": "included",
+      "note": "Integrated exhaust fan and pipe: duct it outside"
+    },
+    {
+      "id": "honeycomb-bed",
+      "availability": "included"
+    },
+    {
+      "id": "rotary-roller",
+      "availability": "optional",
+      "note": "In the $1,659.99 package with LightBurn"
+    },
+    {
+      "id": "lightburn",
+      "availability": "optional",
+      "note": "$200 more in the LightBurn package"
+    }
+  ],
+  "status": "published",
+  "lastUpdated": "2026-12-06",
+  "image": "/machines/omtech-k60-65w/01.webp",
+  "images": [
+    {
+      "src": "/machines/omtech-k60-65w/01.webp",
+      "alt": "OMTech K60 65W desktop CO₂ laser: OMTech"
+    },
+    {
+      "src": "/machines/omtech-k60-65w/02.webp",
+      "alt": "OMTech K60 with the lid open over the 600 × 400 mm bed: OMTech"
+    },
+    {
+      "src": "/machines/omtech-k60-65w/03.webp",
+      "alt": "OMTech K60 seen from above, lid closed: OMTech"
+    },
+    {
+      "src": "/machines/omtech-k60-65w/04.webp",
+      "alt": "OMTech K60 front-to-back pass-through with a long board: OMTech"
+    },
+    {
+      "src": "/machines/omtech-k60-65w/05.webp",
+      "alt": "OMTech K60 from above with the lid open, over the honeycomb bed: OMTech"
+    }
+  ],
+  "powerRating": "65W",
+  "releaseDate": "2026-11",
+  "laserCapabilities": [
+    "co2"
+  ],
+  "capabilityTags": [
+    "co2"
+  ],
+  "enclosed": true,
+  "tierEditorialOverride": true,
+  "editorialDepth": {
+    "advantages": "The K60 puts a 65W tube, a 600 × 400 mm bed and a pass-through within reach of a diode budget, with air assist and exhaust already fitted. For wood and acrylic signs, a 65W CO₂ cuts thicker stock and engraves clear acrylic, which a diode cannot.",
+    "limitations": "Everything that makes a CO₂ easy is missing or extra: no camera, no autofocus, LightBurn sold in a dearer package, and a pump in a bucket instead of built-in cooling. All figures are OMTech's, with no independent test yet."
+  }
+}

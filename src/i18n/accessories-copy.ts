@@ -196,6 +196,8 @@ export const accessoryNotesFr: Record<string, string> = {
   "16 MP camera": "Caméra 16 Mpx",
   "$130 more in the rotary package": "130 $ de plus dans le pack avec module rotatif",
   "LightBurn in both OMTech packages": "LightBurn inclus dans les deux packs OMTech",
+  "In the $1,659.99 package with LightBurn": "Dans le pack à 1 659,99 $ avec LightBurn",
+  "$200 more in the LightBurn package": "200 $ de plus dans le pack avec LightBurn",
   "450 nm diode: verify OD with seller": "Diode 450 nm : vérifiez la densité optique auprès du vendeur",
   "Class 1 enclosure with Hall-sensor lid stop": "Caisson classe 1 avec arrêt du capot par capteur à effet Hall",
   "Air pump in the box": "Pompe à air fournie",

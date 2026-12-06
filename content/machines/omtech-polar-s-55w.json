@@ -6,7 +6,7 @@
   "category": "laser-engraver",
   "laserType": "co2",
   "tagline": "Desktop CO₂ with a 600 × 305 mm bed, 55W tube, built-in water cooling and a pass-through",
-  "tldr": "The Polar S is OMTech's new compact desktop CO₂: a 55W tube cooled by an internal 4.3 L water loop, a 600 × 305 mm bed, a 16 MP camera, auto-focus and a front-to-back pass-through, at $2,399.99 with LightBurn. It sits below the Polar 2 70W and goes straight at the Bambu Lab R1 and xTool P2S. Shipping is announced for December 3, 2026; no independent review yet.",
+  "tldr": "The Polar S is OMTech's new compact desktop CO₂: a 55W tube cooled by an internal 4.3 L water loop, a 600 × 305 mm bed, a 16 MP camera, auto-focus and a front-to-back pass-through, at $2,599.99 now that the $2,399.99 pre-order price has ended. It sits below the Polar 2 70W and goes straight at the Bambu Lab R1 and xTool P2S. OMTech announced shipping for December 3, 2026; no independent review yet.",
   "mainObjective": "Desktop CO₂ cutting and engraving of wood and acrylic, without an external chiller, at a lower price than the Polar 2",
   "bestFor": [
     "Upgrading from diode",
@@ -15,10 +15,10 @@
     "Small business"
   ],
   "priceRange": {
-    "min": 2399.99,
-    "max": 2529.99,
+    "min": 2599.99,
+    "max": 2729.99,
     "currency": "USD",
-    "note": "Official OMTech store, Nov 2026: $2,399.99 with LightBurn, $2,529.99 with LightBurn and rotary axis; pre-order, shipping announced for December 3, 2026"
+    "note": "Official OMTech store, Dec 2026: $2,599.99 machine or standard bundle, $2,729.99 with rotary axis; the November pre-order price was $2,399.99, shipping announced for December 3, 2026"
   },
   "specs": {
     "power": "55W CO₂ glass tube",
@@ -73,11 +73,11 @@
   "pros": [
     "Internal 4.3 L closed water loop: no separate chiller or bucket to plumb",
     "Front-to-back pass-through for boards longer than the bed",
-    "16 MP camera, auto-focus and LightBurn included at $2,399.99",
+    "16 MP camera and auto-focus included at $2,599.99",
     "Flame detection, emergency stop and two work platforms (honeycomb and blade) in the box"
   ],
   "cons": [
-    "Not shipping before December 3, 2026: specs are OMTech's, with no independent test yet",
+    "Shipping announced for December 3, 2026: specs are OMTech's, with no independent test yet",
     "Smaller bed than the Polar 2 70W (710 × 360 mm)",
     "Glass tube: a wear part to replace after a few thousand hours"
   ],
@@ -99,7 +99,7 @@
   "faq": [
     {
       "question": "When does the OMTech Polar S ship?",
-      "answer": "OMTech lists the Polar S 55W as a pre-order shipping on December 3, 2026, at $2,399.99 with LightBurn or $2,529.99 with the rotary axis as well."
+      "answer": "OMTech announced shipping for December 3, 2026. In December 2026 its store lists the Polar S 55W at $2,599.99, or $2,729.99 with the rotary axis; the $2,399.99 pre-order price has ended."
     },
     {
       "question": "Does the Polar S need a water chiller?",
@@ -144,7 +144,7 @@
     }
   ],
   "status": "published",
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-12-06",
   "image": "/machines/omtech-polar-s-55w/01.webp",
   "images": [
     {
@@ -182,7 +182,7 @@
   "enclosed": true,
   "tierEditorialOverride": true,
   "editorialDepth": {
-    "advantages": "The Polar S brings the Polar 2's internal water cooling and 16 MP camera down to $2,399.99, adds a pass-through the Polar 2 lacks and includes LightBurn. On paper it competes directly with the Bambu Lab R1, with the advantage of standard LightBurn software.",
+    "advantages": "The Polar S brings the Polar 2's internal water cooling and 16 MP camera down to $2,599.99, adds a pass-through the Polar 2 lacks and includes LightBurn. On paper it competes directly with the Bambu Lab R1, with the advantage of standard LightBurn software.",
     "limitations": "Nothing is delivered yet: all figures are OMTech's. The bed is smaller than the Polar 2's, the glass tube will need replacing one day, and smoke must be vented outside."
   }
 }
