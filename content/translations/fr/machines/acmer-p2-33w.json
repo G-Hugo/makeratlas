@@ -21,7 +21,7 @@
     "limitations": "Toujours Châssis ouvert avec limites diode. Les puristes photo peuvent préférer un 20 W plus lent. Les makers en appartement doivent peser Acmer P3 ou xTool S1 avant de courir après les watts seuls."
   },
   "cons": [
-    "Environ 105 $ de plus que le pack de base 20 W (589 $ contre 484 $), et le module 33 W seul coûte 499 $",
+    "Seulement 50 $ de plus que le pack de base 20 W (589 $ contre 539 $ en décembre 2026), et le module 33 W seul coûte 499 $",
     "Plus de fumée et de chaleur à pleine puissance : la structure ouverte demande une extraction ou le pack avec caisson",
     "L'argument « découpe jusqu'à 30 mm de bois » d'Acmer ne figure pas dans sa propre fiche, qui s'arrête à 20 mm de paulownia : au-delà, il faut plusieurs passes"
   ],
@@ -76,7 +76,7 @@
     },
     {
       "question": "Faut-il acheter la 33 W tout de suite ou faire évoluer une P2 20 W plus tard ?",
-      "answer": "Achetez-la tout de suite s'il y a une chance que vous en ayez besoin. Sur la boutique Acmer en octobre 2026, les packs de base coûtaient 484 $ (20 W) et 589 $ (33 W), soit 105 $ d'écart, alors que le module 33 W seul valait 499 $. Des machines reconditionnées sont aussi proposées : 459 $ pour la 20 W et 527 $ pour la 33 W."
+      "answer": "Achetez-la tout de suite s'il y a une chance que vous en ayez besoin. Sur la boutique Acmer en décembre 2026, les packs de base coûtent 539 $ (20 W) et 589 $ (33 W), soit 50 $ d'écart, alors que le module 33 W seul valait 499 $ en octobre. Des machines reconditionnées sont aussi proposées : 459 $ pour la 20 W et 527 $ pour la 33 W."
     }
   ],
   "standoutFeatures": [

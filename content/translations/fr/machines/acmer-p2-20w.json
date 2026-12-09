@@ -13,8 +13,8 @@
   ],
   "pros": [
     "La fiche P2-20W d'Acmer découpe le contreplaqué de 8 mm en une passe à 200 mm/min, et celui de 4 mm à 300 mm/min",
-    "Le prix le plus bas du châssis P2 : pack de base à 484 $ sur la boutique Acmer (octobre 2026)",
-    "Les packs avec caisson, caméra ou extension (598–1 195 $) permettent de commencer simple et d'ajouter des pièces plus tard"
+    "Le prix le plus bas du châssis P2 : pack de base à 539 $ sur la boutique Acmer (décembre 2026)",
+    "Les packs avec caisson, caméra ou extension (653–1 250 $) permettent de commencer simple et d'ajouter des pièces plus tard"
   ],
   "editorialDepth": {
     "advantages": "Le P2 20 W convient si vous voulez des capacités type Ortur avec tarifs et packs Acmer. Traitez-le comme cheval de travail gravure + tilleul modéré une fois extraction et air assist en place.",
@@ -41,7 +41,7 @@
     ]
   },
   "priceRange": {
-    "note": "Pack de base vs packs avec boîtier/caméra"
+    "note": "Boutique officielle Acmer, déc. 2026, sans LightBurn : 539 $ en pack de base, 653 $ avec caméra, 687 $ avec caisson, 791 $ avec extension, 1 250 $ en pack complet (484 $ à 1 195 $ en octobre)"
   },
   "specs": {
     "performance": {
@@ -74,11 +74,11 @@
     },
     {
       "question": "Quel pack choisir pour la P2 20 W ?",
-      "answer": "Prix US de la boutique Acmer en octobre 2026 : Basic 484 $, Camera 598 $, Enclosure 632 $, Extension 736 $, All in One 1 195 $. Le pack avec caisson (Enclosure) est à privilégier si vous travaillez dans une pièce de vie, car la P2 est une structure ouverte. Le pack caméra sert surtout à placer un motif sur un objet existant."
+      "answer": "Prix US de la boutique Acmer en décembre 2026 : Basic 539 $, Camera 653 $, Enclosure 687 $, Extension 791 $, All in One 1 250 $. Le pack avec caisson (Enclosure) est à privilégier si vous travaillez dans une pièce de vie, car la P2 est une structure ouverte. Le pack caméra sert surtout à placer un motif sur un objet existant."
     },
     {
       "question": "P2 20 W ou P2 33 W : laquelle est le meilleur achat ?",
-      "answer": "Les packs de base ont environ 105 $ d'écart (484 $ contre 589 $). La 20 W suffit si l'essentiel de vos découpes reste à 8 mm de contreplaqué ou moins. Prenez la 33 W si vous découpez du 10–12 mm ou voulez des temps de découpe plus courts : Acmer indique le contreplaqué de 4 mm à 500 mm/min sur la 33 W contre 300 mm/min ici. Le module 33 W acheté plus tard coûte 499 $ : mieux vaut trancher dès l'achat."
+      "answer": "Les packs de base n'ont plus que 50 $ d'écart (539 $ contre 589 $ en décembre 2026). La 20 W suffit si l'essentiel de vos découpes reste à 8 mm de contreplaqué ou moins. Prenez la 33 W si vous découpez du 10–12 mm ou voulez des temps de découpe plus courts : Acmer indique le contreplaqué de 4 mm à 500 mm/min sur la 33 W contre 300 mm/min ici. Le module 33 W acheté plus tard coûte 499 $ : mieux vaut trancher dès l'achat."
     }
   ],
   "standoutFeatures": [
@@ -90,7 +90,7 @@
     {
       "id": "modular-packs",
       "title": "Des packs évolutifs",
-      "body": "Commencez avec le pack de base à 484 $ et ajoutez plus tard le caisson, la caméra LightBurn ou le kit d'extension L80 (prix de la boutique Acmer, octobre 2026)."
+      "body": "Commencez avec le pack de base à 539 $ et ajoutez plus tard le caisson, la caméra LightBurn ou le kit d'extension L80 (prix de la boutique Acmer, décembre 2026)."
     }
   ]
 }

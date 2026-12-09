@@ -1,6 +1,6 @@
 {
-  "tagline": "L’entrée la moins chère dans la P3 fermée d’Acmer : diode 24 W, caméra et CoreXY dès 765 $",
-  "tldr": "La P3 24 W place un module diode 24 W dans le caisson fermé de la P3 d’Acmer : capot classe 1 avec détection de flamme, portique CoreXY à 800 mm/s, caméra qui couvre tout le plateau de 400 × 400 mm et assistance d’air de 30 L/min. Acmer l’annonce à 12 mm de contreplaqué et 8 mm d’acrylique noir en une passe. À 765 $ en pack de base (octobre 2026), c’est l’une des diodes fermées avec caméra les moins chères ; elle convient à qui grave surtout et découpe des matières fines.",
+  "tagline": "L’entrée la moins chère dans la P3 fermée d’Acmer : diode 24 W, caméra et CoreXY dès 999 $",
+  "tldr": "La P3 24 W place un module diode 24 W dans le caisson fermé de la P3 d’Acmer : capot classe 1 avec détection de flamme, portique CoreXY à 800 mm/s, caméra qui couvre tout le plateau de 400 × 400 mm et assistance d’air de 30 L/min. Acmer l’annonce à 12 mm de contreplaqué et 8 mm d’acrylique noir en une passe. À 999 $ en pack de base en décembre 2026 (765 $ en octobre), elle convient à qui grave surtout et découpe des matières fines ; le pack de base 48 W ne coûte plus que 150 $ de plus.",
   "mainObjective": "Graver en caisson fermé à la maison avec un petit budget, avec des découpes légères à moyennes",
   "primaryUse": "Module 24 W sur l’Acmer P3 fermée : gravure à petit prix et découpe légère à moyenne à la maison",
   "beginnerNotes": "Cette fiche décrit la version 24 W de l’Acmer P3. C’est le bon choix si vous gravez surtout le bois, le cuir et l’ardoise et découpez du contreplaqué fin de temps en temps ; comparez les autres versions de la P3 avec les pastilles ci-dessus si les découpes épaisses ou le métal nu font partie de vos projets. La machine arrive montée, et la caméra évite la plupart des tâtonnements pour placer un motif.",
@@ -12,7 +12,7 @@
     "Usage en appartement"
   ],
   "pros": [
-    "Pack de base à 765 $ en octobre 2026, avec caisson, caméra et assistance d’air inclus",
+    "Pack de base à 999 $ en décembre 2026, avec caisson, caméra et assistance d’air inclus",
     "Point étroit de 0,06 × 0,08 mm : photos et petits textes restent nets",
     "Plateau complet de 400 × 400 mm, un peu plus grand qu’avec le module 48 W"
   ],
@@ -44,7 +44,7 @@
     ]
   },
   "priceRange": {
-    "note": "Boutique officielle Acmer, oct. 2026 : 765 $ en pack de base, 937 $ avec rotatif, 1 266 $ avec rotatif et convoyeur, 1 658 $ en pack complet (prix barrés de 1 799 $ à 3 186 $)"
+    "note": "Boutique officielle Acmer, déc. 2026 : 999 $ en pack de base, 1 171 $ avec rotatif, 1 500 $ avec rotatif et convoyeur, 1 919 $ en pack complet (765 $ à 1 658 $ en octobre)"
   },
   "specs": {
     "performance": {
@@ -67,18 +67,18 @@
     },
     {
       "question": "La P3 24 W vaut-elle mieux qu’une diode à structure ouverte ?",
-      "answer": "Si la fumée, la lumière et la sécurité comptent à la maison, oui : caisson, détection de flamme, arrêt d’urgence et caméra sont inclus pour 765 $ (boutique Acmer, octobre 2026). Une machine ouverte de 20 W coûte moins cher, mais il faudrait lui ajouter un caisson et une caméra pour arriver au même niveau."
+      "answer": "Si la fumée, la lumière et la sécurité comptent à la maison, oui : caisson, détection de flamme, arrêt d’urgence et caméra sont inclus pour 999 $ (boutique Acmer, décembre 2026). Une machine ouverte de 20 W coûte moins cher, mais il faudrait lui ajouter un caisson et une caméra pour arriver au même niveau."
     },
     {
       "question": "Peut-on faire évoluer la P3 24 W plus tard ?",
-      "answer": "Oui. Le caisson P3 accepte les autres modules d’Acmer, dont le 48 W et la tête diode 10 W + infrarouge 2 W. Achetés à part, ils coûtent plus que les 384 $ d’écart entre les packs de base 24 W et 48 W : décidez dès le départ si vous savez déjà que vous découperez du bois épais."
+      "answer": "Oui. Le caisson P3 accepte les autres modules d’Acmer, dont le 48 W et la tête diode 10 W + infrarouge 2 W. Achetés à part, ils coûtent plus que l’écart entre les packs de base 24 W et 48 W, tombé à 150 $ en décembre 2026 (999 $ contre 1 149 $, ou 1 099 $ en promo) : si vous savez déjà que vous découperez du bois épais, prenez la 48 W."
     }
   ],
   "standoutFeatures": [
     {
       "id": "p3-24w-entry-price",
-      "title": "Fermée avec caméra dès 765 $",
-      "body": "Le pack de base comprend le caisson classe 1, la caméra qui couvre tout le plateau et l’assistance d’air de 30 L/min pour 765 $ sur la boutique Acmer en octobre 2026."
+      "title": "Fermée avec caméra dès 999 $",
+      "body": "Le pack de base comprend le caisson classe 1, la caméra qui couvre tout le plateau et l’assistance d’air de 30 L/min pour 999 $ sur la boutique Acmer en décembre 2026."
     },
     {
       "id": "p3-24w-fine-spot",

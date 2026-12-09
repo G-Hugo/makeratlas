@@ -1,6 +1,6 @@
 {
   "tagline": "CO₂ de bureau avec surface de 600 × 305 mm, tube 55 W, refroidissement à eau intégré et trappe traversante",
-  "tldr": "La Polar S est le nouveau CO₂ de bureau compact d’OMTech : un tube de 55 W refroidi par un circuit d’eau interne de 4,3 L, une surface de 600 × 305 mm, une caméra 16 Mpx, une mise au point automatique et une trappe traversante de l’avant vers l’arrière, à 2 599,99 $ depuis la fin du prix de précommande à 2 399,99 $. Elle se place sous la Polar 2 70 W et vise directement la Bambu Lab R1 et la xTool P2S. OMTech a annoncé l’expédition pour le 3 décembre 2026 ; pas encore de test indépendant.",
+  "tldr": "La Polar S est le nouveau CO₂ de bureau compact d’OMTech : un tube de 55 W refroidi par un circuit d’eau interne de 4,3 L, une surface de 600 × 305 mm, une caméra 16 Mpx, une mise au point automatique et une trappe traversante de l’avant vers l’arrière, à 2 599,99 $ depuis la fin du prix de précommande à 2 399,99 $. Elle se place sous la Polar 2 70 W et vise directement la Bambu Lab R1 et la xTool P2S. OMTech a annoncé l’expédition pour le 3 décembre 2026 et sa boutique n’affiche plus de précommande ; pas encore de test indépendant.",
   "mainObjective": "Découper et graver bois et acrylique au CO₂ sur un bureau, sans refroidisseur externe, pour moins cher que la Polar 2",
   "primaryUse": "Tube verre 55 W · OMTech Polar S",
   "beginnerNotes": "La Polar S est la porte d’entrée de la gamme OMTech de CO₂ de bureau refroidis à l’eau. Comparez-la à la Bambu Lab R1 (même classe de 55 W, même taille de plateau) et à la Polar 2 70 W si vous avez besoin d’un plateau plus grand et de plus de puissance de découpe.",
@@ -18,7 +18,7 @@
     "Détection de flamme, arrêt d’urgence et deux plateaux (nid d’abeille et lames) fournis"
   ],
   "cons": [
-    "Expédition annoncée pour le 3 décembre 2026 : les caractéristiques sont celles d’OMTech, sans test indépendant",
+    "Expédiée depuis décembre 2026 : les caractéristiques sont celles d’OMTech, sans test indépendant",
     "Plateau plus petit que celui de la Polar 2 70 W (710 × 360 mm)",
     "Tube en verre : une pièce d’usure à remplacer après quelques milliers d’heures"
   ],
@@ -43,7 +43,7 @@
     ]
   },
   "priceRange": {
-    "note": "Boutique officielle OMTech, déc. 2026 : 2 599,99 $ la machine ou le pack standard, 2 729,99 $ avec le module rotatif ; le prix de précommande de novembre était de 2 399,99 $, expédition annoncée pour le 3 décembre 2026"
+    "note": "Boutique officielle OMTech, déc. 2026 : 2 599,99 $ la machine ou le pack standard, 2 729,99 $ avec le module rotatif, sans mention de précommande depuis l’expédition annoncée pour le 3 décembre 2026 ; le prix de précommande de novembre était de 2 399,99 $"
   },
   "specs": {
     "performance": {
@@ -57,8 +57,8 @@
   },
   "faq": [
     {
-      "question": "Quand l’OMTech Polar S sera-t-elle expédiée ?",
-      "answer": "OMTech a annoncé l’expédition pour le 3 décembre 2026. En décembre 2026, sa boutique affiche la Polar S 55 W à 2 599,99 $, ou 2 729,99 $ avec le module rotatif ; le prix de précommande à 2 399,99 $ est terminé."
+      "question": "L’OMTech Polar S est-elle expédiée ?",
+      "answer": "OMTech a annoncé l’expédition pour le 3 décembre 2026, et sa boutique n’affiche plus de mention de précommande. En décembre 2026, elle affiche la Polar S 55 W à 2 599,99 $, ou 2 729,99 $ avec le module rotatif ; le prix de précommande à 2 399,99 $ est terminé."
     },
     {
       "question": "La Polar S a-t-elle besoin d’un refroidisseur ?",
@@ -100,6 +100,6 @@
   ],
   "editorialDepth": {
     "advantages": "La Polar S apporte le refroidissement à eau intégré et la caméra 16 Mpx de la Polar 2 à 2 599,99 $, ajoute la trappe traversante qui manque à la Polar 2 et inclut LightBurn. Sur le papier, elle concurrence directement la Bambu Lab R1, avec l’avantage du logiciel LightBurn, très répandu.",
-    "limitations": "Rien n’est encore livré : tous les chiffres sont ceux d’OMTech. Le plateau est plus petit que celui de la Polar 2, le tube en verre devra être remplacé un jour et les fumées doivent sortir à l’extérieur."
+    "limitations": "Les premières machines viennent de partir : tous les chiffres sont ceux d’OMTech. Le plateau est plus petit que celui de la Polar 2, le tube en verre devra être remplacé un jour et les fumées doivent sortir à l’extérieur."
   }
 }

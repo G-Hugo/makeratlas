@@ -16,10 +16,10 @@
     "Upgrade from 10W"
   ],
   "priceRange": {
-    "min": 449,
-    "max": 599,
+    "min": 549,
+    "max": 789,
     "currency": "USD",
-    "note": "22W optical module: verify SKU before buying"
+    "note": "Official Creality Falcon store, Dec 2026: $549 machine only, $589 Basic Kit, $789 All in One Kit"
   },
   "specs": {
     "power": "22W diode",
@@ -85,7 +85,7 @@
   "primaryUse": "Cut-biased diode tier for makers who outgrew 10–20W job times but stay on the same frame",
   "rating": {
     "overall": 7.8,
-    "value": 8.1,
+    "value": 8,
     "easeOfUse": 8.2,
     "capability": 7.2,
     "buildQuality": 7.8

@@ -17,7 +17,7 @@
     "min": 1299,
     "max": 2599,
     "currency": "USD",
-    "note": "Official xTool store, Oct 2026: $1,299 to $2,599 depending on bundle"
+    "note": "No longer sold new on xTool's US store since November 2026, only refurbished (out of stock on December 9); last new prices $1,299 to $2,599 (October 2026)"
   },
   "specs": {
     "power": "20W diode (enclosed)",
@@ -190,5 +190,8 @@
       "title": "Lowest-priced S1 bundle",
       "body": "The 20W Basic bundle was $1,299 on xTool's US store in October 2026 and keeps the full S1 cabinet, safety features and LightBurn support."
     }
-  ]
+  ],
+  "discontinued": {
+    "since": "2026-11"
+  }
 }

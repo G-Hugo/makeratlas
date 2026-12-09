@@ -1,6 +1,6 @@
 {
   "tagline": "Diode fermée classe 1 avec firmware Klipper, vendue en versions 7,5 W, 15 W, 20 W et 40 W",
-  "tldr": "La Longer Ray7S, lancée en octobre 2026, est une diode fermée classe 1 sous firmware Klipper avec compensation des vibrations, déplacements à 600 mm/s, Wi-Fi et une surface d’environ 305 × 305 mm. Longer vend quatre puissances : 7,5 W dès 279,99 $, 15 W à 369,99 $, 20 W à 529,99 $ et 40 W à 849,99 $, la seule avec la pompe à air incluse (lots de base, boutique Longer, octobre 2026). Ouvrez une version pour les caractéristiques exactes et les benchmarks.",
+  "tldr": "La Longer Ray7S, lancée en octobre 2026, est une diode fermée classe 1 sous firmware Klipper avec compensation des vibrations, déplacements à 600 mm/s, Wi-Fi et une surface d’environ 305 × 305 mm. Longer vend quatre puissances : 7,5 W dès 279,99 $, 15 W à 429,99 $, 20 W à 529,99 $ et 40 W à 849,99 $, la seule avec la pompe à air incluse (lots de base, boutique Longer, octobre 2026). Ouvrez une version pour les caractéristiques exactes et les benchmarks.",
   "mainObjective": "Graver et découper en caisson fermé à la maison, avec une puissance pour chaque budget",
   "primaryUse": "Gamme de diodes fermées classe 1 sous Klipper pour graver et découper à la maison",
   "beginnerNotes": "Cette vue d’ensemble couvre toute la gamme Longer Ray7S. Prenez la 7,5 W ou la 15 W si vous gravez surtout, la 20 W pour un usage mixte gravure et découpe, et la 40 W si les découpes épaisses sont le travail principal. Les quatre partagent le même caisson classe 1, le firmware Klipper et le logiciel.",
@@ -44,7 +44,7 @@
     ]
   },
   "priceRange": {
-    "note": "Boutique officielle Longer, oct. 2026 : 7,5 W 279,99 $, 15 W 369,99 $, 20 W 529,99 $, 40 W 849,99 $ (lots de base)"
+    "note": "Boutique officielle Longer, lots de base : 7,5 W 279,99 $, 15 W 429,99 $ (décembre 2026, 369,99 $ en octobre), 20 W 529,99 $, 40 W 849,99 $"
   },
   "specs": {
     "performance": {
@@ -63,7 +63,7 @@
   "faq": [
     {
       "question": "Quelle Longer Ray7S choisir ?",
-      "answer": "La 7,5 W (279,99 $) ou la 15 W (369,99 $) si vous gravez surtout ; la 20 W (529,99 $) pour des découpes régulières dans le contreplaqué de 3 à 6 mm ; la 40 W (849,99 $) si les découpes épaisses sont le travail principal, et c’est la seule avec la pompe à air incluse. Prix des lots de base sur la boutique Longer en octobre 2026."
+      "answer": "La 7,5 W (279,99 $) ou la 15 W (429,99 $) si vous gravez surtout ; la 20 W (529,99 $) pour des découpes régulières dans le contreplaqué de 3 à 6 mm ; la 40 W (849,99 $) si les découpes épaisses sont le travail principal, et c’est la seule avec la pompe à air incluse. Prix des lots de base sur la boutique Longer en octobre 2026."
     },
     {
       "question": "La Ray7S est-elle vraiment classe 1 ?",

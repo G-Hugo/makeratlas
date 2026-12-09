@@ -1,6 +1,6 @@
 {
   "tagline": "Diode CoreXY fermée avec caméra, en versions 24 W, 48 W et diode 10 W + infrarouge 2 W",
-  "tldr": "L’Acmer P3 est un laser fermé classe 1 avec un portique CoreXY à 800 mm/s, une caméra qui couvre tout le plateau, une assistance d’air de 30 L/min et un convoyeur en option pour des pièces jusqu’à 4 000 mm de long. Acmer la vend en trois versions : une diode 24 W dès 765 $, une diode 48 W qui passe aussi en 24 W dès 1 149 $, et une tête double laser avec une diode 10 W et une source infrarouge 2 W pour le métal nu dès 999 $ (boutique Acmer, octobre 2026). Ouvrez une version pour les caractéristiques et les mesures exactes.",
+  "tldr": "L’Acmer P3 est un laser fermé classe 1 avec un portique CoreXY à 800 mm/s, une caméra qui couvre tout le plateau, une assistance d’air de 30 L/min et un convoyeur en option pour des pièces jusqu’à 4 000 mm de long. Acmer la vend en trois versions : une diode 24 W dès 999 $ (décembre 2026), une diode 48 W qui passe aussi en 24 W dès 1 149 $, et une tête double laser avec une diode 10 W et une source infrarouge 2 W pour le métal nu dès 999 $ (boutique Acmer, octobre 2026). Ouvrez une version pour les caractéristiques et les mesures exactes.",
   "mainObjective": "Graver et découper à la maison dans un caisson fermé, avec un module pour chaque type de travail",
   "primaryUse": "Gamme de lasers diode CoreXY fermés pour la gravure et la découpe à la maison, avec une option infrarouge pour le métal",
   "beginnerNotes": "Cette vue d’ensemble couvre toute la gamme Acmer P3. Prenez la 24 W si vous gravez surtout et découpez du bois fin, la 48 W si les découpes de contreplaqué épais et d’acrylique foncé sont votre travail principal, et la version diode 10 W + infrarouge 2 W si vous voulez aussi marquer le métal nu. Les trois partagent le même caisson, la même caméra et le même logiciel.",
@@ -44,7 +44,7 @@
     ]
   },
   "priceRange": {
-    "note": "Boutique officielle Acmer, oct. 2026 : 24 W dès 765 $, 48 W dès 1 149 $, diode 10 W + infrarouge 2 W dès 999 $ (packs de base), jusqu’à 2 189 $ pour le pack complet double laser"
+    "note": "Boutique officielle Acmer : 24 W dès 999 $ (décembre 2026, 765 $ en octobre), 48 W dès 1 149 $, diode 10 W + infrarouge 2 W dès 999 $ (packs de base, octobre 2026), jusqu’à 2 189 $ pour le pack complet double laser"
   },
   "specs": {
     "performance": {
@@ -63,7 +63,7 @@
   "faq": [
     {
       "question": "Quelle Acmer P3 choisir ?",
-      "answer": "La 24 W (765 $) si vous gravez surtout et découpez du bois fin ; la 48 W (1 149 $) si vous découpez souvent du contreplaqué de 10 mm et plus ou de l’acrylique foncé ; la diode 10 W + infrarouge 2 W (999 $) si vous gravez aussi du métal nu, comme des médailles en inox ou des gobelets. Prix des packs de base sur la boutique Acmer en octobre 2026."
+      "answer": "La 24 W (999 $ en décembre 2026) si vous gravez surtout et découpez du bois fin ; la 48 W (1 149 $) si vous découpez souvent du contreplaqué de 10 mm et plus ou de l’acrylique foncé ; la diode 10 W + infrarouge 2 W (999 $) si vous gravez aussi du métal nu, comme des médailles en inox ou des gobelets. Prix des packs de base sur la boutique Acmer en octobre 2026."
     },
     {
       "question": "Les modules de la P3 sont-ils interchangeables ?",

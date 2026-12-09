@@ -18,12 +18,12 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
   "xtool-m2-vs-xtool-s1-20w": {
     take: {
       en: [
-        "Both are enclosed xTool diode lasers, but they answer different needs. The M2 (May 2026) adds inkjet color printing to the laser in a compact cabinet with a 426 × 320 mm bed: 10W from $499, 20W from $899, 40W from $1,299 on xTool's store. The S1 20W has no printer, but a larger 498 × 330 mm bed and a cabinet built for longer cutting sessions, from $1,299.",
-        "Pick the M2 if you sell printed, personalised items (cards, tags, coasters with color). Pick the S1 if you mostly engrave large panels or cut basswood up to about 8 mm.",
+        "Both are enclosed xTool diode lasers, but they answer different needs. The M2 (May 2026) adds inkjet color printing to the laser in a compact cabinet with a 426 × 320 mm bed: 10W from $499, 20W from $899, 40W from $1,299 on xTool's store. The S1 20W has no printer, but a larger 498 × 330 mm bed and a cabinet built for longer cutting sessions. It sold from $1,299, but xTool no longer lists it new on its US store (December 2026): it is now a used or refurbished buy.",
+        "Pick the M2 if you sell printed, personalised items (cards, tags, coasters with color). Pick a used S1 if you mostly engrave large panels or cut basswood up to about 8 mm; new, the M2 40W ($1,299) cuts thicker wood (xTool rates it for 15 mm basswood plywood) on a slightly smaller bed.",
       ],
       fr: [
-        "Ce sont deux lasers à diode fermés de xTool, mais ils ne répondent pas au même besoin. La M2 (mai 2026) ajoute l'impression couleur à jet d'encre au laser, dans un caisson compact avec un plateau de 426 × 320 mm : 10 W dès 499 $, 20 W dès 899 $, 40 W dès 1 299 $ sur la boutique xTool. La S1 20 W n'imprime pas, mais elle a un plateau plus grand (498 × 330 mm) et un caisson fait pour de longues découpes, dès 1 299 $.",
-        "Prenez la M2 si vous vendez des objets personnalisés imprimés (cartes, étiquettes, dessous de verre en couleur). Prenez la S1 si vous gravez surtout de grands panneaux ou découpez du tilleul jusqu'à 8 mm environ.",
+        "Ce sont deux lasers à diode fermés de xTool, mais ils ne répondent pas au même besoin. La M2 (mai 2026) ajoute l'impression couleur à jet d'encre au laser, dans un caisson compact avec un plateau de 426 × 320 mm : 10 W dès 499 $, 20 W dès 899 $, 40 W dès 1 299 $ sur la boutique xTool. La S1 20 W n'imprime pas, mais elle a un plateau plus grand (498 × 330 mm) et un caisson fait pour de longues découpes. Elle se vendait dès 1 299 $, mais xTool ne la propose plus neuve sur sa boutique US (décembre 2026) : elle s'achète désormais d'occasion ou reconditionnée.",
+        "Prenez la M2 si vous vendez des objets personnalisés imprimés (cartes, étiquettes, dessous de verre en couleur). Prenez une S1 d'occasion si vous gravez surtout de grands panneaux ou découpez du tilleul jusqu'à 8 mm environ ; en neuf, la M2 40 W (1 299 $) découpe plus épais (xTool l'annonce à 15 mm de contreplaqué de tilleul) sur un plateau un peu plus petit.",
       ],
     },
     faq: {
@@ -36,7 +36,7 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
         {
           question: "xTool M2 10W vs 20W: which one?",
           answer:
-            "The 10W ($499) is enough for engraving and cutting 3 mm basswood in a few passes. The 20W ($899) cuts the same wood faster and handles thicker stock. If cutting matters more than printing, compare it with the S1 20W ($1,299), which keeps a larger bed.",
+            "The 10W ($499) is enough for engraving and cutting 3 mm basswood in a few passes. The 20W ($899) cuts the same wood faster and handles thicker stock. If cutting matters more than printing, look at the M2 40W ($1,299, rated for 15 mm basswood plywood) or a used S1 20W, which keeps a larger bed.",
         },
       ],
       fr: [
@@ -48,7 +48,7 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
         {
           question: "xTool M2 10 W ou 20 W : laquelle choisir ?",
           answer:
-            "La 10 W (499 $) suffit pour graver et découper du tilleul de 3 mm en quelques passes. La 20 W (899 $) découpe le même bois plus vite et passe des épaisseurs plus fortes. Si la découpe compte plus que l'impression, comparez-la à la S1 20 W (1 299 $), qui garde un plus grand plateau.",
+            "La 10 W (499 $) suffit pour graver et découper du tilleul de 3 mm en quelques passes. La 20 W (899 $) découpe le même bois plus vite et passe des épaisseurs plus fortes. Si la découpe compte plus que l'impression, regardez la M2 40 W (1 299 $, annoncée à 15 mm de contreplaqué de tilleul) ou une S1 20 W d'occasion, qui garde un plus grand plateau.",
         },
       ],
     },

@@ -8,7 +8,7 @@ import type { FaqItem } from "@/components/seo/SeoFaqSection";
  * the sale season. The saving shown on the page is measured against it, never
  * against the store's own crossed-out "was" price, which is often inflated.
  */
-export const DEALS_CHECKED_ON = "2026-11-29";
+export const DEALS_CHECKED_ON = "2026-12-09";
 
 export interface Deal {
   slug: string;
@@ -70,21 +70,12 @@ export const DEALS: Deal[] = [
   },
   {
     slug: "creality-falcon-a1c-10w",
-    price: 313,
+    price: 332,
     usualPrice: 369,
     storeWasPrice: 369,
     store: "Creality Falcon",
     storeUrl: "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver",
     configuration: { en: "10W, machine only, without AI camera", fr: "10 W, machine seule, sans caméra IA" },
-  },
-  {
-    slug: "xtool-f1-ultra",
-    price: 2549,
-    usualPrice: 2999,
-    storeWasPrice: 3599,
-    store: "xTool",
-    storeUrl: "https://www.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver",
-    configuration: { en: "Standalone machine", fr: "Machine seule" },
   },
   {
     slug: "acmer-s2-pro-48w",
@@ -175,17 +166,17 @@ export interface DealsCopy {
 
 export const DEALS_COPY: Record<Locale, DealsCopy> = {
   en: {
-    metaTitle: "Laser Engraver Black Friday Deals 2026: Real Price Drops",
+    metaTitle: "Laser Engraver Deals December 2026: Real Price Drops",
     metaDescription:
-      "Black Friday 2026 laser engraver deals checked against the price each machine sold for in October: xTool, Monport, Acmer, Atomstack, Sculpfun. No inflated list prices.",
+      "Laser engraver deals still running in December 2026, checked against the price each machine sold for in October: Creality Falcon, Longer, Acmer, AlgoLaser, Monport. No inflated list prices.",
     breadcrumb: "Deals",
-    title: "Laser engraver Black Friday deals 2026",
+    title: "Laser engraver deals: December 2026",
     intro:
       "Every price below comes from the brand's official store. We compare it with the price we recorded for the same machine in October, before the sale season, so the saving you see is real money and not a discount off an inflated list price.",
-    checkedOn: "Prices checked on {date}. We update this page as brands launch their Black Friday and Cyber Monday offers.",
+    checkedOn: "Prices checked on {date}. We update this page while the end-of-year sales last.",
     dropsTitle: "Real price drops so far",
     dropsIntro:
-      "Machines that cost less today than in October, sorted by the size of the drop. Early November is quiet: most brands keep their best offers for the last week of the month.",
+      "Machines that cost less today than in October, sorted by the size of the drop. Most Black Friday prices are still running in December; xTool's F1 Ultra is back at its October price.",
     dealPrice: "Now",
     usualPrice: "October price",
     storeWas: "Store's crossed-out price",
@@ -198,11 +189,11 @@ export const DEALS_COPY: Record<Locale, DealsCopy> = {
     inflatedRow: ": shown “was {was}”, but it already sold for {october} in October. Today: {now}.",
     datesTitle: "Key dates",
     dates: [
-      { label: "Black Friday", date: "Friday, November 27, 2026" },
-      { label: "Cyber Monday", date: "Monday, November 30, 2026" },
+      { label: "Black Friday (over)", date: "Friday, November 27, 2026" },
+      { label: "Cyber Monday (over)", date: "Monday, November 30, 2026" },
     ],
     datesNote:
-      "Most laser brands start their sale a week or two before Black Friday and keep it running until Cyber Monday. Prices usually move again when the sale ends.",
+      "Black Friday and Cyber Monday are over, but on December 9 most laser brands still showed their sale prices. Prices usually move again when the holiday sales end.",
     tipsTitle: "How to get a good deal",
     tips: [
       "Compare the machine-only price. Bundles add a rotary, a riser or an air filter at a “bundle price” that is not always cheaper than buying them later.",
@@ -211,12 +202,12 @@ export const DEALS_COPY: Record<Locale, DealsCopy> = {
       "In Europe, check that the store ships from an EU warehouse: otherwise import VAT and customs fees can cancel the discount.",
       "Discontinued and refurbished machines are often cheaper still, and our reviews stay online for them.",
     ],
-    faqTitle: "Black Friday laser engraver questions",
+    faqTitle: "Laser engraver deals: questions",
     faq: [
       {
-        question: "When do laser engraver Black Friday deals start in 2026?",
+        question: "Are laser engravers still on sale after Black Friday?",
         answer:
-          "Black Friday falls on November 27, 2026 and Cyber Monday on November 30. Most laser brands (xTool, Creality Falcon, Atomstack, Monport, Acmer) open their sale one to two weeks earlier and keep it running until Cyber Monday.",
+          "Yes, for most of them. On December 9, 2026, 11 of the 12 real drops we tracked during Black Friday were still running on the official stores, at the same price or close to it. The xTool F1 Ultra is back at its October price ($2,999).",
       },
       {
         question: "Are the crossed-out prices on laser stores real?",
@@ -236,17 +227,17 @@ export const DEALS_COPY: Record<Locale, DealsCopy> = {
     ],
   },
   fr: {
-    metaTitle: "Black Friday graveur laser 2026 : les vraies baisses de prix",
+    metaTitle: "Promos graveur laser décembre 2026 : les vraies baisses de prix",
     metaDescription:
-      "Promos Black Friday 2026 sur les graveurs laser, comparées au prix d’octobre de chaque machine : xTool, Monport, Acmer, Atomstack, Sculpfun. Sans faux prix barrés.",
+      "Les promos sur les graveurs laser qui durent en décembre 2026, comparées au prix d’octobre de chaque machine : Creality Falcon, Longer, Acmer, AlgoLaser, Monport. Sans faux prix barrés.",
     breadcrumb: "Promos",
-    title: "Black Friday graveur laser 2026 : les vraies promos",
+    title: "Promos graveur laser : décembre 2026",
     intro:
       "Tous les prix ci-dessous viennent de la boutique officielle de la marque. On les compare au prix relevé pour la même machine en octobre, avant la saison des promos : l’économie affichée est donc réelle, et non une remise sur un prix barré gonflé.",
-    checkedOn: "Prix relevés le {date}. Cette page est mise à jour au fil des offres Black Friday et Cyber Monday.",
+    checkedOn: "Prix relevés le {date}. Cette page est mise à jour tant que durent les promos de fin d’année.",
     dropsTitle: "Les vraies baisses de prix pour l’instant",
     dropsIntro:
-      "Les machines moins chères aujourd’hui qu’en octobre, de la plus forte baisse à la plus faible. Début novembre, c’est encore calme : la plupart des marques gardent leurs meilleures offres pour la dernière semaine du mois.",
+      "Les machines moins chères aujourd’hui qu’en octobre, de la plus forte baisse à la plus faible. La plupart des prix du Black Friday tiennent encore en décembre ; la xTool F1 Ultra est revenue à son prix d’octobre.",
     dealPrice: "Aujourd’hui",
     usualPrice: "Prix en octobre",
     storeWas: "Prix barré par la boutique",
@@ -259,11 +250,11 @@ export const DEALS_COPY: Record<Locale, DealsCopy> = {
     inflatedRow: " : barré à {was}, alors qu’elle se vendait déjà {october} en octobre. Aujourd’hui : {now}.",
     datesTitle: "Les dates à retenir",
     dates: [
-      { label: "Black Friday", date: "vendredi 27 novembre 2026" },
-      { label: "Cyber Monday", date: "lundi 30 novembre 2026" },
+      { label: "Black Friday (passé)", date: "vendredi 27 novembre 2026" },
+      { label: "Cyber Monday (passé)", date: "lundi 30 novembre 2026" },
     ],
     datesNote:
-      "La plupart des marques de lasers lancent leurs promos une à deux semaines avant le Black Friday et les prolongent jusqu’au Cyber Monday. Les prix bougent souvent de nouveau à la fin des soldes.",
+      "Le Black Friday et le Cyber Monday sont passés, mais le 9 décembre la plupart des marques de lasers affichaient encore leurs prix promo. Les prix bougent souvent de nouveau à la fin des promos de fin d’année.",
     tipsTitle: "Comment faire une bonne affaire",
     tips: [
       "Comparez le prix de la machine seule. Les packs ajoutent un rotatif, des rehausses ou un filtre à un « prix pack » qui n’est pas toujours moins cher qu’un achat plus tard.",
@@ -272,12 +263,12 @@ export const DEALS_COPY: Record<Locale, DealsCopy> = {
       "En Europe, vérifiez que la boutique expédie depuis un entrepôt européen : sinon la TVA à l’import et les frais de douane peuvent annuler la remise.",
       "Les machines arrêtées ou reconditionnées sont souvent encore moins chères, et nos avis restent en ligne pour elles.",
     ],
-    faqTitle: "Questions sur le Black Friday des graveurs laser",
+    faqTitle: "Questions sur les promos de graveurs laser",
     faq: [
       {
-        question: "Quand commencent les promos Black Friday sur les graveurs laser en 2026 ?",
+        question: "Les graveurs laser sont-ils encore en promo après le Black Friday ?",
         answer:
-          "Le Black Friday tombe le 27 novembre 2026 et le Cyber Monday le 30 novembre. La plupart des marques (xTool, Creality Falcon, Atomstack, Monport, Acmer) ouvrent leurs promos une à deux semaines avant et les prolongent jusqu’au Cyber Monday.",
+          "Oui, pour la plupart. Le 9 décembre 2026, 11 des 12 vraies baisses suivies pendant le Black Friday tenaient encore sur les boutiques officielles, au même prix ou presque. La xTool F1 Ultra est revenue à son prix d’octobre (2 999 $).",
       },
       {
         question: "Les prix barrés des boutiques de lasers sont-ils réels ?",

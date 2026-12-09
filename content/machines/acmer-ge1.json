@@ -6,7 +6,7 @@
   "category": "laser-engraver",
   "laserType": "hybrid",
   "tagline": "Enclosed portable galvo with a 10W diode and a 2W infrared source, auto-focus and a 105 × 105 mm field",
-  "tldr": "The Acmer GE1 (August 2026) is a small enclosed galvo engraver that pairs a 10W blue diode for wood, leather and paper with a 2W 1064 nm infrared source for metal and some plastics. Acmer gives 5,000 mm/s galvo speed, a motorized Z-axis with auto-focus for objects up to 110 mm tall and a 105 × 105 mm field, extendable to 105 × 370 mm with the optional slide. At $799 it costs far less than xTool's portable galvos, but it is brand new: no dimensions, weight or independent test yet.",
+  "tldr": "The Acmer GE1 (August 2026) is a small enclosed galvo engraver that pairs a 10W blue diode for wood, leather and paper with a 2W 1064 nm infrared source for metal and some plastics. Acmer gives 5,000 mm/s galvo speed, a motorized Z-axis with auto-focus for objects up to 110 mm tall and a 105 × 105 mm field, extendable to 105 × 370 mm with the optional slide. At $899 (December 2026) it costs far less than xTool's portable galvos, but it is brand new: no dimensions, weight or independent test yet.",
   "mainObjective": "Fast marking of small objects in wood, leather and metal from one enclosed portable box",
   "bestFor": [
     "Personalized small gifts",
@@ -15,10 +15,10 @@
     "First galvo"
   ],
   "priceRange": {
-    "min": 799,
-    "max": 1346,
+    "min": 899,
+    "max": 1446,
     "currency": "USD",
-    "note": "Official Acmer store, Oct 2026: $799 Basic Pack, $978 with slide extension, $988 with rotary chuck, $1,346 All In One Pack (list prices $1,299 to $1,916)"
+    "note": "Official Acmer store, Dec 2026: $899 Basic Pack, $1,078 Extension Pack (slide), $1,088 Rotary Pack, $1,446 All In One Pack, $100 more than in October ($799 to $1,346)"
   },
   "specs": {
     "power": "10W diode + 2W IR (1064 nm)",
@@ -70,7 +70,7 @@
     ]
   },
   "pros": [
-    "Diode and infrared in one enclosed galvo for $799, against $1,299 for xTool's F2",
+    "Diode and infrared in one enclosed galvo for $899, against $1,299 for xTool's F2",
     "Motorized Z-axis with auto-focus for objects up to 110 mm tall",
     "Optional slide extends the field to 105 × 370 mm for rows of tags or long pieces"
   ],
@@ -97,7 +97,7 @@
   "faq": [
     {
       "question": "Acmer GE1 or xTool F2: which one?",
-      "answer": "The xTool F2 has more power (15W diode and 5W infrared), a 220 × 220 mm field and a 50 MP camera, for $1,299 on xTool's store (October 2026). The GE1 costs $799 with a 105 × 105 mm field and no camera, but it is fully enclosed and adds auto-focus. Pick the GE1 for small objects on a budget, the F2 for larger pieces and metal work."
+      "answer": "The xTool F2 has more power (15W diode and 5W infrared), a 220 × 220 mm field and a 50 MP camera, for $1,299 on xTool's store (October 2026). The GE1 costs $899 (December 2026) with a 105 × 105 mm field and no camera, but it is fully enclosed and adds auto-focus. Pick the GE1 for small objects on a budget, the F2 for larger pieces and metal work."
     },
     {
       "question": "Can the GE1 cut wood or acrylic?",
@@ -105,7 +105,7 @@
     },
     {
       "question": "Which pack should I buy?",
-      "answer": "The $799 Basic Pack is enough for tags, keychains and flat gifts. Add the slide extension ($978 pack) for rows of tags or long pieces up to 370 mm, and the rotary chuck ($988 pack) for tumblers and rings. The $1,346 All In One Pack adds both plus a fume purifier (Acmer store, October 2026)."
+      "answer": "The $899 Basic Pack is enough for tags, keychains and flat gifts. Add the slide extension ($1,078 pack) for rows of tags or long pieces up to 370 mm, and the rotary chuck ($1,088 pack) for tumblers and rings. The $1,446 All In One Pack adds both plus a fume purifier (Acmer store, December 2026)."
     }
   ],
   "accessories": [
@@ -184,14 +184,14 @@
   "releaseDate": "2026-08",
   "tierEditorialOverride": true,
   "editorialDepth": {
-    "advantages": "The GE1 brings the portable galvo formula, diode plus infrared in a closed box, below $800. Auto-focus, the motorized Z-axis and the one-press preview make it easy to use for name tags, keychains, jewelry and small wooden gifts, and the optional slide and rotary chuck widen what it can take.",
+    "advantages": "The GE1 brings the portable galvo formula, diode plus infrared in a closed box, below $900. Auto-focus, the motorized Z-axis and the one-press preview make it easy to use for name tags, keychains, jewelry and small wooden gifts, and the optional slide and rotary chuck widen what it can take.",
     "limitations": "The 105 × 105 mm field and the 2W infrared source limit it to small objects and surface marks on metal. Acmer does not publish dimensions, weight or spot size, and there is no independent review yet: treat speed and accuracy figures as manufacturer claims."
   },
   "standoutFeatures": [
     {
       "id": "ge1-dual-source-price",
-      "title": "Two sources under $800",
-      "body": "A 10W diode for organic materials and a 2W 1064 nm infrared source for metal, in one enclosed galvo sold $799 in the Basic Pack."
+      "title": "Two sources under $900",
+      "body": "A 10W diode for organic materials and a 2W 1064 nm infrared source for metal, in one enclosed galvo sold $899 in the Basic Pack."
     },
     {
       "id": "ge1-autofocus-z",

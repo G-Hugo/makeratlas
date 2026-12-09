@@ -6,7 +6,7 @@
   "category": "laser-engraver",
   "laserType": "co2",
   "tagline": "Desktop CO₂ with a 600 × 305 mm bed, 55W tube, built-in water cooling and a pass-through",
-  "tldr": "The Polar S is OMTech's new compact desktop CO₂: a 55W tube cooled by an internal 4.3 L water loop, a 600 × 305 mm bed, a 16 MP camera, auto-focus and a front-to-back pass-through, at $2,599.99 now that the $2,399.99 pre-order price has ended. It sits below the Polar 2 70W and goes straight at the Bambu Lab R1 and xTool P2S. OMTech announced shipping for December 3, 2026; no independent review yet.",
+  "tldr": "The Polar S is OMTech's new compact desktop CO₂: a 55W tube cooled by an internal 4.3 L water loop, a 600 × 305 mm bed, a 16 MP camera, auto-focus and a front-to-back pass-through, at $2,599.99 now that the $2,399.99 pre-order price has ended. It sits below the Polar 2 70W and goes straight at the Bambu Lab R1 and xTool P2S. OMTech announced shipping for December 3, 2026, and the store no longer shows a pre-order; no independent review yet.",
   "mainObjective": "Desktop CO₂ cutting and engraving of wood and acrylic, without an external chiller, at a lower price than the Polar 2",
   "bestFor": [
     "Upgrading from diode",
@@ -18,7 +18,7 @@
     "min": 2599.99,
     "max": 2729.99,
     "currency": "USD",
-    "note": "Official OMTech store, Dec 2026: $2,599.99 machine or standard bundle, $2,729.99 with rotary axis; the November pre-order price was $2,399.99, shipping announced for December 3, 2026"
+    "note": "Official OMTech store, Dec 2026: $2,599.99 machine or standard bundle, $2,729.99 with rotary axis, no pre-order mention since shipping was announced for December 3, 2026; the November pre-order price was $2,399.99"
   },
   "specs": {
     "power": "55W CO₂ glass tube",
@@ -77,7 +77,7 @@
     "Flame detection, emergency stop and two work platforms (honeycomb and blade) in the box"
   ],
   "cons": [
-    "Shipping announced for December 3, 2026: specs are OMTech's, with no independent test yet",
+    "Shipping since December 2026: specs are OMTech's, with no independent test yet",
     "Smaller bed than the Polar 2 70W (710 × 360 mm)",
     "Glass tube: a wear part to replace after a few thousand hours"
   ],
@@ -98,8 +98,8 @@
   ],
   "faq": [
     {
-      "question": "When does the OMTech Polar S ship?",
-      "answer": "OMTech announced shipping for December 3, 2026. In December 2026 its store lists the Polar S 55W at $2,599.99, or $2,729.99 with the rotary axis; the $2,399.99 pre-order price has ended."
+      "question": "Is the OMTech Polar S shipping now?",
+      "answer": "OMTech announced shipping for December 3, 2026, and its store no longer shows a pre-order mention. In December 2026 it lists the Polar S 55W at $2,599.99, or $2,729.99 with the rotary axis; the $2,399.99 pre-order price has ended."
     },
     {
       "question": "Does the Polar S need a water chiller?",
@@ -170,9 +170,6 @@
   ],
   "powerRating": "55W",
   "releaseDate": "2026-11",
-  "announced": {
-    "expected": "2026-12"
-  },
   "laserCapabilities": [
     "co2"
   ],

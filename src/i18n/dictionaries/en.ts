@@ -17,7 +17,7 @@ export const en: Dictionary = {
     brands: "Brands",
     guides: "Guides",
     compare: "Compare",
-    deals: "Black Friday deals",
+    deals: "Deals",
     about: "About",
     localeLabel: "Language",
   },

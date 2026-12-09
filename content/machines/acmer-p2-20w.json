@@ -15,10 +15,10 @@
     "Small-batch gifts"
   ],
   "priceRange": {
-    "min": 484,
-    "max": 900,
+    "min": 539,
+    "max": 1250,
     "currency": "USD",
-    "note": "Basic pack vs enclosure/camera packs"
+    "note": "Official Acmer store, Dec 2026, without LightBurn: $539 Basic Pack, $653 Camera Pack, $687 Enclosure Pack, $791 Extension Pack, $1,250 All In One Pack ($484 to $1,195 in October)"
   },
   "specs": {
     "power": "20W diode",
@@ -68,8 +68,8 @@
   },
   "pros": [
     "Acmer's P2-20W sheet cuts 8 mm plywood in one pass at 200 mm/min, and 4 mm at 300 mm/min",
-    "Lowest price on the P2 frame: basic pack at $484 on Acmer's store (October 2026)",
-    "Enclosure, camera and extension packs ($598–1,195) let you start basic and add parts later"
+    "Lowest price on the P2 frame: basic pack at $539 on Acmer's store (December 2026)",
+    "Enclosure, camera and extension packs ($653–1,250) let you start basic and add parts later"
   ],
   "tierEditorialOverride": true,
   "editorialDepth": {
@@ -86,7 +86,7 @@
   "primaryUse": "20W module · Acmer P2",
   "rating": {
     "overall": 7.5,
-    "value": 7.6,
+    "value": 7.5,
     "easeOfUse": 8,
     "capability": 6.8,
     "buildQuality": 7.8
@@ -127,11 +127,11 @@
     },
     {
       "question": "Which P2 20W pack should I choose?",
-      "answer": "Acmer's US prices in October 2026: Basic $484, Camera $598, Enclosure $632, Extension $736, All in One $1,195. The Enclosure pack is the one to look at if you work in a living space, since the P2 is an open frame. The Camera pack mainly helps with placing designs on existing objects."
+      "answer": "Acmer's US prices in December 2026: Basic $539, Camera $653, Enclosure $687, Extension $791, All in One $1,250. The Enclosure pack is the one to look at if you work in a living space, since the P2 is an open frame. The Camera pack mainly helps with placing designs on existing objects."
     },
     {
       "question": "P2 20W or P2 33W: which is the better buy?",
-      "answer": "The basic packs are about $105 apart ($484 vs $589). The 20W is enough if most of your cutting stays at or under 8 mm plywood. Go 33W if you cut 10–12 mm stock or want shorter cut times: Acmer lists 4 mm plywood at 500 mm/min on the 33W against 300 mm/min here. Buying the 33W module later costs $499, so decide upfront."
+      "answer": "The basic packs are only $50 apart ($539 vs $589 in December 2026). The 20W is enough if most of your cutting stays at or under 8 mm plywood. Go 33W if you cut 10–12 mm stock or want shorter cut times: Acmer lists 4 mm plywood at 500 mm/min on the 33W against 300 mm/min here. Buying the 33W module later costs $499, so decide upfront."
     }
   ],
   "standoutFeatures": [
@@ -143,7 +143,7 @@
     {
       "id": "modular-packs",
       "title": "Packs you can grow into",
-      "body": "Start with the $484 basic pack and add the enclosure, LightBurn camera or L80 extension kit later (prices on Acmer's store, October 2026)."
+      "body": "Start with the $539 basic pack and add the enclosure, LightBurn camera or L80 extension kit later (prices on Acmer's store, December 2026)."
     }
   ]
 }

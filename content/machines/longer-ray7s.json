@@ -7,7 +7,7 @@
   "laserType": "diode",
   "image": "/machines/longer-ray7s/01.webp",
   "tagline": "Enclosed Class 1 diode with Klipper firmware, sold in 7.5W, 15W, 20W and 40W versions",
-  "tldr": "The Longer Ray7S, launched in October 2026, is an enclosed Class 1 diode laser running Klipper firmware with vibration compensation, 600 mm/s motion, Wi-Fi and a bed of about 305 × 305 mm. Longer sells four laser powers: 7.5W from $279.99, 15W at $369.99, 20W at $529.99 and 40W at $849.99, the only one with the air pump included (Basic Sets, Longer store, October 2026). Open a version for exact specs and benchmarks.",
+  "tldr": "The Longer Ray7S, launched in October 2026, is an enclosed Class 1 diode laser running Klipper firmware with vibration compensation, 600 mm/s motion, Wi-Fi and a bed of about 305 × 305 mm. Longer sells four laser powers: 7.5W from $279.99, 15W at $429.99, 20W at $529.99 and 40W at $849.99, the only one with the air pump included (Basic Sets, Longer store, October 2026). Open a version for exact specs and benchmarks.",
   "mainObjective": "Enclosed engraving and cutting at home, with a power level for each budget",
   "bestFor": [
     "Enclosed home workshop",
@@ -19,7 +19,7 @@
     "min": 279.99,
     "max": 849.99,
     "currency": "USD",
-    "note": "Official Longer store, Oct 2026: 7.5W $279.99, 15W $369.99, 20W $529.99, 40W $849.99 (Basic Sets)"
+    "note": "Official Longer store, Basic Sets: 7.5W $279.99, 15W $429.99 (December 2026, $369.99 in October), 20W $529.99, 40W $849.99"
   },
   "specs": {
     "power": "7.5W / 15W / 20W / 40W diode",
@@ -107,7 +107,7 @@
   "faq": [
     {
       "question": "Which Longer Ray7S should I buy?",
-      "answer": "The 7.5W ($279.99) or 15W ($369.99) if you mostly engrave; the 20W ($529.99) for regular cuts in 3–6 mm plywood; the 40W ($849.99) if thick cuts are the main job, and it is the only one with the air pump included. Prices are Basic Sets on Longer's store in October 2026."
+      "answer": "The 7.5W ($279.99) or 15W ($429.99) if you mostly engrave; the 20W ($529.99) for regular cuts in 3–6 mm plywood; the 40W ($849.99) if thick cuts are the main job, and it is the only one with the air pump included. Prices are Basic Sets on Longer's store in October 2026."
     },
     {
       "question": "Is the Ray7S really Class 1?",

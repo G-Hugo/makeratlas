@@ -1,6 +1,6 @@
 {
   "tagline": "Diode à cadre ouvert à 600 mm/s avec une surface de 405 × 410 mm, vendue en versions 7,5 W, 15 W, 20 W et 40 W",
-  "tldr": "La Longer Ray7, lancée en octobre 2026, est une diode à cadre ouvert avec une carte de commande améliorée, des déplacements à 600 mm/s, un axe X à double guide avec galets métalliques, le Wi-Fi et une surface d’environ 405 × 405 mm. Longer vend quatre puissances : 7,5 W à 229,99 $, 15 W à 299,99 $, 20 W à 429,99 $ et 40 W à 669,99 $ (boutique Longer, octobre 2026). Pompe à air, mise au point automatique et caméra sont en option. Ouvrez une version pour les caractéristiques exactes et les benchmarks.",
+  "tldr": "La Longer Ray7, lancée en octobre 2026, est une diode à cadre ouvert avec une carte de commande améliorée, des déplacements à 600 mm/s, un axe X à double guide avec galets métalliques, le Wi-Fi et une surface d’environ 405 × 405 mm. Longer vend quatre puissances : 7,5 W à 249,99 $, 15 W à 299,99 $, 20 W à 429,99 $ et 40 W à 669,99 $ (boutique Longer, octobre 2026). Pompe à air, mise au point automatique et caméra sont en option. Ouvrez une version pour les caractéristiques exactes et les benchmarks.",
   "mainObjective": "Graver et découper vite sur une grande surface à cadre ouvert, avec une puissance pour chaque budget",
   "primaryUse": "Gamme de diodes à cadre ouvert pour la gravure et la découpe de loisir sur une surface d’environ 405 mm",
   "beginnerNotes": "Cette vue d’ensemble couvre toute la gamme Longer Ray7. Prenez la 7,5 W ou la 15 W si vous gravez surtout, la 20 W pour un usage mixte gravure et découpe, et la 40 W si les découpes épaisses sont le travail principal. Les quatre partagent le même cadre, la même carte de commande et le même logiciel.",
@@ -13,7 +13,7 @@
   ],
   "pros": [
     "Déplacements à 600 mm/s et axe X à double guide plus rigide que sur la Ray5",
-    "Surface d’environ 405 × 410 mm dès 229,99 $",
+    "Surface d’environ 405 × 410 mm dès 249,99 $",
     "Quatre puissances sur le même cadre, de la graveuse fine à la découpeuse 40 W"
   ],
   "cons": [
@@ -44,7 +44,7 @@
     ]
   },
   "priceRange": {
-    "note": "Boutique officielle Longer, oct. 2026 : 7,5 W 229,99 $, 15 W 299,99 $, 20 W 429,99 $, 40 W 669,99 $"
+    "note": "Boutique officielle Longer : 7,5 W 249,99 $ (décembre 2026, 229,99 $ en octobre), 15 W 299,99 $, 20 W 429,99 $, 40 W 669,99 $"
   },
   "specs": {
     "performance": {
@@ -63,7 +63,7 @@
   "faq": [
     {
       "question": "Quelle Longer Ray7 choisir ?",
-      "answer": "La 7,5 W (229,99 $) ou la 15 W (299,99 $) si vous gravez surtout ; la 20 W (429,99 $) pour des découpes régulières dans le contreplaqué de 3 à 6 mm ; la 40 W (669,99 $) si les découpes épaisses sont le travail principal. Prix de la boutique Longer en octobre 2026."
+      "answer": "La 7,5 W (249,99 $) ou la 15 W (299,99 $) si vous gravez surtout ; la 20 W (429,99 $) pour des découpes régulières dans le contreplaqué de 3 à 6 mm ; la 40 W (669,99 $) si les découpes épaisses sont le travail principal. Prix de la boutique Longer en octobre 2026."
     },
     {
       "question": "Ray7 ou Ray5 ?",

@@ -7,7 +7,7 @@
   "laserType": "diode",
   "image": "/machines/acmer-p3/01.webp",
   "tagline": "Enclosed CoreXY diode with camera, sold in 24W, 48W and 10W diode + 2W IR versions",
-  "tldr": "The Acmer P3 is an enclosed Class 1 laser with a CoreXY gantry at 800 mm/s, a camera covering the whole bed, 30 L/min air assist and an optional conveyor for work up to 4,000 mm long. Acmer sells it in three versions: a 24W diode from $765, a 48W diode that also runs at 24W from $1,149, and a dual-laser head with a 10W diode and a 2W infrared source for bare metal from $999 (Acmer store, October 2026). Open a version for exact specs and benchmarks.",
+  "tldr": "The Acmer P3 is an enclosed Class 1 laser with a CoreXY gantry at 800 mm/s, a camera covering the whole bed, 30 L/min air assist and an optional conveyor for work up to 4,000 mm long. Acmer sells it in three versions: a 24W diode from $999 (December 2026), a 48W diode that also runs at 24W from $1,149, and a dual-laser head with a 10W diode and a 2W infrared source for bare metal from $999 (Acmer store, October 2026). Open a version for exact specs and benchmarks.",
   "mainObjective": "Enclosed engraving and cutting at home, with a module for each kind of work",
   "bestFor": [
     "Enclosed home workshop",
@@ -16,10 +16,10 @@
     "Wood and metal engraving"
   ],
   "priceRange": {
-    "min": 765,
+    "min": 999,
     "max": 2189,
     "currency": "USD",
-    "note": "Official Acmer store, Oct 2026: 24W from $765, 48W from $1,149, 10W diode + 2W IR from $999 (Basic Packs) up to $2,189 for the dual-laser All In One Pack"
+    "note": "Official Acmer store: 24W from $999 (December 2026, $765 in October), 48W from $1,149, 10W diode + 2W IR from $999 (Basic Packs, October 2026) up to $2,189 for the dual-laser All In One Pack"
   },
   "specs": {
     "power": "24W / 48W diode, 10W diode + 2W IR",
@@ -136,7 +136,7 @@
   "faq": [
     {
       "question": "Which Acmer P3 should I buy?",
-      "answer": "The 24W ($765) if you mostly engrave and cut thin wood; the 48W ($1,149) if you cut 10 mm and thicker plywood or dark acrylic often; the 10W diode + 2W IR ($999) if you also engrave bare metal such as stainless tags or tumblers. Prices are Basic Packs on Acmer's store in October 2026."
+      "answer": "The 24W ($999 in December 2026) if you mostly engrave and cut thin wood; the 48W ($1,149) if you cut 10 mm and thicker plywood or dark acrylic often; the 10W diode + 2W IR ($999) if you also engrave bare metal such as stainless tags or tumblers. Prices are Basic Packs on Acmer's store in October 2026."
     },
     {
       "question": "Are the P3 modules interchangeable?",

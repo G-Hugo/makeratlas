@@ -17,7 +17,7 @@
     "min": 999,
     "max": 3049,
     "currency": "USD",
-    "note": "No longer listed on xTool's US store (Oct 2026): end of stock or used"
+    "note": "No longer listed on xTool's US store since October 2026; last new prices $999 to $3,049"
   },
   "specs": {
     "power": "10W diode (enclosed)",
@@ -177,5 +177,8 @@
       "title": "Low power in a Class 1 box",
       "body": "The 10W head runs inside the same enclosure with lid interlock, five-direction flame detection and key lock, a reasonable choice for a classroom or a shared room."
     }
-  ]
+  ],
+  "discontinued": {
+    "since": "2026-10"
+  }
 }

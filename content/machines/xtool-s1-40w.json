@@ -17,7 +17,7 @@
     "min": 1699,
     "max": 3049,
     "currency": "USD",
-    "note": "Official xTool store, Oct 2026: $1,699 to $3,049 depending on bundle"
+    "note": "No longer sold new on xTool's US store since November 2026, only refurbished (out of stock on December 9); last new prices $1,699 to $3,049 (October 2026)"
   },
   "specs": {
     "power": "40W diode (enclosed)",
@@ -177,5 +177,8 @@
       "title": "Fastest cutting in the S1 line",
       "body": "15 mm/s on 3 mm basswood per xTool, and about 3–5 min for a 10 × 10 cm cut-out in our benchmark."
     }
-  ]
+  ],
+  "discontinued": {
+    "since": "2026-11"
+  }
 }

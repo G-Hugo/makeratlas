@@ -5,8 +5,8 @@
   "brand": "Acmer",
   "category": "laser-engraver",
   "laserType": "diode",
-  "tagline": "The cheapest way into Acmer's enclosed P3: 24W diode, camera and CoreXY from $765",
-  "tldr": "The P3 24W puts a 24W diode module in Acmer's enclosed P3 cabinet: Class 1 lid with flame detection, CoreXY gantry at 800 mm/s, a camera covering the full 400 × 400 mm bed and 30 L/min air assist. Acmer rates it for 12 mm plywood and 8 mm black acrylic in one pass. At $765 for the Basic Pack (October 2026) it is one of the lowest-priced enclosed diode lasers with a camera; it suits makers who mostly engrave and cut thin stock.",
+  "tagline": "The cheapest way into Acmer's enclosed P3: 24W diode, camera and CoreXY from $999",
+  "tldr": "The P3 24W puts a 24W diode module in Acmer's enclosed P3 cabinet: Class 1 lid with flame detection, CoreXY gantry at 800 mm/s, a camera covering the full 400 × 400 mm bed and 30 L/min air assist. Acmer rates it for 12 mm plywood and 8 mm black acrylic in one pass. At $999 for the Basic Pack in December 2026 ($765 in October), it suits makers who mostly engrave and cut thin stock; the 48W Basic Pack now costs only $150 more.",
   "mainObjective": "Enclosed engraving at home on a budget, with light to medium cutting",
   "bestFor": [
     "First enclosed laser",
@@ -15,10 +15,10 @@
     "Apartment use"
   ],
   "priceRange": {
-    "min": 765,
-    "max": 1658,
+    "min": 999,
+    "max": 1919,
     "currency": "USD",
-    "note": "Official Acmer store, Oct 2026: $765 Basic Pack, $937 Rotary Pack, $1,266 Rotary & Conveyor Pack, $1,658 All In One Pack (list prices $1,799 to $3,186)"
+    "note": "Official Acmer store, Dec 2026: $999 Basic Pack, $1,171 Rotary Pack, $1,500 Rotary & Conveyor Pack, $1,919 All In One Pack ($765 to $1,658 in October)"
   },
   "specs": {
     "power": "24W diode",
@@ -78,7 +78,7 @@
     ]
   },
   "pros": [
-    "$765 Basic Pack in October 2026 with enclosure, camera and air assist included",
+    "$999 Basic Pack in December 2026 with enclosure, camera and air assist included",
     "Narrow 0.06 × 0.08 mm spot keeps photos and small text sharp",
     "Full 400 × 400 mm bed, slightly larger than with the 48W module"
   ],
@@ -139,18 +139,18 @@
     },
     {
       "question": "Is the P3 24W worth it over an open-frame diode?",
-      "answer": "If smoke, light and safety matter at home, yes: the enclosure, flame detection, emergency stop and camera are included for $765 (Acmer store, October 2026). An open-frame 20W machine costs less, but you would add an enclosure and camera to match it."
+      "answer": "If smoke, light and safety matter at home, yes: the enclosure, flame detection, emergency stop and camera are included for $999 (Acmer store, December 2026). An open-frame 20W machine costs less, but you would add an enclosure and camera to match it."
     },
     {
       "question": "Can I upgrade the P3 24W later?",
-      "answer": "Yes. The P3 cabinet takes Acmer's other modules, including the 48W and the 10W diode + 2W IR head. Bought separately they cost more than the $384 gap between the 24W and 48W Basic Packs, so decide upfront if you already know you will cut thick wood."
+      "answer": "Yes. The P3 cabinet takes Acmer's other modules, including the 48W and the 10W diode + 2W IR head. Bought separately they cost more than the gap between the 24W and 48W Basic Packs, down to $150 in December 2026 ($999 against $1,149, or $1,099 on sale): if you already know you will cut thick wood, take the 48W."
     }
   ],
   "standoutFeatures": [
     {
       "id": "p3-24w-entry-price",
-      "title": "Enclosed with camera from $765",
-      "body": "The Basic Pack includes the Class 1 cabinet, the full-bed camera and 30 L/min air assist for $765 on Acmer's store in October 2026."
+      "title": "Enclosed with camera from $999",
+      "body": "The Basic Pack includes the Class 1 cabinet, the full-bed camera and 30 L/min air assist for $999 on Acmer's store in December 2026."
     },
     {
       "id": "p3-24w-fine-spot",

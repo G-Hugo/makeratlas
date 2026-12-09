@@ -161,9 +161,7 @@
     "co2"
   ],
   "releaseDate": "2026-09",
-  "announced": {
-    "expected": "2026-11"
-  },
+  "announced": {},
   "tierEditorialOverride": true,
   "editorialDepth": {
     "advantages": "On paper, the R1 brings a full-size enclosed CO₂ laser to Bambu Lab's ecosystem at an aggressive launch price: a 600 × 300 mm bed, 1,000 mm/s, cameras, distance sensing and encoders for automatic alignment and focus, plus a conveyor for long parts. Makers who already use Bambu Lab printers and MakerWorld get one account and one software for both.",

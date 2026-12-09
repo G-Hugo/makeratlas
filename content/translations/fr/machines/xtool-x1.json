@@ -1,10 +1,10 @@
 {
   "tagline": "Plateforme hybride : CO₂ de 55 W sur portique et diode galvo de 20 W, extensible aux sources UV, MOPA et fibre",
-  "tldr": "La X1 est la plateforme hybride d’xTool, dévoilée en août 2026 et en vente depuis le 28 octobre 2026. Toutes les X1 ont une tête CO₂ de 55 W sur portique (600 mm/s, découpe jusqu’à 18 mm de tilleul et 20 mm d’acrylique). La version CO₂ + Diode Galvo ajoute un module galvo à diode de 20 W, porté par le portique, qui grave jusqu’à 6 000 mm/s et qui est indispensable pour les sources en option UV de 5 W, MOPA de 60 W et fibre de 30 W. La surface de travail fait 615 × 320 mm, et un convoyeur en option accepte des pièces jusqu’à 3 m de long. Les prix de lancement partent de 3 399 $ (Single CO₂) et 3 999 $ (CO₂ + Diode Galvo), jusqu’à 8 679 $ pour le pack MOPA. xTool annonce une première vague expédiée sous 7 jours ouvrés ; aucun client ne l’a encore reçue et aucun test indépendant n’existe.",
+  "tldr": "La X1 est la plateforme hybride d’xTool, dévoilée en août 2026 et en vente depuis le 28 octobre 2026. Toutes les X1 ont une tête CO₂ de 55 W sur portique (600 mm/s, découpe jusqu’à 18 mm de tilleul et 20 mm d’acrylique). La version CO₂ + Diode Galvo ajoute un module galvo à diode de 20 W, porté par le portique, qui grave jusqu’à 6 000 mm/s et qui est indispensable pour les sources en option UV de 5 W, MOPA de 60 W et fibre de 30 W. La surface de travail fait 615 × 320 mm, et un convoyeur en option accepte des pièces jusqu’à 3 m de long. Depuis la fin des offres de lancement, le 6 décembre 2026, les prix partent de 3 499 $ (Single CO₂) et 4 099 $ (CO₂ + Diode Galvo), jusqu’à 8 779 $ pour le pack MOPA. Aucun test indépendant n’existe encore.",
   "mainObjective": "Une seule machine fermée pour la découpe CO₂ et la gravure galvo, extensible plus tard au verre et au métal",
   "primaryUse": "Plateforme fermée CO₂ et galvo pour la découpe, la gravure rapide et, en option, le verre ou le métal",
-  "beginnerNotes": "La X1 vient d’être mise en vente et les livraisons n’ont pas commencé. Si vous n’avez besoin que de découpe CO₂, la xTool P2S (à partir de 2 999 $) est une valeur connue, pour moins cher. La X1 a du sens si vous comptez ajouter plus tard le verre ou le métal et voulez une seule machine pour tout.",
-  "proTips": "Prenez la version CO₂ + Diode Galvo (3 999 $ au lancement) si vous pensez ajouter l’UV, la MOPA ou la fibre : le module galvo est indispensable pour elles et coûte 809 $ seul si vous partez de la Single CO₂. Les offres de lancement courent jusqu’au 6 décembre 2026. Comparez la X1 avec une source supplémentaire à une P2S plus une F2 Ultra ou une F2 Ultra UV dédiée.",
+  "beginnerNotes": "La X1 n’est en vente que depuis le 28 octobre 2026 et aucun test indépendant n’existe encore. Si vous n’avez besoin que de découpe CO₂, la xTool P2S (à partir de 2 999 $) est une valeur connue, pour moins cher. La X1 a du sens si vous comptez ajouter plus tard le verre ou le métal et voulez une seule machine pour tout.",
+  "proTips": "Prenez la version CO₂ + Diode Galvo (4 099 $ en décembre 2026) si vous pensez ajouter l’UV, la MOPA ou la fibre : le module galvo est indispensable pour elles et coûte 809 $ seul si vous partez de la Single CO₂. Comparez la X1 avec une source supplémentaire à une P2S plus une F2 Ultra ou une F2 Ultra UV dédiée.",
   "bestFor": [
     "Petite entreprise",
     "Ateliers multi-matériaux",
@@ -17,8 +17,8 @@
     "Surface de travail de 615 × 320 mm, trois caméras avec télémètre LiDAR, base AutoLift et sécurité laser de classe 1"
   ],
   "cons": [
-    "Tout juste lancée : aucune livraison client ni test indépendant pour l’instant, et le stock de la première vague est limité",
-    "L’UV, la MOPA et la fibre demandent le module galvo à diode plus chaque source : de 5 799 à 6 679 $ pour CO₂ + galvo + une source, contre 3 399 $ pour la Single CO₂",
+    "Toute récente : en vente depuis le 28 octobre 2026, sans test indépendant pour l’instant",
+    "L’UV, la MOPA et la fibre demandent le module galvo à diode plus chaque source : de 5 899 à 6 779 $ pour CO₂ + galvo + une source, contre 3 499 $ pour la Single CO₂",
     "Grande et lourde (1 000 × 580 × 420 mm, 60 kg) ; la surface diminue pour certains procédés (415 × 225 mm pour le relief sur métal) et le passage de 3 m demande le convoyeur en option"
   ],
   "materials": {
@@ -42,7 +42,7 @@
     ]
   },
   "priceRange": {
-    "note": "Boutique officielle xTool, oct. 2026 : prix de lancement 3 399 $ en Single CO₂, 3 999 $ en CO₂ + Diode Galvo, 5 799 $ avec la fibre de 30 W, 6 499 $ avec l’UV de 5 W, 6 679 $ avec la MOPA de 60 W ; packs jusqu’à 8 679 $ (prix normaux supérieurs de 300 à 500 $). Offres de lancement jusqu’au 6 décembre 2026."
+    "note": "Boutique officielle xTool, déc. 2026 (offres de lancement terminées le 6 décembre) : 3 499 $ en Single CO₂, 4 099 $ en CO₂ + Diode Galvo, 5 899 $ avec la fibre de 30 W, 6 599 $ avec l’UV de 5 W, 6 779 $ avec la MOPA de 60 W ; packs jusqu’à 8 779 $. Les prix de lancement étaient inférieurs de 100 $."
   },
   "specs": {
     "performance": {
@@ -57,7 +57,7 @@
   "faq": [
     {
       "question": "Quand la xTool X1 est-elle expédiée, et combien coûte-t-elle ?",
-      "answer": "xTool a ouvert les commandes le 28 octobre 2026 et annonce une première vague expédiée sous 7 jours ouvrés, sur un stock de lancement limité ; les commandes suivantes partiront à l’arrivée de nouveaux stocks. Prix de lancement : 3 399 $ pour la Single CO₂, 3 999 $ pour la CO₂ + Diode Galvo, 5 799 $ avec la fibre de 30 W, 6 499 $ avec l’UV de 5 W et 6 679 $ avec la MOPA de 60 W, hors packs d’accessoires (jusqu’à 8 679 $). Achetées séparément, les sources coûtent 809 $ (diode galvo de 20 W), 1 799 $ (fibre), 2 699 $ (UV) et 2 879 $ (MOPA) au lancement."
+      "answer": "xTool a ouvert les commandes le 28 octobre 2026, avec une première vague annoncée sous 7 jours ouvrés ; les commandes suivantes partent à l’arrivée des stocks. Depuis la fin des offres de lancement, le 6 décembre 2026 : 3 499 $ pour la Single CO₂, 4 099 $ pour la CO₂ + Diode Galvo, 5 899 $ avec la fibre de 30 W, 6 599 $ avec l’UV de 5 W et 6 779 $ avec la MOPA de 60 W, hors packs d’accessoires (jusqu’à 8 779 $). Achetées séparément, les sources coûtent 809 $ (diode galvo de 20 W), 1 799 $ (fibre), 2 699 $ (UV) et 2 879 $ (MOPA) au lancement."
     },
     {
       "question": "Quelles sources laser la X1 accepte-t-elle ?",
@@ -108,7 +108,7 @@
   ],
   "editorialDepth": {
     "advantages": "La X1 cherche à remplacer deux ou trois machines par une seule : un CO₂ de 55 W qui découpe jusqu’à 18 mm de tilleul, une diode galvo qui grave bien plus vite qu’une tête sur portique, et des sources UV, MOPA et fibre en option pour le verre et le métal. La surface de travail est grande pour du galvo, et les trois caméras, la base AutoLift et le convoyeur en option annoncent une machine pensée pour la production en petite entreprise.",
-    "limitations": "Aucun test indépendant n’existe encore, et les expéditions commencent à peine. Chaque source supplémentaire ajoute de 1 800 à 2 680 $ au prix de la version CO₂ + Diode Galvo, et la surface utile diminue pour certains procédés (415 × 225 mm pour le relief sur métal). Avec 60 kg et 1 m de large, la X1 demande un établi solide ou le meuble roulant d’xTool. xTool publie désormais capacité de découpe, tailles de spot et dimensions, mais les vitesses réelles restent à mesurer."
+    "limitations": "Aucun test indépendant n’existe encore, et la machine n’est en vente que depuis le 28 octobre 2026. Chaque source supplémentaire ajoute de 1 800 à 2 680 $ au prix de la version CO₂ + Diode Galvo, et la surface utile diminue pour certains procédés (415 × 225 mm pour le relief sur métal). Avec 60 kg et 1 m de large, la X1 demande un établi solide ou le meuble roulant d’xTool. xTool publie désormais capacité de découpe, tailles de spot et dimensions, mais les vitesses réelles restent à mesurer."
   },
   "standoutFeatures": [
     {
