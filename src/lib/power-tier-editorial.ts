@@ -684,14 +684,34 @@ function normalizeEditorial<T extends TierEditorialCopy>(slice: T): T {
   };
 }
 
+/**
+ * Placeholder copy that says nothing about the machine ("Read the TL;DR…", "compare via the
+ * chips…"). Shown on 130 of 191 indexable profiles in Dec 2026: Google reads it as boilerplate.
+ */
+const FILLER_NOTES = /TL;DR|via the chips before buying|via les pastilles avant d/;
+const FILLER_PROS =
+  /^Software listed on the profile|^Logiciels listés sur la fiche|full profile with material limits|limites matériaux, benchmarks et conseils pratiques/;
+
+function isFillerNotes(text: string | undefined): boolean {
+  return !text?.trim() || FILLER_NOTES.test(text);
+}
+
 function finalizeEditorialLists(
   slice: TierEditorialCopy,
   machine: Machine,
 ): TierEditorialCopy {
   const depth = machine.editorialDepth;
+  const pros = slice.pros.filter((p) => !FILLER_PROS.test(p));
+  // A real note written in the profile beats a generated placeholder; no note at all beats both.
+  const beginnerNotes = !isFillerNotes(slice.beginnerNotes)
+    ? slice.beginnerNotes
+    : !isFillerNotes(machine.beginnerNotes)
+      ? noEmDash(machine.beginnerNotes)
+      : "";
   return {
     ...slice,
-    pros: filterBulletsAgainstDepth(slice.pros, depth, "pro"),
+    beginnerNotes,
+    pros: filterBulletsAgainstDepth(pros.length ? pros : slice.pros, depth, "pro"),
     cons: filterBulletsAgainstDepth(slice.cons, depth, "con"),
   };
 }

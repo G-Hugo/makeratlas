@@ -109,6 +109,10 @@
   ],
   "faq": [
     {
+      "question": "xTool M2 10W vs 20W: which one should I buy?",
+      "answer": "Both versions print in color and engrave the same materials; the difference is cutting. The 10W ($499 machine only in October 2026) is rated by xTool for 8 mm basswood plywood and 3 mm black acrylic, which covers cards, tags and thin craft wood. The 20W ($899) cuts the same stock in fewer passes. Buying the 20W directly also costs less than a 10W plus the $599 20W module later. If cutting thick wood or acrylic is the main job, look at the 40W ($1,299), rated for 15 mm basswood plywood and 11 mm black acrylic."
+    },
+    {
       "question": "Can the xTool M2 be upgraded to 40W?",
       "answer": "Yes. Since October 21, 2026 xTool sells a 40W 455nm diode module for the M2 at $899. It mounts on the same multi-function holder as the stock 10W head; xTool says its modules only fit the M2. The 20W module ($599) and the 3W 1064 nm infrared module ($499) use the same holder."
     },

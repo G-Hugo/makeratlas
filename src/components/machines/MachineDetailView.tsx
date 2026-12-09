@@ -318,15 +318,21 @@ export function MachineDetailView({
               {m.practicalNotes}
             </h2>
             <div className="mt-4 space-y-5">
-              <div>
-                <h3 className="text-sm font-semibold text-stone-800 dark:text-stone-200">
-                  {m.beginnerNotes}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-                  {editorial.beginnerNotes}
-                </p>
-              </div>
-              <div className="border-t border-stone-100 pt-5 dark:border-stone-800">
+              {editorial.beginnerNotes && (
+                <div>
+                  <h3 className="text-sm font-semibold text-stone-800 dark:text-stone-200">
+                    {m.beginnerNotes}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+                    {editorial.beginnerNotes}
+                  </p>
+                </div>
+              )}
+              <div
+                className={
+                  editorial.beginnerNotes ? "border-t border-stone-100 pt-5 dark:border-stone-800" : undefined
+                }
+              >
                 <h3 className="text-sm font-semibold text-stone-800 dark:text-stone-200">
                   {m.proTips}
                 </h3>

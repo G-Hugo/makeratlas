@@ -47,8 +47,9 @@ function buildAdvantages(
     parts.push(expandBullet(pro, locale));
   }
 
-  if (parts.length < 2 && machine.beginnerNotes?.trim()) {
-    const note = machine.beginnerNotes.trim();
+  // The resolved note: placeholders ("Read the TL;DR…") are already blanked there.
+  if (parts.length < 2 && editorial.beginnerNotes?.trim()) {
+    const note = editorial.beginnerNotes.trim();
     parts.push(note.length > 280 ? `${note.slice(0, 277)}…` : note);
   }
 

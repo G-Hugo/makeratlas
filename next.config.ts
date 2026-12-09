@@ -3,6 +3,11 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /** Smaller deploy bundle for Node hosts (Hostinger, VPS). */
   output: "standalone",
+  // The share images (opengraph-image routes) read their fonts from disk at request time:
+  // without this the standalone bundle ships without them and every share image answers 500.
+  outputFileTracingIncludes: {
+    "/*": ["src/assets/fonts/*.ttf"],
+  },
   images: {
     qualities: [75, 90, 95],
   },

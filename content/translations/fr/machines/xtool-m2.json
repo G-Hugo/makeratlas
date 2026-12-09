@@ -74,6 +74,10 @@
   },
   "faq": [
     {
+      "question": "xTool M2 10 W ou 20 W : laquelle acheter ?",
+      "answer": "Les deux versions impriment en couleur et gravent les mêmes matériaux ; la différence se joue à la découpe. La 10 W (499 $ la machine seule en octobre 2026) est annoncée par xTool pour 8 mm de contreplaqué de tilleul et 3 mm d’acrylique noir, ce qui suffit pour des cartes, des étiquettes et du bois fin. La 20 W (899 $) découpe les mêmes épaisseurs en moins de passes. Acheter directement la 20 W revient aussi moins cher qu’une 10 W complétée plus tard par le module 20 W à 599 $. Si la découpe de bois ou d’acrylique épais est l’usage principal, regardez la 40 W (1 299 $), annoncée pour 15 mm de contreplaqué de tilleul et 11 mm d’acrylique noir."
+    },
+    {
       "question": "La xTool M2 peut-elle passer à 40 W ?",
       "answer": "Oui. Depuis le 21 octobre 2026, xTool vend pour la M2 un module diode 40 W 455 nm à 899 $. Il se monte sur le même support multifonction que la tête 10 W d’origine ; xTool précise que ses modules ne vont que sur la M2. Le module 20 W (599 $) et le module infrarouge 1064 nm de 3 W (499 $) utilisent le même support."
     },

@@ -17,6 +17,7 @@ import { hasMachineTranslation } from "@/lib/machine-locale";
 import { getAllMachines, getMachineBySlug, getSimilarMachines } from "@/lib/content";
 import { getMachineAlternatives, getMachineCompareDuels } from "@/lib/machine-alternatives";
 import { getPowerTiersForMachine } from "@/lib/catalog";
+import { resolveMachineEditorial } from "@/lib/power-tier-editorial";
 
 interface PageProps {
   params: Promise<{ locale: string; slug: string }>;
@@ -84,7 +85,7 @@ export default async function MachinePage({ params }: PageProps) {
 
   return (
     <>
-      <JsonLd data={machineJsonLd(machine, locale)} />
+      <JsonLd data={machineJsonLd(machine, locale, resolveMachineEditorial(machine, tiers, locale))} />
       <JsonLd
         data={breadcrumbJsonLd([
           { name: m.breadcrumbLasers, path: localizedPath(locale, "/lasers") },
