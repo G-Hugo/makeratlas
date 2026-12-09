@@ -75,7 +75,7 @@
     "Wider spot (~0.08 mm) and more smoke than the 10W: air assist and an exhaust are needed for clean edges",
     "The P1 is now mostly sold as modules or refurbished units: check stock and warranty terms before ordering"
   ],
-  "beginnerNotes": "This profile is the 20W SKU on Acmer P1. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The P1 20W is now mostly sold as a module or refurbished: check stock and warranty terms before ordering. It cuts basswood up to 8 mm; black acrylic takes several passes beyond 2 to 3 mm. Add an air assist and an exhaust: at 20W the cuts make smoke and the edges burn without air. The frame is open: laser glasses from day one.",
   "proTips": "Use air assist for cuts, lower scan speed for photo engraving. Multiple passes at moderate speed beat one aggressive pass. Check the flagship tier’s cut benchmark if you quote production times to customers.",
   "primaryUse": "20W module · Acmer P1",
   "rating": {

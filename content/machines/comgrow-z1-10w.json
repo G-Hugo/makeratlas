@@ -78,7 +78,7 @@
     "Slightly wider spot than the 5W (~0.09 mm vs ~0.08 mm), so photos are a touch softer",
     "Comgrow publishes no per-thickness cutting chart: you will need your own test grids"
   ],
-  "beginnerNotes": "This profile is the 10W SKU on Comgrow Z1. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The Z1 10W is one of the cheapest ways to start: it engraves wood, leather and slate well on a 400 × 400 mm bed. Cutting is slow: beyond 3 mm, expect several passes. Comgrow publishes no cutting chart, so burn a test grid on each new material before a real job. It connects by USB only: plan a computer next to it, with LaserGRBL (free) or LightBurn. The frame is open: laser glasses and an exhaust from day one.",
   "proTips": "Run material test grids at engraving speeds first. Add air assist for light cuts. If cut jobs exceed ~30% of your week, open the higher-watt profile on this site and compare times.",
   "primaryUse": "10W module · Comgrow Z1",
   "rating": {

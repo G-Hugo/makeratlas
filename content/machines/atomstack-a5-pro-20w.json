@@ -78,7 +78,7 @@
     "200 mm/s top speed on the A5 frame limits how much of the extra power shows on large engravings",
     "Widest spot of the line (~0.10 mm): not the pick for very fine photo work"
   ],
-  "beginnerNotes": "This profile is the 20W SKU on Atomstack A5 Pro. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The A5 Pro 20W is no longer made: buy it only used and cheap. Check the laser module first: it is the most expensive part to replace if it fails, so ask for a test engraving. Its 200 mm/s top speed and wide spot make it a machine for cutting basswood up to 8 mm rather than for fine photos. The frame is open: laser glasses and an exhaust from day one.",
   "proTips": "Use air assist for cuts, lower scan speed for photo engraving. Multiple passes at moderate speed beat one aggressive pass. Check the flagship tier’s cut benchmark if you quote production times to customers.",
   "primaryUse": "20W module · Atomstack A5 Pro",
   "rating": {

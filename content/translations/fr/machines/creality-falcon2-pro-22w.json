@@ -3,7 +3,7 @@
   "tldr": "La version 22 W de la Falcon2 Pro fermée de Creality : un caisson classe 1 avec assistance d'air, qui grave proprement le bois et le cuir et découpe le contreplaqué fin. Une bonne entrée dans les diodes fermées si vous n'avez pas besoin de découper vite en épais.",
   "mainObjective": "Découpe plus rapide et plus profonde pour le loisir, avec une gravure toujours solide",
   "primaryUse": "Module 22W · Creality Falcon2 Pro",
-  "beginnerNotes": "Ce profil décrit le SKU 22W de Creality Falcon2 Pro. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez les autres puissances via les pastilles avant d’acheter.",
+  "beginnerNotes": "La Falcon2 Pro est une 22 W fermée : le capot retient le faisceau, mais il lui faut sa propre table et une gaine vers une fenêtre pour la fumée. Elle découpe le tilleul jusqu’à 8 mm et l’acrylique foncé jusqu’à 5 mm. La gravure de photos est lente à cette puissance : comptez une vingtaine de minutes pour une photo de 10 × 10 cm. Les prix vont de 899 $ à 1 599 $ selon le kit et l’option infrarouge de 2 W : vérifiez ce que contient la boîte.",
   "proTips": "Réglez les passes de découpe avec l'assistance d'air et en vérifiant la mise au point. Pour la gravure photo, ralentissez par rapport à vos préréglages de découpe : cette tête est optimisée pour le débit sur bois, pas seulement pour la finesse.",
   "bestFor": [
     "Découpe plus rapide",

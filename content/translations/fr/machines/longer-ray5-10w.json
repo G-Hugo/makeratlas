@@ -3,7 +3,7 @@
   "tldr": "Le Longer Ray5 10 W est le SKU 10 W de la gamme Ray5. Vérifiez la puissance optique sur l’annonce : ne supposez pas le marketing watts combinés.",
   "mainObjective": "Priorité gravure avec découpe occasionnelle sur petites épaisseurs",
   "primaryUse": "Module 10W · Longer Ray5",
-  "beginnerNotes": "Ce profil décrit le SKU 10W de Longer Ray5. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez les autres puissances via les pastilles avant d’acheter.",
+  "beginnerNotes": "La Ray5 10 W est une façon abordable de commencer sur une surface de 375 × 375 mm, avec LightBurn. Elle est lente : une demi-heure ou plus pour une photo de 10 × 10 cm. Ne comptez pas sur les 8 mm en une passe annoncés par Longer : dans notre test, un carré de 10 × 10 cm dans du tilleul de 3 mm prend déjà 14 à 24 minutes. Les prix vont de 240 $ à 720 $ selon le kit : comparez ce que chacun ajoute. Le châssis est ouvert : lunettes de protection et évacuation dès le premier jour.",
   "proTips": "Optimisez la gravure avant la découpe : vitesse de balayage plus basse pour les photos. L’assistance air reste utile sur le cuir et le bois fin.",
   "bestFor": [
     "Atelier gravure",

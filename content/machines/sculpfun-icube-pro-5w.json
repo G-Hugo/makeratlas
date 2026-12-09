@@ -81,7 +81,7 @@
     "Photo fills of ~21–44 mm/s mean long jobs on anything larger than a coaster",
     "Small working area limits it to tags, coasters and small panels"
   ],
-  "beginnerNotes": "This profile is the 5W SKU on Sculpfun iCube Pro. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The iCube 5W is made for small engraved items: coasters, tags, leather patches, small plaques. Its 125 × 125 mm area is the real limit: measure your largest project before buying. Cutting stops at about 3 mm of basswood and goes slowly: if you plan to cut, the 10W goes further. Its finer spot gives slightly sharper small text than the 10W.",
   "proTips": "Optimize for engraving: lower DPI on photos, higher scan speed on line art after test burns. Air assist still helps clarity. Compare benchmark times on the next tier before assuming you need more power.",
   "primaryUse": "Engraving-first desktop diode for makers who prioritize mark quality over cut speed",
   "rating": {

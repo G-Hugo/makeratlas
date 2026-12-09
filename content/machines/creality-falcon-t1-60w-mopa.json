@@ -77,7 +77,7 @@
     "Colour marking takes test grids and time to dial in for each material",
     "No cutting of wood, leather or acrylic"
   ],
-  "beginnerNotes": "This profile is the 60W SKU on Creality Falcon T1 MOPA. Read the TL;DR and benchmarks above, then compare other modules via the chips before buying.",
+  "beginnerNotes": "MOPA is the fiber source for colors on stainless steel and finer control on plastics. If you only need black or deep marks on metal, a standard fiber does it for much less. Colors take test grids on each material before the first order: count several evenings of tuning. It cuts nothing: no wood, no leather, no acrylic. At this price, ask Creality who handles the warranty in your country before ordering.",
   "proTips": "Budget MOPA plus chassis plus diode module together before committing: total can exceed fixed F2 Ultra bundles.",
   "primaryUse": "60W MOPA fiber module for advanced metal marking on the Falcon T1 galvo chassis.",
   "rating": {

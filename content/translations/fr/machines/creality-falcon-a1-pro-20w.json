@@ -3,7 +3,7 @@
   "tldr": "La Creality Falcon A1 Pro 20W ajoute une configuration double laser dans un châssis fermé pour une gravure plus rapide et du marquage métal/plastique. Juste milieu entre l'A1 10W et la gamme ouverte Falcon 2 Pro 40W.",
   "mainObjective": "Gravure quotidienne et découpe légère fiable sur bois, cuir et acrylique foncé",
   "primaryUse": "Module 20W · Creality Falcon A1 Pro",
-  "beginnerNotes": "Ce profil décrit le SKU 20W de Creality Falcon A1 Pro. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez les autres puissances via les pastilles avant d’acheter.",
+  "beginnerNotes": "L’A1 Pro est une 20 W fermée avec des capteurs de sécurité et une assistance d’air intégrée, un choix rassurant à la maison. Elle coûte environ deux fois le prix de l’A1 d’entrée de gamme : l’écart paie la puissance de 20 W et, selon le kit, le module infrarouge qui marque le métal nu et les plastiques. Vérifiez que l’infrarouge est dans la boîte avant de commander. Ses marquages sur métal restent superficiels : pour graver le métal en profondeur ou en série, regardez un laser fibre.",
   "proTips": "Utilisez l’assistance air pour la découpe, ralentissez pour la photo. Plusieurs passes modérées valent mieux qu’une passe agressive. Comparez le benchmark découpe du SKU supérieur pour vos devis.",
   "bestFor": [
     "Gravure + découpe",

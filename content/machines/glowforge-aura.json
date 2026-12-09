@@ -79,7 +79,7 @@
     "Venting outside or a filter is still required, like any laser cutter",
     "Cutting is limited to thin materials: 1/4 in (6 mm) max according to Glowforge"
   ],
-  "beginnerNotes": "This profile covers Glowforge Aura. Read the TL;DR and benchmarks before buying, then compare nearby models on the Compare page.",
+  "beginnerNotes": "The Aura is one of the simplest machines to start with: everything runs in Glowforge's web app, with almost no settings to learn. The flip side: it needs an internet connection to work, and it does not run LightBurn. The Premium subscription, from $20 a month, is optional. Cutting stops at about 6 mm and the bed is 305 × 305 mm. You still need to vent it outside or add a filter.",
   "proTips": "If you take the optional Premium subscription, factor it over 2–3 years into your budget. Proofgrade materials are convenient but expensive: third-party plywood works with testing. Aura is craft-scale, not sign-shop scale.",
   "primaryUse": "Simple diode laser cutting and engraving for crafters who prioritize ease of use over power and cost efficiency.",
   "rating": {

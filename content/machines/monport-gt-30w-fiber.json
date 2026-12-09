@@ -101,7 +101,7 @@
       "body": "Monport lists M² below 1.5 for the GT 30W, against below 1.8 for the other GT models. For small serial numbers, QR codes and jewelry text, the lower power is not a handicap."
     }
   ],
-  "beginnerNotes": "This profile is the 30W SKU on Monport GT Fiber. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "A fiber galvo marks metal: stainless steel, aluminum, brass, and many plastics. It does not work wood and cuts nothing. The GT 30W has a standard Q-switched source: no colors on stainless steel (that takes a MOPA), and deep engraving is slow. Its 150 × 150 mm field is the smallest of the range: check that your largest part fits. Learn EZCAD or the galvo version of LightBurn before your first order.",
   "proTips": "Fix parts firmly; start with low power test squares on scrap metal. Rotary adds complexity: budget time to learn indexing.",
   "primaryUse": "Desktop fiber marking for jewelry-scale and test jobs",
   "rating": {

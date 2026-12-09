@@ -80,7 +80,7 @@
     "Cutting 5 mm stock takes several passes at 2–4 mm/s",
     "Adding a stronger head later costs more than starting with a stronger kit"
   ],
-  "beginnerNotes": "This profile is the 11W head on the Sculpfun S30 Ultra. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The S30 Ultra 11W is the cheapest way to get the large 600 × 600 mm bed of the S30 Ultra. It engraves well but cuts slowly: 5 mm basswood takes several passes. If you know you will cut a lot, start with the 22W or 33W: adding a stronger head later costs more than buying it from the start. It connects by USB only. The frame is open: laser glasses and an exhaust from day one.",
   "proTips": "Run material test grids at engraving speeds first. Add air assist for light cuts. If cut jobs exceed ~30% of your week, open the higher-watt profile on this site and compare times.",
   "primaryUse": "11W module · Sculpfun S30 Ultra",
   "rating": {

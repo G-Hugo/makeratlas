@@ -78,7 +78,7 @@
     "Infrared module inclusion depends on the bundle: check before buying",
     "Infrared marks are shallow: not a replacement for a fiber laser"
   ],
-  "beginnerNotes": "This profile is the 20W SKU on Creality Falcon A1 Pro. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The A1 Pro is an enclosed 20W with safety sensors and built-in air assist, a reassuring choice at home. It costs about twice the entry A1: the difference pays for the 20W and, depending on the bundle, the infrared module that marks bare metal and plastics. Check that the infrared is in the box before ordering. Its marks on metal are shallow: for deep engraving or production on metal, look at a fiber laser.",
   "proTips": "Use air assist for cuts, lower scan speed for photo engraving. Multiple passes at moderate speed beat one aggressive pass. Check the flagship tier’s cut benchmark if you quote production times to customers.",
   "primaryUse": "20W module · Creality Falcon A1 Pro",
   "rating": {

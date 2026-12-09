@@ -81,7 +81,7 @@
     "Long cutting runs produce more smoke than the built-in filter handles comfortably",
     "Small working area caps panel size whatever the laser power"
   ],
-  "beginnerNotes": "This profile is the 10W SKU on Sculpfun iCube Pro Max. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The iCube is a compact enclosed laser for small items: keychains, coasters, labels, leather patches. Its 120 × 120 mm area is the real limit: measure your largest project before buying, because more power will not change it. The 10W cuts basswood up to 5 mm; for very fine text and portraits, the 5W has a slightly finer spot. The built-in filter handles engraving, but for long cutting jobs, open a window or add an exhaust.",
   "proTips": "Run material test grids at engraving speeds first. Add air assist for light cuts. If cut jobs exceed ~30% of your week, open the higher-watt profile on this site and compare times.",
   "primaryUse": "10W module · Sculpfun iCube Pro Max",
   "rating": {

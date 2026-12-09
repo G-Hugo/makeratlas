@@ -3,7 +3,7 @@
   "tldr": "Le laser diode compact de 6 W de Glowforge, conçu pour les créateurs. Logiciel facile, autofocus, mise en route rapide et fente Passthrough pour les projets longs, mais la découpe se limite aux matériaux fins. Le piège : une application en ligne (abonnement Premium optionnel à partir de 20 $/mois) et bien moins de puissance qu’une machine CO₂ comme le xTool P2S.",
   "mainObjective": "La configuration laser la plus simple pour les créateurs qui ne veulent rien bricoler",
   "primaryUse": "Découpe et gravure diode simples pour les créateurs qui privilégient la facilité d’usage plutôt que la puissance et le coût.",
-  "beginnerNotes": "Cette fiche décrit Glowforge Aura. Lisez le résumé (TL;DR) et les benchmarks avant d’acheter, puis comparez des modèles proches via la page Comparer.",
+  "beginnerNotes": "L’Aura est l’une des machines les plus simples pour commencer : tout passe par l’application web de Glowforge, avec presque aucun réglage à apprendre. Le revers : elle a besoin d’une connexion internet pour fonctionner, et elle ne marche pas avec LightBurn. L’abonnement Premium, à partir de 20 $ par mois, est facultatif. La découpe s’arrête vers 6 mm et la surface mesure 305 × 305 mm. Il faut quand même une évacuation vers l’extérieur ou un filtre.",
   "proTips": "Si vous prenez l’abonnement Premium (optionnel), comptez-le sur 2 à 3 ans dans le budget. Les matériaux Proofgrade sont pratiques mais chers : le contreplaqué d’autres marques fonctionne après tests. L’Aura est une machine de loisir créatif, pas d’atelier d’enseignes.",
   "bestFor": [
     "Crafters",

@@ -101,7 +101,7 @@
       "body": "Without a full enclosure, tall bottles, tools and rotary setups are easier to position. ComMarker lists the same 235 mm maximum processing height as the Omni X, in a 20 kg machine."
     }
   ],
-  "beginnerNotes": "This profile is the 6W base version on ComMarker Omni XE UV. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The Omni XE is the open version of ComMarker's UV laser, and that changes everything for safety: it is Class 4, with no door sensor or safety key. You need glasses rated for 355 nm and a room nobody walks into during a job; plan your own fume extraction too. If you work at home, the enclosed Omni X is the safer pick. UV marks glass and plastics with little heat, but it does not cut and is not made for deep metal engraving.",
   "proTips": "Omni-XE UV targets heat-sensitive plastics and thin films: run vendor parameter cards on scrap. Do not assume Omni-X UV presets transfer without retesting.",
   "primaryUse": "Engraving-first desktop diode for makers who prioritize mark quality over cut speed",
   "rating": {

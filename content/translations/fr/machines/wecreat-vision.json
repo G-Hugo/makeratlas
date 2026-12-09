@@ -3,7 +3,7 @@
   "tldr": "Le laser diode fermé WeCreat ajoute caméra et fonctions IA pour la détection des matériaux et l’aperçu visuel. Attractif pour les débutants qui veulent être guidés. Les perfs laser restent comparables aux autres diodes fermées : vous payez les fonctions intelligentes.",
   "mainObjective": "Gravure en caisson guidée par IA pour un flux de travail visuel, accessible aux débutants",
   "primaryUse": "Laser diode fermé intelligent pour les débutants qui veulent un guidage visuel et un fonctionnement filtré à domicile.",
-  "beginnerNotes": "Cette fiche décrit WeCreat Vision. Lisez le résumé (TL;DR) et les benchmarks avant d’acheter, puis comparez des modèles proches via la page Comparer.",
+  "beginnerNotes": "La Vision est une 20 W fermée avec une caméra et des fonctions d’IA qui reconnaissent le matériau et montrent un aperçu du travail : elle guide les débutants. En découpe et en gravure, elle fait à peu près comme les autres diodes 20 W fermées : vous payez les fonctions intelligentes. Elle découpe le tilleul jusqu’à 6 mm environ en plusieurs passes et l’acrylique noir fin, pas l’acrylique transparent. Les prix vont de 1 140 $ à 1 990 $ selon le kit : comparez ce que chacun ajoute.",
   "proTips": "Utilisez l'aperçu caméra pour placer les séries, mais faites quand même des cartes de test pour les nouveaux matériaux : les préréglages IA sont un point de départ, pas une vérité absolue. LightBurn offre plus de contrôle quand l'application d'origine ne suffit plus.",
   "bestFor": [
     "Tech-curious beginners",

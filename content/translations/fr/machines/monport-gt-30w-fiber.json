@@ -3,7 +3,7 @@
   "tldr": "Le Monport GT 30 W apporte le marquage fibre en armoire split avec autofocus : utile pour hauteurs de pièces variables. Forte alternative au Gweike G6 dans la même classe.",
   "mainObjective": "Entry fiber marking on small metal parts",
   "primaryUse": "Module 30W · Monport GT Fiber",
-  "beginnerNotes": "Ce profil décrit le SKU 30W de Monport GT Fiber. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez les autres puissances via les pastilles avant d’acheter.",
+  "beginnerNotes": "Une galvo fibre marque le métal : inox, aluminium, laiton, et beaucoup de plastiques. Elle ne travaille pas le bois et ne découpe rien. La GT 30 W a une source fibre classique (Q-switch) : pas de couleurs sur l’inox (il faut une MOPA), et la gravure profonde est lente. Son champ de 150 × 150 mm est le plus petit de la gamme : vérifiez que votre plus grande pièce y tient. Apprenez EZCAD ou la version galvo de LightBurn avant votre première commande.",
   "proTips": "Fixez solidement les pièces ; commencez par des carrés de test à faible puissance sur des chutes de métal. Le module rotatif ajoute de la complexité : prévoyez du temps pour apprendre l'indexation.",
   "bestFor": [
     "Bijoux & plaques",

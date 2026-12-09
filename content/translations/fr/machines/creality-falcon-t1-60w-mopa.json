@@ -13,7 +13,7 @@
     "Le marquage couleur demande des grilles de test et du temps de réglage pour chaque matériau",
     "Aucune découpe du bois, du cuir ou de l’acrylique"
   ],
-  "beginnerNotes": "Ce profil décrit le SKU 60W de Creality Falcon T1 MOPA. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez les autres modules via les pastilles avant d’acheter.",
+  "beginnerNotes": "La MOPA est la source fibre qui fait des couleurs sur l’inox et se règle plus finement sur les plastiques. Si vous voulez seulement du noir ou de la gravure profonde sur métal, une fibre classique le fait pour beaucoup moins cher. Les couleurs demandent des grilles de test sur chaque matériau avant la première commande : comptez plusieurs soirées de réglages. Elle ne découpe rien : ni bois, ni cuir, ni acrylique. À ce prix, demandez à Creality qui assure la garantie dans votre pays avant de commander.",
   "proTips": "Chiffrez ensemble MOPA, châssis et module diode avant de vous engager : le total peut dépasser les packs F2 Ultra tout compris.",
   "primaryUse": "Module 60W · Creality Falcon T1 MOPA",
   "mainObjective": "Marquage fibre MOPA avec effets de couleur sur la plateforme modulaire T1",

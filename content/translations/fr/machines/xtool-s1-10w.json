@@ -3,7 +3,7 @@
   "tldr": "La S1 10 W est le pack fermé entrée xTool : même enceinte classe 1 que 20 W/40 W, mais le module diode limite la profondeur de découpe. Vous pouvez upgrader plus tard en changeant la tête : vérifiez que vous achetez le SKU 10 W, pas un châssis nu sans module.",
   "mainObjective": "Priorité gravure avec découpe occasionnelle sur petites épaisseurs",
   "primaryUse": "Module 10W · xTool S1",
-  "beginnerNotes": "Ce profil décrit le SKU 10W de xTool S1. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez les autres modules via les pastilles avant d’acheter.",
+  "beginnerNotes": "La S1 n’est plus vendue neuve sur la boutique américaine de xTool : cherchez-la d’occasion ou reconditionnée. C’est une machine fermée, ce qui rassure dans une maison avec des enfants ou des animaux. La 10 W est la version lente : environ 3 mm de tilleul par passe et des photos longues à graver, donc payez-la au prix de l’occasion, pas du neuf. Si vous comptez beaucoup découper, cherchez plutôt une S1 20 W ou 40 W d’occasion.",
   "proTips": "Optimisez la gravure avant la découpe : vitesse de balayage plus basse pour les photos. L’assistance air reste utile sur le cuir et le bois fin.",
   "bestFor": [
     "Atelier gravure",

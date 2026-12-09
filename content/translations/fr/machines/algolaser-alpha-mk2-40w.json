@@ -3,7 +3,7 @@
   "tldr": "L'Alpha MK2 40 W est la référence 40 W de la gamme Alpha MK2. Algolaser vise les makers exigeant vitesse de gravure et contrôle fin du faisceau. Vérifiez la puissance optique sur la fiche produit : ne vous fiez pas au marketing de watts cumulés.",
   "mainObjective": "Vitesse et profondeur de découpe maximales de la gamme : la gravure reste performante à vitesse réglée",
   "primaryUse": "Module 40W · Algolaser Alpha MK2",
-  "beginnerNotes": "Ce profil décrit le SKU 40W de Algolaser Alpha MK2. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez les autres puissances via les pastilles avant d’acheter.",
+  "beginnerNotes": "La 40 W est la version découpe de l’Alpha MK2 : elle traverse le tilleul jusqu’à 10 mm et l’acrylique foncé jusqu’à 5 mm, là où la 20 W demande plus de passes. Si vous gravez surtout des photos et du petit texte, la 20 W coûte environ 420 $ de moins et son point plus fin donne des détails plus nets. L’acrylique transparent reste hors de portée, comme sur toute diode. À pleine puissance, elle fait beaucoup de fumée : prévoyez une évacuation vers l’extérieur ou le pack avec caisson, et des lunettes de protection dès le premier jour.",
   "proTips": "Chiffrez vos devis avec les benchmarks découpe de cette fiche. Testez l’évacuation avant les longues sessions sur bois épais.",
   "bestFor": [
     "Découpe max. de la gamme",

@@ -80,7 +80,7 @@
     "No fine-detail second module in the box at this tier",
     "The enclosure takes more room than an open frame: plan a dedicated table"
   ],
-  "beginnerNotes": "This profile is the 22W SKU on Creality Falcon2 Pro. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The Falcon2 Pro is an enclosed 22W: the cover keeps the beam in, but it needs its own table and a duct to a window for the smoke. It cuts basswood up to 8 mm and dark acrylic up to 5 mm. Photo engraving is slow at this power: count about 20 minutes for a 10 × 10 cm photo. Prices run from $899 to $1,599 depending on the kit and the 2W infrared option: check what is in the box.",
   "proTips": "Tune cut passes with air assist and focus checks. For photo engraving, slow down vs your cut presets: this head is optimized for throughput on wood, not only finesse.",
   "primaryUse": "Cut-biased diode tier for makers who outgrew 10–20W job times but stay on the same frame",
   "rating": {
