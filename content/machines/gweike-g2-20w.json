@@ -104,7 +104,7 @@
       "body": "Lower power makes it easier to mark plated items, anodized layers and plastics without over-burning, and test grids converge quickly. Gweike lists a 0.1 mm minimum character size for the G2 series."
     }
   ],
-  "beginnerNotes": "This profile is the 20W SKU on Gweike G2 Fiber. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "A fiber galvo is a different machine from a diode or CO₂ laser: it marks stainless steel, brass, anodized aluminum and many plastics, but it is not made for wood or acrylic. The 20W suits surface marking: names on tools, logos on tumblers, serial plates. For deep relief, look at the 30W; for colors on stainless steel, look at a MOPA source. Learn EZCAD or the galvo version of LightBurn before your first order: the settings have little in common with a diode.",
   "proTips": "Fix parts firmly; start with low power test squares on scrap metal. Rotary adds complexity: budget time to learn indexing.",
   "primaryUse": "Desktop fiber marking for jewelry-scale and test jobs",
   "rating": {

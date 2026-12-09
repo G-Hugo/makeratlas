@@ -105,7 +105,7 @@
       "body": "ComMarker claims 99.72% dust isolation inside the enclosure, and an external fume extractor can be connected for filtration. A practical point when engraving plastics, leather or food items indoors."
     }
   ],
-  "beginnerNotes": "This profile is the 6W base version on ComMarker Omni X UV. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "UV is a specialist tool: it marks glass, many plastics and delicate surfaces with little heat, but it does not cut and it is slower than fiber on metal. If most of your orders are wood or leather, a diode laser does the job for a fraction of the price. The 6W field is 150 × 150 mm: check that your largest design fits, or look at the 12W and its 250 × 250 mm field. Test each plastic before quoting: some colors react poorly to UV.",
   "proTips": "UV on glass: low power test tiles and fixturing matter more than speed. Keep dedicated presets away from fiber jobs. Confirm material compatibility with ComMarker before quoting UV gift lines.",
   "primaryUse": "Engraving-first desktop diode for makers who prioritize mark quality over cut speed",
   "rating": {

@@ -74,7 +74,7 @@
     "Does not cut wood, leather, or acrylic: metal marking workflows only",
     "Fume extraction still matters for coated metals and marking sprays"
   ],
-  "beginnerNotes": "This profile covers Monport GA 100W MOPA Fiber. Read the TL;DR and benchmarks before buying, then compare nearby models on the Compare page.",
+  "beginnerNotes": "This is a production machine for metal: deep engraving, relief and colors on stainless steel thanks to the MOPA source. It is far more than a hobby or occasional marking needs: a 20W or 30W fiber handles names and logos for a fraction of the price. 100W removes metal fast, so start every new material at low power on scrap, and wear glasses rated for 1064 nm. Plan fume and dust extraction: deep engraving throws off metal particles.",
   "proTips": "Run scrap tests first. Use this profile’s reference times for quotes, not marketing claims.",
   "primaryUse": "Production MOPA fiber for deep and color metal engraving.",
   "rating": {

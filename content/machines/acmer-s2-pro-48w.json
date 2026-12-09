@@ -76,7 +76,7 @@
     "Same 0.08 × 0.1 mm spot spec as the 36W: no gain in detail, and more smoke at full power",
     "Open frame: if smoke control matters, compare Acmer's enclosed P3 before buying"
   ],
-  "beginnerNotes": "This profile is the 48W SKU on Acmer S2 Pro. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The 48W is the S2 Pro to take if you cut often: basswood up to about 10 mm and dark acrylic up to 5 mm, with the air pump built in. For engraving it brings no extra detail over the 36W, only more speed and more smoke. The frame is open: if the machine will sit in a room you live in, look at Acmer's enclosed P3 48W first. Otherwise, vent outside and wear laser glasses.",
   "proTips": "The 48W head is for cut-heavy weeks: air assist, exhaust, and multi-pass squares on your plywood before you raise customer prices. Dial engraving speeds down when photo quality beats throughput.",
   "primaryUse": "48W module · Acmer S2 Pro",
   "rating": {

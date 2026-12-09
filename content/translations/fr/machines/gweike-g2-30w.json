@@ -3,7 +3,7 @@
   "tldr": "Le Gweike G2 Pro 30W Fiber est la référence 30W de la gamme G2. Le Gweike G2 intègre un galvo fibre 20W dans un format de bureau. Vérifiez la puissance optique sur l'annonce : ne vous fiez pas au marketing en watts combinés.",
   "mainObjective": "Entry fiber marking on small metal parts",
   "primaryUse": "Module 30W · Gweike G2 Pro Fiber",
-  "beginnerNotes": "Ce profil décrit le SKU 30W de Gweike G2 Pro Fiber. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez les autres puissances via les pastilles avant d’acheter.",
+  "beginnerNotes": "Prenez la 30 W plutôt que la 20 W si vous visez la gravure profonde ou de petites découpes dans du métal fin : dans le test de Gweike sur du laiton, elle va environ 75 % plus profond dans le même temps. Pour du marquage en surface seulement, la 20 W fait le même travail pour moins cher. Comme la 20 W, elle utilise une source Q-switch : pour les couleurs sur l’inox, une machine MOPA convient mieux. Si vous voulez le champ de 150 mm, comparez aussi la G2 Max : dans cette version, l’écart de prix n’est que de 700 $.",
   "proTips": "Fixez solidement les pièces ; commencez par des carrés de test à faible puissance sur des chutes de métal. Le module rotatif ajoute de la complexité : prévoyez du temps pour apprendre l'indexation.",
   "bestFor": [
     "Bijoux & plaques",

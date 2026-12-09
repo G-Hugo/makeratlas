@@ -73,7 +73,7 @@
     "Real fill speeds sit far below the 24,000 mm/min headline (~29–74 mm/s in our tests)",
     "Rotary, camera and IR packs push the price to $686–1,227; the IR pack alone adds about $477"
   ],
-  "beginnerNotes": "This profile is the 36W SKU on Acmer S2 Pro. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The 36W has the same frame, spot and built-in air pump as the 48W, for about $178 less. Pick it if you mostly engrave and cut 3 to 6 mm plywood now and then; if cutting is your main job, the 48W saves time on every piece. Only take the IR pack if you want to mark bare metal: it adds about $477. The frame is open, so plan laser glasses and an exhaust to the outside.",
   "proTips": "On the 36W S2 Pro, run separate LightBurn profiles for photo fills versus basswood cuts. Push cut speed only after 10×10 cm test squares. Compare the 48W tier if evening batches still feel slow.",
   "primaryUse": "36W module · Acmer S2 Pro",
   "rating": {

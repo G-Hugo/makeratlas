@@ -80,7 +80,7 @@
     "The manual's '15 mm wood, 10 mm acrylic' figures are maximum capacity over several passes, not single-pass cuts",
     "Dark acrylic tops out around 5 mm in our profile, and clear acrylic needs a CO₂ laser"
   ],
-  "beginnerNotes": "This profile is the 20W SKU on TwoTrees TS2. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "Autofocus makes the TS2 easy to start with: a wrong focus is the most common beginner mistake on diode lasers. Expect slower jobs than the box suggests: about 18 to 28 minutes for a 10 × 10 cm photo, and 3 mm basswood cut in several passes. The thick-cut figures in the manual are a maximum over many passes, not everyday results. Take a bundle with air assist if you plan to cut.",
   "proTips": "Use air assist for cuts, lower scan speed for photo engraving. Multiple passes at moderate speed beat one aggressive pass. Check the flagship tier’s cut benchmark if you quote production times to customers.",
   "primaryUse": "20W module · TwoTrees TS2",
   "rating": {

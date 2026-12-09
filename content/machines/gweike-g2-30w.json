@@ -104,7 +104,7 @@
       "body": "The Pro is sold with either lens. The 110 mm lens gives a smaller spot for fine text; the 150 mm lens fits more parts per batch. The G2 Max only ships with the 150 mm lens."
     }
   ],
-  "beginnerNotes": "This profile is the 30W SKU on Gweike G2 Pro Fiber. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "Choose the 30W over the 20W if you plan deep engraving or small cut-outs in thin metal: in Gweike's brass test it went about 75% deeper in the same time. For surface marking alone, the 20W does the same job for less. Like the 20W, it uses a Q-switched source: for colors on stainless steel, a MOPA machine is a better fit. If you want the 150 mm field, compare the G2 Max too: in that version the price gap is only $700.",
   "proTips": "Fix parts firmly; start with low power test squares on scrap metal. Rotary adds complexity: budget time to learn indexing.",
   "primaryUse": "Desktop fiber marking for jewelry-scale and test jobs",
   "rating": {

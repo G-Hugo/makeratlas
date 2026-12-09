@@ -85,7 +85,7 @@
     "Fire risk rises on long cutting runs: never leave a job unattended",
     "Wider ~0.08 mm spot than the entry head, slightly softer on tiny text"
   ],
-  "beginnerNotes": "This profile is the 22W SKU on Sculpfun S30 Ultra. Read the TL;DR and benchmarks above, then compare other power options via the chips before buying.",
+  "beginnerNotes": "The 22W head is the balanced choice in the S30 Ultra line: it engraves photos well and cuts 3 to 6 mm plywood without fuss, with the air pump in the box. If you mostly cut thick stock, the 33W head goes further; if you only engrave, the 11W costs less. The frame is open and large: plan the space, an exhaust to the outside and laser glasses before the first job.",
   "proTips": "Tune cut passes with air assist and focus checks. For photo engraving, slow down vs your cut presets: this head is optimized for throughput on wood, not only finesse.",
   "primaryUse": "Cut-biased diode tier for makers who outgrew 10–20W job times but stay on the same frame",
   "rating": {

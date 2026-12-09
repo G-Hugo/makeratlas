@@ -81,7 +81,7 @@
     "Clear cast acrylic and thick production cutting still favor CO₂, not diode power alone",
     "Confirm optical wattage on the listing before you buy"
   ],
-  "beginnerNotes": "This profile covers Sculpfun S40 MAX 48W. Read the TL;DR and benchmarks before buying, then compare nearby models on the Compare page.",
+  "beginnerNotes": "The S40 MAX is for large pieces: signs, panels and batches on an 830 × 800 mm bed. Before ordering, measure your table and your room: the frame is much larger than a 400 mm machine. The 20 mm plywood figure is Sculpfun's claim: test on your own stock before quoting thick cuts to a customer. An open frame this size makes a lot of smoke, so plan a duct to the outside and strong air assist.",
   "proTips": "Use Z-axis offset per pass in LightBurn for flatter thick cuts. Budget 50L+ air assist for claimed one-pass thick cuts.",
   "primaryUse": "2025 large-area Sculpfun for engraving and cutting oversized wood, leather, and acrylic panels.",
   "rating": {

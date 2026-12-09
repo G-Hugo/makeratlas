@@ -3,7 +3,7 @@
   "tldr": "L'Acmer S2 Pro 36 W est la référence moins puissante de la gamme S2 Pro d'Acmer, avec options de packs rotatif et IR. Comparez au S2 Pro 48 W avant l'achat : le surclassement vaut souvent le coup.",
   "mainObjective": "Vitesse et profondeur de découpe maximales de la gamme : la gravure reste performante à vitesse réglée",
   "primaryUse": "Module 36W · Acmer S2 Pro",
-  "beginnerNotes": "Ce profil décrit le SKU 36W de Acmer S2 Pro. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez les autres puissances via les pastilles avant d’acheter.",
+  "beginnerNotes": "La 36 W a le même châssis, le même point et la même pompe à air intégrée que la 48 W, pour environ 178 $ de moins. Prenez-la si vous gravez surtout et découpez du contreplaqué de 3 à 6 mm de temps en temps ; si la découpe est votre activité principale, la 48 W fait gagner du temps sur chaque pièce. Ne prenez le pack infrarouge que pour marquer du métal nu : il ajoute environ 477 $. Le châssis est ouvert : prévoyez des lunettes de protection et une évacuation vers l’extérieur.",
   "proTips": "Sur la S2 Pro 36 W, utilisez des profils LightBurn distincts pour les remplissages photo et les découpes de tilleul. N'augmentez la vitesse de découpe qu'après des carrés de test de 10×10 cm. Comparez avec la version 48 W si les séries du soir restent trop lentes.",
   "bestFor": [
     "Découpe max. de la gamme",

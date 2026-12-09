@@ -3,7 +3,7 @@
   "tldr": "Le Gweike G2 intègre un galvo fibre 20W dans un format de bureau. Bonne option si vous voulez du marquage métal avec la familiarité de l'écosystème Gweike de leurs lignes CO₂.",
   "mainObjective": "Entry fiber marking on small metal parts",
   "primaryUse": "Module 20W · Gweike G2 Fiber",
-  "beginnerNotes": "Ce profil décrit le SKU 20W de Gweike G2 Fiber. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez les autres puissances via les pastilles avant d’acheter.",
+  "beginnerNotes": "Une galvo fibre n’a rien à voir avec un laser à diode ou CO₂ : elle marque l’inox, le laiton, l’aluminium anodisé et beaucoup de plastiques, mais elle n’est pas faite pour le bois ni l’acrylique. La 20 W convient au marquage en surface : noms sur des outils, logos sur des gobelets, plaques de série. Pour la gravure profonde, regardez la 30 W ; pour les couleurs sur l’inox, une source MOPA. Apprenez EZCAD ou la version galvo de LightBurn avant votre première commande : les réglages n’ont presque rien de commun avec une diode.",
   "proTips": "Fixez solidement les pièces ; commencez par des carrés de test à faible puissance sur des chutes de métal. Le module rotatif ajoute de la complexité : prévoyez du temps pour apprendre l'indexation.",
   "bestFor": [
     "Bijoux & plaques",
