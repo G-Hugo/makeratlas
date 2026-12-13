@@ -1,0 +1,103 @@
+{
+  "tagline": "Diode de 120 W refroidie à l’eau sur un châssis ouvert de 800 × 800 mm, avec un refroidisseur à compresseur et un autofocus à une touche",
+  "tldr": "La Glacier est le laser à diode refroidi à l’eau d’AtomStack, présent sur sa boutique depuis octobre 2025. Un refroidisseur à compresseur garde au frais le module laser, qui est étanche : AtomStack annonce 24 heures de travail sans perte de puissance et une durée de vie du module jusqu’à cinq fois plus longue qu’avec une tête refroidie à l’air. La version de 120 W (atteints en mode Turbo, auquel AtomStack attribue 40 % de capacité de découpe en plus) travaille sur un châssis ouvert de 800 × 800 mm et découperait 30 mm de paulownia ou de contreplaqué de tilleul en une passe. Elle a un autofocus à une touche, un écran de commande hors ligne, et fonctionne avec AtomStack Studio, LightBurn et LaserGRBL. En décembre 2026, la 120 W coûte 2 629 $ machine seule sur la boutique AtomStack ; une version de 90 W existe à 2 309 $, mais elle était en rupture aux États-Unis. Aucun test indépendant n’est cité ici.",
+  "mainObjective": "Découper du bois épais sur un grand plateau ouvert avec un laser à diode capable de tourner des heures sans surchauffer",
+  "primaryUse": "Diode grand format refroidie à l’eau pour les longues séries de découpe dans le bois épais",
+  "beginnerNotes": "La Glacier est une machine d’atelier, pas un premier laser : le châssis est ouvert, le faisceau est très puissant et un refroidisseur se pose à côté. Si vous l’achetez quand même, prenez le pack avec caisson ou prévoyez une pièce fermée et ventilée, et des lunettes certifiées pour toutes les personnes présentes.",
+  "proTips": "Gardez le mode Turbo pour les découpes épaisses et le mode normal pour la gravure. La gravure du métal demande le module infrarouge de 4 W en option, qui ne se monte que sur la Glacier. Avant de commander, comparez le total avec un CO₂ fermé : la Glacier gagne sur la taille du plateau, le CO₂ sur l’acrylique transparent.",
+  "bestFor": [
+    "Découpe de bois épais",
+    "Grandes enseignes et panneaux",
+    "Longues séries",
+    "Alternative au CO₂"
+  ],
+  "pros": [
+    "Refroidissement à l’eau avec refroidisseur à compresseur : AtomStack annonce 24 heures de travail sans perte de puissance",
+    "Plateau ouvert de 800 × 800 mm pour les planches entières et les grandes enseignes",
+    "Donnée pour découper 30 mm de paulownia ou de contreplaqué de tilleul en une passe (chiffre AtomStack)",
+    "Autofocus à une touche, module laser étanche, surveillance du débit d’eau et des températures"
+  ],
+  "cons": [
+    "Châssis ouvert : un faisceau de 120 W sans caisson, sauf avec le pack caisson B4 (3 099 $)",
+    "Un refroidisseur, des tuyaux et un boîtier de commande à loger à côté d’un châssis déjà grand",
+    "Les 120 W sont atteints en mode Turbo, qu’AtomStack décrit comme un surrégime",
+    "À 2 629 $, elle coûte autant qu’un CO₂ fermé de 55 W"
+  ],
+  "materials": {
+    "engrave": [
+      "Bois",
+      "Cuir",
+      "Acrylique (sombre)",
+      "Métal revêtu ou peint",
+      "Métal nu avec le module infrarouge de 4 W en option"
+    ],
+    "cut": [
+      "Paulownia jusqu’à 30 mm en une passe (chiffre AtomStack)",
+      "Contreplaqué de tilleul jusqu’à 30 mm en une passe (chiffre AtomStack)",
+      "MDF",
+      "Acrylique (sombre)"
+    ],
+    "cannot": [
+      "Acrylique transparent",
+      "Usage sans lunettes de protection ni caisson (châssis ouvert)",
+      "PVC et vinyle (fumées chlorées)"
+    ]
+  },
+  "priceRange": {
+    "note": "Boutique officielle AtomStack, déc. 2026 : 2 629 $ machine seule (120 W, prise US ; prix barré 2 899 $), 3 029 $ avec le module infrarouge de 4 W, 3 099 $ avec le caisson B4, 3 669 $ le pack Pro, 4 129 $ le pack tout-en-un ; la version de 90 W est affichée à 2 309 $ mais était en rupture aux États-Unis le 13 décembre"
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Pas encore mesuré"
+      },
+      "cutExample": {
+        "description": "Pas encore mesuré"
+      }
+    }
+  },
+  "faq": [
+    {
+      "question": "Combien coûte l’AtomStack Glacier ?",
+      "answer": "En décembre 2026, la boutique AtomStack affiche la 120 W à 2 629 $ machine seule (prise US, prix barré 2 899 $), 3 029 $ avec le module infrarouge de 4 W, 3 099 $ avec le caisson B4 et jusqu’à 4 129 $ pour le pack tout-en-un. La version de 90 W est affichée à 2 309 $, mais elle était en rupture aux États-Unis le 13 décembre 2026."
+    },
+    {
+      "question": "Pourquoi la Glacier est-elle refroidie à l’eau ?",
+      "answer": "Les modules à diode de forte puissance perdent de la puissance en chauffant. AtomStack refroidit le module étanche de la Glacier avec de l’eau et un refroidisseur à compresseur, et annonce ainsi 24 heures de fonctionnement sans perte de puissance et une durée de vie du module jusqu’à cinq fois plus longue qu’avec une tête refroidie à l’air. Ce sont les chiffres d’AtomStack."
+    },
+    {
+      "question": "AtomStack Glacier ou A70 Max ?",
+      "answer": "L’A70 Max est la machine de 70 W refroidie à l’air d’AtomStack, avec un plateau de 850 × 800 mm, à partir de 1 639 $ (AtomStack, octobre 2026). La Glacier coûte environ 1 000 $ de plus (2 629 $ en décembre 2026) pour un module de 120 W refroidi à l’eau, donné pour des découpes de 30 mm en une passe et pour le travail en continu."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "glacier-water-cooling",
+      "title": "Un refroidisseur pour un laser à diode",
+      "body": "Le module laser est étanche et refroidi par l’eau d’un refroidisseur à compresseur : les longues découpes n’ont pas à s’interrompre pour laisser refroidir la tête."
+    },
+    {
+      "id": "glacier-thick-cuts",
+      "title": "30 mm de bois en une passe",
+      "body": "En mode Turbo, AtomStack donne la Glacier pour 30 mm de paulownia ou de contreplaqué de tilleul en une seule passe, sur un plateau de 800 × 800 mm."
+    }
+  ],
+  "images": [
+    {
+      "alt": "Laser à diode refroidi à l’eau AtomStack Glacier 120 W avec son refroidisseur : AtomStack"
+    },
+    {
+      "alt": "Refroidisseur d’eau à compresseur de l’AtomStack Glacier : AtomStack"
+    },
+    {
+      "alt": "AtomStack Glacier découpant 30 mm de paulownia et de contreplaqué de tilleul : AtomStack"
+    },
+    {
+      "alt": "Châssis, refroidisseur et boîtier de commande de l’AtomStack Glacier 120 W : AtomStack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "La Glacier emmène la diode là où elle fatigue d’habitude : la découpe longue et lourde. Le refroidissement à l’eau garde le module à température stable, le plateau de 800 × 800 mm accepte des planches entières, et 30 mm annoncés en une passe dans du bois tendre, c’est le terrain du CO₂. L’autofocus et la prise en charge de LightBurn gardent des habitudes connues.",
+    "limitations": "C’est une machine ouverte de 120 W entourée d’un refroidisseur, de tuyaux et d’un boîtier de commande : il lui faut de la place, un caisson ou une pièce dédiée, et une protection des yeux stricte. Les 120 W relèvent d’un mode Turbo qu’AtomStack présente lui-même comme un surrégime, et comme toute diode bleue elle ne découpe pas l’acrylique transparent. Tous les chiffres sont ceux d’AtomStack."
+  }
+}

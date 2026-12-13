@@ -16,10 +16,10 @@
     "Detail-heavy work"
   ],
   "priceRange": {
-    "min": 360,
-    "max": 450,
+    "min": 379.99,
+    "max": 459.99,
     "currency": "USD",
-    "note": "Official Ortur store, Oct 2026: $360 to $450 depending on raiser or enclosure bundle"
+    "note": "Official Ortur store, Dec 13, 2026: $379.99 basic set, $399.99 with the ORP1.0 raiser, $459.99 with the LEP1.0 bundle ($359.99, $389.99 and $449.99 until December 9)"
   },
   "specs": {
     "power": "10W diode",
@@ -99,7 +99,7 @@
     "algolaser-alpha-mk2"
   ],
   "status": "published",
-  "lastUpdated": "2026-10-12",
+  "lastUpdated": "2026-12-13",
   "images": [
     {
       "src": "/machines/ortur-laser-master-h10-10w/01.webp",

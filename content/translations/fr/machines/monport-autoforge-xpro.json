@@ -1,0 +1,111 @@
+{
+  "tagline": "Graveuse galvo fermée avec une fibre de 30 W et une diode de 20 W, un champ de 230 × 230 mm, une caméra 8 Mpx et un autofocus",
+  "tldr": "L’Autoforge XPro est la graveuse galvo fermée à double laser de Monport : une source fibre de 30 W (1064 nm) pour le métal et une diode bleue de 20 W (450 nm) pour le bois, le cuir et l’acrylique, dans un seul caisson de 18 kg. Monport annonce une surface de gravure de 230 × 230 mm, jusqu’à 30 000 mm/s, un spot de 0,03 à 0,1 mm, un autofocus à une touche, une caméra de 8 Mpx pour le placement, un écran tactile et la gravure hors ligne. Elle fonctionne avec le logiciel MDH de Monport, en Wi-Fi ou en USB. Le 13 décembre 2026, la boutique Monport l’affichait en stock à 3 499,99 $. Le module rotatif, le convoyeur et le chargeur automatique sont annoncés mais pas encore en vente, et aucun test indépendant n’existe.",
+  "mainObjective": "Graver le métal et les matériaux organiques dans une seule machine de bureau fermée, sans posséder un laser fibre et un laser à diode",
+  "primaryUse": "Graveuse galvo fermée à double laser pour les plaques en métal, les gobelets, les enseignes en bois et les cadeaux en acrylique",
+  "beginnerNotes": "L’Autoforge XPro est fermée, fait la mise au point seule et montre la surface de travail grâce à sa caméra : la première gravure est simple. Vous travaillerez dans le logiciel MDH de Monport, pas dans LightBurn. Choisissez la source selon le matériau : la fibre pour le métal nu, la diode pour le bois, le cuir et l’acrylique sombre.",
+  "proTips": "Si vous comptiez l’acheter pour des gobelets ou pour de la série, vérifiez d’abord que le module rotatif et le chargeur sont en vente : en décembre 2026, Monport les annonce encore pour plus tard. Le prix change d’une semaine à l’autre sur la boutique Monport (3 041,99 $ le 9 décembre, 3 499,99 $ le 13 décembre 2026) : le prix barré n’est qu’un repère publicitaire.",
+  "bestFor": [
+    "Produits en métal et non métalliques",
+    "Boutiques Etsy et cadeaux",
+    "Personnalisation en petite série",
+    "Plaques, gobelets et bijoux"
+  ],
+  "pros": [
+    "Fibre et diode dans un seul caisson fermé : métal, bois, cuir et acrylique sans changer de machine",
+    "Champ de 230 × 230 mm, que Monport annonce 120 % plus grand qu’un champ de 150 × 150 mm",
+    "Caméra de 8 Mpx, autofocus à une touche, écran tactile et gravure hors ligne",
+    "Porte coulissante avec détection d’ouverture, qui met le travail en pause"
+  ],
+  "cons": [
+    "MDH est le seul logiciel indiqué par Monport : pas de LightBurn",
+    "Module rotatif, convoyeur et chargeur automatique vendus à part et toujours annoncés pour plus tard (déc. 2026)",
+    "La source fibre de 30 W n’est pas une MOPA : pas de marquage en couleur sur l’acier inoxydable",
+    "Pas encore de test indépendant, et Monport ne donne aucune épaisseur de découpe pour la diode"
+  ],
+  "materials": {
+    "engrave": [
+      "Acier inoxydable, aluminium et laiton (fibre)",
+      "Zinc et métaux revêtus (fibre)",
+      "Bois et cuir (diode)",
+      "Ardoise (diode)",
+      "Acrylique opaque (diode)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Acrylique transparent",
+      "Objets plus grands que le champ de 230 × 230 mm",
+      "Marquage en couleur sur l’acier (la source fibre n’est pas une MOPA)",
+      "PVC et vinyle (fumées chlorées)"
+    ]
+  },
+  "priceRange": {
+    "note": "Boutique officielle Monport, 13 déc. 2026 : 3 499,99 $, une seule configuration, en stock (prix barré 5 699,99 $) ; la même boutique affichait 3 041,99 $ le 9 décembre"
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Pas encore mesuré"
+      },
+      "cutExample": {
+        "description": "Pas encore mesuré"
+      }
+    }
+  },
+  "faq": [
+    {
+      "question": "Combien coûte la Monport Autoforge XPro ?",
+      "answer": "Le 13 décembre 2026, la boutique Monport proposait une seule configuration à 3 499,99 $, en stock, pour un prix barré de 5 699,99 $. La même boutique affichait 3 041,99 $ le 9 décembre : le prix suit les promotions de Monport. Le module rotatif, le convoyeur et le chargeur automatique ne sont pas compris."
+    },
+    {
+      "question": "L’Autoforge XPro fonctionne-t-elle avec LightBurn ?",
+      "answer": "Monport n’indique que son propre logiciel MDH, en Wi-Fi ou en USB, et la gravure hors ligne depuis l’écran tactile. LightBurn n’est pas mentionné sur la page du produit (décembre 2026)."
+    },
+    {
+      "question": "Autoforge XPro ou OMTech Solis Duo ?",
+      "answer": "Les deux réunissent une source fibre et une diode dans un caisson fermé. L’Autoforge XPro a une fibre de 30 W et une diode de 20 W sur un champ de 230 × 230 mm, à 3 499,99 $ (Monport, 13 décembre 2026). La Solis Duo 60W MOPA a une source MOPA de 60 W, qui ajoute le marquage en couleur sur l’acier inoxydable, et une diode de 40 W, pour 4 709,99 $ en précommande (OMTech, décembre 2026)."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "xpro-two-lasers",
+      "title": "Deux lasers, un seul champ",
+      "body": "Une source fibre à 1064 nm pour le métal et une diode à 450 nm pour les matériaux organiques partagent le même champ galvo de 230 × 230 mm : une commande mixte ne demande pas deux machines."
+    },
+    {
+      "id": "xpro-camera-batch",
+      "title": "Placement à la caméra et remplissage en série",
+      "body": "La caméra de 8 Mpx affiche le plateau dans le logiciel, et le remplissage en un clic de Monport répète un motif sur chaque pièce qu’elle voit."
+    }
+  ],
+  "images": [
+    {
+      "alt": "Graveuse à double laser Monport Autoforge XPro, vue de trois quarts : Monport"
+    },
+    {
+      "alt": "Monport Autoforge XPro vue de face : Monport"
+    },
+    {
+      "alt": "Monport Autoforge XPro, écorché des sources fibre et diode : Monport"
+    },
+    {
+      "alt": "Plateau de 230 × 230 mm de la Monport Autoforge XPro : Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Un seul caisson fermé couvre les deux familles de matériaux qu’un atelier de personnalisation rencontre le plus : le métal nu avec la source fibre, et le bois, le cuir ou l’acrylique sombre avec la diode. Le champ de 230 × 230 mm dépasse les 150 × 150 mm de beaucoup de marqueurs fibre de bureau, et la caméra, l’autofocus et l’écran tactile raccourcissent la préparation.",
+    "limitations": "Le logiciel se limite au MDH de Monport, la source fibre est une 30 W simple (pas de marquage en couleur MOPA), et les accessoires qui en feraient une machine de production (module rotatif, convoyeur, chargeur automatique) ne sont pas encore en vente. Tous les chiffres sont ceux de Monport, sans test indépendant, et le prix de la boutique a bougé de plusieurs centaines de dollars en une semaine."
+  },
+  "moduleSystem": {
+    "headline": "Double laser dans un seul caisson (fibre + diode)",
+    "description": "L’Autoforge XPro embarque une source fibre de 30 W pour le métal et une diode bleue de 20 W pour le bois, le cuir et les autres matériaux organiques. Les deux sont intégrées ; vous choisissez une source par travail, ce ne sont pas des modules interchangeables.",
+    "options": [
+      {
+        "label": "Fibre 30 W"
+      },
+      {
+        "label": "Diode 20 W"
+      }
+    ]
+  }
+}

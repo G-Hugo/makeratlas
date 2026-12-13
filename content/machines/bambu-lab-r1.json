@@ -6,7 +6,7 @@
   "category": "laser-engraver",
   "laserType": "co2",
   "tagline": "Bambu Lab's first laser: enclosed 55W CO₂ with a 600 × 300 mm bed, camera alignment and an optional 3 m conveyor",
-  "tldr": "The R1 is Bambu Lab's first standalone laser cutter, announced on September 22, 2026 and not yet delivered: pre-orders are open, with shipping now expected in November 2026. It is an enclosed 55W CO₂ machine with a 600 × 300 mm bed, up to 1,000 mm/s, a camera and sensor system for alignment and focus, and an optional conveyor for material up to 3 m long. Bambu Lab lists $2,499 / €2,499. Early hands-on reviews exist, but no buyer has received one yet, and specs, software and prices may still change before delivery.",
+  "tldr": "The R1 is Bambu Lab's first standalone laser cutter, announced on September 22, 2026 and now on normal sale: on December 13, 2026, Bambu Lab's EU store listed it in stock, with no pre-order notice. It is an enclosed 55W CO₂ machine with a 600 × 300 mm bed, up to 1,000 mm/s, a camera and sensor system for alignment and focus, and an optional conveyor for material up to 3 m long. Bambu Lab lists $2,499 / €2,499. Independent reviews have been published (Tom's Hardware, TechRadar, Notebookcheck); we have not tested it ourselves.",
   "mainObjective": "Enclosed 55W CO₂ cutting and engraving for makers already in the Bambu Lab ecosystem",
   "bestFor": [
     "Upgrading from diode",
@@ -18,7 +18,7 @@
     "min": 2499,
     "max": 3499,
     "currency": "USD",
-    "note": "Pre-order price, Bambu Lab store (Oct 2026): $2,499 / €2,499 for the R1 alone, which the EU store estimated on 29 October would ship around November 9, 2026; EU bundles €3,329 with riser base and conveyor and €3,559 with rotary as well (sold out); US bundles reported at $3,289 and $3,499. Not delivered yet; prices may change."
+    "note": "Bambu Lab store, Dec 13, 2026: €2,499 for the R1 alone on the EU store, in stock with no pre-order notice; EU bundles at €3,329 and €3,559, also in stock. US prices as reported at launch, not re-checked in December: $2,499 for the R1 alone, bundles at $3,289 and $3,499."
   },
   "specs": {
     "power": "55W CO₂",
@@ -77,12 +77,12 @@
     "Optional conveyor takes material up to 3 m long, and the riser base handles taller objects"
   ],
   "cons": [
-    "Not delivered yet: shipping slipped from October to November 2026 and there is no long-term feedback",
+    "Recent machine: shipping slipped from October to November 2026 and there is no long-term feedback yet",
     "Bambu Suite only at launch; LightBurn support is promised without a date",
     "Class 1 safety is lost once the riser base or conveyor is fitted, and the purifier, fire extinguisher and encoder are extra"
   ],
-  "beginnerNotes": "The R1 is announced but not yet in buyers' hands. If you need a CO₂ laser now, compare it with machines already shipping, such as the xTool P2S. Plan for ventilation: the R1 needs an exhaust to the outside or Bambu Lab's air purifier, sold separately.",
-  "proTips": "Wait for the first deliveries and independent cutting tests before committing a business to it. If you plan to cut long parts, price the riser base and conveyor bundle from the start, and remember that the machine is no longer Class 1 with them fitted: eye protection becomes mandatory.",
+  "beginnerNotes": "The R1 has only been on normal sale since late 2026, so long-term feedback is still thin. If you want a CO₂ laser with a longer track record, compare it with the xTool P2S. Plan for ventilation: the R1 needs an exhaust to the outside or Bambu Lab's air purifier, sold separately.",
+  "proTips": "Read independent cutting tests before committing a business to it. If you plan to cut long parts, price the riser base and conveyor bundle from the start, and remember that the machine is no longer Class 1 with them fitted: eye protection becomes mandatory.",
   "primaryUse": "Enclosed 55W CO₂ for cutting and engraving wood, acrylic and leather, with long-material feed",
   "rating": {
     "overall": 8,
@@ -98,8 +98,8 @@
   ],
   "faq": [
     {
-      "question": "When will the Bambu Lab R1 ship, and how much does it cost?",
-      "answer": "Pre-orders opened on September 22, 2026 at $2,499 in the US and €2,499 in Europe. Bambu Lab first announced shipping in October 2026; in October its stores showed estimated shipping dates in November 2026 (around November 9 on the EU store on October 29). Until machines are delivered, specs, prices and dates may still change."
+      "question": "Is the Bambu Lab R1 available, and how much does it cost?",
+      "answer": "Pre-orders opened on September 22, 2026 at $2,499 in the US and €2,499 in Europe, and shipping slipped from October to November 2026. On December 13, 2026, Bambu Lab's EU store listed the R1 in stock at €2,499, with bundles at €3,329 and €3,559, and no pre-order notice."
     },
     {
       "question": "What can the R1 cut?",
@@ -107,7 +107,7 @@
     },
     {
       "question": "R1 or xTool P2S?",
-      "answer": "Both are enclosed 55W CO₂ machines with a bed around 600 × 300 mm and camera placement. The P2S has been on sale for longer and supports LightBurn; the R1 costs less at launch and fits into Bambu Lab's software and MakerWorld. Until the R1 ships and is tested, the P2S is the safer choice."
+      "answer": "Both are enclosed 55W CO₂ machines with a bed around 600 × 300 mm and camera placement. The P2S has been on sale for longer and supports LightBurn; the R1 costs less at launch and fits into Bambu Lab's software and MakerWorld. The P2S keeps the longer track record."
     }
   ],
   "accessories": [
@@ -129,7 +129,7 @@
     }
   ],
   "status": "published",
-  "lastUpdated": "2026-10-29",
+  "lastUpdated": "2026-12-13",
   "image": "/machines/bambu-lab-r1/01.webp",
   "images": [
     {
@@ -161,11 +161,10 @@
     "co2"
   ],
   "releaseDate": "2026-09",
-  "announced": {},
   "tierEditorialOverride": true,
   "editorialDepth": {
     "advantages": "On paper, the R1 brings a full-size enclosed CO₂ laser to Bambu Lab's ecosystem at an aggressive launch price: a 600 × 300 mm bed, 1,000 mm/s, cameras, distance sensing and encoders for automatic alignment and focus, plus a conveyor for long parts. Makers who already use Bambu Lab printers and MakerWorld get one account and one software for both.",
-    "limitations": "The machine is not delivered yet and shipping has already slipped once. Software is limited to Bambu Suite until LightBurn support arrives, and the enclosure loses its Class 1 rating with the riser base or conveyor. Ventilation, fire suppression and the precision encoder cost extra, so the real budget is higher than $2,499."
+    "limitations": "The machine is recent: shipping slipped once at launch, and long-term feedback is missing. Software is limited to Bambu Suite until LightBurn support arrives, and the enclosure loses its Class 1 rating with the riser base or conveyor. Ventilation, fire suppression and the precision encoder cost extra, so the real budget is higher than $2,499."
   },
   "standoutFeatures": [
     {

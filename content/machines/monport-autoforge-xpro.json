@@ -1,0 +1,197 @@
+{
+  "id": "monport-autoforge-xpro",
+  "slug": "monport-autoforge-xpro",
+  "name": "Monport Autoforge XPro",
+  "brand": "Monport",
+  "category": "laser-engraver",
+  "laserType": "hybrid",
+  "tagline": "Enclosed galvo engraver with a 30W fiber and a 20W diode, a 230 × 230 mm field, an 8MP camera and autofocus",
+  "tldr": "The Autoforge XPro is Monport's enclosed dual-laser galvo engraver: a 30W fiber source (1064 nm) for metal and a 20W blue diode (450 nm) for wood, leather and acrylic, in one 18 kg cabinet. Monport lists a 230 × 230 mm engraving area, up to 30,000 mm/s, a 0.03–0.1 mm spot, one-touch autofocus, an 8MP camera for placement, a touchscreen and offline engraving. It runs on Monport's MDH software over Wi-Fi or USB. On December 13, 2026, Monport's store listed it in stock at $3,499.99. The rotary, the conveyor and the automatic feeder are announced but not on sale yet, and no independent test exists.",
+  "mainObjective": "Engraving metal and organic materials in one enclosed desktop machine, without owning a fiber and a diode laser",
+  "bestFor": [
+    "Metal & non-metal products",
+    "Etsy and gift shops",
+    "Small-batch personalization",
+    "Tags, tumblers & jewelry"
+  ],
+  "priceRange": {
+    "min": 3499.99,
+    "max": 3499.99,
+    "currency": "USD",
+    "note": "Official Monport store, Dec 13, 2026: $3,499.99, one configuration, in stock (list price $5,699.99); the same store showed $3,041.99 on December 9"
+  },
+  "specs": {
+    "power": "30W fiber + 20W diode",
+    "workArea": "230 × 230 mm (9.1 × 9.1 in)",
+    "dimensions": "350 × 400 × 550 mm",
+    "weight": "18 kg",
+    "software": [
+      "MDH (Monport)"
+    ],
+    "connectivity": [
+      "Wi-Fi",
+      "USB",
+      "Touch screen"
+    ],
+    "performance": {
+      "precision": "—",
+      "engraveExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "technical": {
+        "spotSize": "0.03–0.1 mm",
+        "maxSpeed": "30,000 mm/s",
+        "avgEngraveSpeed": "—",
+        "avgCutSpeed": "—"
+      }
+    }
+  },
+  "materials": {
+    "engrave": [
+      "Stainless steel, aluminum & brass (fiber)",
+      "Zinc and coated metals (fiber)",
+      "Wood & leather (diode)",
+      "Slate (diode)",
+      "Opaque acrylic (diode)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Clear acrylic",
+      "Objects larger than the 230 × 230 mm field",
+      "Color marking on steel (the fiber source is not a MOPA)",
+      "PVC and vinyl (chlorine fumes)"
+    ]
+  },
+  "pros": [
+    "Fiber and diode in one enclosed cabinet: metal, wood, leather and acrylic without changing machine",
+    "230 × 230 mm field, which Monport rates 120% larger than a 150 × 150 mm field",
+    "8MP camera, one-touch autofocus, touchscreen and offline engraving",
+    "Sliding door with door detection that pauses the job when opened"
+  ],
+  "cons": [
+    "MDH is the only software Monport lists: no LightBurn",
+    "Rotary, conveyor and automatic feeder are sold separately and still marked coming soon (Dec 2026)",
+    "The 30W fiber source is not a MOPA, so no color marking on stainless steel",
+    "No independent test yet, and Monport publishes no cutting thickness for the diode"
+  ],
+  "beginnerNotes": "The Autoforge XPro is closed, focuses itself and shows the work area through its camera, so the first engraving is simple. You will work in Monport's MDH software, not LightBurn. Pick the source by material: fiber for bare metal, diode for wood, leather and dark acrylic.",
+  "proTips": "If you planned to buy it for tumblers or for production runs, check first that the rotary and the feeder are on sale: in December 2026 Monport still marks them coming soon. The price moves from week to week on Monport's store ($3,041.99 on December 9, $3,499.99 on December 13, 2026), so compare it with the list price only as a marketing figure.",
+  "primaryUse": "Enclosed dual-laser galvo engraver for metal tags, tumblers, wood signs and acrylic gifts",
+  "rating": {
+    "overall": 8,
+    "value": 7.5,
+    "easeOfUse": 8.5,
+    "capability": 8,
+    "buildQuality": 8
+  },
+  "similarModels": [
+    "omtech-solis-duo-60w-mopa",
+    "xtool-f2-ultra",
+    "laserpecker-5"
+  ],
+  "faq": [
+    {
+      "question": "How much does the Monport Autoforge XPro cost?",
+      "answer": "On December 13, 2026, Monport's store listed a single configuration at $3,499.99, in stock, against a list price of $5,699.99. The same store showed $3,041.99 on December 9, so the price moves with Monport's promotions. The rotary, the conveyor and the automatic feeder are not included."
+    },
+    {
+      "question": "Does the Autoforge XPro work with LightBurn?",
+      "answer": "Monport lists only its own MDH software as compatible, over Wi-Fi or USB, plus offline engraving from the touchscreen. LightBurn is not mentioned on the product page (December 2026)."
+    },
+    {
+      "question": "Autoforge XPro or OMTech Solis Duo?",
+      "answer": "Both put a fiber source and a diode in one enclosed cabinet. The Autoforge XPro has a 30W fiber and a 20W diode over a 230 × 230 mm field, at $3,499.99 (Monport, December 13, 2026). The Solis Duo 60W MOPA has a 60W MOPA source, which adds color marking on stainless steel, and a 40W diode, for $4,709.99 in pre-order (OMTech, December 2026)."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "xpro-two-lasers",
+      "title": "Two lasers, one field",
+      "body": "A 1064 nm fiber source for metal and a 450 nm diode for organic materials share the same 230 × 230 mm galvo field, so a mixed order does not need two machines."
+    },
+    {
+      "id": "xpro-camera-batch",
+      "title": "Camera placement and batch fill",
+      "body": "The 8MP camera shows the bed in the software, and Monport's one-click batch fill repeats a design on every blank it sees."
+    }
+  ],
+  "accessories": [
+    {
+      "id": "enclosure",
+      "availability": "included"
+    },
+    {
+      "id": "camera",
+      "availability": "included"
+    },
+    {
+      "id": "exhaust-vent",
+      "availability": "included"
+    },
+    {
+      "id": "rotary-roller",
+      "availability": "optional"
+    }
+  ],
+  "moduleSystem": {
+    "style": "dual-laser",
+    "headline": "Dual laser in one cabinet (fiber + diode)",
+    "description": "The Autoforge XPro carries a 30W fiber source for metal and a 20W blue diode for wood, leather and other organic materials. Both are built in; you choose one source per job, they are not swappable modules.",
+    "options": [
+      {
+        "power": "30W",
+        "laserKind": "fiber",
+        "label": "30W fiber"
+      },
+      {
+        "power": "20W",
+        "laserKind": "diode",
+        "label": "20W diode"
+      }
+    ]
+  },
+  "status": "published",
+  "lastUpdated": "2026-12-13",
+  "image": "/machines/monport-autoforge-xpro/01.webp",
+  "images": [
+    {
+      "src": "/machines/monport-autoforge-xpro/01.webp",
+      "alt": "Monport Autoforge XPro dual-laser engraver, three-quarter view: Monport"
+    },
+    {
+      "src": "/machines/monport-autoforge-xpro/02.webp",
+      "alt": "Monport Autoforge XPro seen from the front: Monport"
+    },
+    {
+      "src": "/machines/monport-autoforge-xpro/03.webp",
+      "alt": "Monport Autoforge XPro, cutaway of the fiber and diode sources: Monport"
+    },
+    {
+      "src": "/machines/monport-autoforge-xpro/04.webp",
+      "alt": "Monport Autoforge XPro 230 × 230 mm work bed: Monport"
+    }
+  ],
+  "powerRating": "30W",
+  "releaseDate": "2026-07",
+  "laserCapabilities": [
+    "fiber",
+    "diode"
+  ],
+  "capabilityTags": [
+    "fiber",
+    "diode"
+  ],
+  "enclosed": true,
+  "tierEditorialOverride": true,
+  "editorialDepth": {
+    "advantages": "One enclosed cabinet covers the two families of materials a personalization shop meets most: bare metal with the fiber source, and wood, leather or dark acrylic with the diode. The 230 × 230 mm field is larger than the 150 × 150 mm of many desktop fiber markers, and the camera, autofocus and touchscreen keep setup short.",
+    "limitations": "The software is Monport's MDH only, the fiber source is a plain 30W (no MOPA color marking), and the accessories that make it a production machine (rotary, conveyor, automatic feeder) are not on sale yet. All figures are Monport's, with no independent test, and the store price has moved by several hundred dollars within a week."
+  }
+}

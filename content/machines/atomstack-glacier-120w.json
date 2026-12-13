@@ -1,0 +1,183 @@
+{
+  "id": "atomstack-glacier-120w",
+  "slug": "atomstack-glacier-120w",
+  "name": "AtomStack Glacier 120W",
+  "brand": "Atomstack",
+  "category": "laser-engraver",
+  "laserType": "diode",
+  "tagline": "Water-cooled 120W diode on an open 800 × 800 mm frame, with a compressor chiller and one-key autofocus",
+  "tldr": "The Glacier is AtomStack's water-cooled diode laser, on its store since October 2025. A compressor chiller keeps the sealed laser module cool, which AtomStack says allows 24-hour runs without power loss and a module life up to five times longer than an air-cooled head. The 120W version (reached in Turbo mode, which AtomStack rates at 40% more cutting capacity) works over an open 800 × 800 mm frame and is rated to cut 30 mm paulownia or basswood plywood in one pass. It has one-key autofocus, an offline control screen, and works with AtomStack Studio, LightBurn and LaserGRBL. In December 2026 the 120W costs $2,629 machine only on AtomStack's store; a 90W version exists at $2,309 but was out of stock in the US. No independent test is cited here.",
+  "mainObjective": "Cutting thick wood on a large open bed with a diode laser that can run for hours without overheating",
+  "bestFor": [
+    "Thick wood cutting",
+    "Large signs & panels",
+    "Long production runs",
+    "CO₂ alternative"
+  ],
+  "priceRange": {
+    "min": 2629,
+    "max": 4129,
+    "currency": "USD",
+    "note": "Official AtomStack store, Dec 2026: $2,629 machine only (120W, US plug; list price $2,899), $3,029 with the 4W infrared module, $3,099 with the B4 enclosure, $3,669 Pro bundle, $4,129 All-in-One bundle; the 90W version is listed at $2,309 but was out of stock in the US on December 13"
+  },
+  "specs": {
+    "power": "120W diode, water-cooled (90W version available)",
+    "workArea": "800 × 800 mm",
+    "dimensions": "—",
+    "software": [
+      "LightBurn",
+      "LaserGRBL",
+      "AtomStack Studio"
+    ],
+    "connectivity": [
+      "USB",
+      "App",
+      "Offline control screen"
+    ],
+    "performance": {
+      "precision": "—",
+      "engraveExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "technical": {
+        "spotSize": "—",
+        "maxSpeed": "—",
+        "avgEngraveSpeed": "—",
+        "avgCutSpeed": "—"
+      }
+    }
+  },
+  "materials": {
+    "engrave": [
+      "Wood",
+      "Leather",
+      "Acrylic (dark)",
+      "Coated or painted metal",
+      "Bare metal with the optional 4W infrared module"
+    ],
+    "cut": [
+      "Paulownia up to 30 mm in one pass (AtomStack figure)",
+      "Basswood plywood up to 30 mm in one pass (AtomStack figure)",
+      "MDF",
+      "Acrylic (dark)"
+    ],
+    "cannot": [
+      "Clear acrylic",
+      "Use without eye protection or an enclosure (open frame)",
+      "PVC and vinyl (chlorine fumes)"
+    ]
+  },
+  "pros": [
+    "Water cooling with a compressor chiller: AtomStack announces 24-hour runs with no power loss",
+    "800 × 800 mm open bed for full boards and large signs",
+    "Rated to cut 30 mm paulownia or basswood plywood in one pass (AtomStack figure)",
+    "One-key autofocus, sealed laser module, and water-flow and temperature monitoring"
+  ],
+  "cons": [
+    "Open frame: a 120W beam with no enclosure unless you buy the B4 enclosure bundle ($3,099)",
+    "A chiller, hoses and a control box to place next to an already large frame",
+    "The 120W figure is reached in Turbo mode, which AtomStack describes as overclocking",
+    "At $2,629, it costs as much as an enclosed 55W CO₂ machine"
+  ],
+  "beginnerNotes": "The Glacier is a workshop machine, not a first laser: the frame is open, the beam is very powerful and a chiller sits beside it. If you do buy it, take the enclosure bundle or plan a closed, ventilated room and certified glasses for everyone present.",
+  "proTips": "Keep Turbo mode for thick cuts and use the standard mode for engraving. Metal engraving needs the optional 4W infrared module, which only fits the Glacier. Before ordering, compare the total with an enclosed CO₂ machine: the Glacier wins on bed size, a CO₂ on clear acrylic.",
+  "primaryUse": "Large-format water-cooled diode for long cutting runs in thick wood",
+  "rating": {
+    "overall": 7.9,
+    "value": 6.5,
+    "easeOfUse": 7.6,
+    "capability": 8.6,
+    "buildQuality": 8.5
+  },
+  "similarModels": [
+    "atomstack-a70-max",
+    "sculpfun-s70-max-70w",
+    "atomstack-x30-pro"
+  ],
+  "faq": [
+    {
+      "question": "How much does the AtomStack Glacier cost?",
+      "answer": "In December 2026, AtomStack's store lists the 120W at $2,629 machine only (US plug, list price $2,899), $3,029 with the 4W infrared module, $3,099 with the B4 enclosure and up to $4,129 for the All-in-One bundle. The 90W version is listed at $2,309 but was out of stock in the US on December 13, 2026."
+    },
+    {
+      "question": "Why is the Glacier water-cooled?",
+      "answer": "High-power diode modules lose power as they heat up. AtomStack cools the Glacier's sealed module with water and a compressor chiller, and says this allows 24-hour operation with no power loss and a module life up to five times longer than an air-cooled head. These are AtomStack's figures."
+    },
+    {
+      "question": "AtomStack Glacier or A70 Max?",
+      "answer": "The A70 Max is AtomStack's air-cooled 70W machine with an 850 × 800 mm bed, from $1,639 (AtomStack, October 2026). The Glacier costs about $1,000 more ($2,629 in December 2026) for a water-cooled 120W module rated for 30 mm cuts in one pass and for continuous work."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "glacier-water-cooling",
+      "title": "A chiller for a diode laser",
+      "body": "The laser module is sealed and cooled by water from a compressor chiller, so long cutting jobs do not have to pause for the head to cool down."
+    },
+    {
+      "id": "glacier-thick-cuts",
+      "title": "30 mm wood in one pass",
+      "body": "In Turbo mode AtomStack rates the Glacier for 30 mm paulownia or basswood plywood in a single pass, over an 800 × 800 mm bed."
+    }
+  ],
+  "accessories": [
+    {
+      "id": "enclosure",
+      "availability": "optional"
+    },
+    {
+      "id": "honeycomb-bed",
+      "availability": "optional"
+    },
+    {
+      "id": "rotary-roller",
+      "availability": "optional"
+    },
+    {
+      "id": "lightburn",
+      "availability": "optional"
+    }
+  ],
+  "status": "published",
+  "lastUpdated": "2026-12-13",
+  "image": "/machines/atomstack-glacier-120w/01.webp",
+  "images": [
+    {
+      "src": "/machines/atomstack-glacier-120w/01.webp",
+      "alt": "AtomStack Glacier 120W water-cooled diode laser with its chiller: AtomStack"
+    },
+    {
+      "src": "/machines/atomstack-glacier-120w/02.webp",
+      "alt": "AtomStack Glacier compressor water chiller: AtomStack"
+    },
+    {
+      "src": "/machines/atomstack-glacier-120w/03.webp",
+      "alt": "AtomStack Glacier cutting 30 mm paulownia and basswood plywood: AtomStack"
+    },
+    {
+      "src": "/machines/atomstack-glacier-120w/04.webp",
+      "alt": "AtomStack Glacier 120W frame, chiller and control box: AtomStack"
+    }
+  ],
+  "powerRating": "120W",
+  "releaseDate": "2025-10",
+  "laserCapabilities": [
+    "diode"
+  ],
+  "capabilityTags": [
+    "diode"
+  ],
+  "enclosed": false,
+  "tierEditorialOverride": true,
+  "editorialDepth": {
+    "advantages": "The Glacier takes the diode laser where it usually tires: long, heavy cutting. Water cooling keeps the module at a steady temperature, the 800 × 800 mm bed takes full boards, and a rated 30 mm cut in one pass in soft wood is CO₂ territory. Autofocus and LightBurn support keep the workflow familiar.",
+    "limitations": "It is an open 120W machine with a chiller, hoses and a control box around it, so it needs space, an enclosure or a dedicated room, and strict eye protection. The 120W figure belongs to a Turbo mode that AtomStack itself calls overclocking, and like any blue diode it cannot cut clear acrylic. All figures are AtomStack's."
+  }
+}

@@ -1,10 +1,10 @@
 {
   "tagline": "Le premier laser de Bambu Lab : CO₂ de 55 W fermé, plateau de 600 × 300 mm, alignement par caméra et convoyeur de 3 m en option",
-  "tldr": "La R1 est la première découpeuse laser autonome de Bambu Lab, annoncée le 22 septembre 2026 et pas encore livrée : les précommandes sont ouvertes et l’expédition est désormais prévue en novembre 2026. C’est une machine CO₂ de 55 W fermée, avec un plateau de 600 × 300 mm, jusqu’à 1 000 mm/s, un système de caméras et de capteurs pour l’alignement et la mise au point, et un convoyeur en option pour des pièces jusqu’à 3 m de long. Bambu Lab annonce 2 499 $ / 2 499 €. Les premiers tests de presse existent, mais aucun acheteur ne l’a encore reçue : caractéristiques, logiciel et prix peuvent encore changer avant la livraison.",
+  "tldr": "La R1 est la première découpeuse laser autonome de Bambu Lab, annoncée le 22 septembre 2026 et désormais en vente normale : le 13 décembre 2026, la boutique européenne de Bambu Lab l’affichait en stock, sans mention de précommande. C’est une machine CO₂ de 55 W fermée, avec un plateau de 600 × 300 mm, jusqu’à 1 000 mm/s, un système de caméras et de capteurs pour l’alignement et la mise au point, et un convoyeur en option pour des pièces jusqu’à 3 m de long. Bambu Lab annonce 2 499 $ / 2 499 €. Des tests indépendants ont été publiés (Tom’s Hardware, TechRadar, Notebookcheck) ; nous ne l’avons pas testée nous-mêmes.",
   "mainObjective": "Découper et graver avec un CO₂ de 55 W fermé, pour les makers déjà équipés chez Bambu Lab",
   "primaryUse": "CO₂ de 55 W fermé pour découper et graver le bois, l’acrylique et le cuir, avec alimentation des pièces longues",
-  "beginnerNotes": "La R1 est annoncée mais pas encore entre les mains des acheteurs. Si vous avez besoin d’un laser CO₂ maintenant, comparez-la avec des machines déjà livrées, comme la xTool P2S. Prévoyez la ventilation : la R1 demande une évacuation vers l’extérieur ou le purificateur d’air de Bambu Lab, vendu à part.",
-  "proTips": "Attendez les premières livraisons et des essais de découpe indépendants avant d’y engager une activité professionnelle. Si vous comptez découper des pièces longues, chiffrez dès le départ le pack avec rehausse et convoyeur, et gardez en tête que la machine n’est plus de classe 1 une fois ces accessoires montés : les lunettes de protection deviennent obligatoires.",
+  "beginnerNotes": "La R1 n’est en vente normale que depuis la fin de 2026 : les retours sur la durée restent rares. Si vous préférez un laser CO₂ qui a plus de recul, comparez-la avec la xTool P2S. Prévoyez la ventilation : la R1 demande une évacuation vers l’extérieur ou le purificateur d’air de Bambu Lab, vendu à part.",
+  "proTips": "Lisez des essais de découpe indépendants avant d’y engager une activité professionnelle. Si vous comptez découper des pièces longues, chiffrez dès le départ le pack avec rehausse et convoyeur, et gardez en tête que la machine n’est plus de classe 1 une fois ces accessoires montés : les lunettes de protection deviennent obligatoires.",
   "bestFor": [
     "Passer de la diode au CO₂",
     "Découpe d’acrylique et de bois",
@@ -17,7 +17,7 @@
     "Le convoyeur en option accepte des pièces jusqu’à 3 m de long, et la rehausse permet de graver des objets plus hauts"
   ],
   "cons": [
-    "Pas encore livrée : l’expédition a glissé d’octobre à novembre 2026 et il n’existe aucun retour sur la durée",
+    "Machine récente : l’expédition a glissé d’octobre à novembre 2026 et il n’existe pas encore de retour sur la durée",
     "Bambu Suite uniquement au lancement ; la compatibilité LightBurn est promise sans date",
     "La classe 1 est perdue avec la rehausse ou le convoyeur, et le purificateur, l’extincteur automatique et le codeur de précision sont en supplément"
   ],
@@ -44,7 +44,7 @@
     ]
   },
   "priceRange": {
-    "note": "Prix en précommande, boutique Bambu Lab (oct. 2026) : 2 499 $ / 2 499 € pour la R1 seule, que la boutique européenne annonçait le 29 octobre pour une expédition vers le 9 novembre 2026 ; packs européens à 3 329 € avec rehausse et convoyeur, 3 559 € avec module rotatif en plus (épuisé) ; packs américains relevés à 3 289 $ et 3 499 $. Pas encore livrée ; les prix peuvent changer."
+    "note": "Boutique Bambu Lab, 13 déc. 2026 : 2 499 € pour la R1 seule sur la boutique européenne, en stock et sans mention de précommande ; packs européens à 3 329 € et 3 559 €, en stock aussi. Prix américains relevés au lancement, non revérifiés en décembre : 2 499 $ pour la R1 seule, packs à 3 289 $ et 3 499 $."
   },
   "specs": {
     "performance": {
@@ -58,8 +58,8 @@
   },
   "faq": [
     {
-      "question": "Quand la Bambu Lab R1 sera-t-elle livrée, et combien coûte-t-elle ?",
-      "answer": "Les précommandes ont ouvert le 22 septembre 2026, à 2 499 $ aux États-Unis et 2 499 € en Europe. Bambu Lab annonçait d’abord une expédition en octobre 2026 ; en octobre, ses boutiques affichaient une expédition estimée en novembre 2026 (vers le 9 novembre sur la boutique européenne le 29 octobre). Tant que les machines ne sont pas livrées, caractéristiques, prix et dates peuvent encore changer."
+      "question": "La Bambu Lab R1 est-elle disponible, et combien coûte-t-elle ?",
+      "answer": "Les précommandes ont ouvert le 22 septembre 2026, à 2 499 $ aux États-Unis et 2 499 € en Europe, et l’expédition a glissé d’octobre à novembre 2026. Le 13 décembre 2026, la boutique européenne de Bambu Lab affichait la R1 en stock à 2 499 €, avec des packs à 3 329 € et 3 559 €, sans mention de précommande."
     },
     {
       "question": "Que peut découper la R1 ?",
@@ -67,7 +67,7 @@
     },
     {
       "question": "R1 ou xTool P2S ?",
-      "answer": "Ce sont deux machines CO₂ de 55 W fermées, avec un plateau d’environ 600 × 300 mm et un placement par caméra. La P2S est en vente depuis plus longtemps et fonctionne avec LightBurn ; la R1 coûte moins cher au lancement et s’intègre au logiciel de Bambu Lab et à MakerWorld. Tant que la R1 n’est pas livrée et testée, la P2S reste le choix le plus sûr."
+      "answer": "Ce sont deux machines CO₂ de 55 W fermées, avec un plateau d’environ 600 × 300 mm et un placement par caméra. La P2S est en vente depuis plus longtemps et fonctionne avec LightBurn ; la R1 coûte moins cher au lancement et s’intègre au logiciel de Bambu Lab et à MakerWorld. La P2S garde l’avantage du recul."
     }
   ],
   "images": [
@@ -89,7 +89,7 @@
   ],
   "editorialDepth": {
     "advantages": "Sur le papier, la R1 fait entrer un laser CO₂ fermé de bonne taille dans l’écosystème Bambu Lab, à un prix de lancement agressif : plateau de 600 × 300 mm, 1 000 mm/s, caméras, mesure de distance et codeurs pour l’alignement et la mise au point automatiques, plus un convoyeur pour les pièces longues. Les makers qui utilisent déjà des imprimantes Bambu Lab et MakerWorld gardent un seul compte et un seul logiciel pour les deux.",
-    "limitations": "La machine n’est pas encore livrée et l’expédition a déjà été repoussée une fois. Le logiciel se limite à Bambu Suite en attendant LightBurn, et le boîtier perd sa classe 1 avec la rehausse ou le convoyeur. La ventilation, l’extinction automatique et le codeur de précision sont payants : le budget réel dépasse 2 499 $."
+    "limitations": "La machine est récente : l’expédition a été repoussée une fois au lancement, et les retours sur la durée manquent. Le logiciel se limite à Bambu Suite en attendant LightBurn, et le boîtier perd sa classe 1 avec la rehausse ou le convoyeur. La ventilation, l’extinction automatique et le codeur de précision sont payants : le budget réel dépasse 2 499 $."
   },
   "standoutFeatures": [
     {
