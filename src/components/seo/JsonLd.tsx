@@ -58,10 +58,11 @@ export function machineJsonLd(
           ...(cons.length ? { negativeNotes: notesList(cons) } : {}),
         }
       : {};
-  // Official-store price range (USD, as in the profile). Not for machines no longer sold new.
+  // Official-store price range (USD, as in the profile). Not for machines no longer sold new,
+  // nor for announced machines: their range is our estimate, not an offer anyone can buy.
   const { min, max, currency } = machine.priceRange;
   const offers =
-    !machine.discontinued && min > 0
+    !machine.discontinued && !machine.announced && min > 0
       ? {
           offers: {
             "@type": "AggregateOffer",
