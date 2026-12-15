@@ -14,8 +14,8 @@ type StoreProgram =
   /** GoAffPro and similar: a referral code added as ?ref=CODE */
   | { network: "ref"; code: string; param?: string };
 
-/** Maker Atlas publisher ID on Awin. Empty until the Awin account is approved. */
-const AWIN_PUBLISHER_ID = "";
+/** Maker Atlas publisher ID on Awin (account approved 15 Dec 2026). Each brand below still needs its own approval. */
+const AWIN_PUBLISHER_ID = "3188974";
 
 const XTOOL: StoreProgram = { network: "impact", trackingLink: "" };
 const SCULPFUN: StoreProgram = { network: "awin", merchantId: 48841, approved: false };
