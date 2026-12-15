@@ -75,7 +75,9 @@ export const pagesContentFr: Pick<
   transparencyContent: {
     affiliateTitle: "Liens affiliés",
     affiliateBody:
-      "Aujourd’hui : aucun lien affilié sur le site. Lorsque nous en ajouterons, ils seront clairement signalés et n’influenceront ni les notes ni les machines couvertes.",
+      "Aujourd’hui : aucun lien affilié sur le site. Les boutons « Voir chez… » mènent simplement à la boutique officielle de la marque. Lorsque nous ajouterons des liens affiliés, ils seront clairement signalés et n’influenceront ni les notes ni les machines couvertes.",
+    affiliateBodyActive:
+      "Certains boutons « Voir chez… » sont des liens affiliés : si vous achetez après avoir cliqué, la marque nous verse une petite commission, sans rien changer à votre prix. Ces liens portent la mention « Lien affilié ». Ils n’influencent ni les notes, ni les classements, ni les machines couvertes : les machines arrêtées et les marques sans programme d’affiliation restent sur le site.",
     independenceTitle: "Indépendance éditoriale",
     independenceItems: [
       "Les notes sont définies avant toute monétisation sur une page donnée",

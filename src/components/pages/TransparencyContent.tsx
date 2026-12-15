@@ -2,6 +2,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/types";
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import { siteLegal } from "@/lib/site-legal";
+import { AFFILIATE_LINKS_ACTIVE } from "@/lib/affiliate";
 import { InfoCallout, InfoProse } from "@/components/pages/InfoPageLayout";
 
 export function TransparencyContent({ locale, dict }: { locale: Locale; dict: Dictionary }) {
@@ -11,7 +12,7 @@ export function TransparencyContent({ locale, dict }: { locale: Locale; dict: Di
     <>
       <InfoProse>
         <h2>{c.affiliateTitle}</h2>
-        <p>{c.affiliateBody}</p>
+        <p>{AFFILIATE_LINKS_ACTIVE ? c.affiliateBodyActive : c.affiliateBody}</p>
 
         <h2>{c.independenceTitle}</h2>
         <ul>

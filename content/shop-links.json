@@ -1,0 +1,518 @@
+{
+  "acmer-ge1": {
+    "us": "https://acmerlaser.com/products/acmer-ge1-2w-ir-10w-diode-portable-galvo-dual-laser-engraver"
+  },
+  "acmer-k1-12w": {
+    "us": "https://acmerlaser.com/products/acmer-k1-enclosed-portable-laser-engraver"
+  },
+  "acmer-k1-3-5w": {
+    "us": "https://acmerlaser.com/products/acmer-k1-enclosed-portable-laser-engraver"
+  },
+  "acmer-k1-7w": {
+    "us": "https://acmerlaser.com/products/acmer-k1-enclosed-portable-laser-engraver"
+  },
+  "acmer-p2-20w": {
+    "us": "https://acmerlaser.com/products/acmer-p2-laser-engraver-cutter-machine"
+  },
+  "acmer-p2-33w": {
+    "us": "https://acmerlaser.com/products/acmer-p2-laser-engraver-cutter-machine"
+  },
+  "acmer-p3-10w-ir": {
+    "us": "https://acmerlaser.com/products/acmer-p3-ir-diode-laser-engraver"
+  },
+  "acmer-p3-24w": {
+    "us": "https://acmerlaser.com/products/acmer-p3-48w-diode-enclosed-laser-engraver"
+  },
+  "acmer-p3-48w": {
+    "us": "https://acmerlaser.com/products/acmer-p3-48w-diode-enclosed-laser-engraver"
+  },
+  "acmer-s1-6w": {
+    "us": "https://acmerlaser.com/products/portable-laser-engraver-mini-machine"
+  },
+  "acmer-s2-pro-36w": {
+    "us": "https://acmerlaser.com/products/acmer-s2-pro-laser-engraver"
+  },
+  "acmer-s2-pro-48w": {
+    "us": "https://acmerlaser.com/products/acmer-s2-pro-laser-engraver"
+  },
+  "algolaser-alpha-mk2-20w": {
+    "us": "https://algolaser.com/products/algolaser-alpha-mk2-diode-laser-engraver-algolaser"
+  },
+  "algolaser-alpha-mk2-40w": {
+    "us": "https://algolaser.com/products/algolaser-alpha-mk2-40w-diode-laser-cutter-and-engraver"
+  },
+  "algolaser-diy-kit-mk2-10w": {
+    "us": "https://algolaser.com/products/algolaser-diy-kit-mk2-diode-laser-engraver"
+  },
+  "algolaser-diy-kit-mk3-15w": {
+    "us": "https://algolaser.com/products/algolaser-diy-kit-mk3-diode-laser-engraver"
+  },
+  "algolaser-diy-kit-mk3-20w": {
+    "us": "https://algolaser.com/products/algolaser-diy-kit-mk3-diode-laser-engraver"
+  },
+  "algolaser-diy-kit-mk3-8w": {
+    "us": "https://algolaser.com/products/algolaser-diy-kit-mk3-diode-laser-engraver"
+  },
+  "atomstack-a20-pro-1064nm": {
+    "us": "https://www.atomstack.com/products/atomstack-a20-pro-1064nm",
+    "eu": "https://eu.atomstack.com/products/atomstack-a20-pro-1064nm"
+  },
+  "atomstack-a20-pro-v2": {
+    "us": "https://www.atomstack.com/products/atomstack-ace-pro-v2",
+    "eu": "https://eu.atomstack.com/products/atomstack-ace-pro-v2"
+  },
+  "atomstack-a24-pro-1064nm": {
+    "us": "https://www.atomstack.com/products/atomstack-a24-pro-1064nm",
+    "eu": "https://eu.atomstack.com/products/atomstack-a24-pro-1064nm"
+  },
+  "atomstack-a24-pro": {
+    "us": "https://www.atomstack.com/products/atomstack-a24-pro",
+    "eu": "https://eu.atomstack.com/products/atomstack-a24-pro"
+  },
+  "atomstack-a70-max": {
+    "us": "https://www.atomstack.com/products/atomstack-a70-max",
+    "eu": "https://eu.atomstack.com/products/atomstack-a70-max"
+  },
+  "atomstack-glacier-120w": {
+    "us": "https://www.atomstack.com/products/atomstack-glacier-water-cooled-diode-laser-engraver",
+    "eu": "https://eu.atomstack.com/products/atomstack-glacier-water-cooled-diode-laser-engraver"
+  },
+  "atomstack-hurricane": {
+    "us": "https://www.atomstack.com/products/atomstack-hurricane",
+    "eu": "https://eu.atomstack.com/products/atomstack-hurricane"
+  },
+  "atomstack-p1": {
+    "us": "https://www.atomstack.com/products/atomstack-p1-laser-engraver",
+    "eu": "https://eu.atomstack.com/products/atomstack-p1-laser-engraver"
+  },
+  "commarker-b4-20w": {
+    "us": "https://store.commarker.com/products/b4-fiber-laser-engraver"
+  },
+  "commarker-b6-mopa-30w": {
+    "us": "https://store.commarker.com/products/b6-jpt-mopa-fiber-laser-engraver"
+  },
+  "commarker-omni-x-uv": {
+    "us": "https://store.commarker.com/products/omni-x-uv-laser-engraver"
+  },
+  "commarker-omni-xe-uv": {
+    "us": "https://store.commarker.com/products/omni-xe-laser-engraver"
+  },
+  "creality-falcon-10w": {
+    "us": "https://www.crealityfalcon.com/products/10w-cr-laser-falcon-laser-engraver-and-cutter-for-sale"
+  },
+  "creality-falcon-5w": {
+    "us": "https://www.crealityfalcon.com/products/falcon-5w-cr-laser-engraver-and-cutter-basic-kit"
+  },
+  "creality-falcon-a1-10w": {
+    "us": "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
+    "eu": "https://eu.crealityfalcon.com/products/falcon-a1-10w-laser-engraver-and-cutter"
+  },
+  "creality-falcon-a1-pro-20w": {
+    "us": "https://www.crealityfalcon.com/products/falcon-a1-pro-20w-dual-laser-engraver",
+    "eu": "https://eu.crealityfalcon.com/products/falcon-a1-pro-20w-dual-laser-engraver"
+  },
+  "creality-falcon-a1c-10w": {
+    "us": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver",
+    "eu": "https://eu.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver"
+  },
+  "creality-falcon-a1c-5w": {
+    "us": "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver",
+    "eu": "https://eu.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver"
+  },
+  "creality-falcon-t1-20w-fiber": {
+    "us": "https://www.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver",
+    "eu": "https://eu.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver"
+  },
+  "creality-falcon-t1-40w": {
+    "us": "https://www.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver",
+    "eu": "https://eu.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver"
+  },
+  "creality-falcon-t1-5w-uv": {
+    "eu": "https://eu.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver"
+  },
+  "creality-falcon-t1-60w-mopa": {
+    "us": "https://www.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver",
+    "eu": "https://eu.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver"
+  },
+  "creality-falcon-t1": {
+    "us": "https://www.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver",
+    "eu": "https://eu.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver"
+  },
+  "creality-falcon2-22w": {
+    "us": "https://www.crealityfalcon.com/products/falcon2-22w-laser-engraver-cutter"
+  },
+  "creality-falcon2-pro-22w": {
+    "us": "https://www.crealityfalcon.com/products/falcon-2-pro-40w-enclosed-laser-engraver-and-cutter",
+    "eu": "https://eu.crealityfalcon.com/products/falcon2-pro-22w-enclosed-laser-engraver-and-cutter"
+  },
+  "creality-falcon2-pro-40w": {
+    "us": "https://www.crealityfalcon.com/products/falcon-2-pro-40w-enclosed-laser-engraver-and-cutter",
+    "eu": "https://eu.crealityfalcon.com/products/creality-falcon2-pro-40w-enclosed-laser-engraver-and-cutter"
+  },
+  "gweike-g2-20w": {
+    "us": "https://www.gweikecloud.com/products/g2-fiber-laser-marking-machine",
+    "eu": "https://eu.gweikecloud.com/products/g2-fiber-laser-marking-machine"
+  },
+  "gweike-g2-30w": {
+    "us": "https://www.gweikecloud.com/products/g2-pro-fiber-laser-engraver",
+    "eu": "https://eu.gweikecloud.com/products/g2-pro-fiber-laser-engraver"
+  },
+  "gweike-g2-50w": {
+    "us": "https://www.gweikecloud.com/products/g2-50w-fiber-laser-engraver",
+    "eu": "https://eu.gweikecloud.com/products/g2-max-50w-fiber-laser-engraver"
+  },
+  "gweike-g6-split-100w": {
+    "us": "https://www.gweikecloud.com/products/g6-split-30w-60w-100w-fiber-laser-marking-engraving-machine-1",
+    "eu": "https://eu.gweikecloud.com/products/g6-split-30w-60w-100w-fiber-laser-marking-engraving-machine-1"
+  },
+  "gweike-g6-split-30w": {
+    "us": "https://www.gweikecloud.com/products/g6-split-30w-60w-100w-fiber-laser-marking-engraving-machine-1",
+    "eu": "https://eu.gweikecloud.com/products/g6-split-30w-60w-100w-fiber-laser-marking-engraving-machine-1"
+  },
+  "gweike-g6-split-50w": {
+    "us": "https://www.gweikecloud.com/products/g6-split-30w-60w-100w-fiber-laser-marking-engraving-machine-1",
+    "eu": "https://eu.gweikecloud.com/products/g6-split-30w-60w-100w-fiber-laser-marking-engraving-machine-1"
+  },
+  "gweike-g6-split-70w": {
+    "us": "https://www.gweikecloud.com/products/g6-split-30w-60w-100w-fiber-laser-marking-engraving-machine-1",
+    "eu": "https://eu.gweikecloud.com/products/g6-split-30w-60w-100w-fiber-laser-marking-engraving-machine-1"
+  },
+  "gweike-mcore": {
+    "us": "https://www.gweikecloud.com/products/m-core",
+    "eu": "https://eu.gweikecloud.com/products/m-core"
+  },
+  "laserpecker-4": {
+    "us": "https://us.laserpecker.net/products/laserpecker-lp4-portable-ir-diode-dual-laser",
+    "eu": "https://eu.laserpecker.net/products/laserpecker-lp4-portable-ir-diode-dual-laser"
+  },
+  "laserpecker-5": {
+    "us": "https://us.laserpecker.net/products/laserpecker-lp5-smart-20w-fiber-diode-laser-engraver",
+    "eu": "https://eu.laserpecker.net/products/laserpecker-lp5-smart-20w-fiber-diode-laser-engraver"
+  },
+  "laserpecker-lp1-plus": {
+    "us": "https://us.laserpecker.net/products/laserpecker-lp1-plus-pocket-laser-engraver",
+    "eu": "https://eu.laserpecker.net/products/laserpecker-lp1-plus-pocket-laser-engraver"
+  },
+  "laserpecker-lp2-classic": {
+    "us": "https://us.laserpecker.net/products/laserpecker-lp2-classic-handheld-diode-laser-engraver",
+    "eu": "https://eu.laserpecker.net/products/laserpecker-lp2-classic-handheld-diode-laser-engraver"
+  },
+  "laserpecker-lp2-plus-10w": {
+    "us": "https://us.laserpecker.net/products/laserpecker-lp2-plus-10w-diode-laser-engraver",
+    "eu": "https://eu.laserpecker.net/products/laserpecker-lp2-plus-10w-diode-laser-engraver"
+  },
+  "longer-laser-b1-20w": {
+    "us": "https://www.longer3d.com/products/longer-laser-b1-40w-44-48w-output-power"
+  },
+  "longer-laser-b1-30w": {
+    "us": "https://www.longer3d.com/products/longer-laser-b1-40w-44-48w-output-power"
+  },
+  "longer-laser-b1-40w": {
+    "us": "https://www.longer3d.com/products/longer-laser-b1-40w-44-48w-output-power"
+  },
+  "longer-nano-6w": {
+    "us": "https://www.longer3d.com/products/longer-nano-6w-12w-laser-engraving-machine"
+  },
+  "longer-nano-duo-ai": {
+    "us": "https://www.longer3d.com/products/longer-nano-duo-ai-laser-engraver"
+  },
+  "longer-nano-pro-12w": {
+    "us": "https://www.longer3d.com/products/longer-nano-6w-12w-laser-engraving-machine"
+  },
+  "longer-ray2-15w": {
+    "us": "https://www.longer3d.com/products/longer-ray2-class-1-laser-engraver"
+  },
+  "longer-ray2-7-5w": {
+    "us": "https://www.longer3d.com/products/longer-ray2-class-1-laser-engraver"
+  },
+  "longer-ray5-10w": {
+    "us": "https://www.longer3d.com/products/longer-ray5-laser-engraver-5w-10w-20w"
+  },
+  "longer-ray5-20w": {
+    "us": "https://www.longer3d.com/products/longer-ray5-laser-engraver-5w-10w-20w"
+  },
+  "longer-ray5-40w": {
+    "us": "https://www.longer3d.com/products/longer-ray5-40w-laser-engraver"
+  },
+  "longer-ray5-5w": {
+    "us": "https://www.longer3d.com/products/longer-ray5-laser-engraver-5w-10w-20w"
+  },
+  "longer-ray7-15w": {
+    "us": "https://www.longer3d.com/products/longer-ray7-series-laser-engraver"
+  },
+  "longer-ray7-20w": {
+    "us": "https://www.longer3d.com/products/longer-ray7-series-laser-engraver"
+  },
+  "longer-ray7-40w": {
+    "us": "https://www.longer3d.com/products/longer-ray7-series-laser-engraver"
+  },
+  "longer-ray7-7-5w": {
+    "us": "https://www.longer3d.com/products/longer-ray7-series-laser-engraver"
+  },
+  "longer-ray7s-15w": {
+    "us": "https://www.longer3d.com/products/longer-ray7s-class-1-laser-engraver"
+  },
+  "longer-ray7s-20w": {
+    "us": "https://www.longer3d.com/products/longer-ray7s-class-1-laser-engraver"
+  },
+  "longer-ray7s-40w": {
+    "us": "https://www.longer3d.com/products/longer-ray7s-class-1-laser-engraver"
+  },
+  "longer-ray7s-7-5w": {
+    "us": "https://www.longer3d.com/products/longer-ray7s-class-1-laser-engraver"
+  },
+  "monport-autoforge-xpro": {
+    "us": "https://monportlaser.com/products/monport-autoforge-xpro-dual-laser-engraver-30w-fiber-20w-diode"
+  },
+  "monport-ga-100w-fiber": {
+    "us": "https://monportlaser.com/products/monport-100e2m7-integrated-175af-mopa-fiber-laser-engraver-marking-machine"
+  },
+  "monport-gm-20w-fiber": {
+    "us": "https://monportlaser.com/products/gm50-pro-fiber-laser-machine-with-autofocus"
+  },
+  "monport-gm-pro-30w-fiber": {
+    "us": "https://monportlaser.com/products/gm50-pro-fiber-laser-machine-with-autofocus"
+  },
+  "monport-gm-pro-30w-mopa": {
+    "us": "https://monportlaser.com/products/gm60-pro-mopa-fiber-laser-machine-with-autofocus",
+    "eu": "https://monportlaser.de/products/monport-gm-30w-pro-integrierte-mopa-faser-lasergravier-und-markiermaschine"
+  },
+  "monport-gm-pro-50w-fiber": {
+    "us": "https://monportlaser.com/products/gm50-pro-fiber-laser-machine-with-autofocus"
+  },
+  "monport-gm-pro-60w-mopa": {
+    "us": "https://monportlaser.com/products/gm60-pro-mopa-fiber-laser-machine-with-autofocus",
+    "eu": "https://monportlaser.de/products/monport-gm-60w-pro-integrierte-mopa-faser-lasergravier-und-markiermaschine"
+  },
+  "monport-gpro-vision-100w-mopa": {
+    "us": "https://monportlaser.com/products/monport-gpro-vision-split-mopa-fiber-with-color-marking-auto-focus",
+    "eu": "https://monportlaser.de/products/monport-gpro-100w-mopa-vision-faserlaser-maschine-mit-vision-system-fur-automatische-positionierung-prazise-metallgravur-laserbeschriftung"
+  },
+  "monport-gpro-vision-200w-mopa": {
+    "us": "https://monportlaser.com/products/monport-gpro-vision-split-mopa-fiber-with-color-marking-auto-focus",
+    "eu": "https://monportlaser.de/products/monport-gpro-200w-mopa-vision-faserlaser-maschine-mit-vision-system-fur-automatische-positionierung-prazise-metallgravur-laserbeschriftung"
+  },
+  "monport-gpro-vision-50w": {
+    "us": "https://monportlaser.com/products/monport-gpro-vision-split-mopa-fiber-with-color-marking-auto-focus"
+  },
+  "monport-gpro-vision-60w-mopa": {
+    "us": "https://monportlaser.com/products/monport-gpro-vision-split-mopa-fiber-with-color-marking-auto-focus",
+    "eu": "https://monportlaser.de/products/monport-gpro-60w-mopa-vision-faserlaser-maschine-mit-vision-system-fur-automatische-positionierung-prazise-metallgravur-laserbeschriftung"
+  },
+  "monport-gt-100w-fiber": {
+    "us": "https://monportlaser.com/products/gt-100w-mopa-laser-machine-color-marking-deep-engraving",
+    "eu": "https://monportlaser.de/products/monport-gt-100w-getrennte-mopa-faserlaser-gravier-und-farbmarkiermaschine-mit-autofokus-gerat"
+  },
+  "monport-gt-30w-fiber": {
+    "us": "https://monportlaser.com/products/gt-30w-autofocus-fiber-laser-engraver"
+  },
+  "monport-gt-50w-fiber": {
+    "us": "https://monportlaser.com/products/gt-50w-autofocus-fiber-laser-engraver",
+    "eu": "https://monportlaser.de/products/monport-gt-50w-getrennter-faserlaser-gravier-und-markiermaschine-mit-autofokus-200-mm-200-mm-gerat"
+  },
+  "monport-gt-60w-fiber": {
+    "us": "https://monportlaser.com/products/gt-60w-mopa-laser-engraver-color-marking-autofocus-on-metal",
+    "eu": "https://monportlaser.de/products/monport-gt-60w-getrennte-mopa-faserlaser-gravier-und-farbmarkiermaschine-mit-autofokus-gerat"
+  },
+  "monport-reno-45-2026": {
+    "us": "https://monportlaser.com/products/reno-45w-desktop-co2-laser",
+    "eu": "https://monportlaser.de/products/monport-reno-serie-co-lasergravierer-und-laserschneider-fur-holz-acryl-und-leder"
+  },
+  "monport-reno-65-2026": {
+    "us": "https://monportlaser.com/products/reno65",
+    "eu": "https://monportlaser.de/products/monport-reno-serie-co-lasergravierer-und-laserschneider-fur-holz-acryl-und-leder"
+  },
+  "monport-uv-pro-10w": {
+    "us": "https://monportlaser.com/products/monport-6w-uv-galvo-laser-engraver-marking-machine",
+    "eu": "https://monportlaser.de/products/monport-gm-10w-pro-uv-laser-graviermaschineinnengravur-professionelle-uv-laserbeschriftung-mit-355nm-kaltlaser-technologie"
+  },
+  "monport-uv-pro-6w": {
+    "us": "https://monportlaser.com/products/monport-6w-uv-galvo-laser-engraver-marking-machine",
+    "eu": "https://monportlaser.de/products/monport-gm-6w-pro-uv-laser-graviermaschineinnengravur-professionelle-uv-laserbeschriftung-mit-355nm-kaltlaser-technologie"
+  },
+  "omtech-40w-co2": {
+    "fr": "https://fr.omtech.com/products/40w-usb-0302-d2"
+  },
+  "omtech-90w-co2": {
+    "fr": "https://fr.omtech.com/products/90w-graveur-laser-de-co2-avec-port-usb-universel-500x700mm-usb-8b57-d2"
+  },
+  "omtech-k60-65w": {
+    "us": "https://omtechlaser.com/products/omtech-65w-desktop-laser-cutter-with-600-400-mm-working-area-k60",
+    "fr": "https://fr.omtech.com/products/graveur-laser-co2-k60"
+  },
+  "omtech-polar-2-50w-rf": {
+    "us": "https://omtechlaser.com/products/omtech-polar-2-50w-desktop-rf-co2-laser-engraver-and-cutter",
+    "fr": "https://fr.omtech.com/products/50w-graveur-laser-rf-polar-2"
+  },
+  "omtech-polar-2-70w": {
+    "us": "https://omtechlaser.com/products/omtech-polar-2-50w-desktop-rf-co2-laser-engraver-and-cutter"
+  },
+  "omtech-polar-s-55w": {
+    "us": "https://omtechlaser.com/products/polar-s-55w-co2-laser-engraver",
+    "fr": "https://fr.omtech.com/products/55w-polar-s"
+  },
+  "omtech-solis-duo-60w-mopa": {
+    "us": "https://omtechlaser.com/products/omtech-solis-duo-60w-mopa-fiber-40w-diode-dual-laser-engraver"
+  },
+  "ortur-aufero-al1": {
+    "us": "https://ortur.net/products/aufero-laser1-best-portable-laser-engraver"
+  },
+  "ortur-h20-10w": {
+    "us": "https://ortur.net/products/ortur-h20-laser-engraver-cutter-machine"
+  },
+  "ortur-h20-20w": {
+    "us": "https://ortur.net/products/ortur-h20-laser-engraver-cutter-machine"
+  },
+  "ortur-h20-40w": {
+    "us": "https://ortur.net/products/ortur-h20-laser-engraver-cutter-machine"
+  },
+  "ortur-laser-master-3-10w": {
+    "us": "https://ortur.net/products/ortur-lm3-laser-engraving-cutting-machine-20-000mm-min-10w"
+  },
+  "ortur-laser-master-3-20w": {
+    "us": "https://ortur.net/products/ortur-lm3-laser-engraving-cutting-machine-20-000mm-min-10w"
+  },
+  "ortur-laser-master-h10-10w": {
+    "us": "https://ortur.net/products/ortur-h10-engraver-cutter-machine"
+  },
+  "ortur-laser-master-h10-20w": {
+    "us": "https://ortur.net/products/ortur-h10-engraver-cutter-machine"
+  },
+  "ortur-laser-master-h10-40w": {
+    "us": "https://ortur.net/products/ortur-h10-engraver-cutter-machine"
+  },
+  "ortur-lm2-s2-10w": {
+    "us": "https://ortur.net/products/ortur-lm2-s2-laser-engraving-cutting-machine-10-000mm-min-10w-5w"
+  },
+  "ortur-lm2-s2-5w": {
+    "us": "https://ortur.net/products/ortur-lm2-s2-laser-engraving-cutting-machine-10-000mm-min-10w-5w"
+  },
+  "sculpfun-c2-14w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-c2",
+    "eu": "https://eu.sculpfun.com/products/c2-compact-diode-laser-engraver"
+  },
+  "sculpfun-c2-7w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-c2",
+    "eu": "https://eu.sculpfun.com/products/c2-compact-diode-laser-engraver"
+  },
+  "sculpfun-e1-12w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-e1-enclosed-dual-laser-engraving-machine",
+    "eu": "https://eu.sculpfun.com/products/sculpfun-e1-enclosed-dual-laser-engraving-machine"
+  },
+  "sculpfun-e1-pro-21w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-e1-pro-enclosed-dual-laser-engraving-machine",
+    "eu": "https://eu.sculpfun.com/products/sculpfun-e1-pro-enclosed-dual-laser-engraving-machine"
+  },
+  "sculpfun-g20": {
+    "us": "https://www.sculpfun.com/products/sculpfun-g20",
+    "eu": "https://eu.sculpfun.com/products/g20-20w-galvo-fiber-laser-engraver"
+  },
+  "sculpfun-g60": {
+    "us": "https://www.sculpfun.com/products/sculpfun-g60",
+    "eu": "https://eu.sculpfun.com/products/g60-mopa-laser-60w"
+  },
+  "sculpfun-icube-pro-10w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-icube-pro-max-10w-portable-laser-engraving-machine",
+    "eu": "https://eu.sculpfun.com/products/sculpfun-icube-pro-max-10w-portable-laser-engraving-machine"
+  },
+  "sculpfun-icube-pro-5w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-icube-pro-5w-portable-laser-engraving-machine",
+    "eu": "https://eu.sculpfun.com/products/sculpfun-icube-pro-5w-portable-laser-engraving-machine"
+  },
+  "sculpfun-icube-ultra-12w": {
+    "us": "https://www.sculpfun.com/products/icube-ultra-portable-laser-engraving-machine",
+    "eu": "https://eu.sculpfun.com/products/icube-ultra-portable-laser-engraving-machine"
+  },
+  "sculpfun-s10-10w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-s10-laser-engraver-machine"
+  },
+  "sculpfun-s30-pro-10w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-s30-pro-laser-engraving-machine-10w",
+    "eu": "https://eu.sculpfun.com/products/sculpfun-s30-pro-laser-engraving-machine-10w"
+  },
+  "sculpfun-s30-pro-max-20w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-s30-pro-max-laser-engraver-machine",
+    "eu": "https://eu.sculpfun.com/products/sculpfun-s30-pro-max-laser-engraver-machine"
+  },
+  "sculpfun-s30-ultra-10w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-s30-ultra-11w-laser-engraving-machine"
+  },
+  "sculpfun-s30-ultra-22w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-s30-ultra-22w-laser-engraving-machine",
+    "eu": "https://eu.sculpfun.com/products/sculpfun-s30-ultra-22w-laser-engraving-machine"
+  },
+  "sculpfun-s30-ultra-33w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-s30-ultra-33w-laser-engraving-machine",
+    "eu": "https://eu.sculpfun.com/products/sculpfun-s30-ultra-33w-laser-engraving-machine"
+  },
+  "sculpfun-s40-max-48w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-s40-max-48w-laser-engraver-cutting-machine-830-800mm-engraving-area-one-click-auto-focus",
+    "eu": "https://eu.sculpfun.com/products/sculpfun-s40-max-48w-laser-engraver-cutting-machine-50l-air-assist-kit-830-800mm-engraving-area-one-click-auto-focus"
+  },
+  "sculpfun-s70-max-70w": {
+    "us": "https://www.sculpfun.com/products/sculpfun-s70-max-70w-laser-engraver-and-cutting-machine",
+    "eu": "https://eu.sculpfun.com/products/sculpfun-s70-max-70w-laser-engraver-and-cutting-machine"
+  },
+  "sculpfun-v12": {
+    "us": "https://www.sculpfun.com/products/sculpfun-v12",
+    "eu": "https://eu.sculpfun.com/products/v12-uv-laser-engraver"
+  },
+  "two-trees-ts2-20w": {
+    "us": "https://www.twotrees3d.com/products/twotrees-ts2-20w-laser-engraver",
+    "eu": "https://eu.twotrees3d.com/products/twotrees-ts2-20w-laser-engraver"
+  },
+  "two-trees-tts-55-pro-10w": {
+    "us": "https://www.twotrees3d.com/products/tts-55-pro-tts-10-pro-diode-laser-engraver-twotrees",
+    "eu": "https://eu.twotrees3d.com/products/tts-55-pro-tts-10-pro-diode-laser-engraver-twotrees"
+  },
+  "two-trees-tts-55-pro-20w": {
+    "us": "https://www.twotrees3d.com/products/tts-55-pro-tts-10-pro-diode-laser-engraver-twotrees",
+    "eu": "https://eu.twotrees3d.com/products/tts-55-pro-tts-10-pro-diode-laser-engraver-twotrees"
+  },
+  "twotrees-tts-20-pro-20w": {
+    "us": "https://www.twotrees3d.com/products/tts-20-20w-laser-engraver-machine",
+    "eu": "https://eu.twotrees3d.com/products/tts-20-20w-laser-engraver-machine"
+  },
+  "xtool-f1-ultra": {
+    "us": "https://www.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver",
+    "eu": "https://eu.xtool.com/products/xtool-f1-ultra-20w-fiber-diode-dual-laser-engraver",
+    "fr": "https://fr.xtool.com/products/xtool-f1-ultra-graveur-laser-double-fibre-et-diode-20w"
+  },
+  "xtool-f2-ultra-uv": {
+    "us": "https://www.xtool.com/products/xtool-f2-ultra-uv-5w-uv-laser-engraver",
+    "eu": "https://eu.xtool.com/products/xtool-f2-ultra-uv-5w-uv-laser-engraver",
+    "fr": "https://fr.xtool.com/products/xtool-f2-ultra-uv-graveur-laser-5w-premium-precision-extreme"
+  },
+  "xtool-f2-ultra": {
+    "us": "https://www.xtool.com/products/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver",
+    "eu": "https://eu.xtool.com/products/xtool-f2-ultra-60w-mopa-40w-diode-dual-laser-engraver",
+    "fr": "https://fr.xtool.com/products/xtool-f2-ultra-graveur-laser-double-mopa-60w-diode-40w"
+  },
+  "xtool-f2": {
+    "us": "https://www.xtool.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
+    "eu": "https://eu.xtool.com/products/xtool-f2-5w-ir-15w-diode-portable-dual-laser-engraver",
+    "fr": "https://fr.xtool.com/products/xtool-f2-graveur-laser-portable-double-laser-ir-5w-et-diode-15w"
+  },
+  "xtool-m2": {
+    "us": "https://www.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver",
+    "eu": "https://eu.xtool.com/products/xtool-m2-color-craft-laser-cutter-engraver"
+  },
+  "xtool-p2s": {
+    "us": "https://www.xtool.com/products/xtool-p2-55w-co2-laser-cutter"
+  },
+  "xtool-p3-5w-ir": {
+    "us": "https://www.xtool.com/products/5w-ir-laser-module-for-p3",
+    "eu": "https://eu.xtool.com/products/5w-ir-laser-module-for-p3",
+    "fr": "https://fr.xtool.com/products/module-laser-infrarouge-ir-5-w-pour-xtool-p3"
+  },
+  "xtool-p3": {
+    "us": "https://www.xtool.com/products/xtool-p3-the-flagship-80w-co2-laser-cutters",
+    "eu": "https://eu.xtool.com/products/xtool-p3-the-flagship-80w-co2-laser-cutters",
+    "fr": "https://fr.xtool.com/products/xtool-p3-decoupeur-laser-co2-80w"
+  },
+  "xtool-x1": {
+    "us": "https://www.xtool.com/products/xtool-x1-laser-cutter-and-engraver",
+    "eu": "https://eu.xtool.com/products/xtool-x1-laser-cutter-and-engraver",
+    "fr": "https://fr.xtool.com/products/xtool-x1-graveur-decoupeur-laser-co2-fibre-mopa-uv"
+  }
+}

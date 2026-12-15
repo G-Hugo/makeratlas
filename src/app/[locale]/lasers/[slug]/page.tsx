@@ -8,6 +8,7 @@ import {
   machineJsonLd,
 } from "@/components/seo/JsonLd";
 import { getCatalogRedirectSlug } from "@/lib/catalog";
+import { getShopOffer, type ShopOffer } from "@/lib/shop-links";
 import { isLocale, locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { localizedPath } from "@/i18n/navigation";
@@ -76,6 +77,11 @@ export default async function MachinePage({ params }: PageProps) {
   );
   const alternativesBySlug = { [machine.slug]: getMachineAlternatives(machine, locale) };
   const compareDuelsBySlug = { [machine.slug]: getMachineCompareDuels(machine, locale) };
+  const shopBySlug: Record<string, ShopOffer> = {};
+  for (const tier of tiers) {
+    const offer = getShopOffer(tier.slug);
+    if (offer) shopBySlug[tier.slug] = offer;
+  }
   const successorMachine = machine.discontinued?.successor
     ? getMachineBySlug(machine.discontinued.successor, locale)
     : undefined;
@@ -109,6 +115,7 @@ export default async function MachinePage({ params }: PageProps) {
         alternativesBySlug={alternativesBySlug}
         compareDuelsBySlug={compareDuelsBySlug}
         successor={successor}
+        shopBySlug={shopBySlug}
       />
     </>
   );

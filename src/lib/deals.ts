@@ -152,6 +152,7 @@ export interface DealsCopy {
   saving: string;
   viewProfile: string;
   viewStore: string;
+  affiliateLink: string;
   inflatedTitle: string;
   inflatedIntro: string;
   inflatedRow: string;
@@ -183,6 +184,7 @@ export const DEALS_COPY: Record<Locale, DealsCopy> = {
     saving: "Real saving",
     viewProfile: "Our review",
     viewStore: "Official store",
+    affiliateLink: "Affiliate link",
     inflatedTitle: "Crossed-out prices to ignore",
     inflatedIntro:
       "Many stores show a huge “was” price next to the sale price. On these machines it is not a price anyone paid recently:",
@@ -244,6 +246,7 @@ export const DEALS_COPY: Record<Locale, DealsCopy> = {
     saving: "Économie réelle",
     viewProfile: "Notre avis",
     viewStore: "Boutique officielle",
+    affiliateLink: "Lien affilié",
     inflatedTitle: "Les prix barrés à ignorer",
     inflatedIntro:
       "Beaucoup de boutiques affichent un énorme prix barré à côté du prix promo. Sur ces machines, personne ne l’a payé récemment :",

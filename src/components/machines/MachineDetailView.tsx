@@ -34,6 +34,7 @@ import { MachineImage } from "@/components/machines/MachineImage";
 import { brandToSlug } from "@/lib/brand-slug";
 import { formatDualPriceRange } from "@/lib/pricing";
 import type { MachineAlternative, MachineCompareDuel } from "@/lib/machine-alternatives";
+import type { ShopOffer } from "@/lib/shop-links";
 import type { Machine } from "@/types/machine";
 
 interface MachineDetailViewProps {
@@ -47,6 +48,8 @@ interface MachineDetailViewProps {
   compareDuelsBySlug: Record<string, MachineCompareDuel[]>;
   /** Replacement profile for a discontinued machine (resolved server-side) */
   successor?: { slug: string; name: string };
+  /** Official store pages per tier (resolved server-side) */
+  shopBySlug?: Record<string, ShopOffer>;
 }
 
 export function MachineDetailView({
@@ -59,6 +62,7 @@ export function MachineDetailView({
   alternativesBySlug,
   compareDuelsBySlug,
   successor,
+  shopBySlug,
 }: MachineDetailViewProps) {
   const router = useRouter();
   const m = dict.machine;
@@ -416,7 +420,13 @@ export function MachineDetailView({
             )}
           </div>
 
-          <MachineDetailPrice machine={machine} locale={locale} labels={m} variant="card" />
+          <MachineDetailPrice
+            machine={machine}
+            locale={locale}
+            labels={m}
+            variant="card"
+            shop={shopBySlug?.[machine.slug]}
+          />
 
           <div className="rounded-xl border border-stone-200 bg-white p-5 dark:border-stone-700 dark:bg-stone-900">
             <h2 className="text-sm font-semibold text-stone-900 dark:text-stone-100">

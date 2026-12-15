@@ -7,6 +7,7 @@ import { SeoFaqSection } from "@/components/seo/SeoFaqSection";
 import { isLocale, locales, type Locale } from "@/i18n/config";
 import { localizedPath } from "@/i18n/navigation";
 import { getMachineBySlug } from "@/lib/content";
+import { shopLink } from "@/lib/affiliate";
 import { DEALS, DEALS_CHECKED_ON, DEALS_COPY, INFLATED_WAS_PRICES } from "@/lib/deals";
 import { interpolate } from "@/lib/i18n-helpers";
 import { formatMoney } from "@/lib/pricing";
@@ -148,13 +149,16 @@ export default async function DealsPage({ params }: PageProps) {
                       {copy.viewProfile}
                     </LocaleLink>
                     <a
-                      href={deal.storeUrl}
+                      href={shopLink(deal.storeUrl).href}
                       target="_blank"
-                      rel="noopener noreferrer nofollow"
+                      rel={shopLink(deal.storeUrl).affiliate ? "sponsored nofollow noopener" : "noopener noreferrer nofollow"}
                       className="rounded-lg border border-stone-300 px-3.5 py-2 text-sm font-medium text-stone-700 transition hover:border-amber-400 hover:text-amber-800 dark:border-stone-600 dark:text-stone-200 dark:hover:border-amber-700 dark:hover:text-amber-300"
                     >
                       {copy.viewStore}
                     </a>
+                    {shopLink(deal.storeUrl).affiliate && (
+                      <span className="self-center text-xs text-stone-500 dark:text-stone-400">{copy.affiliateLink}</span>
+                    )}
                   </div>
                 </div>
               </div>

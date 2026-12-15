@@ -191,6 +191,13 @@ export type Dictionary = {
     notRatedYet: string;
     notRatedYetBody: string;
     discontinuedBadge: string;
+    /** Button to the official store, {brand} */
+    shopCta: string;
+    /** Under the button, plain link: {host} */
+    shopOfficial: string;
+    /** Under the button, affiliate link: {host} */
+    shopAffiliate: string;
+    shopAffiliateShort: string;
     usedMarketBadge: string;
     lastNewPrice: string;
     discontinuedTitle: string;
@@ -579,6 +586,8 @@ export type Dictionary = {
   transparencyContent: {
     affiliateTitle: string;
     affiliateBody: string;
+    /** Shown instead of affiliateBody once at least one affiliate program is live */
+    affiliateBodyActive: string;
     independenceTitle: string;
     independenceItems: string[];
     refuseTitle: string;

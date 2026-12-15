@@ -75,7 +75,9 @@ export const pagesContentEn: Pick<
   transparencyContent: {
     affiliateTitle: "Affiliate links",
     affiliateBody:
-      "Today: no affiliate links on the site. When we add purchase links, they will be clearly labeled and will not change rankings or which machines we cover.",
+      "Today: no affiliate links on the site. The \"See at…\" buttons simply lead to the brand's official store. When we add affiliate links, they will be clearly labeled and will not change rankings or which machines we cover.",
+    affiliateBodyActive:
+      "Some \"See at…\" buttons are affiliate links: if you buy after clicking, the brand pays us a small commission at no extra cost to you. These links are labeled \"Affiliate link\". They do not change scores, rankings or which machines we cover: discontinued machines and brands without an affiliate program stay on the site.",
     independenceTitle: "How we stay independent",
     independenceItems: [
       "Editorial scores are set before any monetization on a given page",

@@ -1,4 +1,5 @@
 import { LocaleLink } from "@/components/layout/LocaleLink";
+import { ShopButton } from "@/components/pricing/ShopButton";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries/types";
 import {
@@ -7,6 +8,7 @@ import {
 } from "@/lib/catalog-display";
 import type { CatalogEntry } from "@/lib/catalog-types";
 import { formatDualPriceRange } from "@/lib/pricing";
+import type { ShopOffer } from "@/lib/shop-links";
 import type { Machine } from "@/types/machine";
 
 type MachineLabels = Dictionary["machine"];
@@ -49,11 +51,14 @@ export function MachineDetailPrice({
   locale,
   labels,
   variant = "card",
+  shop,
 }: {
   machine: Machine;
   locale: Locale;
   labels: MachineLabels;
   variant?: "card" | "inline";
+  /** Official store pages for this profile, when known */
+  shop?: ShopOffer;
 }) {
   const { min, max, note } = machine.priceRange;
   const { usd, eurApprox } = formatDualPriceRange(min, max);
@@ -86,6 +91,9 @@ export function MachineDetailPrice({
         <p className="mt-2 text-xs leading-relaxed text-stone-600 dark:text-stone-400">
           {note}
         </p>
+      )}
+      {shop && !machine.discontinued && (
+        <ShopButton offer={shop} brand={machine.brand} locale={locale} labels={labels} />
       )}
       <p className="mt-3 text-xs text-stone-500 dark:text-stone-400">
         {labels.pricingNote}{" "}
