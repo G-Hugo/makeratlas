@@ -40,7 +40,7 @@ const STORE_PROGRAMS: Record<string, StoreProgram> = {
   "eu.twotrees3d.com": TWOTREES,
   "ortur.net": { network: "ref", code: "iaxnqsex" },
   "store.commarker.com": { network: "ref", code: "" },
-  "eu.gweikecloud.com": { network: "ref", code: "" },
+  "eu.gweikecloud.com": { network: "ref", code: "vqliatch" },
 };
 
 function isActive(program: StoreProgram): boolean {
