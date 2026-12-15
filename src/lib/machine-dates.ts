@@ -40,5 +40,7 @@ function formatContentDate(
     month: "long",
     year: "numeric",
     ...(hasDay ? { day: "numeric" } : {}),
+    // Dates are stored as calendar days: format them in UTC, or readers west of UTC see the day before.
+    timeZone: "UTC",
   }).format(date);
 }
