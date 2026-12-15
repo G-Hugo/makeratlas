@@ -38,7 +38,7 @@ const STORE_PROGRAMS: Record<string, StoreProgram> = {
   "eu.laserpecker.net": LASERPECKER,
   "www.twotrees3d.com": TWOTREES,
   "eu.twotrees3d.com": TWOTREES,
-  "ortur.net": { network: "ref", code: "" },
+  "ortur.net": { network: "ref", code: "iaxnqsex" },
   "store.commarker.com": { network: "ref", code: "" },
   "eu.gweikecloud.com": { network: "ref", code: "" },
 };
