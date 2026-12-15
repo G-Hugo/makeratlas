@@ -65,7 +65,7 @@ export const DEALS: Deal[] = [
     price: 1219.99,
     usualPrice: 1519.99,
     store: "Longer",
-    storeUrl: "https://www.longer3d.com/products/longer-nano-duo-ai-laser-engraver",
+    storeUrl: "https://www.longer.net/products/longer-nano-duo-ai-laser-engraver",
     configuration: { en: "Basic set", fr: "Version de base" },
   },
   {
@@ -91,7 +91,7 @@ export const DEALS: Deal[] = [
     price: 599,
     usualPrice: 680,
     store: "Longer",
-    storeUrl: "https://www.longer3d.com/products/longer-ray5-40w-laser-engraver",
+    storeUrl: "https://www.longer.net/products/longer-ray5-40w-laser-engraver",
     configuration: { en: "Basic set", fr: "Version de base" },
   },
   {
@@ -108,7 +108,7 @@ export const DEALS: Deal[] = [
     price: 359.99,
     usualPrice: 400,
     store: "Longer",
-    storeUrl: "https://www.longer3d.com/products/longer-nano-6w-12w-laser-engraving-machine",
+    storeUrl: "https://www.longer.net/products/longer-nano-6w-12w-laser-engraving-machine",
     configuration: { en: "Nano 6W, Basic set", fr: "Nano 6 W, version de base" },
   },
   {

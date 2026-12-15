@@ -22,6 +22,10 @@ const SCULPFUN: StoreProgram = { network: "awin", merchantId: 48841, approved: f
 const ATOMSTACK: StoreProgram = { network: "awin", merchantId: 42586, approved: false };
 const LASERPECKER: StoreProgram = { network: "awin", merchantId: 59557, approved: false };
 const TWOTREES: StoreProgram = { network: "awin", merchantId: 97837, approved: false };
+const CREALITY: StoreProgram = { network: "awin", merchantId: 69964, approved: false };
+
+// Awin programmes are registered on the brand's main (US) store. The EU stores are mapped to the same
+// programme: before setting approved: true, check in Awin's link builder that the EU domain is accepted.
 
 const STORE_PROGRAMS: Record<string, StoreProgram> = {
   "www.xtool.com": XTOOL,
@@ -29,10 +33,11 @@ const STORE_PROGRAMS: Record<string, StoreProgram> = {
   "fr.xtool.com": XTOOL,
   "www.sculpfun.com": SCULPFUN,
   "eu.sculpfun.com": SCULPFUN,
-  "www.longer3d.com": { network: "awin", merchantId: 75738, approved: false },
+  "www.longer.net": { network: "awin", merchantId: 75738, approved: false },
   "www.atomstack.com": ATOMSTACK,
   "eu.atomstack.com": ATOMSTACK,
-  "eu.crealityfalcon.com": { network: "awin", merchantId: 69964, approved: false },
+  "www.crealityfalcon.com": CREALITY,
+  "eu.crealityfalcon.com": CREALITY,
   "monportlaser.de": { network: "awin", merchantId: 83577, approved: false },
   "us.laserpecker.net": LASERPECKER,
   "eu.laserpecker.net": LASERPECKER,

@@ -9,7 +9,7 @@ export type ShopRegion = "us" | "eu" | "fr";
 export type ShopOffer = Partial<Record<ShopRegion, ShopLink>>;
 
 /** Stores that sell and ship to Europe from the same site: their page also serves European readers. */
-const GLOBAL_STORES = new Set(["ortur.net", "store.commarker.com", "www.longer3d.com", "www.foxalien.com"]);
+const GLOBAL_STORES = new Set(["ortur.net", "store.commarker.com", "www.longer.net", "www.foxalien.com"]);
 
 export function getShopOffer(slug: string): ShopOffer | undefined {
   const urls = (shopLinks as Record<string, Partial<Record<ShopRegion, string>>>)[slug];
