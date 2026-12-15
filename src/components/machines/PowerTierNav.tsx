@@ -50,7 +50,7 @@ export function PowerTierNav({
       >
         <div>
           <p
-            className={`text-xs font-semibold uppercase tracking-wide ${
+            className={`text-xs font-semibold ${
               isModuleLine
                 ? "text-sky-700 dark:text-sky-300"
                 : "text-amber-800 dark:text-amber-300"

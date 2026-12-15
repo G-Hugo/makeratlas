@@ -204,11 +204,18 @@ function inferFrenchFormat(machine: Machine): string {
   return "format compact";
 }
 
+/** Model names already start with the brand ("xTool M1 Ultra"): never print it twice. */
+function brandedName(machine: Machine): string {
+  return machine.name.toLowerCase().startsWith(machine.brand.toLowerCase())
+    ? machine.name
+    : `${machine.brand} ${machine.name}`;
+}
+
 function buildFrenchObjective(machine: Machine): string {
   const laser = inferFrenchLaserLabel(machine);
   const usage = inferFrenchUsage(machine);
   const format = inferFrenchFormat(machine);
-  return `${machine.brand} ${machine.name} : ${laser} pour ${usage} en ${format}`;
+  return `${brandedName(machine)} : ${laser} pour ${usage} en ${format}`;
 }
 
 function normalizeArray(values: string[], normalizer: (value: string) => string): string[] {
@@ -242,6 +249,20 @@ function normalizeModuleSystem(
   };
 }
 
+const EXAMPLE_TIME_FR: Array<[RegExp, string]> = [
+  [/^Not a cutter$/i, "Ne découpe pas"],
+  [/^N\/A$/i, "—"],
+  [/^Production sheet cut$/i, "Découpe de plaques en production"],
+  [/^Blade only \(~?(\d+) min vinyl\)$/i, "Lame seule (~$1 min sur vinyle)"],
+  [/\(several passes\)/i, "(plusieurs passes)"],
+];
+
+/** Example job durations are plain strings in the JSON: translate the few that are words. */
+function frenchExampleTime(time: string): string {
+  if (!time) return time;
+  return EXAMPLE_TIME_FR.reduce((value, [pattern, fr]) => value.replace(pattern, fr), time);
+}
+
 function normalizeSpecs(
   specs: Machine["specs"],
   textNormalizer: (value: string) => string,
@@ -257,10 +278,12 @@ function normalizeSpecs(
       engraveExample: {
         ...specs.performance.engraveExample,
         description: textNormalizer(specs.performance.engraveExample.description),
+        time: frenchExampleTime(specs.performance.engraveExample.time),
       },
       cutExample: {
         ...specs.performance.cutExample,
         description: textNormalizer(specs.performance.cutExample.description),
+        time: frenchExampleTime(specs.performance.cutExample.time),
       },
     };
   }
@@ -310,7 +333,7 @@ function sanitizeFrenchResiduals(machine: Machine): Machine {
   let localized = { ...machine };
   // Last-pass cleanup for French cards/detail pages: prevent residual English strings.
   if (looksEnglishResidue(localized.tagline)) {
-    localized.tagline = `Graveuse laser ${machine.brand} ${machine.name}`;
+    localized.tagline = `Graveuse laser ${brandedName(machine)}`;
   }
   if (looksEnglishResidue(localized.mainObjective)) {
     localized.mainObjective = buildFrenchObjective(machine);

@@ -3,6 +3,7 @@ import { BEST_OF_YEAR } from "@/lib/best-of";
 import { formatMachinePowerBubble } from "@/lib/power-display";
 import { formatMoney } from "@/lib/pricing";
 import type { Machine } from "@/types/machine";
+import { formatScore } from "@/lib/utils";
 
 /** Google shows roughly 155-160 characters of a meta description. */
 const DESCRIPTION_MAX = 158;
@@ -74,8 +75,7 @@ function duelFacts(machine: Machine, locale: Locale): string {
 }
 
 function score(machine: Machine, locale: Locale): string {
-  const value = machine.rating.overall.toFixed(1);
-  return locale === "fr" ? value.replace(".", ",") : value;
+  return formatScore(machine.rating.overall, locale);
 }
 
 export function duelMetaDescription(a: Machine, b: Machine, locale: Locale): string {

@@ -1,4 +1,5 @@
 import type { Machine, MachinePhoto } from "@/types/machine";
+import cardThumbs from "./card-thumbs.json";
 
 function heroAlt(machine: Pick<Machine, "name" | "brand">, fallback?: string): string {
   return fallback?.trim() || `${machine.name} laser engraver by ${machine.brand}`;
@@ -12,6 +13,14 @@ export function getPrimaryImage(machine: Pick<Machine, "image" | "images">): str
 /** Catalog card hero (catalogPrimary tier when present). */
 export function getCatalogCardHero(machine: Pick<Machine, "image" | "images">): string {
   return getPrimaryImage(machine);
+}
+
+/**
+ * Card photo: the main photo cropped and centred on a 4:3 white ground at a common scale
+ * (scripts/card-thumbs.mjs). Falls back to the main photo for a machine not yet processed.
+ */
+export function getCardThumb(machine: Pick<Machine, "slug" | "image" | "images">): string {
+  return (cardThumbs as Record<string, string>)[machine.slug] ?? getPrimaryImage(machine);
 }
 
 export interface MachinePhotosOptions {

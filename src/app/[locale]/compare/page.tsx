@@ -68,7 +68,7 @@ export default async function ComparePage({ params }: PageProps) {
               locale={locale}
               className="shrink-0 text-sm font-medium text-amber-700 hover:text-amber-800 dark:text-amber-400 dark:hover:text-amber-300"
             >
-              {dict.brandDuel.breadcrumb} →
+              {dict.brandDuel.breadcrumb}
             </LocaleLink>
           </div>
           <div className="mt-4 flex flex-wrap gap-2">

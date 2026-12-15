@@ -13,6 +13,8 @@ interface SearchPaletteProps {
   labels: Dictionary["search"];
 }
 
+export const OPEN_SEARCH_EVENT = "ma:open-search";
+
 const GROUP_ORDER: SearchItemKind[] = ["machine", "brand", "guide", "page"];
 const GROUP_LIMIT = 6;
 
@@ -47,8 +49,16 @@ export function SearchPalette({ locale, labels: s }: SearchPaletteProps) {
         setOpen((v) => !v);
       }
     }
+    // Other buttons (the home page search field) open the palette through this event.
+    function onOpenRequest() {
+      setOpen(true);
+    }
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    window.addEventListener(OPEN_SEARCH_EVENT, onOpenRequest);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener(OPEN_SEARCH_EVENT, onOpenRequest);
+    };
   }, []);
 
   useEffect(() => {
@@ -121,7 +131,7 @@ export function SearchPalette({ locale, labels: s }: SearchPaletteProps) {
         type="button"
         onClick={() => setOpen(true)}
         aria-label={s.open}
-        className="flex items-center gap-2 rounded-md px-2 py-1.5 text-sm font-medium text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-stone-100 sm:px-3 sm:py-2"
+        className="flex h-10 w-10 items-center justify-center gap-2 rounded-md text-sm text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-stone-100 sm:w-auto sm:justify-start sm:border sm:border-stone-200 sm:px-3 sm:hover:border-stone-400 sm:hover:bg-transparent dark:sm:border-stone-700 dark:sm:hover:border-stone-500 xl:w-52"
       >
         <svg
           aria-hidden
@@ -129,12 +139,13 @@ export function SearchPalette({ locale, labels: s }: SearchPaletteProps) {
           fill="none"
           stroke="currentColor"
           strokeWidth="2"
-          className="h-4 w-4"
+          className="h-[18px] w-[18px] shrink-0 sm:h-4 sm:w-4"
         >
           <circle cx="9" cy="9" r="6" />
           <path d="m14 14 3.5 3.5" strokeLinecap="round" />
         </svg>
-        <kbd className="hidden rounded border border-stone-300 px-1.5 py-0.5 text-[10px] font-semibold text-stone-500 dark:border-stone-600 dark:text-stone-400 lg:inline">
+        <span className="hidden xl:inline">{s.open}</span>
+        <kbd className="ml-auto hidden rounded border border-stone-200 px-1.5 py-0.5 font-sans text-[11px] text-stone-500 dark:border-stone-700 dark:text-stone-400 lg:inline">
           Ctrl K
         </kbd>
       </button>
@@ -180,7 +191,7 @@ export function SearchPalette({ locale, labels: s }: SearchPaletteProps) {
                     return (
                       <li key={`${item.kind}-${item.href}`}>
                         {isFirstOfKind && (
-                          <p className="px-3 pb-1 pt-3 text-[11px] font-semibold uppercase tracking-wide text-stone-400 dark:text-stone-500">
+                          <p className="px-3 pb-1 pt-3 text-[11px] font-semibold text-stone-400 dark:text-stone-500">
                             {groupLabels[item.kind]}
                           </p>
                         )}

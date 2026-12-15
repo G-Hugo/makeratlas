@@ -3,7 +3,9 @@ import { SearchPalette } from "@/components/search/SearchPalette";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { LocaleLink } from "./LocaleLink";
+import { localizedPath } from "@/i18n/navigation";
 import { LocaleSwitcher } from "./LocaleSwitcher";
+import { MobileMenu } from "./MobileMenu";
 import { ThemeToggle } from "./ThemeToggle";
 
 interface ChromeProps {
@@ -16,45 +18,51 @@ export function Header({ locale, dict }: ChromeProps) {
     { href: "/lasers", label: dict.nav.lasers },
     { href: "/best", label: dict.nav.bestOf },
     { href: "/finder", label: dict.nav.finder },
+    { href: "/compare", label: dict.nav.compare },
     { href: "/brands", label: dict.nav.brands },
     { href: "/guides", label: dict.nav.guides },
-    { href: "/compare", label: dict.nav.compare },
-    { href: "/about", label: dict.nav.about },
   ];
+  const menuLinks = [...navLinks, { href: "/about", label: dict.nav.about }].map((link) => ({
+    href: localizedPath(locale, link.href),
+    label: link.label,
+  }));
 
   return (
     <header className="sticky top-0 z-50 border-b border-stone-200 bg-white/95 backdrop-blur-sm dark:border-stone-800 dark:bg-stone-950/95">
-      <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:px-6 sm:py-4">
-        <LocaleLink href="/" locale={locale} className="group flex min-w-0 items-center gap-2 self-start">
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-amber-500 text-sm font-bold text-white">
+      <div className="mx-auto flex h-14 max-w-6xl items-center gap-1 px-4 sm:h-16 sm:px-6">
+        <LocaleLink
+          href="/"
+          locale={locale}
+          className="group mr-2 flex shrink-0 items-center gap-2.5 lg:mr-4"
+          title={dict.meta.siteTagline}
+        >
+          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-500 text-[13px] font-bold text-white">
             MA
           </span>
-          <div className="min-w-0">
-            <span className="block truncate text-lg font-semibold tracking-tight text-stone-900 group-hover:text-amber-700 dark:text-stone-100 dark:group-hover:text-amber-400">
-              {dict.meta.siteName}
-            </span>
-            <span className="hidden truncate text-xs text-stone-500 dark:text-stone-400 sm:block">
-              {dict.meta.siteTagline}
-            </span>
-          </div>
+          <span className="text-[17px] font-semibold tracking-tight text-stone-900 group-hover:text-amber-700 dark:text-stone-100 dark:group-hover:text-amber-400">
+            {dict.meta.siteName}
+          </span>
         </LocaleLink>
-        <nav className="-mx-1 flex flex-wrap items-center gap-1 sm:mx-0 sm:justify-end sm:gap-2">
+        <nav aria-label={locale === "fr" ? "Menu principal" : "Main menu"} className="hidden items-center gap-0.5 lg:flex">
           {navLinks.map((link) => (
             <LocaleLink
               key={link.href}
               href={link.href}
               locale={locale}
-              className="rounded-md px-2 py-1.5 text-sm font-medium text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-stone-100 sm:px-3 sm:py-2"
+              className="rounded-md px-2.5 py-2 text-[15px] text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-stone-100"
             >
               {link.label}
             </LocaleLink>
           ))}
+        </nav>
+        <div className="ml-auto flex items-center sm:gap-1">
           <SearchPalette locale={locale} labels={dict.search} />
-          <ThemeToggle labels={dict.theme} />
           <Suspense fallback={null}>
             <LocaleSwitcher locale={locale} labels={dict.localeSwitcher} />
           </Suspense>
-        </nav>
+          <ThemeToggle labels={dict.theme} />
+          <MobileMenu links={menuLinks} openLabel={dict.nav.menuOpen} closeLabel={dict.nav.menuClose} />
+        </div>
       </div>
     </header>
   );
@@ -71,7 +79,7 @@ function FooterLinkGroup({
 }) {
   return (
     <div>
-      <p className="text-xs font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400">
+      <p className="text-sm font-semibold text-stone-900 dark:text-stone-100">
         {title}
       </p>
       <ul className="mt-3 space-y-2">

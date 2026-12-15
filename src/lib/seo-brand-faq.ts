@@ -5,6 +5,7 @@ import { interpolate } from "@/lib/i18n-helpers";
 import type { ResolvedBrandDuel } from "@/lib/compare-brand-duels";
 import { formatPriceRange } from "@/lib/pricing";
 import type { BrandProfile } from "@/types/brand";
+import { formatScore } from "@/lib/utils";
 
 function priceRange(brand: BrandProfile, locale: Locale): string {
   return formatPriceRange(
@@ -47,12 +48,12 @@ export function buildBrandDuelFaq(
   items.push({
     question: interpolate(c.faqWhichBrandQ, names),
     answer: scoresEqual
-      ? interpolate(c.faqWhichBrandTieA, { score: scoreA.toFixed(1) })
+      ? interpolate(c.faqWhichBrandTieA, { score: formatScore(scoreA, locale) })
       : interpolate(c.faqWhichBrandA, {
           winner: winner.name,
           loser: loser.name,
-          wScore: wScore.toFixed(1),
-          lScore: lScore.toFixed(1),
+          wScore: formatScore(wScore, locale),
+          lScore: formatScore(lScore, locale),
         }),
   });
 
@@ -118,7 +119,7 @@ export function buildBrandDuelChoices(
       reasons.push(interpolate(c.reasonBreadth, { types: brand.laserTypes.length }));
     }
     if (score > otherScore) {
-      reasons.push(interpolate(c.reasonAvgScore, { score: score.toFixed(1) }));
+      reasons.push(interpolate(c.reasonAvgScore, { score: formatScore(score, locale) }));
     }
     if (brand.lineCount > other.lineCount) {
       reasons.push(interpolate(c.reasonCatalog, { count: brand.lineCount }));

@@ -5,6 +5,7 @@ import { interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
 import { formatPriceRange } from "@/lib/pricing";
 import type { BrandProfile } from "@/types/brand";
 import type { LaserType } from "@/types/machine";
+import { formatScore } from "@/lib/utils";
 
 interface BrandVersusTableProps {
   duel: ResolvedBrandDuel;
@@ -65,7 +66,7 @@ function buildRows(duel: ResolvedBrandDuel, locale: Locale, dict: Dictionary): C
     },
     {
       label: c.rowAvgScore,
-      values: [`${duel.avgScores[0].toFixed(1)}/10`, `${duel.avgScores[1].toFixed(1)}/10`],
+      values: [`${formatScore(duel.avgScores[0], locale)}/10`, `${formatScore(duel.avgScores[1], locale)}/10`],
       winner: pickWinner(["", ""], duel.avgScores),
     },
   ];

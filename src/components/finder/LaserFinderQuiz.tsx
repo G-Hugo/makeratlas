@@ -9,7 +9,7 @@ import type { FinderMachine } from "@/lib/finder";
 import { interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
 import { serializeCompareIds } from "@/lib/machine-compare";
 import { formatPriceRange } from "@/lib/pricing";
-import { ratingColor } from "@/lib/utils";
+import { formatScore, ratingColor } from "@/lib/utils";
 
 type Usage = "engrave" | "cut" | "both";
 type Materials = "wood" | "acrylic" | "metal" | "mixed";
@@ -177,7 +177,7 @@ export function LaserFinderQuiz({ machines, locale, dict }: LaserFinderQuizProps
     return (
       <div className="mx-auto max-w-xl rounded-2xl border border-stone-200 bg-white p-6 shadow-sm dark:border-stone-700 dark:bg-stone-900 sm:p-8">
         <div className="flex items-center justify-between gap-2">
-          <p className="text-xs font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400">
+          <p className="text-xs font-semibold text-stone-500 dark:text-stone-400">
             {interpolate(f.stepLabel, { step: step + 1, total: steps.length })}
           </p>
           <div className="flex gap-1" aria-hidden>
@@ -289,7 +289,7 @@ export function LaserFinderQuiz({ machines, locale, dict }: LaserFinderQuizProps
                       {machine.name}
                     </LocaleLink>
                     <span className={`text-lg font-bold ${ratingColor(machine.rating.overall)}`}>
-                      {machine.rating.overall.toFixed(1)}
+                      {formatScore(machine.rating.overall, locale)}
                     </span>
                   </div>
                   <p className="text-xs text-stone-500 dark:text-stone-400">
@@ -310,7 +310,7 @@ export function LaserFinderQuiz({ machines, locale, dict }: LaserFinderQuizProps
                     locale={locale}
                     className="mt-auto pt-2 text-sm font-medium text-amber-700 hover:underline dark:text-amber-400"
                   >
-                    {dict.brands.flagshipCta} →
+                    {dict.brands.flagshipCta}
                   </LocaleLink>
                 </div>
               </div>

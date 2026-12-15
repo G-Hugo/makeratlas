@@ -31,11 +31,11 @@ export function CatalogCardPrice({
   return (
     <div className={className}>
       {estimated && (
-        <p className="text-[11px] font-medium uppercase tracking-wide text-sky-700 dark:text-sky-400">
+        <p className="text-[11px] font-medium text-sky-700 dark:text-sky-400">
           {locale === "fr" ? "Prix estimé" : "Estimated price"}
         </p>
       )}
-      <p className="text-sm font-semibold text-stone-900 dark:text-stone-100">{primary}</p>
+      <p className="text-base font-bold tabular-nums text-stone-900 dark:text-stone-100">{primary}</p>
       {secondary && (
         <p className="text-xs text-stone-500 dark:text-stone-400">{secondary}</p>
       )}
@@ -63,7 +63,7 @@ export function MachineDetailPrice({
   if (variant === "inline") {
     return (
       <div>
-        <p className="text-xs font-medium uppercase tracking-wide text-stone-500 dark:text-stone-400">
+        <p className="text-xs font-medium text-stone-500 dark:text-stone-400">
           {labels.price}
         </p>
         <p className="mt-0.5 text-2xl font-bold text-stone-900 dark:text-stone-100">{primary}</p>
@@ -77,7 +77,7 @@ export function MachineDetailPrice({
 
   return (
     <div className="rounded-xl border border-stone-200 bg-white p-6 dark:border-stone-700 dark:bg-stone-900">
-      <p className="text-xs font-medium uppercase tracking-wide text-stone-500 dark:text-stone-400">
+      <p className="text-xs font-medium text-stone-500 dark:text-stone-400">
         {labels.price}
       </p>
       <p className="mt-1 text-2xl font-bold text-stone-900 dark:text-stone-100">{primary}</p>

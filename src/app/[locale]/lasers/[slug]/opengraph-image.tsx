@@ -38,7 +38,7 @@ export default async function Image({ params }: ImageProps) {
     machine.priceRange.min,
     machine.priceRange.max,
     locale === "fr" ? "EUR" : "USD",
-  );
+  ).replace(/[\u202f\u00a0]/g, " "); // the share-image font has no narrow no-break space
   const meta = [
     machine.brand,
     laserTypeLabelLocalized(machine.laserType, dict),

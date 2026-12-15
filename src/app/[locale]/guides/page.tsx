@@ -162,7 +162,7 @@ export default async function GuidesPage({ params }: PageProps) {
                   locale={locale}
                   className="rounded-xl border border-stone-200 bg-white p-6 shadow-sm transition hover:border-amber-300 dark:border-stone-700 dark:bg-stone-900 dark:hover:border-amber-600"
                 >
-                  <p className="text-xs font-medium uppercase tracking-wide text-amber-700 dark:text-amber-400">
+                  <p className="text-xs font-medium text-amber-700 dark:text-amber-400">
                     {guideCategoryLabel(guide.category, dict)} · {guide.readTime}
                   </p>
                   <h3 className="mt-2 text-xl font-semibold text-stone-900 dark:text-stone-100">

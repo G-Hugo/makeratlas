@@ -21,14 +21,17 @@ export function laserTypeSlug(type: string): string {
   return type;
 }
 
-export function ratingColor(score: number): string {
-  if (score >= 8.5) return "text-emerald-600 dark:text-emerald-400";
-  if (score >= 7) return "text-amber-600 dark:text-amber-400";
-  return "text-red-600 dark:text-red-400";
+/** One colour for every score: 8.4 and 8.5 must not look like "average" and "good". */
+/** Score out of 10 with one decimal, written the local way ("8,7" in French). */
+export function formatScore(score: number, locale: string): string {
+  const value = score.toFixed(1);
+  return locale === "fr" ? value.replace(".", ",") : value;
 }
 
-export function ratingBarColor(score: number): string {
-  if (score >= 8.5) return "bg-emerald-500 dark:bg-emerald-400";
-  if (score >= 7) return "bg-amber-500 dark:bg-amber-400";
-  return "bg-red-500 dark:bg-red-400";
+export function ratingColor(_score: number): string {
+  return "text-stone-900 dark:text-stone-100";
+}
+
+export function ratingBarColor(_score: number): string {
+  return "bg-amber-500 dark:bg-amber-400";
 }

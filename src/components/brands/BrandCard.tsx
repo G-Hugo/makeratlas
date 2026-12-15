@@ -61,7 +61,7 @@ export function BrandCard({ brand, locale, dict }: BrandCardProps) {
         </div>
       )}
       <p className="mt-4 text-sm font-medium text-amber-700 group-hover:underline dark:text-amber-400">
-        {b.viewBrand} →
+        {b.viewBrand}
       </p>
     </LocaleLink>
   );

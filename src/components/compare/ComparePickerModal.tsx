@@ -1,10 +1,12 @@
 "use client";
 
 import { useEffect, useMemo, useRef } from "react";
+import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { interpolate } from "@/lib/i18n-helpers";
 import { normalizeBrandName } from "@/lib/brand-slug";
 import type { Machine } from "@/types/machine";
+import { formatScore } from "@/lib/utils";
 
 const PICKER_RESULT_LIMIT = 50;
 
@@ -29,6 +31,7 @@ interface ComparePickerModalProps {
   query: string;
   setQuery: (q: string) => void;
   dict: Dictionary;
+  locale: Locale;
   replacing?: Machine | null;
   onPick: (slug: string) => void;
   onClose: () => void;
@@ -41,6 +44,7 @@ export function ComparePickerModal({
   query,
   setQuery,
   dict,
+  locale,
   replacing,
   onPick,
   onClose,
@@ -154,7 +158,7 @@ export function ComparePickerModal({
           )}
 
           <div className="mt-4">
-            <p className="text-[10px] font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400">
+            <p className="text-[10px] font-semibold text-stone-500 dark:text-stone-400">
               {c.pickerBrandsLabel}
             </p>
             <div className="mt-2 flex max-h-28 flex-wrap gap-1.5 overflow-y-auto">
@@ -193,7 +197,7 @@ export function ComparePickerModal({
                       </span>
                       <span className="text-xs text-stone-500">
                         {m.brand}
-                        {m.powerRating ? ` · ${m.powerRating}` : ""} · {m.rating.overall.toFixed(1)}
+                        {m.powerRating ? ` · ${m.powerRating}` : ""} · {formatScore(m.rating.overall, locale)}
                       </span>
                     </span>
                   </button>

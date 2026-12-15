@@ -11,7 +11,7 @@ export function PageHeader({ title, description, eyebrow, children }: PageHeader
   return (
     <header className="max-w-3xl">
       {eyebrow && (
-        <p className="text-sm font-semibold uppercase tracking-wide text-amber-700 dark:text-amber-400">{eyebrow}</p>
+        <p className="text-sm font-semibold text-amber-700 dark:text-amber-400">{eyebrow}</p>
       )}
       <h1
         className={`font-bold tracking-tight text-stone-900 dark:text-stone-100 ${eyebrow ? "mt-2" : ""} text-3xl sm:text-4xl`}

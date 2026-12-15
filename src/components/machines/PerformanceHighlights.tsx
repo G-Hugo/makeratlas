@@ -34,7 +34,7 @@ export function PerformanceHighlights({
         )}
         <div className="mt-4 grid gap-2 sm:grid-cols-3">
           <div className="rounded-md border border-amber-200 bg-amber-50/80 px-3 py-2 dark:border-amber-900 dark:bg-amber-950/40">
-            <p className="text-[11px] font-medium uppercase tracking-wide text-amber-800 dark:text-amber-300">
+            <p className="text-[11px] font-medium text-amber-800 dark:text-amber-300">
               {labels.spotSize}
             </p>
             <p className="mt-0.5 text-sm font-bold text-stone-900 dark:text-stone-100">
@@ -87,7 +87,7 @@ export function PerformanceHighlights({
 
   return (
     <section className="rounded-xl border-2 border-amber-300 bg-gradient-to-br from-amber-50 to-white p-6 shadow-sm dark:border-amber-800 dark:from-amber-950/40 dark:to-stone-900">
-      <p className="text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">
+      <p className="text-xs font-bold text-amber-800 dark:text-amber-300">
         {labels.performanceWhatFor}
       </p>
       <p className="mt-3 text-lg font-semibold leading-snug text-stone-900 dark:text-stone-100">

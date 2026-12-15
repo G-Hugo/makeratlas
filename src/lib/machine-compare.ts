@@ -5,6 +5,7 @@ import { formatMachineLaserLabel } from "@/lib/laser-capabilities";
 import { getMachineWorkFocus } from "@/lib/machine-work-focus";
 import { formatDualPriceRange } from "@/lib/pricing";
 import type { Machine } from "@/types/machine";
+import { formatScore } from "@/lib/utils";
 
 export const MAX_COMPARE_MACHINES = 4;
 export const MIN_COMPARE_MACHINES = 2;
@@ -156,7 +157,7 @@ export function buildMachineCompareSections(
         `score-${key}`,
         label,
         // Announced machines are not scored yet.
-        machines.map((m) => ({ text: m.announced ? "—" : m.rating[key].toFixed(1) })),
+        machines.map((m) => ({ text: m.announced ? "—" : formatScore(m.rating[key], locale) })),
         numericValues(machines, (m) => (m.announced ? null : m.rating[key])),
         "higher",
       ),

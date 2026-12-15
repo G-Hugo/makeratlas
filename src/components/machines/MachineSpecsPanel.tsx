@@ -38,7 +38,7 @@ function SpecRow({ label, primary, secondary, layout = "inline" }: SpecRowProps)
   if (layout === "stacked") {
     return (
       <div className="border-b border-stone-100 py-3 last:border-b-0 dark:border-stone-800">
-        <dt className="text-xs font-medium uppercase tracking-wide text-stone-500 dark:text-stone-400">
+        <dt className="text-xs font-medium text-stone-500 dark:text-stone-400">
           {label}
         </dt>
         <dd className="mt-1.5 text-sm font-medium leading-snug text-stone-900 dark:text-stone-100">
@@ -72,7 +72,7 @@ function SpecGroup({ title, children }: { title?: string; children: ReactNode })
   return (
     <div>
       {title && (
-        <h3 className="mb-1 text-xs font-semibold uppercase tracking-wide text-stone-400 dark:text-stone-500">
+        <h3 className="mb-1 text-xs font-semibold text-stone-400 dark:text-stone-500">
           {title}
         </h3>
       )}
@@ -102,7 +102,7 @@ export function MachineAtAGlance({ specs, labels, powerLabel }: MachineQuickSpec
 
   return (
     <div>
-      <p className="text-xs font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400">
+      <p className="text-xs font-semibold text-stone-500 dark:text-stone-400">
         {labels.atAGlance}
       </p>
       <dl className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4">
@@ -111,7 +111,7 @@ export function MachineAtAGlance({ specs, labels, powerLabel }: MachineQuickSpec
             key={chip.label}
             className="rounded-lg border border-stone-200 bg-white px-2.5 py-2 dark:border-stone-700 dark:bg-stone-950"
           >
-            <dt className="text-[10px] font-medium uppercase tracking-wide text-stone-500 dark:text-stone-400">
+            <dt className="text-[10px] font-medium text-stone-500 dark:text-stone-400">
               {chip.label}
             </dt>
             <dd className="mt-0.5 text-sm font-semibold leading-snug text-stone-900 dark:text-stone-100">

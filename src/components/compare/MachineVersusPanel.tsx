@@ -12,7 +12,7 @@ import {
   MIN_COMPARE_MACHINES,
   buildMachineCompareSections,
 } from "@/lib/machine-compare";
-import { ratingColor } from "@/lib/utils";
+import { formatScore, ratingColor } from "@/lib/utils";
 import type { Machine } from "@/types/machine";
 
 const LABEL_COL = "minmax(8.5rem, 10rem)";
@@ -75,11 +75,13 @@ function setupSlotColumns() {
 
 function VersusEmptyState({
   dict,
+  locale,
   machines,
   selectedSlugs,
   onQuickAdd,
 }: {
   dict: Dictionary;
+  locale: Locale;
   machines: Machine[];
   selectedSlugs: Set<string>;
   onQuickAdd: (slug: string) => void;
@@ -100,7 +102,7 @@ function VersusEmptyState({
   return (
     <div className="border-t border-stone-200 bg-gradient-to-br from-stone-50 via-amber-50/40 to-stone-50 px-4 py-10 dark:border-stone-800 dark:from-stone-950 dark:via-amber-950/20 dark:to-stone-950 sm:px-8">
       <div className="mx-auto max-w-2xl text-center">
-        <p className="text-xs font-bold uppercase tracking-widest text-amber-700 dark:text-amber-400">
+        <p className="text-xs font-bold text-amber-700 dark:text-amber-400">
           {interpolate(c.browseSelectedBar, { count: selectedSlugs.size, max: MAX_COMPARE_MACHINES })}
         </p>
         <h3 className="mt-2 text-xl font-semibold text-stone-900 dark:text-stone-100">
@@ -123,7 +125,7 @@ function VersusEmptyState({
         <div className="space-y-2.5">
           {previewSections.map((title) => (
             <div key={title}>
-              <p className="mb-1.5 text-[10px] font-bold uppercase tracking-wide text-amber-800/70 dark:text-amber-300/70">
+              <p className="mb-1.5 text-[10px] font-bold text-amber-800/70 dark:text-amber-300/70">
                 {title}
               </p>
               <div className="grid grid-cols-[5rem_1fr_1fr] gap-2">
@@ -138,7 +140,7 @@ function VersusEmptyState({
 
       {quickPicks.length > 0 && (
         <div className="mx-auto mt-8 max-w-3xl">
-          <p className="text-center text-xs font-semibold uppercase tracking-wide text-stone-500 dark:text-stone-400">
+          <p className="text-center text-xs font-semibold text-stone-500 dark:text-stone-400">
             {c.versusQuickPicks}
           </p>
           <div className="mt-3 flex flex-wrap justify-center gap-2">
@@ -151,7 +153,7 @@ function VersusEmptyState({
               >
                 {m.name}
                 <span className={`ml-1.5 text-xs ${ratingColor(m.rating.overall)}`}>
-                  {m.rating.overall.toFixed(1)}
+                  {formatScore(m.rating.overall, locale)}
                 </span>
               </button>
             ))}
@@ -240,7 +242,7 @@ function SetupSlotCard({
       </LocaleLink>
       <div className="flex flex-1 flex-col gap-0.5 p-3">
         <p className={`text-xl font-bold leading-none ${ratingColor(machine.rating.overall)}`}>
-          {machine.rating.overall.toFixed(1)}
+          {formatScore(machine.rating.overall, locale)}
         </p>
         <LocaleLink
           href={`/lasers/${machine.slug}`}
@@ -298,7 +300,7 @@ function CompareHeaderSlot({
       </LocaleLink>
       <div className="flex flex-1 flex-col gap-0.5 p-2.5">
         <p className={`text-lg font-bold leading-none ${ratingColor(machine.rating.overall)}`}>
-          {machine.rating.overall.toFixed(1)}
+          {formatScore(machine.rating.overall, locale)}
         </p>
         <LocaleLink
           href={`/lasers/${machine.slug}`}
@@ -444,6 +446,7 @@ export function MachineVersusPanel({
           </div>
           <VersusEmptyState
             dict={dict}
+            locale={locale}
             machines={machines}
             selectedSlugs={selectedSlugs}
             onQuickAdd={addMachine}
@@ -487,7 +490,7 @@ export function MachineVersusPanel({
                 className="border-b border-stone-200 bg-stone-50 px-4 py-2.5 dark:border-stone-800 dark:bg-stone-950"
                 style={{ gridColumn: "1 / -1" }}
               >
-                <p className="text-xs font-bold uppercase tracking-widest text-stone-500 dark:text-stone-400">
+                <p className="text-xs font-bold text-stone-500 dark:text-stone-400">
                   {c.versusSpecsHeading}
                 </p>
               </div>
@@ -495,7 +498,7 @@ export function MachineVersusPanel({
               {sections.map((section) => (
                 <div key={section.id} className="contents">
                   <div
-                    className="border-y border-amber-200/80 bg-amber-50/90 px-4 py-2.5 text-xs font-bold uppercase tracking-widest text-amber-900 dark:border-amber-900/40 dark:bg-amber-950/40 dark:text-amber-200"
+                    className="border-y border-amber-200/80 bg-amber-50/90 px-4 py-2.5 text-xs font-bold text-amber-900 dark:border-amber-900/40 dark:bg-amber-950/40 dark:text-amber-200"
                     style={{ gridColumn: "1 / -1" }}
                   >
                     {section.title}
@@ -536,7 +539,7 @@ export function MachineVersusPanel({
                             }`}
                           >
                             {isWinner && (
-                              <span className="mb-1.5 inline-block rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">
+                              <span className="mb-1.5 inline-block rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-bold text-white">
                                 {c.winnerBadge}
                               </span>
                             )}
@@ -564,6 +567,7 @@ export function MachineVersusPanel({
         query={query}
         setQuery={setQuery}
         dict={dict}
+        locale={locale}
         replacing={replacingMachine}
         onPick={handlePick}
         onClose={closePicker}

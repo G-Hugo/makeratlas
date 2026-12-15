@@ -21,7 +21,7 @@ import { serializeCompareIds } from "@/lib/machine-compare";
 import { getDuelNote } from "@/lib/duel-notes";
 import { buildDuelFaq } from "@/lib/seo-faq";
 import { buildPageMetadata, type AppPath } from "@/lib/seo";
-import { ratingColor } from "@/lib/utils";
+import { formatScore, ratingColor } from "@/lib/utils";
 import type { Machine } from "@/types/machine";
 
 interface PageProps {
@@ -72,7 +72,7 @@ function DuelHeroCard({
           </p>
         ) : (
           <p className={`text-2xl font-bold leading-none ${ratingColor(machine.rating.overall)}`}>
-            {machine.rating.overall.toFixed(1)}
+            {formatScore(machine.rating.overall, locale)}
           </p>
         )}
         <LocaleLink
@@ -93,7 +93,7 @@ function DuelHeroCard({
           locale={locale}
           className="mt-auto pt-3 text-sm font-medium text-amber-700 hover:underline dark:text-amber-400"
         >
-          {dict.brands.flagshipCta} →
+          {dict.brands.flagshipCta}
         </LocaleLink>
       </div>
     </div>
@@ -170,7 +170,7 @@ export default async function CompareDuelPage({ params }: PageProps) {
         <DuelHeroCard machine={a} locale={locale} dict={dict} />
         <DuelHeroCard machine={b} locale={locale} dict={dict} />
         <span
-          className="absolute left-1/2 top-24 z-10 hidden h-12 w-12 -translate-x-1/2 items-center justify-center rounded-full border-4 border-white bg-stone-900 text-sm font-black uppercase text-white shadow-lg dark:border-stone-950 dark:bg-amber-500 dark:text-stone-950 sm:flex"
+          className="absolute left-1/2 top-24 z-10 hidden h-12 w-12 -translate-x-1/2 items-center justify-center rounded-full border-4 border-white bg-stone-900 text-sm font-black text-white shadow-lg dark:border-stone-950 dark:bg-amber-500 dark:text-stone-950 sm:flex"
           aria-hidden
         >
           vs

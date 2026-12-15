@@ -5,17 +5,15 @@ import type { Dictionary } from "@/i18n/get-dictionary";
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import type { CatalogEntry } from "@/lib/catalog-types";
 import { MachineImage } from "@/components/machines/MachineImage";
-import { MachineWorkFocusBadge } from "@/components/machines/MachineWorkFocusBadge";
 import { PowerTierChips } from "@/components/machines/PowerTierChips";
 import { getTierChipVariant } from "@/lib/catalog-display";
 import { formatMachinePowerBubble } from "@/lib/power-display";
 import { formatMachineLaserLabel } from "@/lib/laser-capabilities";
 import { interpolate } from "@/lib/i18n-helpers";
 import { MAX_COMPARE_MACHINES } from "@/lib/machine-compare";
-import { getCatalogCardHero } from "@/lib/machine-images";
-import { getMachineWorkFocus } from "@/lib/machine-work-focus";
-import { ratingColor } from "@/lib/utils";
+import { getCardThumb } from "@/lib/machine-images";
 import { CatalogCardPrice } from "@/components/pricing/MachinePrice";
+import { formatScore } from "@/lib/utils";
 
 interface MachineCardProps {
   entry: CatalogEntry;
@@ -29,39 +27,21 @@ interface MachineCardProps {
   onToggleCompare?: (slug: string) => void;
 }
 
-function cleanFrenchBubbleText(value: string): string {
-  return value
-    .replace(/\bFiber\b/g, "Fibre")
-    .replace(/\bfiber\b/g, "fibre")
-    .replace(/\bCO2\b/g, "CO₂")
-    .replace(/\binfrared\b/gi, "infrarouge")
-    .replace(/\bhybrid\b/gi, "hybride")
-    .replace(/\bconsumer rated\b/gi, "")
-    .replace(/\bverify sku\b/gi, "")
-    .replace(/\btypical sku\b/gi, "")
-    .replace(/\bclaimed\b/gi, "")
-    .replace(/\boptical output\b/gi, "")
-    .replace(/\bsticker makers?\b/gi, "Créateurs de stickers")
-    .replace(/\bcrafters?\b/gi, "Créateurs")
-    .replace(/\bmixed media\b/gi, "Multi-matériaux")
-    .replace(/\bsign shops?\b/gi, "Ateliers d'enseignes")
-    .replace(/\betsy sellers?\b/gi, "Vendeurs Etsy")
-    .replace(/\bsmall business\b/gi, "Petite entreprise")
-    .replace(/\bbatch production\b/gi, "Production en série")
-    .replace(/\bheavy cutting\b/gi, "Découpe intensive")
-    .replace(/\blarge panels\b/gi, "Grands panneaux")
-    .replace(/\(\s*[^)]*(consumer rated|verify sku|typical sku|claimed|optical output)[^)]*\)/gi, "")
-    .replace(/\s{2,}/g, " ")
-    .replace(/\(\s*\)/g, "")
-    .replace(/[;,]\s*$/g, "")
-    .trim();
-}
-
 const cardShellClassName =
-  "group relative flex scroll-mt-24 flex-col overflow-hidden rounded-2xl border border-stone-200/90 bg-white shadow-sm ring-1 ring-stone-900/5 transition duration-200 hover:-translate-y-1 hover:border-amber-300/80 hover:shadow-xl hover:ring-amber-200/60 dark:border-stone-700 dark:bg-stone-900 dark:ring-stone-950/50 dark:hover:border-amber-500/40 dark:hover:ring-amber-500/20";
+  "group relative grid scroll-mt-24 grid-cols-[112px_minmax(0,1fr)] overflow-hidden rounded-md sm:flex sm:flex-col border border-stone-200 bg-white transition hover:border-stone-400 dark:border-stone-700 dark:bg-stone-900 dark:hover:border-stone-500";
 
 const profileLinkClassName =
-  "block transition duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500";
+  "block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500";
+
+/** "Hybrid (diode + IR)" → "hybrid (diode + IR)" after a comma; leaves "CO₂", "UV" alone. */
+function lowerFirst(label: string): string {
+  return /^[A-Z][a-zà-ÿ]/.test(label) ? label[0].toLowerCase() + label.slice(1) : label;
+}
+
+/** Keeps "220 × 220 mm" and "10 W" on one line. */
+function keepTogether(text: string): string {
+  return text.replace(/(\d) (×|mm|W\b)/g, "$1\u00a0$2").replace(/× (\d)/g, "×\u00a0$1");
+}
 
 export function MachineCard({
   entry,
@@ -74,186 +54,130 @@ export function MachineCard({
 }: MachineCardProps) {
   const { primary, powerTiers, displayName } = entry;
   const multiTier = powerTiers.length > 1;
-  const workFocus = getMachineWorkFocus(primary);
-  const profileLabel = locale === "fr" ? "Voir la fiche" : "View profile";
   const tierChipVariant = multiTier ? getTierChipVariant(powerTiers) : "power";
   const moduleBadgeLabel =
     locale === "fr" ? "Modules interchangeables" : "Interchangeable modules";
-  const releaseLabel = primary.releaseDate
-    ? primary.releaseDate.slice(0, 4)
-    : dict.lasers.releaseUnknown;
   const workAreaLabel = primary.specs.workArea.split(" (")[0];
   const powerBubbleLabel = formatMachinePowerBubble(primary, locale);
-  const cardHeroSrc = getCatalogCardHero(primary);
-  const cardImageClassName =
-    primary.slug === "acmer-p3"
-      ? "object-contain p-1 transition duration-300 group-hover:scale-[1.01]"
-      : undefined;
+  const cardPhoto = getCardThumb(primary);
   const detailHref = `/lasers/${primary.slug}`;
   const saveScroll = onBeforeNavigate
     ? () => onBeforeNavigate(primary.slug)
     : undefined;
+  const scoreLabel = formatScore(primary.rating.overall, locale);
+  const status = primary.announced
+    ? { label: dict.machine.announcedBadge, className: "text-sky-800" }
+    : primary.discontinued
+      ? { label: dict.machine.discontinuedBadge, className: "text-stone-700" }
+      : null;
 
   return (
-    <article
-      id={`catalog-card-${primary.slug}`}
-      className={cardShellClassName}
-    >
-      <div className="h-1 w-full bg-gradient-to-r from-amber-300 via-orange-300 to-rose-300" />
+    <article id={`catalog-card-${primary.slug}`} className={cardShellClassName}>
       <LocaleLink
         href={detailHref}
         locale={locale}
         onClick={saveScroll}
-        className={`${profileLinkClassName} relative overflow-hidden`}
+        className={`${profileLinkClassName} relative border-r border-stone-200 bg-white dark:border-stone-700 sm:border-b sm:border-r-0`}
+        tabIndex={-1}
+        aria-hidden
       >
         <MachineImage
           machine={primary}
-          heroSrc={`${cardHeroSrc}?card=9`}
-          imageKey={`${primary.slug}:${cardHeroSrc}:card9`}
-          qualityClassName={cardImageClassName}
-          className="aspect-[4/3] w-full transition duration-300 group-hover:scale-[1.02]"
+          heroSrc={cardPhoto}
+          imageKey={`${primary.slug}:${cardPhoto}`}
+          qualityClassName="object-contain"
+          className="h-full min-h-28 w-full sm:aspect-[4/3] sm:h-auto"
           sizes="(max-width: 640px) 100vw, 33vw"
         />
-        <div
-          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-stone-950/25 via-transparent to-transparent"
-          aria-hidden
-        />
-        <div className="absolute left-3 top-3 flex flex-col items-start gap-1.5">
-          <MachineWorkFocusBadge focus={workFocus} workFocusDict={dict.workFocus} />
-          {primary.announced && (
-            <span className="rounded-full bg-sky-700/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-white shadow-md">
-              {dict.machine.announcedBadge}
-            </span>
-          )}
-          {primary.discontinued && (
-            <span className="rounded-full bg-stone-800/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-white shadow-md">
-              {dict.machine.discontinuedBadge}
-            </span>
-          )}
-        </div>
-        {!primary.announced && <div
-          className={`absolute right-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-sm font-bold shadow-md ring-1 ring-stone-900/10 backdrop-blur-sm dark:bg-stone-950/92 dark:ring-stone-600/40 ${ratingColor(primary.rating.overall)}`}
-        >
-          {primary.rating.overall.toFixed(1)}
-        </div>}
-        <div className="absolute bottom-3 left-3 right-3 flex flex-wrap gap-1.5">
-          <span className="inline-flex max-w-full items-center gap-1 rounded-full bg-white/95 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-stone-800 shadow-md ring-1 ring-stone-900/10 backdrop-blur-sm dark:bg-stone-950/92 dark:text-stone-100 dark:ring-stone-600/40">
-            <span className="text-stone-600 dark:text-stone-300">{primary.brand}</span>
-            <span className="text-stone-300 dark:text-stone-600" aria-hidden>
-              ·
-            </span>
-            <span>{formatMachineLaserLabel(primary, locale)}</span>
+        {status && (
+          <span
+            className={`absolute left-2.5 top-2.5 hidden rounded border border-stone-300 bg-white px-2 py-0.5 text-[13px] ${status.className}`}
+          >
+            {status.label}
           </span>
-        </div>
+        )}
       </LocaleLink>
 
-      <div className="flex flex-1 flex-col gap-3 p-4 sm:p-5">
-        <div>
-          <div className="flex items-start justify-between gap-2">
-            <LocaleLink
-              href={detailHref}
+      <div className="flex flex-1 flex-col gap-1 p-3 sm:gap-1.5 sm:p-4">
+        {status && <p className={`text-[13px] sm:hidden ${status.className} dark:text-stone-300`}>{status.label}</p>}
+        <p className="text-[13px] text-stone-600 dark:text-stone-400">
+          {primary.brand}, {lowerFirst(formatMachineLaserLabel(primary, locale))}
+        </p>
+        <div className="flex items-baseline justify-between gap-3">
+          <LocaleLink
+            href={detailHref}
+            locale={locale}
+            onClick={saveScroll}
+            className={`${profileLinkClassName} min-w-0`}
+          >
+            <h3 className="text-base font-semibold leading-snug sm:text-lg text-stone-900 group-hover:text-amber-800 dark:text-stone-100 dark:group-hover:text-amber-400">
+              {displayName}
+            </h3>
+          </LocaleLink>
+          {!primary.announced && (
+            <p className="shrink-0 text-lg font-bold tabular-nums sm:text-xl text-stone-900 dark:text-stone-100">
+              {scoreLabel}
+              <span className="text-[13px] font-normal text-stone-500 dark:text-stone-400">/10</span>
+            </p>
+          )}
+        </div>
+        {multiTier ? (
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <PowerTierChips
+              tiers={powerTiers}
+              linkable
+              variant={tierChipVariant}
+              size="sm"
               locale={locale}
-              onClick={saveScroll}
-              className={`${profileLinkClassName} min-w-0 flex-1`}
+              onTierNavigate={onBeforeNavigate}
+            />
+            {tierChipVariant === "module" && (
+              <span className="text-[13px] text-stone-600 dark:text-stone-400">{moduleBadgeLabel}</span>
+            )}
+          </div>
+        ) : (
+          <p className="text-sm text-stone-800 dark:text-stone-200">
+            {keepTogether(`${powerBubbleLabel}, ${workAreaLabel}`)}
+          </p>
+        )}
+        <p className="hidden text-sm leading-relaxed text-stone-600 dark:text-stone-400 sm:line-clamp-2">
+          {primary.mainObjective}
+        </p>
+
+        <div className="mt-auto flex flex-col gap-0.5 border-t border-stone-200 pt-2 dark:border-stone-700 sm:gap-1 sm:pt-3">
+          <CatalogCardPrice entry={entry} locale={locale} />
+          {onToggleCompare && (
+            <button
+              type="button"
+              onClick={() => onToggleCompare(primary.slug)}
+              disabled={compareDisabled && !compareSelected}
+              title={
+                compareDisabled && !compareSelected
+                  ? interpolate(dict.compare.browseMaxReached, { max: MAX_COMPARE_MACHINES })
+                  : undefined
+              }
+              aria-pressed={compareSelected}
+              aria-label={
+                compareSelected
+                  ? `${dict.compare.removeMachine}: ${displayName}`
+                  : `${dict.compare.addToCompare}: ${displayName}`
+              }
+              className="-ml-0.5 flex min-h-10 items-center gap-2 self-start text-sm text-stone-600 hover:text-stone-900 disabled:cursor-not-allowed disabled:opacity-50 dark:text-stone-400 dark:hover:text-stone-100"
             >
-              <h3 className="text-lg font-semibold leading-tight text-stone-900 group-hover:text-amber-900 dark:text-stone-100 dark:group-hover:text-amber-400">
-                {displayName}
-              </h3>
-            </LocaleLink>
-            {onToggleCompare && (
-              <button
-                type="button"
-                onClick={() => !compareDisabled && onToggleCompare(primary.slug)}
-                disabled={compareDisabled}
-                title={
-                  compareDisabled
-                    ? interpolate(dict.compare.browseMaxReached, { max: MAX_COMPARE_MACHINES })
-                    : compareSelected
-                      ? dict.compare.removeMachine
-                      : dict.compare.addToCompare
-                }
-                aria-pressed={compareSelected}
-                aria-label={
+              <span
+                aria-hidden
+                className={`flex h-[18px] w-[18px] items-center justify-center rounded-sm border text-[12px] leading-none ${
                   compareSelected
-                    ? `${dict.compare.removeMachine}: ${displayName}`
-                    : `${dict.compare.addToCompare}: ${displayName}`
-                }
-                className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xs font-bold transition ${
-                  compareSelected
-                    ? "border-amber-600 bg-amber-600 text-white shadow-sm dark:border-amber-500 dark:bg-amber-500"
-                    : compareDisabled
-                      ? "cursor-not-allowed border-stone-200 text-stone-300 dark:border-stone-700 dark:text-stone-600"
-                      : "border-stone-300 text-stone-400 hover:border-amber-400 hover:text-amber-700 dark:border-stone-600 dark:text-stone-500 dark:hover:border-amber-500 dark:hover:text-amber-400"
+                    ? "border-stone-900 bg-stone-900 text-white dark:border-stone-100 dark:bg-stone-100 dark:text-stone-900"
+                    : "border-stone-400 dark:border-stone-500"
                 }`}
               >
-                {compareSelected ? "✓" : "⇄"}
-              </button>
-            )}
-          </div>
-          <div className="mt-2">
-            {multiTier ? (
-              <PowerTierChips
-                tiers={powerTiers}
-                linkable
-                variant={tierChipVariant}
-                size="sm"
-                locale={locale}
-                onTierNavigate={onBeforeNavigate}
-              />
-            ) : (
-              <span className="inline-flex rounded-full bg-stone-100 px-2.5 py-0.5 text-xs font-semibold text-stone-700 dark:bg-stone-800 dark:text-stone-300">
-                {powerBubbleLabel}
+                {compareSelected ? "✓" : ""}
               </span>
-            )}
-          </div>
+              {dict.nav.compare}
+            </button>
+          )}
         </div>
-
-        <LocaleLink
-          href={detailHref}
-          locale={locale}
-          onClick={saveScroll}
-          className={`${profileLinkClassName} flex flex-1 flex-col gap-3`}
-        >
-          <p className="text-sm font-medium leading-snug text-stone-800 dark:text-stone-200">
-            {primary.mainObjective}
-          </p>
-
-          <div className="flex flex-wrap gap-2 text-xs text-stone-600 dark:text-stone-300">
-            <span className="rounded-md bg-stone-100 px-2 py-1 dark:bg-stone-800">
-              {workAreaLabel}
-            </span>
-            <span className="rounded-md bg-stone-100 px-2 py-1 dark:bg-stone-800">
-              {releaseLabel}
-            </span>
-            {multiTier && tierChipVariant === "module" && (
-              <span className="rounded-md bg-sky-100 px-2 py-1 font-medium text-sky-900 dark:bg-sky-950 dark:text-sky-200">
-                {moduleBadgeLabel}
-              </span>
-            )}
-          </div>
-
-          <p className="line-clamp-2 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
-            {primary.tldr}
-          </p>
-
-          <div className="flex flex-wrap gap-1.5">
-            {primary.bestFor.slice(0, 3).map((tag) => (
-              <span
-                key={tag}
-                className="rounded-full border border-stone-200 bg-stone-50 px-2.5 py-0.5 text-xs text-stone-700 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-300"
-              >
-                {locale === "fr" ? cleanFrenchBubbleText(tag) : tag}
-              </span>
-            ))}
-          </div>
-
-          <div className="mt-auto flex items-end justify-between gap-3 border-t border-stone-100 pt-3 dark:border-stone-800">
-            <CatalogCardPrice entry={entry} locale={locale} />
-            <span className="shrink-0 rounded-full bg-amber-100 px-2.5 py-1 text-xs font-medium text-amber-900 opacity-0 transition group-hover:opacity-100 dark:bg-amber-950 dark:text-amber-200">
-              {profileLabel} →
-            </span>
-          </div>
-        </LocaleLink>
       </div>
     </article>
   );

@@ -43,7 +43,7 @@ export function InfoPageLayout({
       <div className="grid gap-12 lg:grid-cols-[1fr_280px]">
         <article>
           {eyebrow && (
-            <p className="text-sm font-semibold uppercase tracking-wide text-amber-700 dark:text-amber-400">
+            <p className="text-sm font-semibold text-amber-700 dark:text-amber-400">
               {eyebrow}
             </p>
           )}

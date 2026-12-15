@@ -54,7 +54,7 @@ export function MachineVersusStatic({ machines, locale, dict }: MachineVersusSta
         <table className="w-full min-w-[640px] border-collapse text-left">
           <thead>
             <tr className="border-b border-stone-200 bg-stone-50 dark:border-stone-800 dark:bg-stone-950">
-              <th className="sticky left-0 z-10 w-40 min-w-[9rem] bg-stone-50 px-4 py-3 text-xs font-semibold uppercase tracking-wide text-stone-500 dark:bg-stone-950 dark:text-stone-400 sm:w-48">
+              <th className="sticky left-0 z-10 w-40 min-w-[9rem] bg-stone-50 px-4 py-3 text-xs font-semibold text-stone-500 dark:bg-stone-950 dark:text-stone-400 sm:w-48">
                 {c.specLabel}
               </th>
               {machines.map((m) => (
@@ -79,7 +79,7 @@ export function MachineVersusStatic({ machines, locale, dict }: MachineVersusSta
                 <tr className="bg-amber-50/80 dark:bg-amber-950/25">
                   <td
                     colSpan={colCount + 1}
-                    className="px-4 py-3 text-xs font-bold uppercase tracking-widest text-amber-900 dark:text-amber-200"
+                    className="px-4 py-3 text-xs font-bold text-amber-900 dark:text-amber-200"
                   >
                     {section.title}
                   </td>
@@ -101,7 +101,7 @@ export function MachineVersusStatic({ machines, locale, dict }: MachineVersusSta
                           }`}
                         >
                           {isWinner && (
-                            <span className="mb-1.5 inline-block rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white">
+                            <span className="mb-1.5 inline-block rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-bold text-white">
                               {c.winnerBadge}
                             </span>
                           )}

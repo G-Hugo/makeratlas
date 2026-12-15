@@ -22,6 +22,7 @@ import { buildBrandDuelFaq } from "@/lib/seo-brand-faq";
 import { buildPageMetadata, type AppPath } from "@/lib/seo";
 import type { BrandProfile } from "@/types/brand";
 import type { Machine } from "@/types/machine";
+import { formatScore } from "@/lib/utils";
 
 interface PageProps {
   params: Promise<{ locale: string; duel: string }>;
@@ -80,7 +81,7 @@ function BrandHeroCard({
         locale={locale}
         className="mt-auto text-sm font-medium text-amber-700 hover:underline dark:text-amber-400"
       >
-        {interpolate(dict.brandDuel.viewProfile, { brand: brand.name })} →
+        {interpolate(dict.brandDuel.viewProfile, { brand: brand.name })}
       </LocaleLink>
     </div>
   );
@@ -103,7 +104,7 @@ function FeaturedMachineCard({
       <div className="min-w-0">
         <p className="truncate font-semibold text-stone-900 dark:text-stone-100">{machine.name}</p>
         <p className="text-sm text-amber-700 dark:text-amber-400">
-          {machine.rating.overall.toFixed(1)}/10
+          {formatScore(machine.rating.overall, locale)}/10
         </p>
       </div>
     </LocaleLink>
@@ -163,7 +164,7 @@ export default async function BrandCompareDuelPage({ params }: PageProps) {
         <BrandHeroCard brand={a} locale={locale} dict={dict} />
         <BrandHeroCard brand={b} locale={locale} dict={dict} />
         <span
-          className="absolute left-1/2 top-16 z-10 hidden h-12 w-12 -translate-x-1/2 items-center justify-center rounded-full border-4 border-white bg-stone-900 text-sm font-black uppercase text-white shadow-lg dark:border-stone-950 dark:bg-amber-500 dark:text-stone-950 sm:flex"
+          className="absolute left-1/2 top-16 z-10 hidden h-12 w-12 -translate-x-1/2 items-center justify-center rounded-full border-4 border-white bg-stone-900 text-sm font-black text-white shadow-lg dark:border-stone-950 dark:bg-amber-500 dark:text-stone-950 sm:flex"
           aria-hidden
         >
           vs
@@ -193,7 +194,7 @@ export default async function BrandCompareDuelPage({ params }: PageProps) {
             locale={locale}
             className="inline-flex rounded-lg bg-amber-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-700"
           >
-            {interpolate(c.featuredCta, { a: ma.name, b: mb.name })} →
+            {interpolate(c.featuredCta, { a: ma.name, b: mb.name })}
           </LocaleLink>
         </div>
       </section>

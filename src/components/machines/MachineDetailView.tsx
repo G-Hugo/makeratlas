@@ -28,7 +28,7 @@ import { PowerTierNav } from "@/components/machines/PowerTierNav";
 import { ContentFreshness } from "@/components/content/ContentFreshness";
 import { resolveMachineEditorial } from "@/lib/power-tier-editorial";
 import { getTierChipVariant } from "@/lib/catalog-display";
-import { formatReleaseDate, ratingColor } from "@/lib/utils";
+import { formatReleaseDate, formatScore, ratingColor } from "@/lib/utils";
 import { MachineDetailPrice } from "@/components/pricing/MachinePrice";
 import { MachineImage } from "@/components/machines/MachineImage";
 import { brandToSlug } from "@/lib/brand-slug";
@@ -143,7 +143,7 @@ export function MachineDetailView({
           />
 
           <div>
-            <p className="text-sm font-medium uppercase tracking-wide text-amber-700 dark:text-amber-400">
+            <p className="text-sm font-medium text-amber-700 dark:text-amber-400">
               <LocaleLink
                 href={`/brands/${brandToSlug(machine.brand)}`}
                 locale={locale}
@@ -164,14 +164,14 @@ export function MachineDetailView({
                 locale={locale}
                 className="font-medium text-amber-700 hover:underline dark:text-amber-400"
               >
-                {interpolate(m.viewAllFromBrand, { brand: machine.brand })} →
+                {interpolate(m.viewAllFromBrand, { brand: machine.brand })}
               </LocaleLink>
               <AddToCompareLink
                 machineSlug={machine.slug}
                 locale={locale}
                 className="font-medium text-amber-700 hover:underline dark:text-amber-400"
               >
-                {dict.compare.addToCompare} →
+                {dict.compare.addToCompare}
               </AddToCompareLink>
             </p>
             <ContentFreshness
@@ -222,7 +222,7 @@ export function MachineDetailView({
                       locale={locale}
                       className="font-medium text-amber-700 hover:underline dark:text-amber-400"
                     >
-                      {interpolate(m.discontinuedSuccessor, { name: successor.name })} →
+                      {interpolate(m.discontinuedSuccessor, { name: successor.name })}
                     </LocaleLink>
                   </p>
                 )}
@@ -255,7 +255,7 @@ export function MachineDetailView({
           />
 
           <div className="rounded-xl border border-amber-200 bg-amber-50 p-5 dark:border-amber-900 dark:bg-amber-950/50">
-            <h2 className="text-sm font-semibold uppercase tracking-wide text-amber-800 dark:text-amber-300">
+            <h2 className="text-sm font-semibold text-amber-800 dark:text-amber-300">
               {m.tldr}
             </h2>
             <p className="mt-2 text-stone-800 dark:text-stone-200">{machine.tldr}</p>
@@ -405,12 +405,12 @@ export function MachineDetailView({
             ) : (
               <>
                 <p className={`text-3xl font-bold ${ratingColor(machine.rating.overall)}`}>
-                  {machine.rating.overall.toFixed(1)}
+                  {formatScore(machine.rating.overall, locale)}
                   <span className="text-lg text-stone-400 dark:text-stone-300">/10</span>
                 </p>
                 <p className="mt-1 text-sm text-stone-500 dark:text-stone-300">{m.overallScore}</p>
                 <div className="mt-6">
-                  <RatingDisplay rating={machine.rating} labels={dict.ratings} />
+                  <RatingDisplay rating={machine.rating} labels={dict.ratings} locale={locale} />
                 </div>
               </>
             )}
@@ -445,7 +445,7 @@ export function MachineDetailView({
                         locale={locale}
                         className="text-sm font-medium text-amber-700 hover:underline dark:text-amber-400"
                       >
-                        {machine.name} vs {partner.name} →
+                        {machine.name} vs {partner.name}
                       </LocaleLink>
                     </li>
                   ))}
@@ -530,7 +530,7 @@ export function MachineDetailView({
                       </LocaleLink>
                       {!alt.announced && (
                         <span className={`text-lg font-bold ${ratingColor(alt.rating.overall)}`}>
-                          {alt.rating.overall.toFixed(1)}
+                          {formatScore(alt.rating.overall, locale)}
                         </span>
                       )}
                     </div>
@@ -547,7 +547,7 @@ export function MachineDetailView({
                         locale={locale}
                         className="text-amber-700 hover:underline dark:text-amber-400"
                       >
-                        {dict.brands.flagshipCta} →
+                        {dict.brands.flagshipCta}
                       </LocaleLink>
                       <LocaleLink
                         href={compareHref}

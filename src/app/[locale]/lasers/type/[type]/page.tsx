@@ -95,19 +95,19 @@ export default async function LaserTypePage({ params }: PageProps) {
             locale={locale}
             className="font-medium text-amber-700 hover:underline dark:text-amber-400"
           >
-            {dict.guides.typeGuideLink} →
+            {dict.guides.typeGuideLink}
           </LocaleLink>
           <LocaleLink
             href="/guides/understanding-laser-types"
             locale={locale}
             className="text-stone-600 hover:text-amber-700 hover:underline dark:text-stone-400 dark:hover:text-amber-400"
           >
-            {dict.lasers.laserTypesGuide} →
+            {dict.lasers.laserTypesGuide}
           </LocaleLink>
         </div>
         {(SPECIALTY_GUIDES_BY_LASER_TYPE[laserType]?.length ?? 0) > 0 && (
           <div className="mt-4 border-t border-amber-200/80 pt-4 dark:border-amber-900/60">
-            <p className="text-xs font-semibold uppercase tracking-wide text-amber-900 dark:text-amber-300">
+            <p className="text-xs font-semibold text-amber-900 dark:text-amber-300">
               {dict.guides.specialtyGuideLink}
             </p>
             <ul className="mt-2 space-y-1.5">
@@ -118,7 +118,7 @@ export default async function LaserTypePage({ params }: PageProps) {
                     locale={locale}
                     className="text-sm text-stone-700 hover:text-amber-700 hover:underline dark:text-stone-300 dark:hover:text-amber-400"
                   >
-                    {dict.guides.specialtyGuides[key]} →
+                    {dict.guides.specialtyGuides[key]}
                   </LocaleLink>
                 </li>
               ))}

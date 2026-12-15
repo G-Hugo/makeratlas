@@ -8,7 +8,7 @@ export type DisplayCurrency = "USD" | "EUR";
 
 const LOCALE: Record<DisplayCurrency, string> = {
   USD: "en-US",
-  EUR: "de-DE",
+  EUR: "fr-FR",
 };
 
 export function usdToEur(usd: number): number {
@@ -29,6 +29,11 @@ export function formatPriceRange(
   currency: DisplayCurrency = "USD",
 ): string {
   if (min === max) return formatMoney(min, currency);
+  if (currency === "EUR") {
+    // French style: the sign once, after the range ("1 195 – 1 913 €").
+    const low = new Intl.NumberFormat(LOCALE.EUR, { maximumFractionDigits: 0 }).format(usdToEur(min));
+    return `${low} – ${formatMoney(max, currency)}`;
+  }
   return `${formatMoney(min, currency)} – ${formatMoney(max, currency)}`;
 }
 

@@ -11,6 +11,7 @@ import { MAX_COMPARE_MACHINES } from "@/lib/machine-compare";
 import { formatMoney, usdToEur } from "@/lib/pricing";
 import type { Machine, LaserType } from "@/types/machine";
 import { useMemo, useState } from "react";
+import { formatScore } from "@/lib/utils";
 
 interface CompareBrowseTableProps {
   machines: Machine[];
@@ -263,7 +264,7 @@ export function CompareBrowseTable({
                   {exampleSummary(machine.specs.performance.cutExample)}
                 </td>
                 <td className="px-4 py-3 font-semibold text-stone-900 dark:text-stone-100">
-                  {machine.rating.overall.toFixed(1)}
+                  {formatScore(machine.rating.overall, locale)}
                 </td>
               </tr>
             );

@@ -219,6 +219,8 @@ export const accessoryNotesFr: Record<string, string> = {
   "Rings and small cylinders: check thread mount": "Bagues et petits cylindres : vérifiez la fixation filetée",
   "Route hose outdoors for cutting, especially acrylic": "Faites sortir la gaine dehors pour la découpe, surtout l’acrylique",
   "Still useful when servicing or with lid open": "Toujours utiles pour l’entretien ou capot ouvert",
+  "~450 nm diode: OD rated for your wavelength": "Diode vers 450 nm : densité optique (OD) prévue pour cette longueur d’onde",
+  "~$60–120 license: worth it for most open-frame and CO₂ workflows": "Licence d’environ 60 à 120 $ : rentable pour la plupart des machines ouvertes et des CO₂",
   "Third-party enclosure improves smoke control and safety": "Un caisson tiers améliore l’évacuation des fumées et la sécurité",
   "Tumblers, mugs, cylindrical blanks": "Gobelets, mugs, objets cylindriques",
   "Uses manufacturer app as primary control": "Se pilote d’abord avec l’appli du fabricant",

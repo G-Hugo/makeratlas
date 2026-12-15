@@ -82,7 +82,7 @@ export default async function MaterialsPage({ params }: PageProps) {
           <table className="w-full min-w-[640px] border-collapse text-left">
             <thead>
               <tr className="border-b border-stone-200 bg-stone-50 dark:border-stone-800 dark:bg-stone-950">
-                <th className="sticky left-0 z-10 min-w-[12rem] bg-stone-50 px-4 py-3 text-xs font-semibold uppercase tracking-wide text-stone-500 dark:bg-stone-950 dark:text-stone-400">
+                <th className="sticky left-0 z-10 min-w-[12rem] bg-stone-50 px-4 py-3 text-xs font-semibold text-stone-500 dark:bg-stone-950 dark:text-stone-400">
                   {m.tableMaterial}
                 </th>
                 {MATERIAL_LASER_TYPES.map((type) => (

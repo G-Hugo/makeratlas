@@ -6,6 +6,7 @@ import { interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
 import { getMachineWorkFocus, type MachineWorkFocus } from "@/lib/machine-work-focus";
 import { formatMoney } from "@/lib/pricing";
 import type { Machine } from "@/types/machine";
+import { formatScore } from "@/lib/utils";
 
 function price(amount: number, locale: Locale): string {
   return formatMoney(amount, locale === "fr" ? "EUR" : "USD");
@@ -38,12 +39,12 @@ export function buildDuelFaq(
   items.push({
     question: interpolate(c.faqWhichBetterQ, names),
     answer: ratingsEqual
-      ? interpolate(c.faqWhichBetterTieA, { score: a.rating.overall.toFixed(1) })
+      ? interpolate(c.faqWhichBetterTieA, { score: formatScore(a.rating.overall, locale) })
       : interpolate(c.faqWhichBetterA, {
           winner: winner.name,
           loser: loser.name,
-          wScore: winner.rating.overall.toFixed(1),
-          lScore: loser.rating.overall.toFixed(1),
+          wScore: formatScore(winner.rating.overall, locale),
+          lScore: formatScore(loser.rating.overall, locale),
         }),
   });
 
@@ -65,12 +66,12 @@ export function buildDuelFaq(
   items.push({
     question: interpolate(c.faqBeginnerQ, names),
     answer: easeEqual
-      ? interpolate(c.faqBeginnerTieA, { score: a.rating.easeOfUse.toFixed(1) })
+      ? interpolate(c.faqBeginnerTieA, { score: formatScore(a.rating.easeOfUse, locale) })
       : interpolate(c.faqBeginnerA, {
           name: easier.name,
-          score: easier.rating.easeOfUse.toFixed(1),
+          score: formatScore(easier.rating.easeOfUse, locale),
           other: harder.name,
-          otherScore: harder.rating.easeOfUse.toFixed(1),
+          otherScore: formatScore(harder.rating.easeOfUse, locale),
         }),
   });
 
@@ -106,7 +107,7 @@ export function buildBestOfFaq(
       question: interpolate(b.faqBestQ, { subject, year: BEST_OF_YEAR }),
       answer: interpolate(b.faqBestA, {
         name: ranking[0].entry.displayName,
-        score: top.rating.overall.toFixed(1),
+        score: formatScore(top.rating.overall, locale),
         price: price(top.priceRange.min, locale),
         tldr: top.tldr,
       }),
@@ -122,7 +123,7 @@ export function buildBestOfFaq(
       answer: interpolate(b.faqBudgetA, {
         name: cheapest.entry.displayName,
         price: price(cheapest.entry.primary.priceRange.min, locale),
-        score: cheapest.entry.primary.rating.overall.toFixed(1),
+        score: formatScore(cheapest.entry.primary.rating.overall, locale),
       }),
     });
   }

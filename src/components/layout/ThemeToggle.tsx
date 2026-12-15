@@ -17,7 +17,7 @@ export function ThemeToggle({ labels }: ThemeToggleProps) {
   if (!mounted) {
     return (
       <span
-        className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-stone-200 bg-stone-50 dark:border-stone-700 dark:bg-stone-900"
+        className="inline-flex h-10 w-10 shrink-0"
         aria-hidden
       />
     );
@@ -29,7 +29,7 @@ export function ThemeToggle({ labels }: ThemeToggleProps) {
     <button
       type="button"
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-stone-200 bg-stone-50 text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+      className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-stone-100"
       aria-label={isDark ? labels.light : labels.dark}
       title={isDark ? labels.light : labels.dark}
     >

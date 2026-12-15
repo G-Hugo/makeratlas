@@ -49,7 +49,7 @@ export function BrandProfilePanel({ brand, flagship, locale, dict }: BrandProfil
     <div className="space-y-6">
       <div className="overflow-hidden rounded-2xl border border-stone-200 bg-gradient-to-br from-amber-50 via-white to-stone-50 dark:border-stone-800 dark:from-amber-950/30 dark:via-stone-900 dark:to-stone-950">
         <div className="border-b border-amber-200/80 px-6 py-5 dark:border-amber-900/50">
-          <p className="text-xs font-semibold uppercase tracking-widest text-amber-800 dark:text-amber-300">
+          <p className="text-xs font-semibold text-amber-800 dark:text-amber-300">
             {b.knownForLabel}
           </p>
           <p className="mt-2 text-xl font-semibold leading-snug text-stone-900 dark:text-stone-100 sm:text-2xl">
@@ -69,14 +69,14 @@ export function BrandProfilePanel({ brand, flagship, locale, dict }: BrandProfil
           <aside className="flex flex-col gap-3 rounded-xl border border-stone-200 bg-white/80 p-4 text-sm dark:border-stone-700 dark:bg-stone-950/80 lg:min-w-[220px]">
             {brand.headquarters && (
               <div>
-                <p className="text-xs font-medium uppercase tracking-wide text-stone-500 dark:text-stone-400">
+                <p className="text-xs font-medium text-stone-500 dark:text-stone-400">
                   {b.headquarters}
                 </p>
                 <p className="mt-1 text-stone-800 dark:text-stone-200">{brand.headquarters}</p>
               </div>
             )}
             <div>
-              <p className="text-xs font-medium uppercase tracking-wide text-stone-500 dark:text-stone-400">
+              <p className="text-xs font-medium text-stone-500 dark:text-stone-400">
                 {b.catalogOnAtlas}
               </p>
               <p className="mt-1 text-stone-800 dark:text-stone-200">
@@ -86,7 +86,7 @@ export function BrandProfilePanel({ brand, flagship, locale, dict }: BrandProfil
             </div>
             {brand.laserTypes.length > 0 && (
               <div>
-                <p className="text-xs font-medium uppercase tracking-wide text-stone-500 dark:text-stone-400">
+                <p className="text-xs font-medium text-stone-500 dark:text-stone-400">
                   {b.laserTypesLabel}
                 </p>
                 <div className="mt-2 flex flex-wrap gap-1.5">
@@ -135,7 +135,7 @@ export function BrandProfilePanel({ brand, flagship, locale, dict }: BrandProfil
 
       <section className="overflow-hidden rounded-2xl border border-amber-200 bg-white dark:border-amber-900/50 dark:bg-stone-900">
         <div className="border-b border-amber-200/80 bg-amber-50 px-6 py-4 dark:border-amber-900/50 dark:bg-amber-950/30">
-          <p className="text-xs font-semibold uppercase tracking-widest text-amber-800 dark:text-amber-300">
+          <p className="text-xs font-semibold text-amber-800 dark:text-amber-300">
             {b.flagshipLabel}
           </p>
           <h2 className="mt-1 text-2xl font-bold text-stone-900 dark:text-stone-100">{brand.flagship.name}</h2>
@@ -165,7 +165,7 @@ export function BrandProfilePanel({ brand, flagship, locale, dict }: BrandProfil
               locale={locale}
               className="mt-5 inline-flex items-center gap-2 rounded-lg bg-amber-500 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-600 dark:bg-amber-600 dark:hover:bg-amber-500"
             >
-              {b.flagshipCta} →
+              {b.flagshipCta}
             </LocaleLink>
           </div>
         </div>

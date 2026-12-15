@@ -20,7 +20,7 @@ import { serializeCompareIds } from "@/lib/machine-compare";
 import { formatDualPriceRange } from "@/lib/pricing";
 import { buildPageMetadata, type AppPath } from "@/lib/seo";
 import { buildBestOfFaq } from "@/lib/seo-faq";
-import { ratingColor } from "@/lib/utils";
+import { formatScore, ratingColor } from "@/lib/utils";
 
 interface PageProps {
   params: Promise<{ locale: string; category: string }>;
@@ -162,7 +162,7 @@ export default async function BestOfCategoryPage({ params }: PageProps) {
                       )}
                     </div>
                     <span className={`text-2xl font-bold ${ratingColor(m.rating.overall)}`}>
-                      {m.rating.overall.toFixed(1)}
+                      {formatScore(m.rating.overall, locale)}
                     </span>
                   </div>
 
@@ -195,7 +195,7 @@ export default async function BestOfCategoryPage({ params }: PageProps) {
                       locale={locale}
                       className="text-amber-700 hover:underline dark:text-amber-400"
                     >
-                      {dict.brands.flagshipCta} →
+                      {dict.brands.flagshipCta}
                     </LocaleLink>
                     {rank > 1 && (
                       <LocaleLink
@@ -258,7 +258,7 @@ export default async function BestOfCategoryPage({ params }: PageProps) {
                   locale={locale}
                   className="text-sm font-medium text-amber-700 hover:underline dark:text-amber-400"
                 >
-                  {g.title} →
+                  {g.title}
                 </LocaleLink>
               </li>
             ))}

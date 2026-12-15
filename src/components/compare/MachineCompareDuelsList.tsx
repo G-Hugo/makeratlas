@@ -31,7 +31,7 @@ export function MachineCompareDuelsList({
             }`}
           >
             <span
-              className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-stone-900 text-[9px] font-black uppercase text-white dark:bg-amber-500 dark:text-stone-950"
+              className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-stone-900 text-[9px] font-black text-white dark:bg-amber-500 dark:text-stone-950"
               aria-hidden
             >
               vs

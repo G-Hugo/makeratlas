@@ -13,7 +13,7 @@ export function BrandPageHero({ name, eyebrow, tagline, logoSrc }: BrandPageHero
       <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-8">
         <BrandLogo name={name} src={logoSrc} size="hero" priority />
         <div className="min-w-0 flex-1">
-          <p className="text-sm font-semibold uppercase tracking-wide text-amber-700 dark:text-amber-400">
+          <p className="text-sm font-semibold text-amber-700 dark:text-amber-400">
             {eyebrow}
           </p>
           <h1 className="mt-2 text-3xl font-bold tracking-tight text-stone-900 dark:text-stone-100 sm:text-4xl lg:text-5xl">

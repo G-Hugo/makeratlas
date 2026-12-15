@@ -3,6 +3,7 @@ import type { Dictionary } from "@/i18n/get-dictionary";
 import { interpolate } from "@/lib/i18n-helpers";
 import { buildMachineCompareSections } from "@/lib/machine-compare";
 import type { Machine } from "@/types/machine";
+import { formatScore } from "@/lib/utils";
 
 interface MachineDuelVerdictProps {
   machines: [Machine, Machine];
@@ -49,7 +50,7 @@ export function MachineDuelVerdict({ machines, locale, dict }: MachineDuelVerdic
             </div>
             {wins[index].length > 0 && (
               <>
-                <p className="mt-2 text-xs font-medium uppercase tracking-wide text-stone-500 dark:text-stone-400">
+                <p className="mt-2 text-xs font-medium text-stone-500 dark:text-stone-400">
                   {interpolate(c.verdictWinsOn, { name: machine.name })}
                 </p>
                 <div className="mt-1.5 flex flex-wrap gap-1.5">
@@ -79,10 +80,10 @@ export function MachineDuelVerdict({ machines, locale, dict }: MachineDuelVerdic
           : overallWinner
           ? interpolate(c.verdictOverall, {
               name: overallWinner.name,
-              a: overallWinner.rating.overall.toFixed(1),
-              b: overallLoser.rating.overall.toFixed(1),
+              a: formatScore(overallWinner.rating.overall, locale),
+              b: formatScore(overallLoser.rating.overall, locale),
             })
-          : interpolate(c.verdictTie, { score: a.rating.overall.toFixed(1) })}
+          : interpolate(c.verdictTie, { score: formatScore(a.rating.overall, locale) })}
       </p>
     </section>
   );
