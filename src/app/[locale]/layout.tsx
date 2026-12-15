@@ -36,6 +36,8 @@ export const metadata: Metadata = {
   },
   verification: {
     google: "uksQHNMSTyKQkNtn8ujAtAoeyoXuloJ_1qqR6BTZP8U",
+    // Awin asks publishers to show "Awin" in the page source to confirm ownership.
+    other: { awin: "Awin" },
   },
 };
 
