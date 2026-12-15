@@ -23,6 +23,8 @@ const ATOMSTACK: StoreProgram = { network: "awin", merchantId: 42586, approved: 
 const LASERPECKER: StoreProgram = { network: "awin", merchantId: 59557, approved: false };
 const TWOTREES: StoreProgram = { network: "awin", merchantId: 97837, approved: false };
 const CREALITY: StoreProgram = { network: "awin", merchantId: 69964, approved: false };
+// AlgoLaser's Awin link status was "Offline" when we applied (15 Dec 2026): check it is back online before approving.
+const ALGOLASER: StoreProgram = { network: "awin", merchantId: 108286, approved: false };
 
 // Awin programmes are registered on the brand's main (US) store. The EU stores are mapped to the same
 // programme: before setting approved: true, check in Awin's link builder that the EU domain is accepted.
@@ -46,6 +48,9 @@ const STORE_PROGRAMS: Record<string, StoreProgram> = {
   "ortur.net": { network: "ref", code: "iaxnqsex" },
   "store.commarker.com": { network: "ref", code: "" },
   "eu.gweikecloud.com": { network: "ref", code: "vqliatch" },
+  "www.gweikecloud.com": { network: "awin", merchantId: 97921, approved: false },
+  "acmerlaser.com": { network: "awin", merchantId: 101769, approved: false },
+  "algolaser.com": ALGOLASER,
 };
 
 function isActive(program: StoreProgram): boolean {
