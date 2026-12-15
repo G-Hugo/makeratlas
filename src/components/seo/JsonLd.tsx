@@ -2,6 +2,7 @@ import type { Machine } from "@/types/machine";
 import type { Locale } from "@/i18n/config";
 import { localizedPath } from "@/i18n/navigation";
 import { absoluteUrl, SITE_URL } from "@/lib/site-url";
+import { getShopOffer } from "@/lib/shop-links";
 
 interface JsonLdProps {
   data: Record<string, unknown>;
@@ -61,6 +62,9 @@ export function machineJsonLd(
   // Official-store price range (USD, as in the profile). Not for machines no longer sold new,
   // nor for announced machines: their range is our estimate, not an offer anyone can buy.
   const { min, max, currency } = machine.priceRange;
+  // offerCount: the official stores the page links to (US, EU, FR), at least the one the price comes from.
+  const shop = getShopOffer(machine.slug);
+  const offerCount = Math.max(1, shop ? new Set(Object.values(shop).map((s) => s.href)).size : 0);
   const offers =
     !machine.discontinued && !machine.announced && min > 0
       ? {
@@ -69,6 +73,7 @@ export function machineJsonLd(
             priceCurrency: currency || "USD",
             lowPrice: min,
             highPrice: Math.max(min, max),
+            offerCount,
           },
         }
       : {};

@@ -91,7 +91,10 @@ export default async function MachinePage({ params }: PageProps) {
 
   return (
     <>
-      <JsonLd data={machineJsonLd(machine, locale, resolveMachineEditorial(machine, tiers, locale))} />
+      {/* An announced machine has neither a price nor a rating yet: Google rejects a Product with neither. */}
+      {!machine.announced && (
+        <JsonLd data={machineJsonLd(machine, locale, resolveMachineEditorial(machine, tiers, locale))} />
+      )}
       <JsonLd
         data={breadcrumbJsonLd([
           { name: m.breadcrumbLasers, path: localizedPath(locale, "/lasers") },
