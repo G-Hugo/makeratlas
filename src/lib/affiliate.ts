@@ -18,7 +18,8 @@ type StoreProgram =
 const AWIN_PUBLISHER_ID = "3188974";
 
 const XTOOL: StoreProgram = { network: "impact", trackingLink: "" };
-const SCULPFUN: StoreProgram = { network: "awin", merchantId: 48841, approved: false };
+// Approved 16 Dec 2026. Both stores run Awin's Shopify app for advertiser 48841, so the EU store is tracked too.
+const SCULPFUN: StoreProgram = { network: "awin", merchantId: 48841, approved: true };
 const ATOMSTACK: StoreProgram = { network: "awin", merchantId: 42586, approved: false };
 const LASERPECKER: StoreProgram = { network: "awin", merchantId: 59557, approved: false };
 const TWOTREES: StoreProgram = { network: "awin", merchantId: 97837, approved: false };
