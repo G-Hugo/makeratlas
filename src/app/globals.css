@@ -61,3 +61,10 @@ body {
     min-width: 0;
   }
 }
+
+/* German builds long compound words ("Leistungsbibliothek"): let the browser hyphenate them
+   so they never push a phone screen sideways. English and French are left as they were. */
+html:lang(de) main {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
