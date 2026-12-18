@@ -9,15 +9,24 @@
 type StoreProgram =
   /** Awin: one publisher ID for the site, then one approval per brand. */
   | { network: "awin"; merchantId: number; approved: boolean }
-  /** Impact: the tracking link the brand gives once approved, e.g. https://xtool.pxf.io/c/1234567/1234567/12345 */
-  | { network: "impact"; trackingLink: string }
+  /**
+   * Impact: the "Regular" tracking link the brand gives once approved, e.g. https://xtool.pxf.io/c/1234567/1234567/12345,
+   * and the media property it was created for (partnerpropertyid).
+   */
+  | { network: "impact"; trackingLink: string; propertyId?: string }
   /** GoAffPro and similar: a referral code added as ?ref=CODE */
   | { network: "ref"; code: string; param?: string };
 
 /** Maker Atlas publisher ID on Awin (account approved 15 Dec 2026). Each brand below still needs its own approval. */
 const AWIN_PUBLISHER_ID = "3188974";
 
-const XTOOL: StoreProgram = { network: "impact", trackingLink: "" };
+// Approved 16 Dec 2026 (Makeblock contract). Checked 18 Dec: www.xtool.com, eu.xtool.com (now www.xtool.eu)
+// and fr.xtool.com all receive the irclickid from this link.
+const XTOOL: StoreProgram = {
+  network: "impact",
+  trackingLink: "https://xtool.pxf.io/c/8458142/1830359/21846",
+  propertyId: "9322820",
+};
 // Approved 16 Dec 2026. Both stores run Awin's Shopify app for advertiser 48841, so the EU store is tracked too.
 const SCULPFUN: StoreProgram = { network: "awin", merchantId: 48841, approved: true };
 // Approved 18 Dec 2026. www. and eu.atomstack.com both redirect to atomstack.com, which runs Awin's Shopify app for 42586.
@@ -87,8 +96,10 @@ export function shopLink(url: string): ShopLink {
         affiliate: true,
         host,
       };
-    case "impact":
-      return { href: `${program.trackingLink}?u=${encodeURIComponent(url)}`, affiliate: true, host };
+    case "impact": {
+      const property = program.propertyId ? `&partnerpropertyid=${program.propertyId}` : "";
+      return { href: `${program.trackingLink}?u=${encodeURIComponent(url)}${property}`, affiliate: true, host };
+    }
     case "ref": {
       const u = new URL(url);
       u.searchParams.set(program.param ?? "ref", program.code);
