@@ -1,3 +1,5 @@
+import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { formatPriceRange } from "./pricing";
 
 export function formatPrice(min: number, max: number, currency: "USD" | "EUR" = "USD"): string {
@@ -22,10 +24,11 @@ export function laserTypeSlug(type: string): string {
 }
 
 /** One colour for every score: 8.4 and 8.5 must not look like "average" and "good". */
-/** Score out of 10 with one decimal, written the local way ("8,7" in French). */
-export function formatScore(score: number, locale: string): string {
+/** Score out of 10 with one decimal, written the local way ("8,7" in French and German). */
+export function formatScore(score: number, locale: Locale): string {
   const value = score.toFixed(1);
-  return locale === "fr" ? value.replace(".", ",") : value;
+  const comma = value.replace(".", ",");
+  return pick(locale, { en: value, fr: comma, de: comma });
 }
 
 export function ratingColor(_score: number): string {

@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { localizedPath } from "@/i18n/navigation";
 import { interpolate } from "@/lib/i18n-helpers";
@@ -156,7 +157,7 @@ export function SearchPalette({ locale, labels: s }: SearchPaletteProps) {
             type="button"
             className="absolute inset-0 bg-stone-900/50 backdrop-blur-[2px]"
             onClick={() => setOpen(false)}
-            aria-label="Close"
+            aria-label={pick(locale, { en: "Close", fr: "Close", de: "Schließen" })}
             tabIndex={-1}
           />
           <div

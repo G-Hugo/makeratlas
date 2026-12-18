@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { Machine } from "@/types/machine";
 import { defaultLocale, locales, type Locale } from "@/i18n/config";
 import { localizedPath } from "@/i18n/navigation";
+import { OG_LOCALE } from "@/i18n/localized";
 import { getCatalogRedirectSlug } from "@/lib/catalog";
 import { machineMetaDescription, machineMetaTitle } from "@/lib/seo-snippets";
 import { absoluteUrl } from "@/lib/site-url";
@@ -57,8 +58,8 @@ export function buildPageMetadata(options: {
       url: canonical,
       type: "website",
       siteName: "Maker Atlas",
-      locale: locale === "fr" ? "fr_FR" : "en_US",
-      alternateLocale: locale === "fr" ? ["en_US"] : ["fr_FR"],
+      locale: OG_LOCALE[locale],
+      alternateLocale: locales.filter((loc) => loc !== locale).map((loc) => OG_LOCALE[loc]),
       ...openGraph,
     },
   };

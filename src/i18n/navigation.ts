@@ -9,7 +9,7 @@ export function localizedPath(locale: Locale, path: string): string {
 
 /** Strip locale prefix from pathname, e.g. /fr/lasers → /lasers */
 export function stripLocaleFromPathname(pathname: string): string {
-  const match = pathname.match(/^\/(en|fr)(\/.*)?$/);
+  const match = pathname.match(/^\/(en|fr|de)(\/.*)?$/);
   if (!match) return pathname;
   return match[2] || "/";
 }

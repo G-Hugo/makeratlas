@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site-url";
 /** Set by the language switcher: a visitor's own choice beats the browser's. */
 const LOCALE_COOKIE = "locale";
 
-/** French when it is the browser's preferred language, English for everyone else. */
+/** French or German when it is the browser's preferred language, English for everyone else. */
 function negotiateLocale(request: NextRequest): Locale {
   const saved = request.cookies.get(LOCALE_COOKIE)?.value;
   if (saved && isLocale(saved)) return saved;
@@ -23,7 +23,8 @@ function negotiateLocale(request: NextRequest): Locale {
       bestQ = q;
     }
   }
-  return best.split("-")[0] === "fr" ? "fr" : defaultLocale;
+  const primary = best.split("-")[0];
+  return isLocale(primary) ? primary : defaultLocale;
 }
 
 export function proxy(request: NextRequest) {

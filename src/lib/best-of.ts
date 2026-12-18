@@ -1,8 +1,10 @@
 import type { Locale } from "@/i18n/config";
+import type { Localized } from "@/i18n/localized";
 import type { CatalogEntry } from "@/lib/catalog-types";
 import { parsePowerWatts } from "@/lib/catalog-display";
 import { getCatalogEntries } from "@/lib/content";
 import { getMachineWorkFocus } from "@/lib/machine-work-focus";
+import { detectionView } from "@/lib/machine-source-copy";
 import type { Machine } from "@/types/machine";
 
 const LIST_SIZE = 7;
@@ -19,7 +21,7 @@ interface BestOfCopy {
 
 export interface BestOfCategory {
   slug: string;
-  copy: Record<Locale, BestOfCopy>;
+  copy: Localized<BestOfCopy>;
   /** Related guide slugs shown at the bottom of the page. */
   guideSlugs: string[];
   filter: (machine: Machine) => boolean;
@@ -27,7 +29,8 @@ export interface BestOfCategory {
   score?: (machine: Machine) => number;
 }
 
-function matchesBusinessUse(machine: Machine): boolean {
+function matchesBusinessUse(profile: Machine): boolean {
+  const machine = detectionView(profile);
   const blob = [machine.primaryUse, machine.mainObjective, ...machine.bestFor]
     .join(" ")
     .toLowerCase();
@@ -41,7 +44,8 @@ function canMarkMetal(machine: Machine): boolean {
   return false;
 }
 
-function isEnclosedLaser(machine: Machine): boolean {
+function isEnclosedLaser(profile: Machine): boolean {
+  const machine = detectionView(profile);
   if (machine.enclosed !== undefined) return machine.enclosed;
   const blob = [machine.tagline, machine.tldr, machine.primaryUse, ...machine.pros, ...machine.bestFor]
     .join(" ")
@@ -58,7 +62,8 @@ function isPortableMetalMarker(machine: Machine): boolean {
   return machine.laserType === "hybrid" && canMarkMetal(machine);
 }
 
-function isMopaFiber(machine: Machine): boolean {
+function isMopaFiber(profile: Machine): boolean {
+  const machine = detectionView(profile);
   if (machine.laserType !== "fiber") return false;
   const blob = [machine.name, machine.tagline, machine.tldr, machine.specs.power].join(" ").toLowerCase();
   return blob.includes("mopa");
@@ -84,6 +89,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
           "Les lasers diode sont le moyen le plus abordable de graver et découper le bois, le cuir et l'acrylique foncé. Voici les modèles les mieux notés de notre base, classés par note globale.",
         faqSubject: "laser diode",
       },
+      de: {
+        title: `Die besten Diodenlaser ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten Diodenlaser ${BEST_OF_YEAR}: Bestenliste im Test`,
+        metaDescription: `Die besten Diodenlaser-Gravierer ${BEST_OF_YEAR}, sortiert nach Bewertungen aus der Praxis: Schneidleistung, Bedienkomfort, Software und Preis-Leistung.`,
+        intro:
+          "Diodenlaser sind der günstigste Weg, Holz, Leder und dunkles Acryl zu gravieren und zu schneiden. Hier sind die Modelle mit den höchsten Bewertungen in unserer Datenbank, sortiert nach Gesamtwertung.",
+        faqSubject: "Diodenlaser",
+      },
     },
     guideSlugs: ["diode-lasers-explained", "laser-buying-guide-2026"],
     filter: (m) => m.laserType === "diode",
@@ -106,6 +119,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
         intro:
           "Les lasers CO₂ sont la référence pour découper proprement l'acrylique et le bois épais. Voici les machines de bureau et de milieu de gamme les mieux notées de notre base.",
         faqSubject: "laser CO₂",
+      },
+      de: {
+        title: `Die besten CO₂-Laser ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten CO₂-Laserschneider ${BEST_OF_YEAR}: Bestenliste im Test`,
+        metaDescription: `Die besten Desktop-CO₂-Laserschneider ${BEST_OF_YEAR} in der Bestenliste: Schneidleistung bei Acryl und Holz, Arbeitsfläche, Zuverlässigkeit und Preis-Leistung.`,
+        intro:
+          "CO₂-Laser sind der Standard, um Acryl und dickes Holz sauber zu schneiden. Das sind die Desktop- und mittelgroßen Maschinen mit den höchsten Bewertungen in unserer Datenbank.",
+        faqSubject: "CO₂-Laser",
       },
     },
     guideSlugs: ["co2-lasers-explained", "co2-laser-tubes-explained"],
@@ -130,6 +151,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
           "Marquer du métal nu demande une source 1064 nm : fibre, MOPA ou module infrarouge. Ces machines sont les mieux notées pour l'inox, l'aluminium, le laiton et la bijouterie.",
         faqSubject: "laser pour graver le métal",
       },
+      de: {
+        title: `Die besten Laser für Metallgravur ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten Laser für Metallgravur ${BEST_OF_YEAR}: Faserlaser & mehr`,
+        metaDescription: `Die besten Laser zum Markieren und Gravieren von Metall ${BEST_OF_YEAR}: Faser-, MOPA- und Hybridmaschinen, sortiert für Schmuck, Werkzeuge und Industriemarkierung.`,
+        intro:
+          "Blankes Metall zu markieren erfordert eine 1064-nm-Quelle: Faserlaser, MOPA oder ein Infrarotmodul. Diese Maschinen schneiden bei Edelstahl, Aluminium, Messing und Schmuckarbeiten am besten ab.",
+        faqSubject: "Laser für die Metallgravur",
+      },
     },
     guideSlugs: ["fiber-lasers-explained", "metal-marking-without-fiber", "mopa-fiber-lasers-explained"],
     filter: canMarkMetal,
@@ -152,6 +181,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
         intro:
           "Vous débutez ? Ces machines obtiennent les meilleures notes de facilité d'usage de notre base : installation simple, logiciel tolérant et documentation claire, sans investir quatre chiffres.",
         faqSubject: "laser pour débuter",
+      },
+      de: {
+        title: `Die besten Laser für Einsteiger ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten Lasergravierer für Einsteiger ${BEST_OF_YEAR}`,
+        metaDescription: `Die Lasergravierer, mit denen der Einstieg ${BEST_OF_YEAR} am leichtesten fällt: sortiert nach Bedienkomfort, Sicherheit, einfacher Software und einsteigerfreundlichem Preis.`,
+        intro:
+          "Sie fangen gerade an? Diese Maschinen haben in unserer Datenbank die besten Werte beim Bedienkomfort: einfache Einrichtung, fehlertolerante Software und klare Dokumentation, ohne vierstellige Investition.",
+        faqSubject: "Laser für Einsteiger",
       },
     },
     guideSlugs: ["laser-buying-guide-2026", "laser-safety-basics", "understanding-laser-types"],
@@ -178,6 +215,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
           "Sous les 500 $, chaque dollar compte. Ces machines obtiennent les meilleures notes de rapport qualité-prix de notre base : des capacités honnêtes pour le prix, sans inflation marketing.",
         faqSubject: "laser petit budget",
       },
+      de: {
+        title: `Die besten günstigen Laser ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten günstigen Lasergravierer ${BEST_OF_YEAR} (unter 500 $)`,
+        metaDescription: `Die besten günstigen Lasergravierer ${BEST_OF_YEAR} unter 500 $, sortiert nach Preis-Leistung: was Sie wirklich bekommen und wo gespart wird.`,
+        intro:
+          "Unter 500 $ zählt jeder Dollar. Diese Maschinen haben in unserer Datenbank die beste Preis-Leistung: ehrliche Leistungsfähigkeit für den Preis, ohne aufgeblähte Werbeversprechen.",
+        faqSubject: "Budget-Laser",
+      },
     },
     guideSlugs: ["laser-wattage-marketing-explained", "laser-buying-guide-2026"],
     filter: (m) => m.priceRange.min <= 500,
@@ -201,6 +246,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
         intro:
           "Si la découpe de formes et de pièces est l'usage principal, la capacité de coupe prime sur tout. Ces diodes haute puissance et machines CO₂ sont les mieux notées pour la découpe.",
         faqSubject: "laser de découpe",
+      },
+      de: {
+        title: `Die besten Laser zum Schneiden ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten Laserschneider ${BEST_OF_YEAR}: Bestenliste für Holz & Acryl`,
+        metaDescription: `Die besten Laserschneider ${BEST_OF_YEAR} für Holz, Sperrholz und Acryl: leistungsstarke Diodenlaser und CO₂-Maschinen, sortiert nach ihrer tatsächlichen Schneidleistung.`,
+        intro:
+          "Wenn das Ausschneiden von Formen und Teilen die Hauptaufgabe ist, zählt die reine Schneidleistung mehr als alles andere. Diese leistungsstarken Diodenlaser und CO₂-Maschinen haben bei Schneidarbeiten die besten Bewertungen.",
+        faqSubject: "Laserschneider",
       },
     },
     guideSlugs: ["open-frame-vs-enclosed-lasers", "laser-materials-by-type"],
@@ -231,6 +284,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
           "Vendre ses créations change la donne : cadence, fiabilité et régularité comptent autant que la qualité. Ces machines sont les mieux notées pour la production et les petites entreprises.",
         faqSubject: "laser pour petite entreprise",
       },
+      de: {
+        title: `Die besten Laser für kleine Unternehmen ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten Laser für Etsy & kleine Unternehmen ${BEST_OF_YEAR}`,
+        metaDescription: `Die besten Lasergravierer für Etsy-Verkäufer und kleine Werkstätten ${BEST_OF_YEAR}: sortiert nach Serienfertigung, Zuverlässigkeit und Rentabilität.`,
+        intro:
+          "Sobald Sie verkaufen, was Sie herstellen, ändert sich die Rechnung: Durchsatz, Zuverlässigkeit und gleichbleibende Ergebnisse zählen so viel wie die Qualität. Diese Maschinen haben für die Produktion und den Einsatz in kleinen Unternehmen die besten Bewertungen.",
+        faqSubject: "Laser für kleine Unternehmen",
+      },
     },
     guideSlugs: ["laser-buying-guide-2026", "rotary-laser-engraving"],
     filter: (m) => matchesBusinessUse(m) && m.rating.buildQuality >= 7.5,
@@ -255,6 +316,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
           "Les cabines fermées contiennent les fumées et limitent les risques de faisceau — indispensable en appartement ou avec des enfants. Voici les machines fermées diode et CO₂ compactes les mieux notées.",
         faqSubject: "laser fermé",
       },
+      de: {
+        title: `Die besten Laser mit Gehäuse ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten Lasergravierer mit Gehäuse ${BEST_OF_YEAR}`,
+        metaDescription: `Die besten Lasergravierer mit Gehäuse ${BEST_OF_YEAR}: mehr Sicherheit zu Hause, gefilterte Abluft und Gehäuse der Laserklasse 1, sortiert nach echten Bewertungen.`,
+        intro:
+          "Ein Gehäuse hält den Rauch zurück und senkt das Risiko durch Streustrahlung: unverzichtbar in Wohnungen und im Familienumfeld. Diese Maschinen sind die am besten bewerteten Diodenlaser mit Gehäuse und kompakten CO₂-Laser.",
+        faqSubject: "Laser mit Gehäuse",
+      },
     },
     guideSlugs: ["open-frame-vs-enclosed-lasers", "laser-safety-basics", "laser-ventilation-setup"],
     filter: isEnclosedLaser,
@@ -277,6 +346,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
         intro:
           "Les lasers fibre (1064 nm) sont la référence pour marquer l'inox, l'aluminium et le laiton. Ces postes galvo de bureau sont les mieux notés de notre base pour la gravure métal.",
         faqSubject: "laser fibre",
+      },
+      de: {
+        title: `Die besten Faserlaser ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten Faserlaser-Gravierer ${BEST_OF_YEAR}`,
+        metaDescription: `Die besten Faserlaser-Gravierer ${BEST_OF_YEAR}, sortiert nach Geschwindigkeit bei der Metallmarkierung, Software, Verarbeitung und Preis-Leistung unter den Galvo-Arbeitsstationen für den Desktop.`,
+        intro:
+          "Faserlaser (1064 nm) sind der Standard für die Markierung von Edelstahl, Aluminium und Messing. Diese Desktop-Galvo-Maschinen haben in unserer Datenbank die besten Bewertungen für die Metallgravur.",
+        faqSubject: "Faserlaser",
       },
     },
     guideSlugs: ["fiber-lasers-explained", "mopa-fiber-lasers-explained", "galvo-laser-workstations-explained"],
@@ -301,6 +378,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
           "Besoin de marquer du métal sans un grand atelier ? Ces machines fibre, hybrides et UV compactes sont les mieux notées pour bijoux, couteaux et petits cadeaux métal — toutes sous 4 000 $.",
         faqSubject: "laser portable pour marquer le métal",
       },
+      de: {
+        title: `Die besten tragbaren Laser für Metallmarkierung ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten tragbaren Faser- & Hybridlaser ${BEST_OF_YEAR}`,
+        metaDescription: `Die besten tragbaren Laser zur Metallmarkierung ${BEST_OF_YEAR}: kompakte Faser-, Hybrid- und UV-Galvo-Maschinen, sortiert für Schmuck, Werkzeuge und Metallarbeiten in Kleinserie.`,
+        intro:
+          "Sie möchten Metall markieren, ohne eine komplette Werkstatt? Diese kompakten Faser-, Hybrid- und UV-Galvo-Maschinen sind die am besten bewerteten für Schmuck, Messer und kleine Metallgeschenke, alle unter 4.000 $.",
+        faqSubject: "tragbare Laser für die Metallmarkierung",
+      },
     },
     guideSlugs: ["galvo-laser-workstations-explained", "metal-marking-without-fiber", "hybrid-lasers-explained"],
     filter: isPortableMetalMarker,
@@ -323,6 +408,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
         intro:
           "Les modules diode 40W rapprochent la découpe open-frame du CO₂ d'entrée de gamme. Ces diodes haute puissance sont les mieux notées pour le bois épais et la découpe quotidienne.",
         faqSubject: "laser diode 40W",
+      },
+      de: {
+        title: `Die besten Diodenlaser ab 40 Watt ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten leistungsstarken Diodenlaser ${BEST_OF_YEAR} (ab 40 W)`,
+        metaDescription: `Die besten Diodenlaser mit 40 W und mehr ${BEST_OF_YEAR}, sortiert nach Schnitttiefe, Verarbeitung und Leistung in der Praxis bei Holz und Acryl.`,
+        intro:
+          "Diodenmodule mit 40 W bringen das Schneiden mit offenem Rahmen näher an das Niveau von Einstiegs-CO₂-Lasern. Diese leistungsstarken Diodenlaser haben die besten Bewertungen für dickes Holz und das tägliche Schneiden in der Produktion.",
+        faqSubject: "40-W-Diodenlaser",
       },
     },
     guideSlugs: ["diode-lasers-explained", "laser-wattage-marketing-explained", "open-frame-vs-enclosed-lasers"],
@@ -348,6 +441,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
           "Les lasers UV excellent sur les plastiques sensibles à la chaleur, le verre et la céramique avec peu de dégâts thermiques. Toutes les machines UV de notre base, classées par note globale.",
         faqSubject: "laser UV",
       },
+      de: {
+        title: `Die besten UV-Laser ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten UV-Lasergravierer ${BEST_OF_YEAR}`,
+        metaDescription: `Die besten UV-Lasergravierer (355 nm) ${BEST_OF_YEAR}, sortiert für Kunststoffe, Glas, Keramik und feine Markierungen ohne Hitzeschäden.`,
+        intro:
+          "UV-Laser glänzen bei hitzeempfindlichen Kunststoffen, Glas und Keramik mit minimalen thermischen Schäden. Alle UV-Maschinen unserer Datenbank, sortiert nach Gesamtwertung.",
+        faqSubject: "UV-Laser",
+      },
     },
     guideSlugs: ["uv-lasers-explained", "laser-materials-by-type"],
     filter: (m) => m.laserType === "uv",
@@ -370,6 +471,14 @@ export const BEST_OF_CATEGORIES: BestOfCategory[] = [
         intro:
           "Les sources fibre MOPA permettent d'ajuster la largeur d'impulsion pour le marquage couleur et un contrôle fin sur le métal. Ces postes galvo MOPA sont les mieux notés de notre base.",
         faqSubject: "laser fibre MOPA",
+      },
+      de: {
+        title: `Die besten MOPA-Faserlaser ${BEST_OF_YEAR}`,
+        metaTitle: `Die besten MOPA-Faserlaser-Gravierer ${BEST_OF_YEAR}`,
+        metaDescription: `Die besten MOPA-Faserlaser ${BEST_OF_YEAR}, sortiert nach Farbmarkierung auf Metall, Tiefengravur und Pulssteuerung auf Edelstahl und Aluminium.`,
+        intro:
+          "MOPA-Faserquellen bieten eine einstellbare Pulsbreite für Farbmarkierungen und feinere Kontrolle auf Metall. Diese MOPA-Galvo-Maschinen haben die besten Bewertungen in unserer Datenbank.",
+        faqSubject: "MOPA-Faserlaser",
       },
     },
     guideSlugs: ["mopa-fiber-lasers-explained", "fiber-lasers-explained", "galvo-laser-workstations-explained"],

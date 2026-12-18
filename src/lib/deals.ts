@@ -1,4 +1,4 @@
-import type { Locale } from "@/i18n/config";
+import type { Localized } from "@/i18n/localized";
 import type { FaqItem } from "@/components/seo/SeoFaqSection";
 
 /**
@@ -20,7 +20,7 @@ export interface Deal {
   storeWasPrice?: number;
   storeUrl: string;
   store: string;
-  configuration: Record<Locale, string>;
+  configuration: Localized<string>;
 }
 
 export const DEALS: Deal[] = [
@@ -31,7 +31,7 @@ export const DEALS: Deal[] = [
     storeWasPrice: 299,
     store: "AlgoLaser",
     storeUrl: "https://algolaser.com/products/algolaser-diy-kit-mk3-diode-laser-engraver",
-    configuration: { en: "8W, machine only", fr: "8 W, machine seule" },
+    configuration: { en: "8W, machine only", fr: "8 W, machine seule", de: "8 W, nur Maschine" },
   },
   {
     slug: "creality-falcon-a1-pro-20w",
@@ -40,7 +40,7 @@ export const DEALS: Deal[] = [
     storeWasPrice: 1099,
     store: "Creality Falcon",
     storeUrl: "https://www.crealityfalcon.com/products/falcon-a1-pro-20w-dual-laser-engraver",
-    configuration: { en: "20W, machine only", fr: "20 W, machine seule" },
+    configuration: { en: "20W, machine only", fr: "20 W, machine seule", de: "20 W, nur Maschine" },
   },
   {
     slug: "creality-falcon-a1-10w",
@@ -49,7 +49,7 @@ export const DEALS: Deal[] = [
     storeWasPrice: 599,
     store: "Creality Falcon",
     storeUrl: "https://www.crealityfalcon.com/products/falcon-a1-10w-enclosed-laser-engraver-and-cutter",
-    configuration: { en: "10W, machine only", fr: "10 W, machine seule" },
+    configuration: { en: "10W, machine only", fr: "10 W, machine seule", de: "10 W, nur Maschine" },
   },
   {
     slug: "creality-falcon-t1",
@@ -58,7 +58,7 @@ export const DEALS: Deal[] = [
     storeWasPrice: 2499,
     store: "Creality Falcon",
     storeUrl: "https://www.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver",
-    configuration: { en: "20W diode, complete machine", fr: "Diode 20 W, machine complète" },
+    configuration: { en: "20W diode, complete machine", fr: "Diode 20 W, machine complète", de: "20-W-Diode, komplette Maschine" },
   },
   {
     slug: "longer-nano-duo-ai",
@@ -66,7 +66,7 @@ export const DEALS: Deal[] = [
     usualPrice: 1519.99,
     store: "Longer",
     storeUrl: "https://www.longer.net/products/longer-nano-duo-ai-laser-engraver",
-    configuration: { en: "Basic set", fr: "Version de base" },
+    configuration: { en: "Basic set", fr: "Version de base", de: "Basis-Set" },
   },
   {
     slug: "creality-falcon-a1c-10w",
@@ -75,7 +75,7 @@ export const DEALS: Deal[] = [
     storeWasPrice: 369,
     store: "Creality Falcon",
     storeUrl: "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver",
-    configuration: { en: "10W, machine only, without AI camera", fr: "10 W, machine seule, sans caméra IA" },
+    configuration: { en: "10W, machine only, without AI camera", fr: "10 W, machine seule, sans caméra IA", de: "10 W, nur Maschine, ohne KI-Kamera" },
   },
   {
     slug: "acmer-s2-pro-48w",
@@ -84,7 +84,7 @@ export const DEALS: Deal[] = [
     storeWasPrice: 1099,
     store: "Acmer",
     storeUrl: "https://www.acmerlaser.com/products/acmer-s2-pro-laser-engraver",
-    configuration: { en: "48W Basic Pack", fr: "Pack Basic 48 W" },
+    configuration: { en: "48W Basic Pack", fr: "Pack Basic 48 W", de: "Basic Pack mit 48 W" },
   },
   {
     slug: "longer-ray5-40w",
@@ -92,7 +92,7 @@ export const DEALS: Deal[] = [
     usualPrice: 680,
     store: "Longer",
     storeUrl: "https://www.longer.net/products/longer-ray5-40w-laser-engraver",
-    configuration: { en: "Basic set", fr: "Version de base" },
+    configuration: { en: "Basic set", fr: "Version de base", de: "Basis-Set" },
   },
   {
     slug: "creality-falcon-a1c-5w",
@@ -101,7 +101,7 @@ export const DEALS: Deal[] = [
     storeWasPrice: 269,
     store: "Creality Falcon",
     storeUrl: "https://www.crealityfalcon.com/products/creality-falcon-a1c-laser-engraver",
-    configuration: { en: "5W, machine only, without AI camera", fr: "5 W, machine seule, sans caméra IA" },
+    configuration: { en: "5W, machine only, without AI camera", fr: "5 W, machine seule, sans caméra IA", de: "5 W, nur Maschine, ohne KI-Kamera" },
   },
   {
     slug: "longer-nano-6w",
@@ -109,7 +109,7 @@ export const DEALS: Deal[] = [
     usualPrice: 400,
     store: "Longer",
     storeUrl: "https://www.longer.net/products/longer-nano-6w-12w-laser-engraving-machine",
-    configuration: { en: "Nano 6W, Basic set", fr: "Nano 6 W, version de base" },
+    configuration: { en: "Nano 6W, Basic set", fr: "Nano 6 W, version de base", de: "Nano 6 W, Basis-Set" },
   },
   {
     slug: "monport-gt-50w-fiber",
@@ -118,7 +118,7 @@ export const DEALS: Deal[] = [
     storeWasPrice: 4999.99,
     store: "Monport",
     storeUrl: "https://monportlaser.com/products/gt-50w-autofocus-fiber-laser-engraver",
-    configuration: { en: "GT 50W with autofocus, machine only", fr: "GT 50 W autofocus, machine seule" },
+    configuration: { en: "GT 50W with autofocus, machine only", fr: "GT 50 W autofocus, machine seule", de: "GT 50 W mit Autofokus, nur Maschine" },
   },
 ];
 
@@ -165,7 +165,7 @@ export interface DealsCopy {
   faq: FaqItem[];
 }
 
-export const DEALS_COPY: Record<Locale, DealsCopy> = {
+export const DEALS_COPY: Localized<DealsCopy> = {
   en: {
     metaTitle: "Laser Engraver Deals December 2026: Real Price Drops",
     metaDescription:
@@ -287,6 +287,68 @@ export const DEALS_COPY: Record<Locale, DealsCopy> = {
         question: "Faut-il prendre un pack ou la machine seule ?",
         answer:
           "Partez du prix de la machine seule. Un pack ne vaut le coup que si vous avez besoin de chaque accessoire : un rotatif pour les gobelets, un filtre si vous travaillez en intérieur, des rehausses pour les objets épais.",
+      },
+    ],
+  },
+  de: {
+    metaTitle: "Lasergravierer-Angebote Dezember 2026: echte Preissenkungen",
+    metaDescription:
+      "Angebote für Lasergravierer, die im Dezember 2026 noch laufen, abgeglichen mit dem Preis jeder Maschine im Oktober: Creality Falcon, Longer, Acmer, AlgoLaser, Monport. Ohne aufgeblähte Listenpreise.",
+    breadcrumb: "Angebote",
+    title: "Angebote für Lasergravierer: Dezember 2026",
+    intro:
+      "Alle Preise unten stammen aus dem offiziellen Shop der jeweiligen Marke. Wir vergleichen sie mit dem Preis, den wir für dieselbe Maschine im Oktober erfasst haben, also vor der Rabattsaison. Die angezeigte Ersparnis ist damit echtes Geld und kein Rabatt auf einen aufgeblähten Listenpreis.",
+    checkedOn: "Preise geprüft am {date}. Wir aktualisieren diese Seite, solange die Rabattaktionen zum Jahresende laufen.",
+    dropsTitle: "Echte Preissenkungen bisher",
+    dropsIntro:
+      "Maschinen, die heute weniger kosten als im Oktober, sortiert nach der Höhe der Preissenkung. Die meisten Black-Friday-Preise gelten im Dezember noch; der F1 Ultra von xTool liegt wieder bei seinem Oktoberpreis.",
+    dealPrice: "Jetzt",
+    usualPrice: "Preis im Oktober",
+    storeWas: "Durchgestrichener Preis im Shop",
+    saving: "Echte Ersparnis",
+    viewProfile: "Unsere Bewertung",
+    viewStore: "Offizieller Shop",
+    affiliateLink: "Affiliate-Link",
+    inflatedTitle: "Durchgestrichene Preise, die Sie ignorieren sollten",
+    inflatedIntro:
+      "Viele Shops zeigen neben dem Aktionspreis einen riesigen „Statt“-Preis. Bei diesen Maschinen hat diesen Preis in letzter Zeit niemand bezahlt:",
+    inflatedRow: ": angezeigt wird „statt {was}“, verkauft wurde das Gerät aber schon im Oktober für {october}. Heute: {now}.",
+    datesTitle: "Wichtige Termine",
+    dates: [
+      { label: "Black Friday (vorbei)", date: "Freitag, 27. November 2026" },
+      { label: "Cyber Monday (vorbei)", date: "Montag, 30. November 2026" },
+    ],
+    datesNote:
+      "Black Friday und Cyber Monday sind vorbei, doch am 9. Dezember zeigten die meisten Lasermarken noch ihre Aktionspreise. Die Preise ändern sich meist erneut, wenn die Aktionen zu den Feiertagen enden.",
+    tipsTitle: "So finden Sie ein gutes Angebot",
+    tips: [
+      "Vergleichen Sie den Preis der Maschine allein. Bundles enthalten eine Drehachse, eine Erhöhung oder einen Luftfilter zu einem „Bundle-Preis“, der nicht immer günstiger ist als ein späterer Einzelkauf.",
+      "Ignorieren Sie den durchgestrichenen Preis und prüfen Sie stattdessen den Preisverlauf: Der Oktoberpreis auf dieser Seite ist ein guter Anhaltspunkt.",
+      "Wählen Sie zuerst die Maschine und warten Sie dann auf ihren Preis. Ein Rabatt auf eine Maschine, die nicht zu Ihren Materialien passt, ist keine Ersparnis.",
+      "Prüfen Sie in Europa, ob der Shop aus einem EU-Lager versendet: Sonst können Einfuhrumsatzsteuer und Zollgebühren den Rabatt zunichtemachen.",
+      "Eingestellte und generalüberholte Maschinen sind oft noch günstiger, und unsere Bewertungen bleiben für sie online.",
+    ],
+    faqTitle: "Angebote für Lasergravierer: Fragen",
+    faq: [
+      {
+        question: "Sind Lasergravierer nach dem Black Friday noch im Angebot?",
+        answer:
+          "Ja, die meisten. Am 9. Dezember 2026 liefen 11 der 12 echten Preissenkungen, die wir während des Black Friday verfolgt haben, noch in den offiziellen Shops, zum gleichen oder fast gleichen Preis. Der xTool F1 Ultra liegt wieder bei seinem Oktoberpreis (2.999 $).",
+      },
+      {
+        question: "Sind die durchgestrichenen Preise in Laser-Shops echt?",
+        answer:
+          "Oft nicht. Mehrere Shops zeigen einen Listenpreis, zu dem die Maschine seit Monaten nicht mehr verkauft wurde. Wir messen jede Ersparnis stattdessen am Preis des offiziellen Shops, den wir im Oktober 2026 erfasst haben.",
+      },
+      {
+        question: "Ist der Black Friday die beste Zeit, um einen Lasergravierer zu kaufen?",
+        answer:
+          "Er gehört zu den besten, zusammen mit den Jubiläumsaktionen der Marken und der Einführung neuer Modelle, wenn die Vorgängergeneration im Preis sinkt. Ist die gewünschte Maschine nicht reduziert, bringt ein paar Wochen Warten selten mehr als 10 bis 15 Prozent Ersparnis.",
+      },
+      {
+        question: "Sollte ich ein Bundle oder nur die Maschine kaufen?",
+        answer:
+          "Gehen Sie vom Preis der Maschine allein aus. Ein Bundle lohnt sich nur, wenn Sie jedes enthaltene Zubehör brauchen: eine Drehachse für Becher, einen Luftfilter, wenn Sie in Innenräumen arbeiten, eine Erhöhung für dicke Gegenstände.",
       },
     ],
   },

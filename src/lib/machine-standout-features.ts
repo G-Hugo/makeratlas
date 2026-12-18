@@ -1,4 +1,5 @@
 import type { Locale } from "@/i18n/config";
+import type { Localized } from "@/i18n/localized";
 import { noEmDash } from "@/lib/copy-style";
 import { copyMentions } from "@/lib/machine-copy-detect";
 import {
@@ -64,7 +65,7 @@ function isGalvo(machine: Machine): boolean {
 
 const FEATURE_COPY: Record<
   StandoutFeatureId,
-  { priority: number; en: { title: string; body: string }; fr: { title: string; body: string } }
+  { priority: number } & Localized<{ title: string; body: string }>
 > = {
   "enclosed-camera": {
     priority: 1,
@@ -77,6 +78,11 @@ const FEATURE_COPY: Record<
       title: "Enceinte fermée + caméra d’alignement",
       body:
         "Cette machine combine une cabine fermée et une caméra d’alignement en direct : encore rare sur les diodes hobby. Vous voyez le travail à l’écran avant de lancer, ce qui évite les plaques gâchées en série Etsy, et l’enceinte confine fumées et faisceau bien mieux qu’une open-frame au même format.",
+    },
+    de: {
+      title: "Gehäuse + Ausrichtungskamera",
+      body:
+        "Diese Maschine kombiniert ein geschlossenes Gehäuse mit einer Live-Kamera zur Ausrichtung: bei Hobby-Diodenlasern noch selten. Sie sehen den Auftrag vor dem Start auf dem Bildschirm, was bei Etsy-Serien verdorbenes Sperrholz erspart, und das Gehäuse hält Rauch und versehentlichen Strahlkontakt weit besser zurück als ein offener Rahmen auf demselben Tisch.",
     },
   },
   "alignment-camera": {
@@ -91,6 +97,11 @@ const FEATURE_COPY: Record<
       body:
         "Une caméra intégrée permet de superposer le motif sur la pièce réelle au lieu de viser à l’œil. C’est décisif pour les séries, les blanks irréguliers et tous ceux qui ont déjà jeté une plaque sur un premier essai mal calé.",
     },
+    de: {
+      title: "Ausrichtungskamera",
+      body:
+        "Mit einer integrierten Kamera legen Sie Ihr Motiv direkt über das echte Material, statt die Position zu schätzen. Das zählt bei wiederkehrenden Produkten, unregelmäßigen Rohlingen und für alle, die schon Material bei einem schief ausgerichteten ersten Durchlauf verschwendet haben.",
+    },
   },
   "z-probe-autofocus": {
     priority: 2,
@@ -103,6 +114,11 @@ const FEATURE_COPY: Record<
       title: "Autofocus / mesure de hauteur (type Z)",
       body:
         "La machine mesure la hauteur du matériau (autofocus, LiDAR ou sonde) pour placer la tête à la bonne distance avant chaque travail : fini le réglage manuel à chaque épaisseur. Un vrai gain de temps sur chutes mixtes, planches voilées et feuilles d’acrylique de épaisseurs différentes en CO₂.",
+    },
+    de: {
+      title: "Autofokus / Höhenmessung (Z-Sonde)",
+      body:
+        "Die Maschine misst die Materialhöhe (Autofokus, LiDAR oder Taster), damit die Linse vor Auftragsbeginn im richtigen Abstand sitzt: Sie stellen den Fokus nicht bei jeder neuen Materialstärke von Hand ein. Eine enorme Zeitersparnis bei gemischten Reststücken, verzogenen Brettern und CO₂-Arbeitstischen mit unterschiedlich starken Acrylplatten.",
     },
   },
   "enclosed-cabinet": {
@@ -117,6 +133,11 @@ const FEATURE_COPY: Record<
       body:
         "Une cabine fermée avec verrouillages garde le faisceau à l’intérieur en usage normal : plus proche d’un usage type Classe 1 qu’une open-frame où lunettes et discipline font tout le travail. La ventilation reste indispensable, mais fumées et bruit sont plus faciles à maîtriser.",
     },
+    de: {
+      title: "Vollständig geschlossenes Gehäuse",
+      body:
+        "Ein geschlossenes Gehäuse mit Sicherheitsverriegelung hält den Strahl im normalen Betrieb im Inneren: näher an einem Arbeitsablauf wie mit Laserklasse 1 als ein offener Diodenlaser, bei dem Laserschutzbrille und Disziplin die ganze Arbeit leisten. Belüftung bleibt wichtig, aber Rauch und Lärm lassen sich leichter beherrschen.",
+    },
   },
   "open-frame-safety": {
     priority: 12,
@@ -129,6 +150,11 @@ const FEATURE_COPY: Record<
       title: "Open-frame : sécurité à anticiper",
       body:
         "Pas d’enceinte d’usine : lunettes OD, gestion des fumées, enfants et animaux tenus à distance. Vous échangez le confort d’une cabine contre le prix et l’accès : OK dans un atelier dédié, stressant au salon sans plan clair.",
+    },
+    de: {
+      title: "Offener Rahmen: Sicherheit zuerst planen",
+      body:
+        "Es gibt kein Gehäuse ab Werk: Sie tragen eine Laserschutzbrille mit passender OD-Stufe, kümmern sich um den Rauch und halten Kinder und Haustiere fern. Sie tauschen den Komfort eines Gehäuses gegen Preis und Zugänglichkeit: in einer eigenen Werkstatt in Ordnung, im Wohnzimmer ohne Plan stressig.",
     },
   },
   "interchangeable-head": {
@@ -143,6 +169,11 @@ const FEATURE_COPY: Record<
       body:
         "Vous pouvez monter en puissance (ou ajouter un module infrarouge sur certaines gammes) en changeant la tête sur le même châssis : sans racheter toute la machine. Vérifiez connectique et firmware avant de supposer qu’un module 40W s’installera sur un achat 10W actuel.",
     },
+    de: {
+      title: "Wechselbares Lasermodul",
+      body:
+        "Sie können die optische Leistung erhöhen (oder bei manchen Reihen ein Infrarotmodul ergänzen), indem Sie den Laserkopf auf demselben Rahmen tauschen: ohne eine komplett neue Maschine zu kaufen. Prüfen Sie Anschlüsse und Firmware, bevor Sie davon ausgehen, dass Ihr künftiges 40-W-Modul zum heutigen 10-W-Kauf passt.",
+    },
   },
   "dual-laser": {
     priority: 7,
@@ -155,6 +186,11 @@ const FEATURE_COPY: Record<
       title: "Double source laser",
       body:
         "Deux technologies laser partagent la même machine (ex. diode + infrarouge ou hybride CO₂/IR). Vous changez de mode dans le logiciel plutôt que d’empiler les machines : idéal pour l’atelier mixte, à condition de lire quels matériaux chaque source traite vraiment.",
+    },
+    de: {
+      title: "Zwei Laserquellen",
+      body:
+        "Zwei Lasertechnologien teilen sich eine Maschine (zum Beispiel Diode + Infrarot oder hybrid CO₂/IR). Sie wechseln den Modus in der Software, statt getrennte Geräte zu besitzen: ideal für gemischte Werkstätten, aber lesen Sie nach, welche Materialien jede Quelle tatsächlich bearbeitet.",
     },
   },
   "co2-production": {
@@ -169,6 +205,11 @@ const FEATURE_COPY: Record<
       body:
         "Un tube CO₂ découpe l’acrylique coulé et les bois épais d’une façon que les diodes n’égaleront pas au même budget. Prévoyez évacuation extérieure ou filtration sérieuse : l’avantage découpe est réel, les devoirs ventilation aussi.",
     },
+    de: {
+      title: "Echtes CO₂-Schneiden",
+      body:
+        "Ein CO₂-Laser mit Glasröhre schneidet gegossenes Acryl und dicke Weichhölzer so, wie es Diodenlaser derselben Preisklasse nicht schaffen. Planen Sie Budget für Abluft nach draußen oder eine ernsthafte Filterung ein: Der Vorteil beim Schneiden ist echt, die Hausaufgaben bei der Belüftung auch.",
+    },
   },
   "fiber-metal": {
     priority: 9,
@@ -181,6 +222,11 @@ const FEATURE_COPY: Record<
       title: "Marquage métal fibre",
       body:
         "Une source fibre marque l’acier brut et l’inox sans spray : le bon outil pour outils, bijoux et plaques pro. Elle ne découpe ni bois ni acrylique ; ajoutez une diode ou un CO₂ si l’atelier traite aussi les matériaux organiques.",
+    },
+    de: {
+      title: "Metallmarkierung mit Faserlaser",
+      body:
+        "Eine Faserquelle markiert blanken Stahl und Edelstahl ohne Spray: die richtige Wahl für Werkzeuge, Schmuck und Industrieschilder. Holz oder Acryl schneidet sie nicht; kombinieren Sie sie mit einem Diodenlaser oder CO₂-Laser, wenn Ihre Werkstatt auch organische Materialien bearbeitet.",
     },
   },
   "uv-cold-mark": {
@@ -195,6 +241,11 @@ const FEATURE_COPY: Record<
       body:
         "Les UV marquent plastiques, certains métaux et pièces fragiles avec peu de chaleur : utile pour câbles, petits électroniques et étiquettes fines. Sécurité et préparation matériau différentes d’une diode ou d’un CO₂ ; ce n’est pas une découpe polyvalente.",
     },
+    de: {
+      title: "Kalte UV-Markierung",
+      body:
+        "UV-Laser markieren Kunststoffe, einige Metalle und empfindliche Teile mit minimaler Wärme: nützlich für Kabel, kleine Elektronik und feine Beschriftungen. Sicherheitsanforderungen und Materialvorbereitung sind anders als bei Diodenlasern oder CO₂-Lasern; kein Laserschneider für alles.",
+    },
   },
   "fire-safety": {
     priority: 11,
@@ -207,6 +258,11 @@ const FEATURE_COPY: Record<
       title: "Détection / extinction incendie",
       body:
         "La surveillance ou extinction intégrée reste rare sur les lasers bureau et compte quand vous découpez carton, bois épais ou lancez des lots quasi automatiques. Cela ne remplace ni extincteur à portée ni votre jugement.",
+    },
+    de: {
+      title: "Branderkennung / Löschsystem",
+      body:
+        "Eingebaute Flammenüberwachung oder Löschtechnik ist bei Desktop-Lasern selten und zählt, wenn Sie Karton oder dickes Holz schneiden oder Serienaufträge weitgehend unbeaufsichtigt laufen lassen. Sie ersetzt weder einen Feuerlöscher in Reichweite noch Ihr eigenes Urteilsvermögen.",
     },
   },
   "air-assist-included": {
@@ -221,6 +277,11 @@ const FEATURE_COPY: Record<
       body:
         "L’air assist d’usine chasse les fumées du trait de coupe : surtout acrylique et bois foncé. S’il est inclus, vous évitez la première upgrade que les open-frame achètent à part.",
     },
+    de: {
+      title: "Air Assist inklusive",
+      body:
+        "Air Assist ab Werk bläst den Rauch aus der Schnittfuge und sorgt für sauberere Schnitte: besonders bei Acryl und dunklem Holz. Ist es dabei, sparen Sie sich die erste Nachrüstung, die die meisten Besitzer offener Rahmen separat kaufen.",
+    },
   },
   "lightburn-ready": {
     priority: 14,
@@ -234,6 +295,11 @@ const FEATURE_COPY: Record<
       body:
         "Le support LightBurn ouvre calques avancés, outils caméra et flux que beaucoup dépassent dans l’app constructeur. Confirmez la carte contrôleur exacte avant de supposer toutes les fonctions : licence parfois en sus.",
     },
+    de: {
+      title: "LightBurn-kompatibel",
+      body:
+        "LightBurn-Unterstützung bedeutet erweiterte Ebenen, Kamerawerkzeuge und Workflows, mit denen viele Maker der mitgelieferten App entwachsen. Prüfen Sie Ihr genaues Controller-Board, bevor Sie vom vollen Funktionsumfang ausgehen: Manche Maschinen brauchen eine separat bezahlte Lizenz.",
+    },
   },
   "galvo-speed": {
     priority: 15,
@@ -246,6 +312,11 @@ const FEATURE_COPY: Record<
       title: "Classe vitesse galvo",
       body:
         "Les galvos déplacent le faisceau sans chariot lourd : des vitesses de gravure quasi instantanées sur petit champ. Contrepartie : surface utile minuscule vs une diode plateau ; idéal bijoux, plaques et séries, pas grandes enseignes.",
+    },
+    de: {
+      title: "Galvo-Geschwindigkeitsklasse",
+      body:
+        "Galvo-Spiegel bewegen den Strahl statt eines schweren Portals: Gravurgeschwindigkeiten, die sich auf kleinen Feldern wie sofort anfühlen. Der Haken: eine winzige Arbeitsfläche im Vergleich zu einem Diodenlaser mit Portal; ideal für Schmuck, Anhänger und Serienmarkierung, nicht für große Schilder.",
     },
   },
 };
@@ -313,11 +384,10 @@ export function getMachineStandoutFeatures(
     }));
   }
 
-  const lang = locale === "fr" ? "fr" : "en";
   const ids = detectFeatureIds(machine);
 
   const toFeature = (id: StandoutFeatureId): MachineStandoutFeature & { priority: number } => {
-    const copy = FEATURE_COPY[id][lang];
+    const copy = FEATURE_COPY[id][locale];
     return {
       id,
       title: noEmDash(copy.title),

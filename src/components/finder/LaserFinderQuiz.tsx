@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import { MachineImage } from "@/components/machines/MachineImage";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import type { FinderMachine } from "@/lib/finder";
 import { interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
@@ -162,7 +163,7 @@ export function LaserFinderQuiz({ machines, locale, dict }: LaserFinderQuizProps
     }));
   }, [isDone, answers, machines]);
 
-  function pick(key: keyof Answers, value: string) {
+  function choose(key: keyof Answers, value: string) {
     setAnswers((prev) => ({ ...prev, [key]: value }));
     setStep((s) => s + 1);
   }
@@ -205,7 +206,7 @@ export function LaserFinderQuiz({ machines, locale, dict }: LaserFinderQuizProps
             <button
               key={option.value}
               type="button"
-              onClick={() => pick(current.key, option.value)}
+              onClick={() => choose(current.key, option.value)}
               className="block w-full rounded-xl border border-stone-200 bg-white px-4 py-3 text-left text-sm font-medium text-stone-800 transition hover:border-amber-400 hover:bg-amber-50 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-100 dark:hover:border-amber-500 dark:hover:bg-amber-950/40"
             >
               {option.label}
@@ -272,6 +273,7 @@ export function LaserFinderQuiz({ machines, locale, dict }: LaserFinderQuizProps
                       laserType: machine.laserType,
                     }}
                     heroSrc={machine.hero}
+                    locale={locale}
                     className="aspect-[4/3] w-full"
                     sizes="(max-width: 640px) 100vw, 33vw"
                   />
@@ -295,7 +297,12 @@ export function LaserFinderQuiz({ machines, locale, dict }: LaserFinderQuizProps
                   <p className="text-xs text-stone-500 dark:text-stone-400">
                     {machine.brand} · {laserTypeLabelLocalized(machine.laserType, dict)} ·{" "}
                     {machine.discontinued && `${dict.machine.lastNewPrice} `}
-                    {formatPriceRange(machine.priceMin, machine.priceMax, locale === "fr" ? "EUR" : "USD")}
+                    {formatPriceRange(
+                      machine.priceMin,
+                      machine.priceMax,
+                      pick(locale, { en: "USD", fr: "EUR", de: "EUR" } as const),
+                      locale,
+                    )}
                   </p>
                   {machine.discontinued && (
                     <p className="inline-flex self-start rounded-full bg-stone-800 px-2.5 py-0.5 text-xs font-semibold text-white dark:bg-stone-600">

@@ -1,5 +1,6 @@
 import type { Machine } from "@/types/machine";
 import { parsePowerWatts } from "@/lib/catalog-display";
+import { detectionView } from "@/lib/machine-source-copy";
 
 export type MachineWorkFocus = "engrave" | "cut" | "both";
 
@@ -32,7 +33,8 @@ export function getWorkFocusMeta(focus: MachineWorkFocus): WorkFocusMeta {
   return { focus, ...FOCUS_META[focus] };
 }
 
-function cutExampleUnavailable(machine: Machine): boolean {
+function cutExampleUnavailable(profile: Machine): boolean {
+  const machine = detectionView(profile);
   const { cutExample, technical } = machine.specs.performance;
   const time = cutExample.time.toLowerCase();
   if (
@@ -49,7 +51,8 @@ function cutExampleUnavailable(machine: Machine): boolean {
   return avgCut === "n/a" || avgCut.includes("not applicable");
 }
 
-function textBlob(machine: Machine): string {
+function textBlob(profile: Machine): string {
+  const machine = detectionView(profile);
   return [
     machine.primaryUse,
     machine.mainObjective,

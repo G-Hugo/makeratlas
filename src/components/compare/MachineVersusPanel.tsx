@@ -238,7 +238,7 @@ function SetupSlotCard({
         ×
       </button>
       <LocaleLink href={`/lasers/${machine.slug}`} locale={locale} className="block">
-        <MachineImage machine={machine} className="aspect-[4/3] w-full" sizes="240px" />
+        <MachineImage machine={machine} locale={locale} className="aspect-[4/3] w-full" sizes="240px" />
       </LocaleLink>
       <div className="flex flex-1 flex-col gap-0.5 p-3">
         <p className={`text-xl font-bold leading-none ${ratingColor(machine.rating.overall)}`}>
@@ -294,6 +294,7 @@ function CompareHeaderSlot({
       <LocaleLink href={`/lasers/${machine.slug}`} locale={locale} className="block">
         <MachineImage
           machine={machine}
+          locale={locale}
           className="aspect-[4/3] w-full border-b border-stone-200 dark:border-stone-800"
           sizes="220px"
         />

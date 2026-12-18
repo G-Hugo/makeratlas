@@ -1,4 +1,5 @@
 import { isLocale, type Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { resolveDuel } from "@/lib/compare-duels";
 import {
   OG_COLORS,
@@ -22,8 +23,11 @@ export default async function Image({ params }: ImageProps) {
   const locale: Locale = isLocale(localeParam) ? localeParam : "en";
   const duel = resolveDuel(duelSlug, locale);
 
-  const subtitle =
-    locale === "fr" ? "Comparatif côte à côte, spec par spec" : "Side-by-side, spec-by-spec comparison";
+  const subtitle = pick(locale, {
+    en: "Side-by-side, spec-by-spec comparison",
+    fr: "Comparatif côte à côte, spec par spec",
+    de: "Direkter Vergleich, Datenpunkt für Datenpunkt",
+  });
 
   return ogImageResponse(
     <OgShell footer="maker-atlas.com">

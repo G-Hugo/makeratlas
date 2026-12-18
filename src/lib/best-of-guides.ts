@@ -1,4 +1,4 @@
-import type { Locale } from "@/i18n/config";
+import type { Localized } from "@/i18n/localized";
 
 export interface BuyingGuideSection {
   heading: string;
@@ -9,7 +9,7 @@ export interface BuyingGuideSection {
  * Buying guide shown under each best-of ranking: what to look for, price tiers and
  * pitfalls for that kind of laser. Keyed by BEST_OF_CATEGORIES slug.
  */
-export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSection[]>>> = {
+export const BEST_OF_GUIDES: Partial<Record<string, Localized<BuyingGuideSection[]>>> = {
   "diode-lasers": {
     en: [
       {
@@ -53,6 +53,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
       {
         heading: "Acheter un laser diode d’occasion ou arrêté",
         body: "Des modèles arrêtés et répandus comme le xTool D1 Pro, le Sculpfun S9 ou l’Atomstack A5 Pro se revendent bien d’occasion, et les pièces restent faciles à trouver car les cadres sont simples. Demandez la puissance optique du module et son niveau d’utilisation, et vérifiez que la lentille ou la vitre de protection n’est ni piquée ni encrassée. Faites une gravure fine de test : des bords flous signalent souvent une lentille sale ou une diode fatiguée. Contrôlez les courroies, les roues du portique et les capteurs de fin de course. Un cadre 10W d’occasion à 150 $ peut valoir le coup, et beaucoup acceptent un module plus récent plus tard, mais comparez avec un 10W neuf à 200-250 $ avant de payer presque le prix d’origine.",
+      },
+    ],
+    de: [
+      {
+        heading: "Optische oder elektrische Watt: Was bedeutet die Zahl auf einem Diodenlaser?",
+        body: "Diodenlaser sollten nach ihrer optischen Leistung verkauft werden, also nach dem Licht, das tatsächlich auf dem Material ankommt. Manche Angebote nennen aber noch die elektrische Eingangsleistung, die vier- bis sechsmal höher liegt. Eine „40W“-Maschine, die 40 W aus der Steckdose zieht, liefert nur etwa 5 bis 6 W Licht. Achten Sie im Datenblatt auf „optische Leistung“ oder „Ausgangsleistung“ („optical power“, „output power“). In unserem Katalog sind die üblichen Stufen 5 W, 10 W, 20 W und 40 W optisch, dazu einige Multi-Dioden-Module mit 70 W. Zum Gravieren von Holz, Leder und Schiefer reichen 5 bis 10 W völlig aus; mehr Leistung bringt vor allem Schneidgeschwindigkeit und Materialstärke. Ein kleiner Fokuspunkt (unter 0,1 mm bei aktuellen 10-W-Modulen) zählt für feine Gravuren mehr als die reine Leistung.",
+      },
+      {
+        heading: "Was kann ein Diodenlaser schneiden und gravieren?",
+        body: "Das blaue Licht eines Diodenlasers um 450 nm wird von Holz, Leder, Karton, Kork, Stoff und dunklem oder undurchsichtigem Acryl gut absorbiert. Durch transparentes und blaues Acryl sowie Glas geht es hindurch, deshalb lassen sich diese nicht schneiden. Blankes Metall markiert es nicht, abgesehen von einer langsamen dunklen Markierung auf Edelstahl, von beschichtetem oder eloxiertem Metall und von Metall, das mit Markierspray behandelt wurde. Als grobe Orientierung: Ein 10-W-Modul schneidet 3 mm Sperrholz in ein oder zwei Durchgängen, ein 20-W-Modul 5 bis 6 mm und ein 40-W-Modul etwa 10 mm in mehreren Durchgängen. Die Qualität des Sperrholzes zählt so viel wie die Leistung: Leimnester in billigen Platten stoppen den Strahl. Wenn transparentes Acryl oder blankes Metall im Mittelpunkt Ihrer Pläne stehen, sehen Sie sich besser CO₂- oder Faserlaser an.",
+      },
+      {
+        heading: "Was kostet ein guter Diodenlaser 2026?",
+        body: "Unter 250 $ bekommen Sie einen offenen Rahmen mit 5 W oder 10 W wie den Creality Falcon 5W oder den Sculpfun S10: gut zum Gravieren, langsam beim Schneiden. Zwischen 250 und 600 $ gibt es 20-W-Module mit Air Assist (Luftunterstützung) und Endschaltern, etwa den Acmer P1 20W, den Longer Ray5 20W oder den Sculpfun S30 Pro Max. Von 600 bis 1.100 $ schneiden offene 40-W-Rahmen wie der Algolaser Alpha MK2 40W oder der Longer Ray5 40W dickeres Material deutlich schneller. Diodenlaser mit Gehäuse beginnen bei etwa 500 $ für 12 W (Sculpfun E1) und übersteigen 1.500 $ beim xTool S1 40W. Ab etwa 1.500 $ für einen offenen Rahmen ist ein CO₂-Desktop-Laser meist der bessere Kauf.",
+      },
+      {
+        heading: "Welches Zubehör brauchen Sie bei einem Diodenlaser wirklich?",
+        body: "Air Assist ist beim Schneiden kein optionales Extra: Es bläst den Rauch aus der Schnittfuge, begrenzt das Verkohlen und schützt die Linse. Die meisten Maschinen von 2026 haben eine Pumpe dabei; falls nicht, planen Sie 50 bis 120 $ ein. Ein Wabentisch (30 bis 70 $) hebt das Werkstück an, damit die Unterseite nicht verbrennt. Für Becher und Gläser brauchen Sie eine Drehachse mit Rollen oder Spannfutter (80 bis 250 $). Ein offener Rahmen braucht einen Weg, den Rauch nach draußen zu leiten, entweder ein Abluftzelt mit Rohrventilator oder einen Abluftschlauch zum Fenster. Die mitgelieferten Brillen sind oft dünn; kaufen Sie eine Laserschutzbrille mit OD5+ für 445 bis 450 nm von einer bekannten Marke. Bei der Software kostet LightBurn für Diodenlaser etwa 99 $, LaserGRBL ist kostenlos, und die meisten Marken liefern eine eigene App mit.",
+      },
+      {
+        heading: "Einen gebrauchten oder eingestellten Diodenlaser kaufen",
+        body: "Beliebte eingestellte Modelle wie der xTool D1 Pro, der Sculpfun S9 oder der Atomstack A5 Pro verkaufen sich gebraucht weiterhin gut, und Ersatzteile sind leicht zu finden, weil die Rahmen einfach aufgebaut sind. Fragen Sie nach der optischen Leistung des Moduls und danach, wie viel es genutzt wurde, und prüfen Sie, ob Linse oder Schutzglas angefressen oder verrußt sind. Machen Sie eine feine Testgravur: Unscharfe Kanten deuten meist auf eine verschmutzte Linse oder eine nachlassende Diode hin. Kontrollieren Sie Riemen, Portalrollen und Endschalter. Ein gebrauchter 10-W-Rahmen für 150 $ kann sinnvoll sein, und viele Rahmen nehmen später ein neueres Modul auf. Vergleichen Sie aber mit einem neuen 10-W-Gerät für 200 bis 250 $, bevor Sie fast den ursprünglichen Preis zahlen.",
       },
     ],
   },
@@ -102,6 +124,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
         body: "Les machines arrêtées comme le Glowforge Pro, le xTool P2 ou l’OMTech Polar restent de bons achats d’occasion, mais le tube est la grande inconnue. Demandez son âge et ses heures, et faites découper un matériau connu à une puissance connue : si l’acrylique de 3 mm demande bien plus de puissance que prévu, le tube faiblit. Cherchez fissures ou dépôts blancs dans le tube, rayures sur la lentille et corrosion dans le circuit d’eau. Vérifiez que les miroirs s’alignent et que le contrôleur est pris en charge par LightBurn ou par le logiciel actuel de la marque. Un Glowforge dépend de son service en ligne : assurez-vous que le transfert du compte fonctionne. Intégrez un tube neuf (200 à 500 $) dans la négociation.",
       },
     ],
+    de: [
+      {
+        heading: "Glasröhre oder RF-Röhre: Welchen CO₂-Laser sollten Sie kaufen?",
+        body: "Fast alle CO₂-Maschinen unter 4.000 $ nutzen eine versiegelte Glasröhre. Sie ist günstig zu ersetzen, verschleißt aber: Rechnen Sie je nach Röhrenqualität und Belastung mit etwa 1.000 bis 3.000 Stunden. Eine Ersatzröhre mit 40 bis 80 W kostet rund 150 bis 500 $, dazu kommt das Risiko, Glas zu verschicken. RF-Metallröhren wie im OMTech Polar 2 50W RF halten viel länger, pulsen schneller und liefern schärfere Fotogravuren, treiben den Preis bei gleicher Leistung aber um mehr als 1.000 $ nach oben. Für Hobby oder gelegentliche Verkäufe ist Glas die vernünftige Wahl; bei intensiver täglicher Gravur macht sich RF mit der Zeit bezahlt.",
+      },
+      {
+        heading: "Wie viel Watt brauchen Sie zum Schneiden von Acryl und Holz?",
+        body: "Die Angaben für CO₂-Röhren sind Ausgangsleistungen, doch günstige 40-W-Röhren verhalten sich meist eher wie 30 bis 35 W. Diese Klasse schneidet 3 bis 5 mm Acryl und Sperrholz problemlos. Röhren mit 50 bis 60 W, wie im xTool P2S, im Gweike Cloud oder im Atomstack Hurricane, schneiden 6 bis 8 mm Acryl in einem Durchgang und etwa 10 mm bei geringerer Geschwindigkeit. Maschinen mit 80 bis 100 W schaffen 12 bis 15 mm und schneiden dünnes Material viel schneller. Anders als das Licht blauer Diodenlaser wird CO₂-Licht mit 10,6 µm von transparentem Acryl, Glas, Stein und Stoff absorbiert, und gegossenes Acryl erhält eine polierte Schnittkante. Blankes Metall kann es ohne Markierspray aber weder schneiden noch markieren.",
+      },
+      {
+        heading: "Was kosten CO₂-Laser, und was ändert sich in jeder Preisklasse?",
+        body: "Am günstigsten sind die blauen 40-W-Kästen von OMTech und Monport für 600 bis 1.300 $: ein kleiner Arbeitstisch mit 300 × 200 mm, manueller Fokus und eine Spiegeljustage, die man erst lernen muss. Zwischen 1.600 und 3.000 $ bekommen Sie ausgereifte Desktop-Maschinen mit Kamera, Autofokus und einfacherer Software, etwa den Gweike Cloud (1.650 bis 2.540 $) oder den Monport Reno 65 (1.600 bis 2.750 $). Von 3.000 bis 5.000 $ bieten der xTool P2S und der OMTech Polar 2 größere Arbeitstische (600 × 300 bis 710 × 360 mm), Durchreicheklappen und eine bessere Absaugung. Darüber zielen der xTool P3 (80 W, 915 × 458 mm) und Gehäusemaschinen mit 80 bis 100 W wie der OMTech 90W auf die Produktion.",
+      },
+      {
+        heading: "Die versteckten Kosten eines CO₂-Lasers",
+        body: "Die Röhre braucht eine Wasserkühlung. Eimer und Pumpe funktionieren bei einer 40-W-Maschine, sind im Sommer aber riskant; ein passiver Kühler vom Typ CW-3000 kostet 150 bis 250 $, und Röhren ab 60 W brauchen wirklich einen Kompressorkühler der CW-5200-Klasse für etwa 400 bis 650 $. Manche Desktop-Maschinen wie der xTool P2S haben die Kühlung bereits eingebaut. Abluft ist Pflicht: Beim CO₂-Schneiden entsteht viel Rauch, planen Sie also einen 4-Zoll-Abluftschlauch zum Fenster und oft einen stärkeren Rohrventilator ein. Hinzu kommen alle paar Jahre eine neue Röhre, Linsen und Spiegel (je 20 bis 60 $), ein Kompressor, falls die Luftpumpe schwach ist, und eine LightBurn-Lizenz (etwa 200 $ für Ruida-Controller), wenn die mitgelieferte Software eingeschränkt ist.",
+      },
+      {
+        heading: "Gebrauchte CO₂-Laser: Was Sie vor dem Kauf prüfen sollten",
+        body: "Eingestellte Maschinen wie der Glowforge Pro, der xTool P2 oder der OMTech Polar bleiben gebraucht ein guter Kauf, doch die Röhre ist die große Unbekannte. Fragen Sie nach ihrem Alter und den Betriebsstunden, und machen Sie einen Testschnitt in einem bekannten Material mit bekannter Leistung: Braucht 3 mm Acryl deutlich mehr Leistung als erwartet, lässt die Röhre nach. Achten Sie auf Risse oder weiße Ablagerungen in der Röhre, Kratzer auf der Linse und Korrosion im Kühlkreislauf. Prüfen Sie, ob sich die Spiegel justieren lassen und ob der Controller von LightBurn oder der aktuellen Herstellersoftware unterstützt wird. Ein Glowforge hängt von seinem Cloud-Dienst ab, stellen Sie also sicher, dass die Kontoübertragung funktioniert. Rechnen Sie bei der Verhandlung eine neue Röhre (200 bis 500 $) mit ein.",
+      },
+    ],
   },
 
   "metal-engraving": {
@@ -147,6 +191,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
       {
         heading: "Protection des yeux et fumées sur le métal",
         body: "La lumière à 1064 nm est invisible, et beaucoup de galvos fibre sont ouverts, sans rien entre le faisceau et vos yeux. Portez des lunettes certifiées pour 1064 nm, OD5 ou plus ; les lunettes vendues pour les diodes bleues ne protègent pas de l’infrarouge. Un écran ou un caisson s’impose si d’autres personnes partagent la pièce. Le marquage de l’aluminium anodisé, des gobelets revêtus et des métaux plaqués dégage des fumées fines : une extraction ou une gaine vers l’extérieur reste nécessaire même quand la fumée paraît légère. Gardez les pièces brillantes à plat et bien au point pour limiter les reflets parasites.",
+      },
+    ],
+    de: [
+      {
+        heading: "Welcher Laser kann Metall wirklich markieren?",
+        body: "Blankes Metall reflektiert den Großteil des Lichts von blauen Diodenlasern und CO₂-Lasern. Das eigentliche Werkzeug ist daher eine 1064-nm-Quelle: ein Faserlaser, ein MOPA-Faserlaser oder das kleine Infrarotmodul in Hybridmaschinen. Ein Diodenlaser oder CO₂-Laser kann Metall dennoch in drei Fällen markieren: eloxiertes oder lackiertes Metall, bei dem die Beschichtung abgetragen wird; Stahl mit einem Markierspray wie Cermark oder LaserBond, das eine schwarze Schicht aufschmilzt; oder eine langsame, dunkle Markierung auf Edelstahl mit einem starken Diodenlaser. Diese Methoden funktionieren für gelegentliche Geschenke, sind aber langsamer, und das Ergebnis schwankt. Wenn Metall regelmäßig dazugehört, kaufen Sie von Anfang an eine 1064-nm-Quelle.",
+      },
+      {
+        heading: "Wie viel Leistung brauchen Sie zum Gravieren von Metall?",
+        body: "Für Oberflächenmarkierungen von Text, Logos und Seriennummern auf Edelstahl, Werkzeugen und eloxiertem Aluminium braucht es wenig Leistung: Das 2-W-Infrarotmodul eines xTool F1 oder Acmer GE1 schafft das, wenn auch langsam. Ein 20-W-Faserlaser markiert dieselben Teile in Sekunden und kann in Messing und Stahl flach gravieren. Für Tiefengravur, Reliefs, Arbeiten im Münzstil oder das Schneiden dünner Silber- und Goldbleche sind 50 W die realistische Untergrenze, und selbst dann braucht tiefe Arbeit viele Durchgänge. Kupfer, Gold und Silber reflektieren stark und benötigen mehr Leistung oder langsamere Einstellungen als Stahl. Auch die Linse spielt eine Rolle: Dieselbe Quelle wirkt auf einem 300-mm-Feld schwächer als auf einem 110-mm-Feld.",
+      },
+      {
+        heading: "Preisklassen für Laser zur Metallmarkierung 2026",
+        body: "Hybride mit kleiner Infrarotquelle kosten 800 bis 2.200 $: der Acmer GE1, der Acmer P3 10W + IR oder der xTool F2 mit 5 W Infrarot ab 1.299 $. Sie eignen sich für gelegentliche Metallarbeiten neben Holz. Desktop-Faserlaser mit 20 W liegen bei etwa 900 bis 1.600 $, etwa der Atomstack A20 Pro 1064nm, der Gweike G2 20W oder der Commarker B4. Q-Switch-Faserlaser mit 30 bis 60 W kosten zwischen 1.600 und 5.000 $. MOPA-Quellen, die Farbe auf Edelstahl und Schwarz auf eloxiertem Aluminium ermöglichen, beginnen bei etwa 3.100 $ mit dem Commarker B6 MOPA mit 30 W. Blechschneider im Kilowattbereich sind eine andere Welt, ab etwa 57.000 $.",
+      },
+      {
+        heading: "Faserlaser, MOPA oder Hybrid: Was passt zu Ihrer Arbeit?",
+        body: "Schmuckhersteller, Messermacher und Verkäufer von Bechern, die vor allem Edelstahl und eloxiertes Aluminium markieren, sind mit einem Q-Switch-Faserlaser mit 20 bis 30 W gut bedient. Wählen Sie einen MOPA, wenn Sie Farbe auf Edelstahl, tiefes Schwarz auf eloxiertem Aluminium oder sauberere Markierungen auf Kunststoffen wollen. Ein Hybrid wie der xTool F2 oder der Longer Nano Duo AI passt zu allen, die Holz, Leder und Metall in kleinen Mengen gravieren und eine einzige kompakte Maschine wollen. Um rund um Ringe oder Becher zu gravieren, planen Sie eine Drehachse für Galvo-Maschinen ein (etwa 150 bis 400 $) und prüfen Sie, ob die Software sie unterstützt.",
+      },
+      {
+        heading: "Augenschutz und Dämpfe beim Markieren von Metall",
+        body: "Licht mit 1064 nm ist unsichtbar, und viele Faser-Galvos sind offen, ohne etwas zwischen Strahl und Ihren Augen. Tragen Sie eine Laserschutzbrille für 1064 nm mit OD5 oder höher; Brillen für blaue Diodenlaser schützen nicht vor Infrarot. Abschirmungen oder ein Gehäuse sind wichtig, wenn andere Personen im Raum sind. Beim Markieren von eloxiertem Aluminium, beschichteten Bechern und galvanisierten Metallen entstehen feine Dämpfe, daher brauchen Sie auch dann eine Absaugung oder einen Abluftschlauch nach draußen, wenn der Rauch gering wirkt. Legen Sie glänzende Teile flach und im Fokus, um Streureflexionen zu begrenzen.",
       },
     ],
   },
@@ -196,6 +262,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
         body: "Avec une diode à cadre ouvert, portez des lunettes certifiées pour la longueur d’onde du laser (environ 450 nm, OD5 ou plus), comme toute autre personne présente dans la pièce. Une machine fermée avec une vitre filtrante permet de regarder sans lunettes, mais vérifiez que l’ouverture du capot coupe le laser. Posez la machine sur une surface ininflammable, loin des rideaux et du papier. La fumée doit partir dehors par une gaine à la fenêtre, ou dans un purificateur prévu pour les fumées laser ; une hotte de cuisine ne suffit pas. Un enfant ne doit pas utiliser un laser seul, et mieux vaut sortir les animaux de la pièce pendant les travaux.",
       },
     ],
+    de: [
+      {
+        heading: "Was macht einen Lasergravierer einsteigerfreundlich?",
+        body: "Einfachheit hängt an drei Dingen: Einrichtung, Fokus und Software. Vormontierte oder geschlossene Maschinen wie der Creality Falcon A1C, der Acmer K1 oder der Sculpfun iCube Ultra laufen innerhalb einer halben Stunde, während offene Rahmen ein bis zwei Stunden Montage und Riemeneinstellung brauchen. Autofokus oder eine einfache Fokuslehre verhindert den häufigsten Fehler: eine unscharfe Gravur. Auf Dauer zählt die Software am meisten: Eine Smartphone- oder Desktop-App mit Materialbibliothek reicht für den Anfang, und LightBurn ist seinen Preis wert, sobald Sie eigene Projekte entwerfen. Eine Kamera zur Positionierung erspart viel Ausprobieren.",
+      },
+      {
+        heading: "Diodenlaser oder CO₂-Laser als erster Laser?",
+        body: "Bei einem Einsteigerbudget von etwa 1.200 $ ist ein Diodenlaser mit 10 bis 20 W der sicherere Start. Er braucht keine Wasserkühlung, keine Spiegeljustage und keinen Röhrenwechsel, und er graviert Holz, Leder, Schiefer und beschichtete Becher sehr gut. Ein CO₂-Laser mit 40 W von OMTech oder Monport kostet ungefähr gleich viel (600 bis 1.300 $) und schneidet transparentes Acryl und dickeres Holz schneller, verlangt aber, dass Sie sich um die Wasserkühlung kümmern, Spiegel justieren und deutlich mehr Rauch ableiten. Wählen Sie CO₂ nur, wenn Acrylschilder oder regelmäßiges Schneiden der Grund für den Kauf sind. Blankes Metall markiert keiner von beiden richtig.",
+      },
+      {
+        heading: "Wie viel Budget sollten Sie für den ersten Laser einplanen?",
+        body: "Rechnen Sie mit der gesamten Ausstattung, nicht nur mit der Maschine. Ein brauchbarer erster Diodenlaser mit offenem Rahmen kostet 200 bis 450 $ bei 10 bis 20 W (Ortur Laser Master 3, Acmer P1, Creality Falcon 10W). Dazu kommen 30 bis 70 $ für einen Wabentisch, 50 bis 150 $ für Abluftventilator und Schlauch, 40 $ oder mehr für eine ordentliche Laserschutzbrille und 50 bis 100 $ für Übungsmaterial wie Lindenholz, Sperrholz und Lederreste. Eine Drehachse für Becher kostet zusätzlich 80 bis 200 $. Kleine geschlossene Maschinen für 200 bis 400 $ haben die Abdeckung und oft einen Lüfter dabei, doch ihre Arbeitsfläche von 150 × 150 mm begrenzt die Projekte. Ein realistisches erstes Budget liegt bei 350 bis 700 $ inklusive allem.",
+      },
+      {
+        heading: "Einsteigerfehler, die Sie vermeiden sollten",
+        body: "Lasern Sie niemals PVC, Vinyl oder irgendetwas, das Chlor enthält: Dabei entsteht ein giftiges, ätzendes Gas, das auch die Maschine beschädigt. Meiden Sie ABS und Polycarbonat, die schmelzen und unsauber brennen. Lassen Sie einen Schneidauftrag nie unbeaufsichtigt, auch nicht kurz: Aufflammen bei Sperrholz ist häufig, halten Sie also einen Feuerlöscher griffbereit. Ohne Belüftung im Schlaf- oder Wohnzimmer zu arbeiten, ist ein Gesundheitsrisiko. Viele Einsteiger kaufen außerdem nach der beworbenen Wattzahl; in billigen Marktplatz-Angeboten kann „80W“ für 5 W Licht stehen. Und schließlich: Testen Sie die Einstellungen vor jedem neuen Material an einem Reststück, denn zwei Platten desselben Sperrholzes können sich unterschiedlich verhalten.",
+      },
+      {
+        heading: "Sicherheitsgrundlagen vor der ersten Gravur",
+        body: "Tragen Sie bei einem offenen Diodenlaser eine Laserschutzbrille, die für die Wellenlänge des Lasers zertifiziert ist (etwa 450 nm, OD5 oder höher), und das gilt für alle anderen Personen im Raum ebenso. Eine geschlossene Maschine mit Filterfenster erlaubt das Zusehen ohne Brille, prüfen Sie aber, ob das Öffnen des Deckels den Laser stoppt. Stellen Sie die Maschine auf eine nicht brennbare Fläche, weg von Vorhängen und Papier. Der Rauch muss über einen Abluftschlauch durchs Fenster nach draußen oder in ein Filtergerät für Laserrauch; eine Küchenabzugshaube reicht nicht. Kinder sollten einen Laser nicht allein bedienen, und Haustiere bleiben während der Arbeit besser draußen.",
+      },
+    ],
   },
 
   budget: {
@@ -233,6 +321,24 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
       {
         heading: "Un laser d’occasion vaut-il mieux qu’un neuf bon marché ?",
         body: "Souvent, oui. Des modèles 10 et 20W arrêtés comme le Sculpfun S9, l’Atomstack A5 Pro 20W ou l’Ortur Laser Master 2 Pro se revendent environ 100 à 250 $ et font mieux que beaucoup de machines neuves à moins de 200 $. Vérifiez que le module grave un carré de test net, que la lentille est propre, que les courroies sont tendues et que le contrôleur se connecte à LightBurn ou LaserGRBL. Demandez si l’assistance d’air et le plateau nid d’abeille sont inclus, car ils coûtent 80 à 170 $ neufs. Fuyez les modules d’origine inconnue et les machines aux câbles brûlés. Les modules de rechange pour ces cadres répandus restent faciles à trouver.",
+      },
+    ],
+    de: [
+      {
+        heading: "Was bekommen Sie für unter 500 $ wirklich?",
+        body: "Unter 200 $ bekommen Sie Diodenlaser mit 5 bis 6 W wie den Creality Falcon 5W, den Ortur Aufero AL1 oder den Acmer S1: hervorragend zum Gravieren von Holz, Leder und Schiefer, beim Schneiden aber auf dünnes Material begrenzt, etwa 3 mm Lindenholz in mehreren Durchgängen. Von 200 bis 350 $ schneiden 10-W-Maschinen wie der Sculpfun S10 und einige 20-W-Modelle wie der Comgrow Z1 20W 3 mm Sperrholz in ein oder zwei Durchgängen. Zwischen 350 und 500 $ schneiden 20-W-Maschinen wie der Acmer P1 20W oder der Longer Ray5 20W 5 bis 6 mm Sperrholz und gravieren deutlich schneller. Manche 40-W-Module fallen unter 500 $, doch prüfen Sie bei diesem Preis Rahmen und Modulkühlung genau.",
+      },
+      {
+        heading: "Wo günstige Laser sparen",
+        body: "Günstige Rahmen nutzen dünnere Aluminiumprofile und weichere Rollen, was sich bei hoher Geschwindigkeit in welligen Linien zeigt. Manche verzichten noch auf Endschalter, sodass die Maschine keine Referenzfahrt machen kann und sich ein Auftrag schwerer an derselben Stelle wiederholen lässt. Air Assist (Luftunterstützung) kann fehlen oder sich auf eine Düse ohne Pumpe beschränken. Kleine geschlossene Maschinen unter 300 $ bleiben bei einer Arbeitsfläche von 130 bis 150 mm. Die Linse ist selten durch ein austauschbares Schutzglas geschützt, daher nutzen Rauchablagerungen sie schneller ab. Nichts davon verhindert gute Ergebnisse, aber planen Sie Nachrüstungen ein: eine Luftpumpe (50 bis 100 $), einen Wabentisch (30 bis 70 $) und eventuell einen besseren Abluftventilator.",
+      },
+      {
+        heading: "So erkennen Sie geschönte Wattangaben bei günstigen Lasern",
+        body: "Im Budgetsegment sind aufgeblähte Zahlen am häufigsten. Marktplatz-Angebote, die 80 W, 100 W oder 130 W für unter 200 $ bewerben, beschreiben fast immer die elektrische Eingangsleistung oder erfinden schlicht eine Zahl; die echte optische Leistung liegt meist bei 5 bis 6 W. Bevorzugen Sie Marken, die die optische Leistung klar angeben und Schneidtests veröffentlichen. Ein weiterer Trick ist die „äquivalente“ Leistung: ein komprimierter 10-W-Fokuspunkt, der als „vergleichbar mit 40 W“ verkauft wird. Vergleichen Sie stattdessen Ergebnisse auf demselben Material und in derselben Stärke, idealerweise aus unabhängigen Tests, und prüfen Sie die Modellnummer des Moduls, wenn der Verkäufer sie angibt.",
+      },
+      {
+        heading: "Ist ein gebrauchter Laser ein besseres Geschäft als ein neuer günstiger?",
+        body: "Oft ja. Eingestellte Modelle mit 10 und 20 W wie der Sculpfun S9, der Atomstack A5 Pro 20W oder der Ortur Laser Master 2 Pro werden gebraucht für etwa 100 bis 250 $ verkauft und übertreffen viele neue Maschinen unter 200 $. Prüfen Sie, ob das Modul ein sauberes Testquadrat graviert, die Linse klar ist, die Riemen straff sitzen und sich der Controller mit LightBurn oder LaserGRBL verbindet. Fragen Sie, ob Air Assist und Wabentisch dabei sind, denn neu kosten sie 80 bis 170 $. Meiden Sie Module unbekannter Herkunft und Geräte mit verschmorter Verkabelung. Ersatzmodule für diese verbreiteten Rahmen sind weiterhin leicht zu bekommen.",
       },
     ],
   },
@@ -282,6 +388,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
         body: "Si vous découpez surtout du bois de moins de 6 mm et gravez de temps en temps, une diode de 20 à 40W coûte moins cher à l’achat comme à l’usage et s’installe facilement dans un garage. Si les enseignes, boucles d’oreilles ou décorations de gâteau en acrylique transparent ou coloré, ou le bois de 6 à 12 mm, font partie du travail, un CO₂ de 50 à 60W se rentabilise en temps gagné et en chants plus propres. Pour de grandes enseignes ou des pièces de mobilier, regardez d’abord la surface : un CO₂ 80W comme le xTool P3 ou une armoire OMTech 90W. Le cuir et le tissu se découpent bien avec les deux ; le CO₂ laisse moins de suie sur les matières claires.",
       },
     ],
+    de: [
+      {
+        heading: "Was bestimmt die Schneidleistung eines Lasers wirklich?",
+        body: "Die optische Leistung ist der Ausgangspunkt, doch drei weitere Faktoren entscheiden, wie dick und wie schnell Sie schneiden. Die Wellenlänge: CO₂ mit 10,6 µm schneidet Acryl jeder Farbe und dickes Holz schneller als ein Diodenlaser ähnlicher Leistung, und Diodenlaser können transparentes Acryl überhaupt nicht schneiden. Die Strahlqualität: Ein komprimierter Dioden-Fokuspunkt schneidet pro Watt tiefer, doch der Strahlkegel hinterlässt bei dickem Material schräge Kanten. Air Assist (Luftunterstützung): Eine kräftige Pumpe mit 30 L/min oder mehr oder ein Kompressor bläst den Rauch aus der Schnittfuge und begrenzt das Verkohlen. Auch Arbeitstisch und Fokus spielen eine Rolle: Ein Waben- oder Lamellentisch und die Möglichkeit, den Fokus ins Material zu legen, helfen bei dicken Schnitten.",
+      },
+      {
+        heading: "Wie dick kann jeder Lasertyp schneiden?",
+        body: "Typische Werte bei gutem Lindenholz oder Birkensperrholz mit Air Assist, in ein bis drei Durchgängen: Ein 20-W-Diodenlaser schneidet 5 bis 6 mm Sperrholz und 8 bis 10 mm Lindenholz. Ein 40-W-Diodenlaser schafft etwa 10 mm Sperrholz, mit vielen Durchgängen mehr, bei dunkleren Kanten. Ein 40-W-CO₂-Laser der K40-Klasse schneidet etwa 6 mm Sperrholz und 5 bis 6 mm Acryl. Ein 55-W-CO₂-Laser wie der xTool P2S oder der Gweike Cloud schafft 8 bis 10 mm Acryl und 10 mm Sperrholz. CO₂-Maschinen mit 80 bis 100 W schneiden 15 mm Acryl und mehr in ein oder zwei Durchgängen. Maximalangaben setzen meist Weichholz und viele Durchgänge voraus; bei Hartholz und billigem Sperrholz sollten Sie mit weniger rechnen.",
+      },
+      {
+        heading: "Preis und Arbeitsfläche einer Schneidmaschine",
+        body: "Beim Schneiden zählt die Größe des Arbeitstischs so viel wie die Leistung, denn Plattenmaterial gibt es in großen Formaten. Diodenlaser mit offenem Rahmen und 20 bis 40 W kosten 350 bis 1.100 $ bei Arbeitsflächen von etwa 400 × 400 mm; große Rahmen wie der Sculpfun S30 Ultra (590 × 595 mm) oder der Sculpfun S70 Max und der Atomstack A70 Max (830 × 800 mm) liegen zwischen 450 und 3.000 $. Desktop-CO₂-Laserschneider für 1.600 bis 5.000 $ bieten 500 × 300 bis 710 × 360 mm, oft mit einem Durchreicheschlitz für längere Teile. Der xTool P3 erreicht 915 × 458 mm bei 80 W. Prüfen Sie, ob es ein Set mit Erhöhungsfüßen gibt, wenn Sie dicke Rohlinge schneiden oder gravieren wollen.",
+      },
+      {
+        heading: "Häufige Fallstricke beim Kauf eines Lasers zum Schneiden",
+        body: "Maximale Schneidangaben sind meist Idealfälle mit weichem Lindenholz und vielen Durchgängen; achten Sie auf Werte für einen einzigen Durchgang in Sperrholz. Dicke Schnitte mit dem Diodenlaser sind langsam: 10 mm in mehreren Durchgängen können ein Vielfaches der Zeit eines 55-W-CO₂-Lasers dauern. Schneiden erzeugt weit mehr Rauch als Gravieren, daher wird ein schwacher Ventilator zum Engpass. Eine Luftpumpe im Aquarium-Stil genügt zum Gravieren, ist für dickes Holz aber zu schwach. Die Brandgefahr steigt beim Schneiden: Bei Sperrholz und MDF kommt es zu Aufflammen, bleiben Sie also bei der Maschine und halten Sie einen Feuerlöscher bereit. Die Leime in Sperrholz und MDF unterscheiden sich stark; kaufen Sie lasergeeignete Platten für vorhersehbare Ergebnisse.",
+      },
+      {
+        heading: "Diodenlaser oder CO₂-Laser für eine Werkstatt mit Schneid-Schwerpunkt?",
+        body: "Wenn Sie vor allem Holz unter 6 mm schneiden und hin und wieder gravieren, ist ein Diodenlaser mit 20 bis 40 W günstiger in Anschaffung und Betrieb und lässt sich leicht in einer Garage aufstellen. Gehören Schilder, Ohrringe oder Tortenaufsätze aus transparentem oder farbigem Acryl oder regelmäßig Holz mit 6 bis 12 mm zur Arbeit, macht sich ein CO₂-Laser mit 50 bis 60 W durch Zeitersparnis und sauberere Kanten bezahlt. Bei großen Schildern oder Möbelteilen schauen Sie zuerst auf die Größe des Arbeitstischs: ein CO₂-Laser mit 80 W wie der xTool P3 oder eine OMTech-Gehäusemaschine mit 90 W. Leder und Stoff lassen sich mit beiden gut schneiden; CO₂ hinterlässt auf hellen Materialien weniger Ruß.",
+      },
+    ],
   },
 
   "small-business": {
@@ -327,6 +455,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
       {
         heading: "Acheter d’occasion pour une activité professionnelle",
         body: "Une machine d’occasion peut diviser par deux l’investissement de départ, mais une panne coûte plus cher quand des commandes attendent. Préférez des modèles très répandus dont les pièces restent disponibles : le Glowforge Pro, le xTool P2 ou le Monport 55W CO₂ sont arrêtés mais largement utilisés. Pour une fibre, vérifiez la marque et la puissance de la source sur son étiquette (JPT, Raycus, MAX), et faites un marquage sur tout le champ pour repérer des coins faibles. Pour un CO₂, partez du principe que le tube devra bientôt être changé. Demandez la facture d’origine pour la garantie et la revente, et assurez-vous que le compte logiciel ou la licence suit la machine.",
+      },
+    ],
+    de: [
+      {
+        heading: "Worauf es ankommt, wenn ein Laser Geld verdienen muss",
+        body: "Durchsatz, Verfügbarkeit und gleichbleibende Ergebnisse. Eine Maschine, die ein Schneidebrett in 6 statt 20 Minuten graviert, verdreifacht Ihre Tageskapazität. Zuverlässigkeit zählt mehr als Spitzenwerte im Datenblatt: Ein stillstehender Laser im Weihnachtsgeschäft kostet Aufträge. Prüfen Sie die Verfügbarkeit von Ersatzteilen, die Garantiedauer und die Reaktionszeit des Supports, und ob Sie gängige Teile wie Linse, Riemen, Röhre oder Modul selbst tauschen können. Gleichbleibend heißt: dasselbe Ergebnis beim hundertsten Stück, also eine Kamera zur Ausrichtung, eine wiederholgenaue Vorrichtung und ein stabiler Fokus. Die Software muss außerdem Serienarbeit beherrschen: Anordnungen im Raster, variablen Text für Namen und Seriennummern und gespeicherte Materialeinstellungen.",
+      },
+      {
+        heading: "Welcher Laser für welches Produkt?",
+        body: "Holzschilder, Untersetzer und Schneidebretter: ein Diodenlaser mit Gehäuse und 20 bis 40 W oder ein CO₂-Laser mit 50 bis 60 W. Ohrringe, Schilder und Tortenaufsätze aus Acryl: CO₂, da Diodenlaser kein transparentes Acryl schneiden können. Becher, Haustiermarken, Schmuck, Messer und Werkzeuge: ein Faser- oder MOPA-Galvo, der kleine Metallteile in Sekunden statt Minuten markiert. Kleine Leder- und Holzartikel in Stückzahl: ein Galvo-Diodenlaser oder Hybrid wie der xTool F2 oder F1 Ultra, bei kleinen Gravuren viel schneller als ein Portal. Viele Werkstätten landen bei zwei Maschinen: einem CO₂- oder Diodenlaser zum Schneiden und einem Faser-Galvo für Metall.",
+      },
+      {
+        heading: "Budget und Rentabilität eines Lasergeschäfts",
+        body: "Ein Einstieg in die Produktion beginnt bei etwa 1.300 bis 2.500 $: ein 20-W-Faserlaser wie der Commarker B4 oder der Gweike G2, ein CO₂-Laser wie der Gweike Cloud oder ein Diodenlaser mit Gehäuse und 40 W. Werkstätten, die auf eine ernsthafte Maschine setzen, geben 3.000 bis 5.000 $ für einen xTool P2S, einen OMTech Polar 2 oder einen MOPA mit 60 W aus. Rechnen Sie pro Stück: Rohling, Maschinenzeit, Verpackung und Plattformgebühren. Ein gravierter Becher für 20 $ mit einem Rohling für 6 $ und 15 % Gebühren lässt etwa 11 $ übrig; ein Faserlaser für 1.500 $ ist nach rund 140 Verkäufen bezahlt, Ihre Zeit noch nicht eingerechnet. Die eigentliche Grenze sind meist Design, Angebotstexte und Kundennachrichten, nicht der Laser.",
+      },
+      {
+        heading: "Versteckte Kosten eines Lasergeschäfts",
+        body: "In gemieteten Räumen, in denen Sie keine Abluft nach draußen führen können, kostet ein Rauchfiltergerät 400 bis 1.000 $, dazu kommen Ersatzfilter. CO₂-Röhren, Linsen und Spiegel sind Verbrauchsteile. Ein Rotationsaufsatz ist für Becher und Glaswaren nahezu Pflicht. Software kann laufende Kosten verursachen: Manche Hersteller schalten Funktionen nur im Abo frei, etwa bei Glowforge Premium, während LightBurn eine einmalige Lizenz mit optionalen kostenpflichtigen Updates ist. Klären Sie Versicherung und örtliche Vorschriften für den Laserbetrieb zu Hause oder in Gewerberäumen, und halten Sie einen Vorrat an Rohlingen bereit, denn Lieferverzögerungen schaden oft mehr als eine langsame Maschine.",
+      },
+      {
+        heading: "Einen gebrauchten Laser für das Geschäft kaufen",
+        body: "Eine gebrauchte Maschine kann die Startkosten halbieren, doch Ausfallzeiten schmerzen mehr, wenn Aufträge warten. Bevorzugen Sie Modelle mit großer Nutzerbasis, für die es noch Ersatzteile gibt: Der Glowforge Pro, der xTool P2 oder der Monport 55W CO₂ sind eingestellt, aber weit verbreitet. Prüfen Sie bei Faserlasern Marke und Leistung der Quelle auf dem Typenschild (JPT, Raycus, MAX) und testen Sie eine Markierung über das gesamte Feld, um schwache Ecken zu erkennen. Gehen Sie bei CO₂ davon aus, dass die Röhre bald ersetzt werden muss. Lassen Sie sich die Originalrechnung für Garantie und Wiederverkauf geben, und stellen Sie sicher, dass Softwarekonto oder Lizenz mit der Maschine übertragen werden.",
       },
     ],
   },
@@ -376,6 +526,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
         body: "Une caméra de positionnement fait gagner beaucoup de temps quand le capot est fermé et la pièce peu visible. Vérifiez la hauteur utile, et si une rehausse ou un fond amovible accepte des objets plus épais. La détection de flamme avec arrêt automatique est utile sur les longs travaux. Assurez-vous que l’extracteur intégré suffit pour la découpe, ou prévoyez un extracteur en ligne en renfort. Regardez le logiciel : les applis des marques sont simples, LightBurn offre plus de contrôle, et un logiciel uniquement en ligne cesse de fonctionner sans internet et peut changer ses conditions. Enfin, la vitre doit indiquer sa densité optique à la longueur d’onde du laser.",
       },
     ],
+    de: [
+      {
+        heading: "Bedeutet ein Gehäuse automatisch Laserklasse 1?",
+        body: "Nicht immer. Eine echte Maschine der Laserklasse 1 kombiniert eine geschlossene Abdeckung, ein gefiltertes Sichtfenster und eine Sicherheitsverriegelung, die den Strahl beim Öffnen des Deckels abschaltet; der xTool S1 etwa wird als Laserklasse 1 verkauft. Viele Maschinen mit Gehäuse sind nur teilweise geschlossen, haben ein getöntes Fenster ohne bekannte Schutzstufe oder sind Geräte der Laserklasse 4 in einer Box. Günstige 40-W-CO₂-Gehäusemaschinen von OMTech und Monport haben einen Deckel, doch Verriegelung und Fenster sind einfach gehalten. Prüfen Sie die angegebene Laserklasse und ob ein Deckelschalter und ein Not-Aus vorhanden sind. Ein Zelt um einen offenen Rahmen hilft gegen Rauch, ist aber kein Sicherheitsgehäuse.",
+      },
+      {
+        heading: "Brauchen Laser mit Gehäuse trotzdem eine Belüftung?",
+        body: "Ja. Die Abdeckung hält den Rauch im Inneren, aber irgendwohin muss er trotzdem. Die meisten Maschinen mit Gehäuse haben einen Abluftanschluss für einen 4-Zoll-Schlauch zum Fenster, und das bleibt die günstigste und wirksamste Lösung. Ohne Fenster kostet ein eigener Rauchfilter etwa 300 bis 1.000 $ und braucht je nach Nutzung alle paar Wochen bis Monate neue Filter, was zu laufenden Kosten wird. Mehrere Marken verkaufen passende Luftreiniger. Das Schneiden von dickem Holz oder Acryl setzt Filter viel schneller zu als leichtes Gravieren. Denken Sie in einer Wohnung auch an das Geräusch des Abluftventilators, der während des gesamten Auftrags läuft.",
+      },
+      {
+        heading: "Diodenlaser oder CO₂-Laser mit Gehäuse: Preise und Größen",
+        body: "Kleine Diodenlaser mit Gehäuse wie der Acmer K1, der Creality Falcon A1C oder der Sculpfun iCube Ultra kosten 180 bis 500 $ und gravieren Objekte bis etwa 150 × 150 mm. Mittelgroße Diodenlaser mit Gehäuse und Arbeitsflächen von 400 × 300 bis 500 × 330 mm kosten 500 bis 2.000 $: Sculpfun E1, Atezr P2, Acmer P3 und WeCreat Vision, an der Spitze der xTool S1 (1.000 bis 3.050 $). Kompakte CO₂-Gehäusemaschinen beginnen bei 600 $ mit den blauen 40-W-Kästen, dann folgen 1.650 bis 2.550 $ für den Gweike Cloud und 2.900 bis 5.000 $ für den Atomstack Hurricane oder den xTool P2S. Für Acryl oder das Schneiden in der Produktion lohnt sich der Aufpreis für CO₂; zum Gravieren von Geschenken reicht ein Diodenlaser mit Gehäuse.",
+      },
+      {
+        heading: "Für wen eignet sich ein Laser mit Gehäuse?",
+        body: "Für alle, die in Innenräumen mit Familie, Kindern, Haustieren oder Mitbewohnern in der Nähe arbeiten. Ein Gehäuse hält Reflexionen und Aufflammen zurück, hat den Rauch im Griff und lässt andere ohne Brille durch ein zertifiziertes Fenster zusehen. Außerdem hält es Staub von den Schienen fern und senkt den Lärm etwas. Die Kompromisse: eine kleinere Arbeitsfläche für den Preis, eine schwerere und sperrigere Maschine und weniger Platz für hohe Objekte, sofern sich die Bodenplatte nicht für eine Erhöhung entfernen lässt. Wenn Sie vor allem große Platten gravieren oder eine Drehachse für lange Gegenstände brauchen, prüfen Sie vor dem Kauf die Innenhöhe und die Durchreiche-Optionen.",
+      },
+      {
+        heading: "Worauf Sie bei einer Maschine mit Gehäuse der Mittelklasse achten sollten",
+        body: "Eine Kamera zur Positionierung spart viel Zeit, wenn der Deckel geschlossen und das Werkstück schlecht zu sehen ist. Prüfen Sie die lichte Höhe im Inneren und ob eine Erhöhung oder ein abnehmbarer Boden dickere Objekte aufnimmt. Eine Flammenerkennung mit automatischem Stopp ist bei langen Aufträgen nützlich. Stellen Sie sicher, dass der eingebaute Abluftventilator stark genug zum Schneiden ist, oder planen Sie einen zusätzlichen Rohrventilator ein. Sehen Sie sich die Software an: Hersteller-Apps sind einfach, LightBurn bietet mehr Kontrolle, und reine Cloud-Software funktioniert ohne Internet nicht und kann ihre Bedingungen ändern. Und schließlich sollte das Sichtfenster seine optische Dichte bei der Wellenlänge des Lasers angeben.",
+      },
+    ],
   },
 
   "fiber-lasers": {
@@ -421,6 +593,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
       {
         heading: "Acheter un laser fibre d’occasion",
         body: "Les sources fibre ont une durée de vie très longue, souvent annoncée autour de 100 000 heures : une fibre d’occasion est un pari plus sûr qu’un CO₂ d’occasion. Vérifiez la marque et la puissance de la source sur son étiquette (JPT, Raycus, MAX), demandez un marquage d’essai sur tout le champ pour repérer des coins faibles, et inspectez la lentille de champ à la recherche de rayures ou de brûlures. Les miroirs galvo doivent bouger sans bruit ni tremblement. Assurez-vous que la carte de commande est prise en charge par EZCAD ou LightBurn, et que le fichier de licence ou la clé USB éventuels sont fournis. Demandez si un module rotatif est inclus : l’acheter ensuite ajoute quelques centaines de dollars.",
+      },
+    ],
+    de: [
+      {
+        heading: "Wie viel Watt sollte ein Faserlaser haben?",
+        body: "Zum Markieren von Text, Logos und Seriennummern auf Edelstahl, eloxiertem Aluminium und Werkzeugen reichen 20 W, und das ist der günstigste Einstieg. 30 W markieren schneller und gravieren mit weniger Durchgängen tiefer, eine vernünftige Mitte für Schmuck und kleine Produktionsserien. Ab 50 bis 60 W werden Tiefengravur, Prägungen, Reliefs im Münzstil und das Schneiden dünner Edelmetallbleche praktikabel. 100 W und mehr, wie beim Monport GT 100W oder beim Gweike G6 Split 100W, zielen auf Tiefengravur in der Produktion und schnelleres Schneiden von dünnem Metall. Mehr Leistung bedeutet auch mehr Wärme im Werkstück, daher brauchen feine Details angepasste Einstellungen statt voller Leistung.",
+      },
+      {
+        heading: "Linse, Feldgröße und Fokus bei einem Faser-Galvo",
+        body: "Ein Galvo-Faserlaser markiert innerhalb eines quadratischen Feldes, das seine Linse vorgibt: 110 × 110 mm, 150 × 150 mm, 200 × 200 mm oder 300 × 300 mm sind üblich. Ein größeres Feld deckt größere Platten ab, vergrößert aber den Fokuspunkt und senkt die Energiedichte, sodass tiefe Arbeiten langsamer werden. Die meisten Käufer fahren mit einer Linse für 110 oder 150 mm am besten und ergänzen bei Bedarf später eine größere. Der Fokusabstand muss exakt stimmen: Zwei rote Zielpunkte oder eine motorisierte Z-Achse, wie beim Monport GPro Vision, machen die Einrichtung viel schneller als eine Handkurbel. Eine Kamera zur Ausrichtung ist bei günstigen Geräten selten, aber hilfreich, wenn Sie vorhandene Teile markieren.",
+      },
+      {
+        heading: "Preise für Faserlaser 2026",
+        body: "Kompakte Faserlaser mit 20 W kosten etwa 900 bis 1.600 $: Atomstack A20 Pro 1064nm, Gweike G2 20W, Sculpfun G20 und Commarker B4. Mit 30 W sind es 1.600 bis 2.700 $, für Q-Switch-Quellen mit 50 bis 60 W 2.500 bis 5.000 $ (Gweike G2 50W, Monport GT 50W) und mit 100 W 5.000 bis 7.000 $. MOPA-Versionen kosten bei ähnlicher Leistung meist 1.000 bis 2.000 $ mehr. All das sind Galvo-Markierlaser mit Feldern von etwa 220 mm oder weniger. Die Blechschneider im Kilowattbereich, die ebenfalls in unserem Katalog stehen, etwa die OMTech-FC-Serie ab 57.000 $, sind industrielle Portalmaschinen, die Prozessgas, einen Kühler und einen eigenen Raum brauchen.",
+      },
+      {
+        heading: "Software und Augenschutz bei Faserlasern",
+        body: "Die meisten günstigen Faserlaser werden mit EZCAD2 oder EZCAD3 geliefert, das funktioniert, aber veraltet ist und nur unter Windows läuft. LightBurn unterstützt mit seiner Galvo-fähigen Lizenz viele Galvo-Controller, praktisch, wenn Sie es schon an einem anderen Laser nutzen. Manche Marken wie xTool liefern eine eigene App mit Voreinstellungen. Zur Sicherheit: Licht mit 1064 nm ist unsichtbar und wird von glänzendem Metall reflektiert; die meisten Desktop-Faserlaser sind offen, tragen Sie also eine Laserschutzbrille mit OD5+ für 1064 nm und erwägen Sie eine Abschirmung oder ein Gehäuse, wenn andere Personen im Raum sind. Beschichtete und eloxierte Teile setzen Dämpfe frei, die abgesaugt werden müssen, auch wenn der Rauch gering erscheint.",
+      },
+      {
+        heading: "Einen gebrauchten Faserlaser kaufen",
+        body: "Faserquellen sind auf eine sehr lange Lebensdauer ausgelegt, oft mit rund 100.000 Stunden angegeben, daher ist ein gebrauchter Faserlaser eine sicherere Wahl als ein gebrauchter CO₂-Laser. Prüfen Sie Marke und Leistung der Quelle auf dem Typenschild (JPT, Raycus, MAX), lassen Sie sich eine Testmarkierung über das gesamte Feld zeigen, um schwache Ecken zu erkennen, und untersuchen Sie die Feldlinse auf Kratzer oder Brandspuren. Die Galvo-Spiegel sollten sich ohne Geräusche oder Zittern bewegen. Stellen Sie sicher, dass das Controller-Board von EZCAD oder LightBurn unterstützt wird und dass eine eventuelle Lizenzdatei oder ein Dongle mit der Maschine geliefert wird. Fragen Sie, ob eine Drehachse dabei ist, denn ein späterer Kauf kostet einige hundert Dollar zusätzlich.",
       },
     ],
   },
@@ -470,6 +664,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
         body: "Les petits champs piègent les acheteurs : une lentille de 110 × 110 mm ne marque pas une planche à découper entière, et les accessoires qui agrandissent le champ coûtent en plus. Les modules infrarouges sont peu puissants : 2W ne gravent rien en profondeur. Une fibre ouverte impose des lunettes pour 1064 nm, que beaucoup oublient. Les modules rotatifs pour bagues et gobelets sont souvent vendus à part, environ 150 à 400 $. Regardez aussi le logiciel : une appli soignée simplifie la conception mais peut masquer les réglages avancés, alors qu’EZCAD donne tout le contrôle au prix d’un long apprentissage. Les modèles arrêtés comme le xTool F1 ou le LaserPecker LP3 peuvent être de bonnes affaires d’occasion si l’appli les prend encore en charge.",
       },
     ],
+    de: [
+      {
+        heading: "Was zählt als tragbarer Laser zur Metallmarkierung?",
+        body: "Gemeint sind kompakte Galvo-Maschinen unter 4.000 $, die Metall mit einer Faser-, Infrarot- oder UV-Quelle markieren und auf einen Schreibtisch oder in ein Auto passen: der xTool F1 Ultra, der LaserPecker 5, der Acmer GE1, der Longer Nano Duo AI oder ein kleiner 20-W-Desktop-Faserlaser. Tragbar heißt hier leicht, schnell aufgebaut und an einer normalen Steckdose betrieben, selten mit Akku. Das Markierfeld ist klein, etwa 100 × 100 bis 220 × 220 mm: passend für Anhänger, Ringe, Messer, Stifte und Handyhüllen, aber nicht für große Platten. Manche Modelle erweitern die Fläche mit einem Schlitten oder einem Förderband als Zubehör.",
+      },
+      {
+        heading: "2 W Infrarot, 20 W Faser oder UV: Welche Quelle?",
+        body: "Ein 2-W-Infrarotmodul, wie beim Acmer GE1 oder beim xTool F1, markiert Edelstahl, lackiertes und eloxiertes Metall sowie einige Kunststoffe, aber langsam und nur an der Oberfläche. Ein 20-W-Faserlaser, wie beim xTool F1 Ultra oder beim LaserPecker 5, markiert in Sekunden, graviert flach und kommt mit Messing, Aluminium und Titan besser zurecht. Eine UV-Quelle markiert Kunststoffe, Glas und Keramik, ohne sie zu schmelzen, markiert Metall aber nur an der Oberfläche. Hybride ergänzen einen blauen Diodenlaser für Holz und Leder, mit denen ein reiner Faserlaser schlecht zurechtkommt. Wenn Metall Ihre Hauptarbeit ist, ist ein 20-W-Faserlaser die bessere Investition; ist es ein Material unter vielen, ergibt ein Hybrid Sinn.",
+      },
+      {
+        heading: "Preise für tragbare Laser zur Metallmarkierung: Was jede Preisstufe bietet",
+        body: "800 bis 1.300 $: Hybride aus Diodenlaser und 2-W-Infrarotquelle wie der Acmer GE1, gut für Geschenke und Haustiermarken in kleinen Stückzahlen. 900 bis 1.600 $: kompakte 20-W-Faserlaser wie der Atomstack A20 Pro 1064nm, der Commarker B4 oder der Sculpfun G20, meist offen, mit EZCAD oder LightBurn. 1.300 bis 2.100 $: der xTool F2 mit einem 15-W-Diodenlaser und einer 5-W-Infrarotquelle. 2.700 bis 4.000 $: Geräte mit zwei Quellen wie der LaserPecker 5 oder der xTool F1 Ultra, mit 20-W-Faserlaser, Kamera und ausgereifter App, gedacht für Marktstände und kleine Läden. UV-Einstiegsgeräte wie der Monport UV Pro 6W beginnen ebenfalls knapp über 3.000 $.",
+      },
+      {
+        heading: "Metallmarkierung auf Märkten und Veranstaltungen",
+        body: "Personalisierung vor Ort ist ein häufiger Grund, solche Maschinen zu kaufen. Achten Sie auf eine geschlossene oder abgeschirmte Bauweise, denn Passanten tragen keine Schutzbrille, und auf eine Rauchfilterung, da viele Veranstaltungsorte keinen Rauch erlauben. Die Aufbauzeit zählt: Autofokus oder eine feste Fokushöhe und eine App mit gespeicherten Vorlagen für Namen und Daten. Nehmen Sie Vorrichtungen mit, um Gegenstände immer gleich zu platzieren, dazu Ersatzrohlinge. Prüfen Sie die verfügbare Stromversorgung und ob der Veranstaltungsort Laser überhaupt zulässt; manche verlangen geschlossene Geräte. Ein 20-W-Faserlaser markiert eine Haustiermarke aus Edelstahl in deutlich unter einer Minute, so bleibt die Warteschlange in Bewegung.",
+      },
+      {
+        heading: "Fallstricke bei kompakten Lasern zur Metallmarkierung",
+        body: "Kleine Felder überraschen viele Käufer: Eine Linse mit 110 × 110 mm kann kein ganzes Schneidebrett markieren, und Zubehör, das das Feld erweitert, kostet extra. Infrarotmodule haben wenig Leistung: Mit 2 W lässt sich nichts tief gravieren. Offene Faserlaser erfordern eine Laserschutzbrille für 1064 nm, was viele Käufer vergessen. Rotationsaufsätze für Ringe und Becher werden oft separat verkauft, für etwa 150 bis 400 $. Achten Sie auch auf die Software: Ausgereifte Apps machen das Gestalten leicht, verstecken aber womöglich erweiterte Einstellungen, während EZCAD volle Kontrolle bietet, um den Preis einer steilen Lernkurve. Eingestellte Geräte wie der xTool F1 oder der LaserPecker LP3 können gute Gebrauchtkäufe sein, wenn die App sie noch unterstützt.",
+      },
+    ],
   },
 
   "high-power-diodes": {
@@ -515,6 +731,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
       {
         heading: "Les pièges des diodes annoncées à 40W",
         body: "Certains modules vendus 40W sont des 40W électriques, qui délivrent 5 à 10W de lumière ; d’autres sont de vrais 40W optiques mais avec un point si large qu’ils découpent moins que prévu. Cherchez des résultats de découpe en une passe sur du contreplaqué dans des tests indépendants, et la taille du point en millimètres. La chaleur est l’autre point faible : un module multi-diodes mal refroidi peut perdre de la puissance pendant les longs travaux. Vérifiez la garantie du module lui-même, car remplacer une tête 40W représente une bonne part du prix de la machine. Enfin, un module puissant sur un cadre fragile gâche son potentiel : choisissez des rails et des courroies rigides.",
+      },
+    ],
+    de: [
+      {
+        heading: "Wie funktionieren Diodenmodule mit 40 W und mehr?",
+        body: "Keine einzelne blaue Diode gibt 40 W ab. Leistungsstarke Module bündeln mehrere Emitter, typischerweise vier bis acht Dioden, über eine Optik zu einem Fokuspunkt, der oft als „komprimierter Fokuspunkt“ beworben wird. Dieser kombinierte Fokuspunkt ist größer als bei einem guten 10-W-Modul, daher werden feine Fotogravuren weniger scharf, auch wenn manche Module einen Feinmodus mit geringerer Leistung bieten. Ein 40-W-Modul schneidet 10 mm Sperrholz weit schneller als ein 20-W-Modul, und die 70-W-Klasse, etwa beim Sculpfun S70 Max oder beim Atomstack A70 Max, kommt in mehreren Durchgängen an 15 bis 20 mm Holz heran. Das Wärmemanagement im Modul wird so wichtig wie die Dioden selbst.",
+      },
+      {
+        heading: "Ist ein 40-W-Diodenlaser so gut wie ein CO₂-Laser?",
+        body: "Bei Holz kommt er in der Materialstärke nahe heran, nicht aber bei Geschwindigkeit und Schnittbild. Ein 40-W-Diodenlaser schneidet Sperrholz bis etwa 10 mm, vergleichbar mit einem Einstiegs-CO₂-Laser mit 40 bis 50 W, aber langsamer und mit dunkleren, durch den Strahlkegel leicht schrägen Kanten. Transparentes oder blaues Acryl kann er weiterhin nicht schneiden. Für ihn sprechen: keine Wasserkühlung, keine Röhre zum Austauschen, einfache Reparaturen und ein viel niedrigerer Preis, oft 400 bis 1.100 $ für einen offenen Rahmen. Wenn Sie vor allem Holz unter 10 mm schneiden und eine garagentaugliche Ausstattung wollen, ist ein leistungsstarker Diodenlaser eine solide Wahl; für Acryl oder Schneiden in großen Mengen bleibt CO₂ vorn.",
+      },
+      {
+        heading: "Preise für leistungsstarke Diodenlaser 2026",
+        body: "40-W-Maschinen mit offenem Rahmen kosten 350 bis 1.100 $: der TwoTrees TTS-55 40W am unteren Ende, der Longer Ray5 40W, der Algolaser Alpha MK2 40W und der Ortur H10 40W in der Mitte. Modelle mit Gehäuse und 40 bis 48 W liegen bei etwa 1.150 bis 3.050 $, darunter der Acmer P3 48W, der Ortur H20 40W und der xTool S1 40W. Große Rahmen mit 48 bis 70 W wie der Sculpfun S40 Max, der Sculpfun S70 Max und der Atomstack A70 Max kosten 1.150 bis 3.000 $ bei etwa 830 × 800 mm Arbeitsfläche. Die billigsten 40-W-Module sind ein Glücksspiel: Prüfen Sie vor dem Kauf Marke, angegebene Spotgröße und Kühlkonzept.",
+      },
+      {
+        heading: "Was Sie rund um einen leistungsstarken Diodenlaser brauchen",
+        body: "Air Assist (Luftunterstützung) wird unverzichtbar: eine Pumpe mit mindestens 30 L/min oder ein Kompressor für tiefe Schnitte, um Flammen zu verhindern und die Linse sauber zu halten. Die Rauchmenge steigt stark, planen Sie also eine echte Abluft mit Rohrventilator oder ein Gehäuse mit Abluftschlauch ein. Ein Waben- oder Lamellentisch verhindert, dass ausgeschnittene Teile den Tisch darunter verbrennen. Die Brandgefahr ist höher als bei einem 10-W-Modul: Lassen Sie einen Schnitt nie unbeaufsichtigt laufen, halten Sie einen Feuerlöscher bereit und bevorzugen Sie eine Maschine mit Flammenerkennung. Tragen Sie eine Laserschutzbrille mit OD5+ für 450 nm; Reflexionen bei dieser Leistung können die Augen schnell verletzen.",
+      },
+      {
+        heading: "Fallstricke bei 40-W-Angaben von Diodenlasern",
+        body: "Manche als 40W verkaufte Module haben 40 W elektrische Leistung und liefern 5 bis 10 W Licht; andere haben echte 40 W optische Leistung, aber einen großen Fokuspunkt, der weniger schneidet als erwartet. Suchen Sie nach Schneidergebnissen in einem Durchgang bei Sperrholz aus unabhängigen Tests und nach der Spotgröße in Millimetern. Wärme ist ein weiterer Schwachpunkt: Schlecht gekühlte Multi-Dioden-Module können bei langen Aufträgen Leistung verlieren. Prüfen Sie die Garantie auf das Modul selbst, denn der Austausch eines 40-W-Kopfes kostet einen großen Teil des Maschinenpreises. Und schließlich verschenkt ein starkes Modul auf einem wackligen Rahmen sein Potenzial: Achten Sie auf steife Schienen und Riemen.",
       },
     ],
   },
@@ -564,6 +802,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
         body: "Les sources UV sont sensibles à la chaleur et à la poussière : regardez le refroidissement et la durée pendant laquelle la garantie couvre la source elle-même, pas seulement le châssis. Les plastiques dégagent toujours des fumées au marquage, une extraction est donc nécessaire. Les lunettes doivent être certifiées pour 355 nm, et un caisson est plus sûr puisque le faisceau est invisible. Demandez des échantillons sur votre matériau exact, car les résultats sur plastique dépendent des pigments et des additifs. Le logiciel est en général EZCAD ou le mode galvo de LightBurn, ou l’appli de la marque chez xTool. Certains modèles, comme le LaserPecker U1 et le Monport UV Pro 10W, sont annoncés mais pas encore livrés.",
       },
     ],
+    de: [
+      {
+        heading: "Wofür eignet sich ein UV-Lasergravierer?",
+        body: "Bei 355 nm wird UV-Licht von vielen Materialien absorbiert, mit denen Infrarot und blaues Licht schlecht zurechtkommen, und es markiert mit sehr wenig Wärme, daher der Begriff kalte Markierung. Es erzeugt scharfe Markierungen auf Kunststoffen wie ABS, Polycarbonat und Silikon, ohne sie zu schmelzen, mattiert die Oberfläche von Glas und Kristall, markiert Keramik und graviert Papier und Leder ohne verbrannte Ränder. Typische Einsatzbereiche sind Elektronik-Etiketten, Labor- und Medizinkunststoffe, die Personalisierung von Glaswaren und feine Schmuckdetails. UV ist kein Werkzeug zum Schneiden von Holz oder Acrylplatten, und auf Metall markiert es nur die Oberfläche.",
+      },
+      {
+        heading: "Warum sich UV-Watt nicht mit anderen Lasern vergleichen lassen",
+        body: "Eine UV-Quelle mit 5 W ist nicht schwach. Weil das Licht so effizient absorbiert wird und der Fokuspunkt sehr klein ist, bewältigen 3 bis 6 W UV die meisten Markieraufgaben, und 10 bis 12 W, wie beim Sculpfun V12, bringen vor allem Geschwindigkeit und etwas Tiefe. Vergleichen Sie UV-Wattzahlen nicht mit den Werten von Dioden- oder Faserlasern. Wichtiger sind die Qualität der Quelle, ihr Pulsfrequenzbereich, ihre Kühlung (Luft oder Wasser) und die Feldgröße: 150 × 150 mm sind üblich, 200 × 200 mm beim xTool F2 Ultra UV und beim Sculpfun V12, der zusätzlich ein kleines 70-mm-Feld für feine Arbeiten bietet.",
+      },
+      {
+        heading: "Was kostet ein UV-Laser?",
+        body: "UV ist pro Watt die teuerste Desktop-Quelle. Eingestellte 3-W-Geräte wie der Commarker Omni 1 werden heute gebraucht verkauft; neu begann er bei etwa 1.500 $. Aktuelle Maschinen mit 5 bis 6 W kosten 3.200 bis 4.300 $: der Monport UV Pro 6W, der Commarker Omni XE und Omni X 6W, der Creality Falcon T1 5W UV und der xTool F2 Ultra UV. Modelle mit 10 bis 12 W, etwa der Sculpfun V12 für rund 5.500 $ oder der Commarker Omni X mit 12 W, liegen bei 5.000 bis 7.000 $. Eine Drehachse, ein Gehäuse oder eine Rauchabsaugung kosten zusätzlich mehrere hundert Dollar.",
+      },
+      {
+        heading: "Wer sollte einen UV-Laser statt eines Faserlasers kaufen?",
+        body: "Wählen Sie UV, wenn Ihre Produkte überwiegend aus Kunststoff, Glas, Keramik oder empfindlichen Materialien bestehen: Handyhüllen, Elektronik-Etiketten, Kosmetikverpackungen, Weingläser und Acryl-Auszeichnungen. Wählen Sie einen Faserlaser, wenn Sie überwiegend mit Metall arbeiten: Er ist günstiger und schneller bei Edelstahl, Aluminium und Messing. Für eine Mischung kombinieren viele Verkäufer einen UV-Laser mit einem Dioden- oder Faserlaser, statt eine einzige Quelle für alles zu verwenden. Beachten Sie, dass 3D-Bilder im Inneren eines Kristallblocks mit speziellen Innengravur-Maschinen entstehen, meist mit grünen Lasern, und nicht mit Desktop-UV-Galvos, die nur die Oberfläche markieren.",
+      },
+      {
+        heading: "Was Sie vor dem Kauf eines UV-Lasers prüfen sollten",
+        body: "UV-Quellen sind empfindlich gegenüber Wärme und Staub: Prüfen Sie das Kühlkonzept und wie lange die Garantie die Quelle selbst abdeckt, nicht nur den Rahmen. Auch beim Markieren setzen Kunststoffe Dämpfe frei, eine Absaugung ist also nötig. Die Laserschutzbrille muss für 355 nm ausgelegt sein, und ein Gehäuse ist sicherer, da der Strahl unsichtbar ist. Fordern Sie Mustermarkierungen auf genau Ihrem Material an, denn die Ergebnisse auf Kunststoff hängen von Pigmenten und Zusätzen ab. Als Software dient meist EZCAD oder der Galvo-Modus von LightBurn, bei xTool die eigene App des Herstellers. Manche Modelle wie der LaserPecker U1 und der Monport UV Pro 10W sind angekündigt, werden aber noch nicht ausgeliefert.",
+      },
+    ],
   },
 
   "mopa-fiber": {
@@ -609,6 +869,28 @@ export const BEST_OF_GUIDES: Partial<Record<string, Record<Locale, BuyingGuideSe
       {
         heading: "Les pièges à l’achat d’un laser fibre MOPA",
         body: "Certaines annonces mettent MOPA dans le titre pour une source Q-switch, ou parlent de rendu « type MOPA », sans largeur d’impulsion réglable. Vérifiez le modèle de la source (la série JPT M7 est une référence courante) et la plage de largeur d’impulsion dans la fiche technique. Assurez-vous que le logiciel donne réellement accès à ce réglage, certaines applis simplifiées le masquent. Pour la couleur, une lentille à petit champ donne en général des résultats plus réguliers. Un module rotatif et un axe Z motorisé facilitent le travail des bijoux et des gobelets. Les MOPA d’occasion sont plus rares et gardent leur valeur : vérifiez les heures et testez la couleur sur une plaque d’essai avant d’acheter.",
+      },
+    ],
+    de: [
+      {
+        heading: "Was bietet ein MOPA-Faserlaser gegenüber einem Standard-Faserlaser?",
+        body: "Eine MOPA-Quelle (Master Oscillator Power Amplifier) lässt Sie die Pulsbreite einstellen, typischerweise von wenigen Nanosekunden bis zu einigen hundert, unabhängig von der Pulsfrequenz. Ein Standard-Faserlaser mit Q-Switch hat eine feste Pulsbreite. Diese Kontrolle ermöglicht Farbmarkierungen auf Edelstahl und Titan, tiefschwarze Markierungen auf eloxiertem Aluminium, wo ein Q-Switch Grau oder Weiß liefert, sauberere Markierungen auf Kunststoffen mit weniger Schmelzen und gleichmäßige Anlassmarkierungen auf Edelstahl. Für einfachen Text und Logos auf Metall liefert ein Q-Switch-Faserlaser dasselbe Ergebnis für weniger Geld.",
+      },
+      {
+        heading: "Wie viel Watt für einen MOPA-Laser?",
+        body: "Ein MOPA mit 30 W wie der Commarker B6 MOPA reicht für Farbmarkierungen, Schwarz auf Aluminium und Schmuckarbeiten. 60 W, wie beim Creality Falcon T1 60W MOPA, beim Monport GPro Vision 60W oder beim xTool F2 Ultra, bringen mehr Geschwindigkeit und machen Tiefengravur praktikabler. Quellen mit 100 W und 200 W, wie beim Monport GA 100W oder beim GPro Vision 200W, zielen auf Produktion und tiefe Reliefs. Die Farbmarkierung selbst hängt von geringer Energie und präzisen Einstellungen ab, nicht von roher Leistung, daher deckt ein Gerät mit 30 bis 60 W die meisten Anforderungen kleiner Unternehmen ab.",
+      },
+      {
+        heading: "Preise für MOPA-Faserlaser 2026",
+        body: "MOPA-Maschinen mit 30 W beginnen bei etwa 3.100 $ für den Commarker B6 MOPA, mit Zubehör bis etwa 4.000 $. Geräte mit 60 W kosten 4.300 bis 5.500 $: der Creality Falcon T1 60W MOPA für 4.299 $, der Monport GPro Vision 60W und der xTool F2 Ultra, der ab 4.299 $ einen 60-W-MOPA mit einem 40-W-Diodenlaser kombiniert. MOPA mit 100 W kostet 5.000 bis 7.100 $, mit 200 W etwa 8.600 bis 8.800 $. Bei gleicher Leistung beträgt der Abstand zu einem Q-Switch-Faserlaser meist 1.000 bis 2.000 $, was sich nur lohnt, wenn Sie Farbe, Schwarz auf Aluminium oder Kunststoffe tatsächlich nutzen.",
+      },
+      {
+        heading: "Farbmarkierung auf Edelstahl: Was Sie erwarten können",
+        body: "Farben auf Edelstahl entstehen durch Oxidschichten unterschiedlicher Dicke, gesteuert über Pulsbreite, Frequenz, Geschwindigkeit und Linienabstand. Die Ergebnisse hängen von der Legierung, der Oberflächenbeschaffenheit und sogar der Temperatur des Werkstücks ab, rechnen Sie also mit stundenlangen Tests und legen Sie eine Bibliothek gespeicherter Einstellungen an. Auf Aluminium, Messing oder Kupfer sind keine Farben möglich; auf eloxiertem Aluminium liefert ein MOPA stattdessen Schwarz und Grautöne. Farbmarkierungen sind weniger abriebfest als eine Tiefengravur und können die Korrosionsbeständigkeit von Edelstahl lokal verringern, daher eignen sie sich eher für dekorative Gegenstände als für Werkzeuge im Außeneinsatz.",
+      },
+      {
+        heading: "Fallstricke beim Kauf eines MOPA-Faserlasers",
+        body: "Manche Angebote schreiben MOPA in den Titel einer Q-Switch-Quelle oder bezeichnen sie als „MOPA-ähnlich“, ohne einstellbare Pulsbreite. Prüfen Sie das Modell der Quelle (die JPT-M7-Serie ist eine gängige Referenz) und den Pulsbreitenbereich im Datenblatt. Stellen Sie sicher, dass die Software die Pulsbreite tatsächlich zugänglich macht, denn manche vereinfachten Apps verstecken sie. Für Farbarbeiten liefert eine Linse mit kleinerem Feld meist gleichmäßigere Ergebnisse. Eine Drehachse und eine motorisierte Z-Achse erleichtern Arbeiten an Schmuck und Bechern. Gebrauchte MOPAs sind seltener und behalten ihren Wert; prüfen Sie die Betriebsstunden und testen Sie die Farbe vor dem Kauf an einer Musterplatte.",
       },
     ],
   },

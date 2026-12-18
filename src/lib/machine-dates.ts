@@ -1,9 +1,5 @@
 import type { Locale } from "@/i18n/config";
-
-const DATE_LOCALE: Record<Locale, string> = {
-  en: "en-US",
-  fr: "fr-FR",
-};
+import { INTL_LOCALE } from "@/i18n/localized";
 
 /** Format ISO date (YYYY-MM or YYYY-MM-DD) for display on detail pages */
 export function formatReleaseDate(iso: string, locale: Locale = "en"): string {
@@ -36,7 +32,7 @@ function formatContentDate(
     ? new Date(Date.UTC(year, month - 1, day))
     : new Date(Date.UTC(year, month - 1, 1));
 
-  return new Intl.DateTimeFormat(DATE_LOCALE[locale], {
+  return new Intl.DateTimeFormat(INTL_LOCALE[locale], {
     month: "long",
     year: "numeric",
     ...(hasDay ? { day: "numeric" } : {}),

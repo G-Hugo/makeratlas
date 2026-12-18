@@ -1,4 +1,5 @@
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { BEST_OF_YEAR } from "@/lib/best-of";
 import { formatMachinePowerBubble } from "@/lib/power-display";
 import { formatMoney } from "@/lib/pricing";
@@ -16,12 +17,17 @@ function clip(text: string, max = DESCRIPTION_MAX): string {
   return `${cut.slice(0, lastSpace > 80 ? lastSpace : cut.length).replace(/[,;:.\s]+$/, "")}…`;
 }
 
-function workArea(machine: Machine): string {
+function workArea(machine: Machine, locale: Locale): string {
+  if (locale === "de") {
+    // German keeps the measurement only, as on the cards; a value without one is left out.
+    const area = machine.specs.workArea.split(" (")[0].trim();
+    return /\d/.test(area) ? area : "";
+  }
   return machine.specs.workArea.replace(/\s*\(.*?\)\s*/g, "").trim();
 }
 
 function startingPrice(machine: Machine, locale: Locale): string {
-  return formatMoney(machine.priceRange.min, locale === "fr" ? "EUR" : "USD");
+  return formatMoney(machine.priceRange.min, pick(locale, { en: "USD", fr: "EUR", de: "EUR" }), locale);
 }
 
 /** "xTool F2 vs xTool F1" reads as "xTool F2 vs F1", matching how people search. */
@@ -32,22 +38,39 @@ export function duelNames(a: Machine, b: Machine): [string, string] {
   return [a.name, b.name];
 }
 
+/** "from $499", or a note when the machine is no longer sold new. */
+function priceFact(machine: Machine, locale: Locale): string {
+  if (machine.discontinued) {
+    return pick(locale, {
+      en: "no longer sold new",
+      fr: "plus vendue neuve",
+      de: "nicht mehr neu erhältlich",
+    });
+  }
+  const price = startingPrice(machine, locale);
+  return pick(locale, { en: `from ${price}`, fr: `dès ${price}`, de: `ab ${price}` });
+}
+
 function keyFacts(machine: Machine, locale: Locale): string {
   const power = formatMachinePowerBubble(machine, locale);
-  const area = workArea(machine);
+  const area = workArea(machine, locale);
   const hasArea = area && area !== "—";
-  if (locale === "fr") {
-    const price = machine.discontinued ? "plus vendue neuve" : `dès ${startingPrice(machine, locale)}`;
-    return [power, hasArea ? `zone de ${area}` : null, price].filter(Boolean).join(", ");
-  }
-  const price = machine.discontinued ? "no longer sold new" : `from ${startingPrice(machine, locale)}`;
-  return [power, hasArea ? `${area} work area` : null, price].filter(Boolean).join(", ");
+  const areaFact = hasArea
+    ? pick(locale, {
+        en: `${area} work area`,
+        fr: `zone de ${area}`,
+        de: `${area} Arbeitsfläche`,
+      })
+    : null;
+  return [power, areaFact, priceFact(machine, locale)].filter(Boolean).join(", ");
 }
 
 export function machineMetaTitle(machine: Machine, locale: Locale): string {
-  return locale === "fr"
-    ? `${machine.name} : avis ${BEST_OF_YEAR}, prix et caractéristiques`
-    : `${machine.name} Review ${BEST_OF_YEAR}: Specs, Price, Verdict`;
+  return pick(locale, {
+    en: `${machine.name} Review ${BEST_OF_YEAR}: Specs, Price, Verdict`,
+    fr: `${machine.name} : avis ${BEST_OF_YEAR}, prix et caractéristiques`,
+    de: `${machine.name} Bewertung ${BEST_OF_YEAR}: Daten, Preis, Fazit`,
+  });
 }
 
 export function machineMetaDescription(machine: Machine, locale: Locale): string {
@@ -56,22 +79,24 @@ export function machineMetaDescription(machine: Machine, locale: Locale): string
 
 export function duelMetaTitle(a: Machine, b: Machine, locale: Locale): string {
   const [na, nb] = duelNames(a, b);
-  const full =
-    locale === "fr"
-      ? `${na} ou ${nb} (${BEST_OF_YEAR}) : laquelle choisir ?`
-      : `${na} vs ${nb} (${BEST_OF_YEAR}): Which Should You Buy?`;
+  const full = pick(locale, {
+    en: `${na} vs ${nb} (${BEST_OF_YEAR}): Which Should You Buy?`,
+    fr: `${na} ou ${nb} (${BEST_OF_YEAR}) : laquelle choisir ?`,
+    de: `${na} vs. ${nb} (${BEST_OF_YEAR}): Welcher lohnt sich?`,
+  });
   // Long model names: keep the names and year, drop the question Google would cut off.
   if (full.length <= 60) return full;
-  return locale === "fr" ? `${na} ou ${nb} (${BEST_OF_YEAR})` : `${na} vs ${nb} (${BEST_OF_YEAR})`;
+  return pick(locale, {
+    en: `${na} vs ${nb} (${BEST_OF_YEAR})`,
+    fr: `${na} ou ${nb} (${BEST_OF_YEAR})`,
+    de: `${na} vs. ${nb} (${BEST_OF_YEAR})`,
+  });
 }
 
 /** Power and price only: both machines have to fit in one snippet. */
 function duelFacts(machine: Machine, locale: Locale): string {
   const power = formatMachinePowerBubble(machine, locale);
-  if (locale === "fr") {
-    return `${power}, ${machine.discontinued ? "plus vendue neuve" : `dès ${startingPrice(machine, locale)}`}`;
-  }
-  return `${power}, ${machine.discontinued ? "no longer sold new" : `from ${startingPrice(machine, locale)}`}`;
+  return `${power}, ${priceFact(machine, locale)}`;
 }
 
 function score(machine: Machine, locale: Locale): string {
@@ -82,14 +107,19 @@ export function duelMetaDescription(a: Machine, b: Machine, locale: Locale): str
   const [na, nb] = duelNames(a, b);
   const [sa, sb] = [score(a, locale), score(b, locale)];
   const scored = !a.announced && !b.announced;
-  if (locale === "fr") {
-    const scores = scored ? `Nous les notons ${sa} et ${sb}/10. ` : "";
-    return clip(
-      `${na} ou ${nb} ? ${scores}${na} : ${duelFacts(a, locale)}. ${nb} : ${duelFacts(b, locale)}. Vitesse, matériaux et verdict.`,
-    );
-  }
-  const scores = scored ? `We score them ${sa} and ${sb}/10. ` : "";
+  const scores = scored
+    ? pick(locale, {
+        en: `We score them ${sa} and ${sb}/10. `,
+        fr: `Nous les notons ${sa} et ${sb}/10. `,
+        de: `Wir bewerten sie mit ${sa} und ${sb}/10. `,
+      })
+    : "";
+  const [fa, fb] = [duelFacts(a, locale), duelFacts(b, locale)];
   return clip(
-    `${na} or ${nb}? ${scores}${na}: ${duelFacts(a, locale)}. ${nb}: ${duelFacts(b, locale)}. Speed, materials and verdict.`,
+    pick(locale, {
+      en: `${na} or ${nb}? ${scores}${na}: ${fa}. ${nb}: ${fb}. Speed, materials and verdict.`,
+      fr: `${na} ou ${nb} ? ${scores}${na} : ${fa}. ${nb} : ${fb}. Vitesse, matériaux et verdict.`,
+      de: `${na} oder ${nb}? ${scores}${na}: ${fa}. ${nb}: ${fb}. Geschwindigkeit, Materialien und Fazit.`,
+    }),
   );
 }

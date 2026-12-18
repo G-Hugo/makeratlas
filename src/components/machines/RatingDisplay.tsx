@@ -1,3 +1,4 @@
+import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import type { MachineRating } from "@/types/machine";
 import { formatScore, ratingBarColor, ratingColor } from "@/lib/utils";
@@ -5,7 +6,7 @@ import { formatScore, ratingBarColor, ratingColor } from "@/lib/utils";
 interface RatingDisplayProps {
   rating: MachineRating;
   labels: Dictionary["ratings"];
-  locale: string;
+  locale: Locale;
   /** Hide overall when the hero already shows the headline score */
   excludeOverall?: boolean;
 }

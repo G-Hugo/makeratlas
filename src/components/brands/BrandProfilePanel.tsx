@@ -148,7 +148,7 @@ export function BrandProfilePanel({ brand, flagship, locale, dict }: BrandProfil
               locale={locale}
               className="block overflow-hidden rounded-xl border border-stone-200 bg-stone-50 dark:border-stone-700 dark:bg-stone-950"
             >
-              <MachineImage machine={flagship} className="aspect-[4/3] w-full" sizes="280px" priority />
+              <MachineImage machine={flagship} locale={locale} className="aspect-[4/3] w-full" sizes="280px" priority />
             </LocaleLink>
           ) : (
             <div className="flex aspect-[4/3] items-center justify-center rounded-xl border border-dashed border-stone-300 bg-stone-50 text-sm text-stone-500 dark:border-stone-700 dark:bg-stone-950 dark:text-stone-400">

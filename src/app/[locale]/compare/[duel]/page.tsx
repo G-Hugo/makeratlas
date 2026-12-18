@@ -63,7 +63,7 @@ function DuelHeroCard({
   return (
     <div className="flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-sm dark:border-stone-700 dark:bg-stone-900">
       <LocaleLink href={`/lasers/${machine.slug}`} locale={locale} className="block">
-        <MachineImage machine={machine} className="aspect-[4/3] w-full" sizes="(max-width: 640px) 50vw, 420px" />
+        <MachineImage machine={machine} locale={locale} className="aspect-[4/3] w-full" sizes="(max-width: 640px) 50vw, 420px" />
       </LocaleLink>
       <div className="flex flex-1 flex-col gap-1 p-4">
         {machine.announced ? (

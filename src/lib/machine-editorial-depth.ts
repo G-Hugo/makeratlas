@@ -1,4 +1,5 @@
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { noEmDash } from "@/lib/copy-style";
 import { getMachineStandoutFeatures } from "@/lib/machine-standout-features";
 import { machineIsEnclosed } from "@/lib/machine-accessories";
@@ -9,16 +10,18 @@ type EditorialSlice = Pick<Machine, "pros" | "cons" | "beginnerNotes">;
 function sentenceJoin(parts: string[], locale: Locale): string {
   const clean = parts.map((p) => p.trim().replace(/\s+/g, " ")).filter(Boolean);
   if (clean.length === 0) return "";
-  return clean.join(locale === "fr" ? " " : " ");
+  return clean.join(pick(locale, { en: " ", fr: " ", de: " " }));
 }
 
 function expandBullet(bullet: string, locale: Locale): string {
   const b = bullet.trim();
   if (b.length >= 120) return b.endsWith(".") ? b : `${b}.`;
-  if (locale === "fr") {
-    return `En pratique : ${b.charAt(0).toLowerCase()}${b.slice(1)}${b.endsWith(".") ? "" : "."}`;
-  }
-  return `In practice: ${b.charAt(0).toLowerCase()}${b.slice(1)}${b.endsWith(".") ? "" : "."}`;
+  return pick(locale, {
+    en: `In practice: ${b.charAt(0).toLowerCase()}${b.slice(1)}${b.endsWith(".") ? "" : "."}`,
+    fr: `En pratique : ${b.charAt(0).toLowerCase()}${b.slice(1)}${b.endsWith(".") ? "" : "."}`,
+    // German nouns keep their capital letter: the bullet is quoted as written.
+    de: `In der Praxis: ${b}${b.endsWith(".") ? "" : "."}`,
+  });
 }
 
 function buildAdvantages(
@@ -31,9 +34,11 @@ function buildAdvantages(
 
   if (machine.tldr?.trim()) {
     parts.push(
-      locale === "fr"
-        ? `${machine.tldr.trim()} Voici ce que cela change concrètement au quotidien.`
-        : `${machine.tldr.trim()} Here is what that means day to day.`,
+      pick(locale, {
+        en: `${machine.tldr.trim()} Here is what that means day to day.`,
+        fr: `${machine.tldr.trim()} Voici ce que cela change concrètement au quotidien.`,
+        de: `${machine.tldr.trim()} Hier sehen Sie, was das im Alltag bedeutet.`,
+      }),
     );
   }
 
@@ -66,17 +71,21 @@ function buildLimitations(
 
   if (!enclosed && machine.laserType === "diode") {
     parts.push(
-      locale === "fr"
-        ? "Sans enceinte d’usine, la sécurité et la ventilation reposent sur vous : lunettes adaptées, extraction, et règles claires autour de la machine."
-        : "Without a factory enclosure, safety and ventilation are on you: proper glasses, exhaust, and clear rules around the machine.",
+      pick(locale, {
+        en: "Without a factory enclosure, safety and ventilation are on you: proper glasses, exhaust, and clear rules around the machine.",
+        fr: "Sans enceinte d’usine, la sécurité et la ventilation reposent sur vous : lunettes adaptées, extraction, et règles claires autour de la machine.",
+        de: "Ohne Gehäuse ab Werk liegen Sicherheit und Belüftung bei Ihnen: eine passende Laserschutzbrille, Abluft und klare Regeln rund um die Maschine.",
+      }),
     );
   }
 
   if (machine.laserType === "co2") {
     parts.push(
-      locale === "fr"
-        ? "Un CO₂ demande une vraie stratégie d’évacuation (souvent vers l’extérieur) et l’entretien du tube : ce n’est pas un appareil « brancher et oublier » comme une petite diode."
-        : "CO₂ needs a real exhaust strategy (often outdoors) and tube maintenance : not a plug-and-forget appliance like a small diode.",
+      pick(locale, {
+        en: "CO₂ needs a real exhaust strategy (often outdoors) and tube maintenance : not a plug-and-forget appliance like a small diode.",
+        fr: "Un CO₂ demande une vraie stratégie d’évacuation (souvent vers l’extérieur) et l’entretien du tube : ce n’est pas un appareil « brancher et oublier » comme une petite diode.",
+        de: "Ein CO₂-Laser braucht ein echtes Abluftkonzept (oft nach draußen) und Wartung der Laserröhre: kein Gerät zum Einstecken und Vergessen wie ein kleiner Diodenlaser.",
+      }),
     );
   }
 

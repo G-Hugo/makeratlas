@@ -1,5 +1,5 @@
 import type { FaqItem } from "@/components/seo/SeoFaqSection";
-import type { Locale } from "@/i18n/config";
+import type { Localized } from "@/i18n/localized";
 
 /**
  * Hand-written take for duels that people actually search for (Search Console),
@@ -7,9 +7,9 @@ import type { Locale } from "@/i18n/config";
  */
 export interface DuelNote {
   /** One or two short paragraphs: what really separates the two machines. */
-  take: Record<Locale, string[]>;
+  take: Localized<string[]>;
   /** Questions searchers type for this pair, placed before the generated ones. */
-  faq?: Record<Locale, FaqItem[]>;
+  faq?: Localized<FaqItem[]>;
   /** Another duel people confuse with this one (duel param). */
   seeAlso?: string;
 }
@@ -24,6 +24,10 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
       fr: [
         "Ce sont deux lasers à diode fermés de xTool, mais ils ne répondent pas au même besoin. La M2 (mai 2026) ajoute l'impression couleur à jet d'encre au laser, dans un caisson compact avec un plateau de 426 × 320 mm : 10 W dès 499 $, 20 W dès 899 $, 40 W dès 1 299 $ sur la boutique xTool. La S1 20 W n'imprime pas, mais elle a un plateau plus grand (498 × 330 mm) et un caisson fait pour de longues découpes. Elle se vendait dès 1 299 $, mais xTool ne la propose plus neuve sur sa boutique US (décembre 2026) : elle s'achète désormais d'occasion ou reconditionnée.",
         "Prenez la M2 si vous vendez des objets personnalisés imprimés (cartes, étiquettes, dessous de verre en couleur). Prenez une S1 d'occasion si vous gravez surtout de grands panneaux ou découpez du tilleul jusqu'à 8 mm environ ; en neuf, la M2 40 W (1 299 $) découpe plus épais (xTool l'annonce à 15 mm de contreplaqué de tilleul) sur un plateau un peu plus petit.",
+      ],
+      de: [
+        "Beide sind Diodenlaser von xTool mit Gehäuse, decken aber unterschiedliche Bedürfnisse ab. Der M2 (Mai 2026) ergänzt den Laser um einen Farbdruck per Tintenstrahl, in einem kompakten Gehäuse mit 426 × 320 mm Arbeitsfläche: 10 W ab 499 $, 20 W ab 899 $, 40 W ab 1.299 $ im xTool-Shop. Der S1 20W hat keinen Drucker, dafür eine größere Arbeitsfläche von 498 × 330 mm und ein Gehäuse, das für längere Schneidarbeiten gebaut ist. Er war ab 1.299 $ erhältlich, doch xTool führt ihn in seinem US-Shop nicht mehr als Neugerät (Dezember 2026): Er ist jetzt nur noch gebraucht oder generalüberholt zu haben.",
+        "Nehmen Sie den M2, wenn Sie bedruckte, personalisierte Artikel verkaufen (Karten, Anhänger, farbige Untersetzer). Nehmen Sie einen gebrauchten S1, wenn Sie vor allem große Platten gravieren oder Lindenholz bis etwa 8 mm schneiden; als Neugerät schneidet der M2 40W (1.299 $) dickeres Holz (xTool gibt 15 mm Sperrholz aus Lindenholz an), auf einer etwas kleineren Arbeitsfläche.",
       ],
     },
     faq: {
@@ -51,6 +55,18 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
             "La 10 W (499 $) suffit pour graver et découper du tilleul de 3 mm en quelques passes. La 20 W (899 $) découpe le même bois plus vite et passe des épaisseurs plus fortes. Si la découpe compte plus que l'impression, regardez la M2 40 W (1 299 $, annoncée à 15 mm de contreplaqué de tilleul) ou une S1 20 W d'occasion, qui garde un plus grand plateau.",
         },
       ],
+      de: [
+        {
+          question: "Druckt der xTool S1 in Farbe wie der M2?",
+          answer:
+            "Nein. Der S1 ist ein reiner Laser. Der Farbdruck stammt vom integrierten Tintenstrahlmodul des M2, und das ist der Hauptgrund, den M2 einem größeren Diodenlaser vorzuziehen.",
+        },
+        {
+          question: "xTool M2 10W vs. 20W: Welcher ist der richtige?",
+          answer:
+            "Die 10-W-Variante (499 $) reicht zum Gravieren und zum Schneiden von 3 mm Lindenholz in wenigen Durchgängen. Die 20-W-Variante (899 $) schneidet dasselbe Holz schneller und schafft dickeres Material. Wenn Ihnen das Schneiden wichtiger ist als das Drucken, sehen Sie sich den M2 40W an (1.299 $, ausgelegt für 15 mm Sperrholz aus Lindenholz) oder einen gebrauchten S1 20W, der die größere Arbeitsfläche bietet.",
+        },
+      ],
     },
   },
   "xtool-f2-vs-xtool-f1-ultra": {
@@ -62,6 +78,10 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
       fr: [
         "Ce sont deux lasers galvo compacts de xTool, mais ils marquent le métal avec des sources différentes. La F1 Ultra associe une fibre de 20 W à une diode de 20 W sur un champ de 100 × 100 mm, dès 2 999 $ : la fibre grave en profondeur l'inox, l'aluminium et le laiton nus. La F2 associe une diode de 15 W à un infrarouge de 5 W (1 064 nm) sur un champ de 220 × 220 mm, avec une caméra de 50 Mpx, dès 1 299 $ : l'infrarouge marque le métal, mais plus légèrement qu'une fibre de 20 W.",
         "Prenez la F1 Ultra pour les bijoux, les couteaux et le métal en profondeur. Prenez la F2 pour le bois, le cuir et le marquage léger du métal, à moins de la moitié du prix et avec un champ deux fois plus large.",
+      ],
+      de: [
+        "Beide sind kompakte Galvo-Laser von xTool, markieren Metall aber mit unterschiedlichen Quellen. Der F1 Ultra kombiniert einen 20-W-Faserlaser mit einem 20-W-Diodenlaser auf einem Arbeitsfeld von 100 × 100 mm, ab 2.999 $: Der Faserlaser graviert blanken Edelstahl, Aluminium und Messing tief. Der F2 kombiniert einen 15-W-Diodenlaser mit einem 5-W-Infrarotlaser (1064 nm) auf einem Arbeitsfeld von 220 × 220 mm, mit einer 50-MP-Kamera, ab 1.299 $: Der Infrarotlaser markiert Metall, aber schwächer als ein 20-W-Faserlaser.",
+        "Nehmen Sie den F1 Ultra für Schmuck, Messer und tiefe Metallgravuren. Nehmen Sie den F2 für eine Mischung aus Holz, Leder und leichter Metallmarkierung, zu weniger als dem halben Preis und mit einem doppelt so breiten Arbeitsfeld.",
       ],
     },
     faq: {
@@ -79,6 +99,13 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
             "Non. La F2 Ultra (dès 4 299 $) a une fibre MOPA de 60 W et une diode de 40 W ; la F2 (dès 1 299 $) a une diode de 15 W et un infrarouge de 5 W. Si vous hésitez entre la F1 Ultra et la F2 Ultra, voyez plutôt ce duel-là.",
         },
       ],
+      de: [
+        {
+          question: "Ist der xTool F2 Ultra dieselbe Maschine wie der F2?",
+          answer:
+            "Nein. Der F2 Ultra (ab 4.299 $) hat einen 60-W-MOPA-Faserlaser und einen 40-W-Diodenlaser; der F2 (ab 1.299 $) hat einen 15-W-Diodenlaser und einen 5-W-Infrarotlaser. Wenn Sie zwischen dem F1 Ultra und dem F2 Ultra schwanken, sehen Sie sich stattdessen diesen Vergleich an.",
+        },
+      ],
     },
     seeAlso: "xtool-f2-ultra-vs-xtool-f1-ultra",
   },
@@ -91,6 +118,10 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
       fr: [
         "La F2 Ultra dépasse la F1 Ultra sur tous les chiffres : une fibre MOPA de 60 W et une diode de 40 W sur un champ de 220 × 220 mm, contre une fibre de 20 W et une diode de 20 W sur 100 × 100 mm. La MOPA permet de régler l'impulsion, ce qui donne plus de contrôle sur le marquage couleur de l'inox et la gravure profonde, et le champ plus large accepte de plus grandes plaques sans convoyeur.",
         "La F1 Ultra démarre à 2 999 $. La F2 Ultra démarre à 4 299 $ avec la seule source MOPA, ou 5 299 $ avec la diode de 40 W en plus. Pour des cadeaux et des bijoux, la F1 Ultra suffit ; la F2 Ultra se rentabilise dans une petite entreprise qui marque du métal tous les jours.",
+      ],
+      de: [
+        "Der F2 Ultra übertrifft den F1 Ultra in jeder Kennzahl: ein 60-W-MOPA-Faserlaser und ein 40-W-Diodenlaser auf einem Arbeitsfeld von 220 × 220 mm, gegenüber einem 20-W-Faserlaser und einem 20-W-Diodenlaser auf 100 × 100 mm. Mit MOPA lässt sich der Puls einstellen, was mehr Kontrolle über Farbmarkierungen auf Edelstahl und tiefere Gravuren gibt, und das breitere Arbeitsfeld nimmt größere Platten ohne das Förderband auf.",
+        "Der F1 Ultra kostet ab 2.999 $. Der F2 Ultra kostet ab 4.299 $ nur mit der MOPA-Quelle oder ab 5.299 $ zusätzlich mit dem 40-W-Diodenlaser. Für Geschenke und Schmuck reicht bereits der F1 Ultra; der F2 Ultra rechnet sich für ein kleines Unternehmen, das jeden Tag Metall markiert.",
       ],
     },
     faq: {
@@ -108,6 +139,13 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
             "La version MOPA seule (4 299 $) marque le métal et les plastiques. La version double (5 299 $) ajoute la diode de 40 W pour le bois, le cuir et les autres matières organiques. Ne prenez la double que si ces matières font partie de votre travail courant.",
         },
       ],
+      de: [
+        {
+          question: "xTool F2 Ultra: Einzel- oder Doppellaser?",
+          answer:
+            "Die reine MOPA-Version (4.299 $) markiert Metall und Kunststoffe. Die Dual-Version (5.299 $) ergänzt den 40-W-Diodenlaser für Holz, Leder und andere organische Materialien. Nehmen Sie die Dual-Version nur, wenn diese Materialien zu Ihrer regelmäßigen Arbeit gehören.",
+        },
+      ],
     },
     seeAlso: "xtool-f2-vs-xtool-f1-ultra",
   },
@@ -120,6 +158,10 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
       fr: [
         "Même catégorie sur le papier : deux galvos fibre ouvertes de 20 W (1 064 nm) pour marquer et graver l'inox, l'aluminium, le laiton et l'or. La Sculpfun G20 (août 2026, 1 499 $) a le champ le plus grand (150 × 150 mm), une colonne Z motorisée, une double visée laser rouge et le Wi-Fi. La ComMarker B4 20 W (dès 1 399 $) a un champ de 110 × 110 mm, mais des années de réglages et d'avis d'utilisateurs derrière elle.",
         "Prenez la G20 pour de plus grandes plaques et moins de mise au point à la main. Prenez la B4 si vous voulez une machine dont les résultats sont déjà bien documentés par ses utilisateurs. Sur l'une comme sur l'autre, portez des lunettes prévues pour le 1 064 nm : la lumière de la fibre est invisible et se reflète sur le métal.",
+      ],
+      de: [
+        "Auf dem Papier dieselbe Klasse: zwei offene 20-W-Faser-Galvos (1064 nm) zum Markieren und Gravieren von Edelstahl, Aluminium, Messing und Gold. Der Sculpfun G20 (August 2026, 1.499 $) hat das größere Arbeitsfeld von 150 × 150 mm, eine motorisierte Z-Säule, eine Fokussierung mit zwei roten Zielpunkten und WLAN. Der ComMarker B4 20W (ab 1.399 $) hat ein Arbeitsfeld von 110 × 110 mm, dafür aber Jahre an Einstellungen und Erfahrungsberichten seiner Nutzer im Rücken.",
+        "Nehmen Sie den G20 für größere Platten und weniger manuelles Fokussieren. Nehmen Sie den B4, wenn Sie eine Maschine wollen, deren Ergebnisse von ihren Nutzern bereits gut dokumentiert sind. Tragen Sie bei beiden eine Laserschutzbrille für 1064 nm: Das Licht des Faserlasers ist unsichtbar und wird von Metall reflektiert.",
       ],
     },
     faq: {
@@ -137,6 +179,13 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
             "Non. Les deux marquent et gravent le métal ; Sculpfun annonce une gravure jusqu'à 1,5 mm de profondeur avec la G20. Découper de la tôle demande une découpeuse fibre bien plus puissante.",
         },
       ],
+      de: [
+        {
+          question: "Können der G20 oder der B4 Metall schneiden?",
+          answer:
+            "Nein. Beide markieren und gravieren Metall; Sculpfun gibt für den G20 Gravuren bis 1,5 mm Tiefe an. Zum Schneiden von Blech braucht es einen deutlich stärkeren Faserlaser-Schneider.",
+        },
+      ],
     },
   },
   "xtool-f2-ultra-uv-vs-creality-falcon-t1-5w-uv": {
@@ -148,6 +197,10 @@ export const DUEL_NOTES: Record<string, DuelNote> = {
       fr: [
         "Deux lasers galvo UV de 5 W pour le marquage à froid : verre, cristal, plastiques et céramiques qui brûlent ou fondent sous les autres lasers. La xTool F2 Ultra UV (4 299 $) est une machine fermée dédiée, avec un champ de 200 × 200 mm, deux caméras de 48 Mpx et une seconde lentille pour graver des images en 3D dans des blocs de cristal jusqu'à 70 × 70 mm. La Creality Falcon T1 UV (3 999 $, ou 2 599 $ en module pour une T1 déjà achetée) a un champ de 220 × 220 mm et est elle aussi livrée avec une lentille de gravure interne.",
         "Prenez la F2 Ultra UV si le cristal et le verre sont votre produit principal et que vous voulez la méthode la mieux documentée. Prenez la T1 UV si vous avez déjà une Falcon T1, ou si l'UV n'est qu'un travail parmi d'autres dans votre atelier.",
+      ],
+      de: [
+        "Zwei 5-W-UV-Galvo-Laser für die Kaltmarkierung: Glas, Kristall, Kunststoffe und Keramik, die unter anderen Lasern verbrennen oder schmelzen. Der xTool F2 Ultra UV (4.299 $) ist eine spezialisierte Maschine mit Gehäuse, mit einem Arbeitsfeld von 200 × 200 mm, zwei 48-MP-Kameras und einer zweiten Linse für 3D-Bilder im Inneren von Kristallblöcken bis 70 × 70 mm. Der Creality Falcon T1 UV (3.999 $ oder 2.599 $ als Modul für einen vorhandenen T1) hat ein Arbeitsfeld von 220 × 220 mm und wird ebenfalls mit einer Linse für Innengravur geliefert.",
+        "Nehmen Sie den F2 Ultra UV, wenn Kristall und Glas Ihr Hauptprodukt sind und Sie den am besten dokumentierten Workflow wollen. Nehmen Sie den T1 UV, wenn Sie bereits einen Falcon T1 besitzen oder UV in Ihrer Werkstatt nur eine Aufgabe unter vielen ist.",
       ],
     },
   },

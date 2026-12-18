@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import { SearchPalette } from "@/components/search/SearchPalette";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { LocaleLink } from "./LocaleLink";
 import { localizedPath } from "@/i18n/navigation";
@@ -43,7 +44,7 @@ export function Header({ locale, dict }: ChromeProps) {
             {dict.meta.siteName}
           </span>
         </LocaleLink>
-        <nav aria-label={locale === "fr" ? "Menu principal" : "Main menu"} className="hidden items-center gap-0.5 lg:flex">
+        <nav aria-label={pick(locale, { en: "Main menu", fr: "Menu principal", de: "Hauptmenü" })} className="hidden items-center gap-0.5 lg:flex">
           {navLinks.map((link) => (
             <LocaleLink
               key={link.href}

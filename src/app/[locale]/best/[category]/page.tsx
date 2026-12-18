@@ -6,6 +6,7 @@ import { MachineImage } from "@/components/machines/MachineImage";
 import { breadcrumbJsonLd, JsonLd } from "@/components/seo/JsonLd";
 import { SeoFaqSection } from "@/components/seo/SeoFaqSection";
 import { isLocale, locales, type Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { localizedPath } from "@/i18n/navigation";
 import { absoluteUrl } from "@/lib/site-url";
@@ -115,7 +116,7 @@ export default async function BestOfCategoryPage({ params }: PageProps) {
       <ol className="mt-8 space-y-6">
         {ranking.map(({ rank, entry }) => {
           const m = entry.primary;
-          const prices = formatDualPriceRange(m.priceRange.min, m.priceRange.max);
+          const prices = formatDualPriceRange(m.priceRange.min, m.priceRange.max, locale);
 
           return (
             <li
@@ -127,6 +128,7 @@ export default async function BestOfCategoryPage({ params }: PageProps) {
                   <LocaleLink href={`/lasers/${m.slug}`} locale={locale} className="block h-full">
                     <MachineImage
                       machine={m}
+                      locale={locale}
                       className="aspect-[4/3] w-full sm:h-full"
                       sizes="(max-width: 640px) 100vw, 224px"
                     />
@@ -153,7 +155,11 @@ export default async function BestOfCategoryPage({ params }: PageProps) {
                       <p className="text-sm text-stone-500 dark:text-stone-400">
                         {m.brand} · {laserTypeLabelLocalized(m.laserType, dict)} ·{" "}
                         {m.discontinued && `${dict.machine.lastNewPrice} `}
-                        {locale === "fr" ? `≈ ${prices.eurApprox}` : prices.usd}
+                        {pick(locale, {
+                          en: prices.usd,
+                          fr: `≈ ${prices.eurApprox}`,
+                          de: `≈ ${prices.eurApprox}`,
+                        })}
                       </p>
                       {m.discontinued && (
                         <p className="mt-1 inline-flex rounded-full bg-stone-800 px-2.5 py-0.5 text-xs font-semibold text-white dark:bg-stone-600">

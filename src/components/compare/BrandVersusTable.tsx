@@ -1,4 +1,5 @@
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import type { ResolvedBrandDuel } from "@/lib/compare-brand-duels";
 import { interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
@@ -31,7 +32,7 @@ function pickWinner(
 function buildRows(duel: ResolvedBrandDuel, locale: Locale, dict: Dictionary): CompareRow[] {
   const c = dict.brandDuel;
   const [a, b] = duel.brands;
-  const currency = locale === "fr" ? "EUR" : "USD";
+  const currency = pick(locale, { en: "USD", fr: "EUR", de: "EUR" } as const);
 
   const formatTypes = (brand: BrandProfile) =>
     brand.laserTypes
@@ -59,8 +60,8 @@ function buildRows(duel: ResolvedBrandDuel, locale: Locale, dict: Dictionary): C
     {
       label: c.rowPriceRange,
       values: [
-        formatPriceRange(a.priceMin, a.priceMax, currency),
-        formatPriceRange(b.priceMin, b.priceMax, currency),
+        formatPriceRange(a.priceMin, a.priceMax, currency, locale),
+        formatPriceRange(b.priceMin, b.priceMax, currency, locale),
       ],
       winner: pickWinner(["", ""], [b.priceMin, a.priceMin]),
     },

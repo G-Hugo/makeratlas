@@ -13,7 +13,9 @@ function isJobNotApplicable(example: JobExample): boolean {
     t.includes("engraving-only") ||
     t.includes("n/a") ||
     t.includes("pas de découpe") ||
-    t.includes("gravure uniquement")
+    t.includes("gravure uniquement") ||
+    t.includes("k. a.") ||
+    t.includes("kein ")
   );
 }
 

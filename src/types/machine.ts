@@ -184,6 +184,43 @@ export interface Machine {
     /** Slug of the replacement profile, when we have one */
     successor?: string;
   };
+  /**
+   * English wording of a translated profile (German pages only). The keyword heuristics
+   * (enclosure, camera, work focus…) read it through `detectionView()`, so a translated page
+   * decides exactly like the English one. Absent on English and French pages.
+   */
+  sourceCopy?: MachineSourceCopy;
+}
+
+/** English text fields of a profile, as `detectionView()` needs them. */
+export interface MachineSourceCopy {
+  tagline: string;
+  tldr: string;
+  mainObjective: string;
+  primaryUse: string;
+  beginnerNotes: string;
+  proTips: string;
+  bestFor: string[];
+  pros: string[];
+  cons: string[];
+  materials: MachineMaterials;
+  power: string;
+  powerRating?: string;
+  priceNote?: string;
+  moduleSystem?: { headline: string; description: string };
+  /** Same order as `accessories`; "" where the English profile has no note. */
+  accessoryNotes?: string[];
+  engraveTime: string;
+  cutTime: string;
+  /** Spec strings that get German wording (work area, precision, speeds, spot size…). */
+  specText: {
+    workArea: string;
+    dimensions?: string;
+    weight?: string;
+    precision: string;
+    connectivity?: string[];
+    technical: MachineTechnical;
+  };
 }
 
 export interface GuideMeta {

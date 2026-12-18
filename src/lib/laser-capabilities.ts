@@ -1,6 +1,8 @@
 import type { LaserType, Machine } from "@/types/machine";
 import type { CatalogEntry } from "@/lib/catalog-types";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
+import { detectionView } from "@/lib/machine-source-copy";
 
 /** Non-laser capability shown in labels (blade cutter, IR module, etc.) */
 export type CapabilityTag = LaserType | "blade" | "infrared";
@@ -74,7 +76,7 @@ export function getCapabilityTags(machine: Machine): CapabilityTag[] {
     return tags;
   }
 
-  if (machine.laserType === "hybrid" && /blade/i.test(machine.specs?.power ?? "")) {
+  if (machine.laserType === "hybrid" && /blade/i.test(detectionView(machine).specs?.power ?? "")) {
     return ["diode", "blade"];
   }
 
@@ -102,28 +104,48 @@ export function formatMachineLaserLabel(machine: Machine, locale: Locale = "en")
     blade: "lame",
     infrared: "IR",
   };
+  // German nouns take a capital letter, also inside the brackets: "Hybrid (Diode + Faser)".
+  const deLabels: Record<CapabilityTag, string> = {
+    diode: "Diode",
+    co2: "CO₂",
+    fiber: "Faser",
+    uv: "UV",
+    hybrid: "Hybrid",
+    blade: "Messer",
+    infrared: "IR",
+  };
   const localize = (tag: CapabilityTag) =>
-    locale === "fr" ? (frLabels[tag] ?? capabilityTagLabel(tag)) : capabilityTagLabel(tag);
+    pick(locale, {
+      en: capabilityTagLabel(tag),
+      fr: frLabels[tag] ?? capabilityTagLabel(tag),
+      de: deLabels[tag] ?? capabilityTagLabel(tag),
+    });
 
   if (machine.laserType === "hybrid" && tags.length > 1) {
-    return `${locale === "fr" ? "Hybride" : "Hybrid"} (${tags.map(localize).join(" + ")})`;
+    return `${pick(locale, { en: "Hybrid", fr: "Hybride", de: "Hybrid" })} (${tags.map(localize).join(" + ")})`;
   }
 
   if (machine.moduleSystem?.style === "interchangeable" && tags.length > 1) {
+    const capitalized = machine.laserType.charAt(0).toUpperCase() + machine.laserType.slice(1);
     const base =
       machine.laserType === "co2"
         ? "CO₂"
-        : locale === "fr" && machine.laserType === "fiber"
-          ? "Fibre"
-          : machine.laserType.charAt(0).toUpperCase() + machine.laserType.slice(1);
+        : pick(locale, {
+            en: capitalized,
+            fr: machine.laserType === "fiber" ? "Fibre" : capitalized,
+            de: deLabels[machine.laserType],
+          });
     return `${base} (${tags.map(localize).join(" + ")})`;
   }
 
   const single = machine.laserType;
   if (single === "co2") return "CO₂";
-  if (locale === "fr" && single === "fiber") return "Fibre";
-  if (locale === "fr" && single === "hybrid") return "Hybride";
-  return single.charAt(0).toUpperCase() + single.slice(1);
+  const capitalized = single.charAt(0).toUpperCase() + single.slice(1);
+  return pick(locale, {
+    en: capitalized,
+    fr: single === "fiber" ? "Fibre" : single === "hybrid" ? "Hybride" : capitalized,
+    de: deLabels[single],
+  });
 }
 
 export function countCatalogEntriesByLaserType(

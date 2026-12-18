@@ -2,6 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/dictionaries/types";
 import type { ShopLink } from "@/lib/affiliate";
 import { interpolate } from "@/lib/i18n-helpers";
@@ -20,7 +21,8 @@ function readsFromEurope(): boolean {
 
 /**
  * "See at <brand>" button to the official product page.
- * French pages use the French or European store. English pages start on the US store,
+ * French pages use the French or European store, German pages the European store (US store
+ * when the brand has no European one). English pages start on the US store,
  * then switch to the European store for readers whose clock is set to a European time zone.
  */
 export function ShopButton({
@@ -35,8 +37,11 @@ export function ShopButton({
   labels: Dictionary["machine"];
 }) {
   const european = useSyncExternalStore(noSubscription, readsFromEurope, () => false);
-  const link: ShopLink | undefined =
-    locale === "fr" ? (offer.fr ?? offer.eu) : european ? offer.eu : offer.us;
+  const link: ShopLink | undefined = pick(locale, {
+    en: european ? offer.eu : offer.us,
+    fr: offer.fr ?? offer.eu,
+    de: offer.eu ?? offer.us,
+  });
 
   if (!link) return null;
 

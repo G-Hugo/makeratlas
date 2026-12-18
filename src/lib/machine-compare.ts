@@ -1,9 +1,11 @@
 import type { Dictionary } from "@/i18n/dictionaries/types";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { parsePowerWatts } from "@/lib/catalog-display";
 import { formatMachineLaserLabel } from "@/lib/laser-capabilities";
 import { getMachineWorkFocus } from "@/lib/machine-work-focus";
 import { formatDualPriceRange } from "@/lib/pricing";
+import { detectionView } from "@/lib/machine-source-copy";
 import type { Machine } from "@/types/machine";
 import { formatScore } from "@/lib/utils";
 
@@ -174,9 +176,10 @@ export function buildMachineCompareSections(
         c.price,
         machines.map((m) => {
           const { min, max } = m.priceRange;
-          const { usd, eurApprox } = formatDualPriceRange(min, max);
-          const primary = locale === "fr" ? eurApprox : usd;
-          const secondary = locale === "fr" ? usd : eurApprox;
+          const { usd, eurApprox } = formatDualPriceRange(min, max, locale);
+          // Euros first on the French and German pages, dollars first in English.
+          const primary = pick(locale, { en: usd, fr: eurApprox, de: eurApprox });
+          const secondary = pick(locale, { en: eurApprox, fr: usd, de: usd });
           const note = m.priceRange.note ? `\n${m.priceRange.note}` : "";
           return { text: `${primary}\n${secondary}${note}` };
         }),
@@ -206,7 +209,7 @@ export function buildMachineCompareSections(
         "workArea",
         dict.machine.workArea,
         machines.map((m) => ({ text: m.specs.workArea.split(" (")[0] ?? m.specs.workArea })),
-        numericValues(machines, (m) => parseWorkAreaMm2(m.specs.workArea)),
+        numericValues(machines, (m) => parseWorkAreaMm2(detectionView(m).specs.workArea)),
         "higher",
       ),
       buildRow(
@@ -214,7 +217,9 @@ export function buildMachineCompareSections(
         "precision",
         c.precision,
         machines.map((m) => ({ text: m.specs.performance.precision })),
-        numericValues(machines, (m) => parsePrecisionMm(m.specs.performance.precision)),
+        numericValues(machines, (m) =>
+          parsePrecisionMm(detectionView(m).specs.performance.precision),
+        ),
         "lower",
       ),
       ...(machines.some((m) => m.specs.dimensions)

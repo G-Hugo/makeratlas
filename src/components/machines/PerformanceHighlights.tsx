@@ -146,7 +146,9 @@ function JobExampleBlock({
     example.time.toLowerCase().includes("engraving-only") ||
     example.time.toLowerCase().includes("n/a") ||
     example.time.toLowerCase().includes("pas de découpe") ||
-    example.time.toLowerCase().includes("gravure uniquement");
+    example.time.toLowerCase().includes("gravure uniquement") ||
+    example.time.toLowerCase().includes("k. a.") ||
+    example.time.toLowerCase().includes("kein ");
 
   const label = kind === "engrave" ? labels.jobEngrave : labels.jobCut;
 

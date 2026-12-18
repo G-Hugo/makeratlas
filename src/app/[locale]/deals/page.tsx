@@ -5,6 +5,7 @@ import { MachineImage } from "@/components/machines/MachineImage";
 import { breadcrumbJsonLd, JsonLd } from "@/components/seo/JsonLd";
 import { SeoFaqSection } from "@/components/seo/SeoFaqSection";
 import { isLocale, locales, type Locale } from "@/i18n/config";
+import { INTL_LOCALE, pick } from "@/i18n/localized";
 import { localizedPath } from "@/i18n/navigation";
 import { getMachineBySlug } from "@/lib/content";
 import { shopLink } from "@/lib/affiliate";
@@ -33,19 +34,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   });
 }
 
-/** USD as in the store, with the approximate euro price on the French pages. */
+/** USD as in the store, with the approximate euro price on the French and German pages. */
 function price(amount: number, locale: Locale): string {
-  const usd = formatMoney(amount, "USD");
-  return locale === "fr" ? `${usd} (≈ ${formatMoney(amount, "EUR")})` : usd;
+  const usd = formatMoney(amount, "USD", locale);
+  const withEur = `${usd} (≈ ${formatMoney(amount, "EUR", locale)})`;
+  return pick(locale, { en: usd, fr: withEur, de: withEur });
 }
 
 /** French typography puts a space before the colon. */
 function colon(locale: Locale): string {
-  return locale === "fr" ? " : " : ": ";
+  return pick(locale, { en: ": ", fr: " : ", de: ": " });
 }
 
 function checkedOnLabel(locale: Locale): string {
-  return new Intl.DateTimeFormat(locale === "fr" ? "fr-FR" : "en-US", {
+  return new Intl.DateTimeFormat(INTL_LOCALE[locale], {
     day: "numeric",
     month: "long",
     year: "numeric",
@@ -100,6 +102,7 @@ export default async function DealsPage({ params }: PageProps) {
                 >
                   <MachineImage
                     machine={machine}
+                    locale={locale}
                     className="aspect-[4/3] w-full sm:h-full"
                     sizes="(max-width: 640px) 100vw, 192px"
                   />
@@ -126,18 +129,18 @@ export default async function DealsPage({ params }: PageProps) {
                     </div>
                     <div>
                       <dt className="text-stone-500 dark:text-stone-400">{copy.usualPrice}</dt>
-                      <dd className="text-stone-700 dark:text-stone-300">{formatMoney(deal.usualPrice, "USD")}</dd>
+                      <dd className="text-stone-700 dark:text-stone-300">{formatMoney(deal.usualPrice, "USD", locale)}</dd>
                     </div>
                     <div>
                       <dt className="text-stone-500 dark:text-stone-400">{copy.saving}</dt>
                       <dd className="font-semibold text-emerald-700 dark:text-emerald-400">
-                        −{formatMoney(saving, "USD")} ({Math.round((saving / deal.usualPrice) * 100)}{locale === "fr" ? " %" : "%"})
+                        −{formatMoney(saving, "USD", locale)} ({Math.round((saving / deal.usualPrice) * 100)}{pick(locale, { en: "%", fr: " %", de: " %" })})
                       </dd>
                     </div>
                   </dl>
                   {deal.storeWasPrice && deal.storeWasPrice > deal.usualPrice && (
                     <p className="text-xs text-stone-500 dark:text-stone-400">
-                      {copy.storeWas}{colon(locale)}<s>{formatMoney(deal.storeWasPrice, "USD")}</s>
+                      {copy.storeWas}{colon(locale)}<s>{formatMoney(deal.storeWasPrice, "USD", locale)}</s>
                     </p>
                   )}
                   <div className="mt-auto flex flex-wrap gap-2">
@@ -182,9 +185,9 @@ export default async function DealsPage({ params }: PageProps) {
                   {machine.name}
                 </LocaleLink>
                 {interpolate(copy.inflatedRow, {
-                  was: formatMoney(row.storeWasPrice, "USD"),
-                  october: formatMoney(row.octoberPrice, "USD"),
-                  now: formatMoney(row.price, "USD"),
+                  was: formatMoney(row.storeWasPrice, "USD", locale),
+                  october: formatMoney(row.octoberPrice, "USD", locale),
+                  now: formatMoney(row.price, "USD", locale),
                 })}
               </li>
             ))}

@@ -612,6 +612,7 @@ export type Dictionary = {
   localeSwitcher: {
     en: string;
     fr: string;
+    de: string;
   };
   theme: {
     light: string;

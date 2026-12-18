@@ -19,7 +19,7 @@ import {
   LASER_TYPES_ORDER,
   machineMatchesLaserType,
 } from "@/lib/laser-capabilities";
-import { interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
+import { inSentence, interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
 import { getMachineWorkFocus, type MachineWorkFocus } from "@/lib/machine-work-focus";
 import {
   clearLasersListScroll,
@@ -290,7 +290,7 @@ export function LasersBrowse({
         {activeType === "all"
           ? l.lines
           : interpolate(l.linesOfType, {
-              type: laserTypeLabelLocalized(activeType, dict).toLowerCase(),
+              type: inSentence(laserTypeLabelLocalized(activeType, dict), locale),
             })}
         {search || workFocus !== "all" || powerBand !== "all" || sort !== "rating"
           ? ` ${l.filteredSuffix}`

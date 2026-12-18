@@ -1,8 +1,10 @@
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Machine } from "@/types/machine";
 import type { CatalogEntry } from "@/lib/catalog-types";
+import { detectionView } from "@/lib/machine-source-copy";
 import { formatMachinePowerBubble } from "@/lib/power-display";
-import { formatDualPriceRange, formatMoney } from "@/lib/pricing";
+import { formatDualPriceRange, formatMoney, type DisplayCurrency } from "@/lib/pricing";
 import {
   formatPowerTierChipLabel,
   getTierChipVariant,
@@ -25,7 +27,9 @@ export {
   type TierChipVariant,
 } from "@/lib/tier-chip";
 
-export function parsePowerWatts(machine: Machine): number | null {
+export function parsePowerWatts(profile: Machine): number | null {
+  // German labels write "5,5 W": the watts are read from the English wording.
+  const machine = detectionView(profile);
   return (
     parsePowerWattsFromText(machine.powerRating ?? "") ??
     parsePowerWattsFromText(machine.specs.power ?? "")
@@ -95,20 +99,21 @@ export function formatCatalogPrice(
   entry: CatalogEntry,
   locale: Locale = "en",
 ): string {
-  const primaryCurrency = locale === "fr" ? "EUR" : "USD";
+  // Euros first on the French and German pages, dollars first in English.
+  const primaryCurrency = pick<DisplayCurrency>(locale, { en: "USD", fr: "EUR", de: "EUR" });
   if (entry.powerTiers.length <= 1) {
     const m = entry.primary;
     if (m.priceRange.min === m.priceRange.max) {
-      return formatMoney(m.priceRange.min, primaryCurrency);
+      return formatMoney(m.priceRange.min, primaryCurrency, locale);
     }
-    const range = formatDualPriceRange(m.priceRange.min, m.priceRange.max);
-    return locale === "fr" ? range.eurApprox : range.usd;
+    const range = formatDualPriceRange(m.priceRange.min, m.priceRange.max, locale);
+    return pick(locale, { en: range.usd, fr: range.eurApprox, de: range.eurApprox });
   }
   if (entry.priceMin === entry.priceMax) {
-    return formatMoney(entry.priceMin, primaryCurrency);
+    return formatMoney(entry.priceMin, primaryCurrency, locale);
   }
-  const from = locale === "fr" ? "À partir de" : "From";
-  return `${from} ${formatMoney(entry.priceMin, primaryCurrency)}`;
+  const from = pick(locale, { en: "From", fr: "À partir de", de: "Ab" });
+  return `${from} ${formatMoney(entry.priceMin, primaryCurrency, locale)}`;
 }
 
 export function formatCatalogPriceSecondary(
@@ -117,20 +122,19 @@ export function formatCatalogPriceSecondary(
 ): string | null {
   if (entry.powerTiers.length <= 1) {
     const m = entry.primary;
-    const range = formatDualPriceRange(m.priceRange.min, m.priceRange.max);
-    const secondary = locale === "fr" ? range.usd : range.eurApprox;
+    const range = formatDualPriceRange(m.priceRange.min, m.priceRange.max, locale);
+    const secondary = pick(locale, { en: range.eurApprox, fr: range.usd, de: range.usd });
     if (m.priceRange.min === m.priceRange.max) {
       return `≈ ${secondary}`;
     }
     return `≈ ${secondary}`;
   }
+  const secondaryCurrency = pick<DisplayCurrency>(locale, { en: "EUR", fr: "USD", de: "USD" });
+  const amount = formatMoney(entry.priceMin, secondaryCurrency, locale);
   if (entry.priceMin === entry.priceMax) {
-    const amount = locale === "fr" ? formatMoney(entry.priceMin) : formatMoney(entry.priceMin, "EUR");
     return `≈ ${amount}`;
   }
-  const from = locale === "fr" ? "≈ dès" : "≈ from";
-  const amount =
-    locale === "fr" ? formatMoney(entry.priceMin) : formatMoney(entry.priceMin, "EUR");
+  const from = pick(locale, { en: "≈ from", fr: "≈ dès", de: "≈ ab" });
   return `${from} ${amount}`;
 }
 

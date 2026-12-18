@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { MachinePhotoImg } from "@/components/machines/MachinePhotoImg";
 import type { MachinePhoto } from "@/types/machine";
 
@@ -13,6 +15,8 @@ interface MachineGalleryProps {
   layout?: "detail" | "default";
   /** e.g. "{count} manufacturer photos", from the locale dictionary */
   countLabel?: string;
+  /** Language of the screen-reader labels. */
+  locale?: Locale;
 }
 
 export function MachineGallery({
@@ -21,6 +25,7 @@ export function MachineGallery({
   machineKey,
   layout = "default",
   countLabel = "{count} manufacturer photos",
+  locale = "en",
 }: MachineGalleryProps) {
   const [active, setActive] = useState(0);
   const current = photos[active] ?? photos[0];
@@ -59,7 +64,11 @@ export function MachineGallery({
           <div
             className="flex gap-2 overflow-x-auto pb-1"
             role="tablist"
-            aria-label={`${name} product photos`}
+            aria-label={pick(locale, {
+              en: `${name} product photos`,
+              fr: `${name} product photos`,
+              de: `Produktfotos ${name}`,
+            })}
           >
             {photos.map((photo, index) => (
               <button
@@ -67,7 +76,11 @@ export function MachineGallery({
                 type="button"
                 role="tab"
                 aria-selected={index === active}
-                aria-label={`Photo ${index + 1} of ${photos.length}`}
+                aria-label={pick(locale, {
+                  en: `Photo ${index + 1} of ${photos.length}`,
+                  fr: `Photo ${index + 1} of ${photos.length}`,
+                  de: `Foto ${index + 1} von ${photos.length}`,
+                })}
                 onClick={() => setActive(index)}
                 className={`relative h-16 w-24 shrink-0 overflow-hidden rounded-lg border-2 transition ${
                   index === active

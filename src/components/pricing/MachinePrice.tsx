@@ -1,19 +1,21 @@
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import { ShopButton } from "@/components/pricing/ShopButton";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/dictionaries/types";
 import {
   formatCatalogPrice,
   formatCatalogPriceSecondary,
 } from "@/lib/catalog-display";
 import type { CatalogEntry } from "@/lib/catalog-types";
+import { detectionView } from "@/lib/machine-source-copy";
 import { formatDualPriceRange } from "@/lib/pricing";
 import type { ShopOffer } from "@/lib/shop-links";
 import type { Machine } from "@/types/machine";
 
 type MachineLabels = Dictionary["machine"];
 
-/** Catalog card : primary currency by locale (USD en, EUR indicatif fr). */
+/** Catalog card : primary currency by locale (USD en, EUR indicatif fr and de). */
 export function CatalogCardPrice({
   entry,
   locale,
@@ -28,13 +30,13 @@ export function CatalogCardPrice({
   // Announced machines without an official price carry an estimate: say so on the card too.
   const estimated =
     Boolean(entry.primary.announced) &&
-    /not announced|pas encore annoncé/i.test(entry.primary.priceRange.note ?? "");
+    /not announced|pas encore annoncé/i.test(detectionView(entry.primary).priceRange.note ?? "");
 
   return (
     <div className={className}>
       {estimated && (
         <p className="text-[11px] font-medium text-sky-700 dark:text-sky-400">
-          {locale === "fr" ? "Prix estimé" : "Estimated price"}
+          {pick(locale, { en: "Estimated price", fr: "Prix estimé", de: "Geschätzter Preis" })}
         </p>
       )}
       <p className="text-base font-bold tabular-nums text-stone-900 dark:text-stone-100">{primary}</p>
@@ -61,9 +63,9 @@ export function MachineDetailPrice({
   shop?: ShopOffer;
 }) {
   const { min, max, note } = machine.priceRange;
-  const { usd, eurApprox } = formatDualPriceRange(min, max);
-  const primary = locale === "fr" ? eurApprox : usd;
-  const secondary = locale === "fr" ? usd : eurApprox;
+  const { usd, eurApprox } = formatDualPriceRange(min, max, locale);
+  const primary = pick(locale, { en: usd, fr: eurApprox, de: eurApprox });
+  const secondary = pick(locale, { en: eurApprox, fr: usd, de: usd });
 
   if (variant === "inline") {
     return (
@@ -121,7 +123,8 @@ export function ComparePriceCell({
   const { usd, eurApprox } = formatDualPriceRange(
     machine.priceRange.min,
     machine.priceRange.max,
+    locale,
   );
-  const primary = locale === "fr" ? eurApprox : usd;
+  const primary = pick(locale, { en: usd, fr: eurApprox, de: eurApprox });
   return <span className="font-medium text-stone-900 dark:text-stone-100">{primary}</span>;
 }

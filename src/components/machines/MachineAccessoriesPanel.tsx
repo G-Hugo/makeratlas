@@ -3,7 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import type { Locale } from "@/i18n/config";
-import { accessoryNotesFr } from "@/i18n/accessories-copy";
+import { accessoryNotesDe, accessoryNotesFr } from "@/i18n/accessories-copy";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/dictionaries/types";
 import {
   groupAccessoriesByCategory,
@@ -131,7 +132,11 @@ export function MachineAccessoriesPanel({
                   </div>
                   {item.note && (
                     <p className="mt-0.5 pl-3.5 text-xs text-stone-500 dark:text-stone-500">
-                      {locale === "fr" ? (accessoryNotesFr[item.note] ?? item.note) : item.note}
+                      {pick(locale, {
+                        en: item.note,
+                        fr: accessoryNotesFr[item.note] ?? item.note,
+                        de: accessoryNotesDe[item.note] ?? item.note,
+                      })}
                     </p>
                   )}
                 </div>

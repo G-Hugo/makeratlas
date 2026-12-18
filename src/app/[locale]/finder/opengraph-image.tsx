@@ -1,4 +1,5 @@
 import { isLocale, type Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { getDictionary } from "@/i18n/get-dictionary";
 import {
   OG_COLORS,
@@ -21,10 +22,11 @@ export default async function Image({ params }: ImageProps) {
   const locale: Locale = isLocale(localeParam) ? localeParam : "en";
   const dict = getDictionary(locale);
 
-  const steps =
-    locale === "fr"
-      ? ["Usage", "Matériaux", "Budget", "Expérience"]
-      : ["Usage", "Materials", "Budget", "Experience"];
+  const steps = pick(locale, {
+    en: ["Usage", "Materials", "Budget", "Experience"],
+    fr: ["Usage", "Matériaux", "Budget", "Expérience"],
+    de: ["Einsatz", "Materialien", "Budget", "Erfahrung"],
+  });
 
   return ogImageResponse(
     <OgShell footer="maker-atlas.com">

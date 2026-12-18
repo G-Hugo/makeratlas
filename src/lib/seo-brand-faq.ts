@@ -1,5 +1,6 @@
 import type { FaqItem } from "@/components/seo/SeoFaqSection";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { interpolate } from "@/lib/i18n-helpers";
 import type { ResolvedBrandDuel } from "@/lib/compare-brand-duels";
@@ -11,7 +12,8 @@ function priceRange(brand: BrandProfile, locale: Locale): string {
   return formatPriceRange(
     brand.priceMin,
     brand.priceMax,
-    locale === "fr" ? "EUR" : "USD",
+    pick(locale, { en: "USD", fr: "EUR", de: "EUR" }),
+    locale,
   );
 }
 

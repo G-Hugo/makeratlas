@@ -1,5 +1,6 @@
 import type { Machine } from "@/types/machine";
 import type { Locale } from "@/i18n/config";
+import { INTL_LOCALE } from "@/i18n/localized";
 import { localizedPath } from "@/i18n/navigation";
 import { absoluteUrl, SITE_URL } from "@/lib/site-url";
 import { getShopOffer } from "@/lib/shop-links";
@@ -139,7 +140,7 @@ export function guideJsonLd(
     headline: guide.title,
     description: guide.description,
     url: absoluteUrl(localizedPath(locale, `/guides/${guide.slug}`)),
-    inLanguage: locale === "fr" ? "fr-FR" : "en-US",
+    inLanguage: INTL_LOCALE[locale],
     dateModified: guide.lastUpdated,
     publisher: {
       "@type": "Organization",
@@ -165,7 +166,7 @@ export function websiteJsonLd(locale: Locale, description: string) {
         name: "Maker Atlas",
         url: absoluteUrl(localizedPath(locale, "/")),
         description,
-        inLanguage: locale === "fr" ? "fr-FR" : "en-US",
+        inLanguage: INTL_LOCALE[locale],
         publisher: { "@id": `${SITE_URL}/#organization` },
       },
     ],

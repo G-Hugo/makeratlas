@@ -3,8 +3,9 @@ import { notFound } from "next/navigation";
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import { LasersBrowse } from "@/components/machines/LasersBrowse";
 import { isLocale, locales, type Locale } from "@/i18n/config";
+import { NOT_FOUND_TITLE, pick } from "@/i18n/localized";
 import { getDictionary } from "@/i18n/get-dictionary";
-import { interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
+import { inSentence, interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
 import {
   LASER_TYPE_INFO,
   SPECIALTY_GUIDES_BY_LASER_TYPE,
@@ -31,7 +32,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale: localeParam, type } = await params;
   if (!isLocale(localeParam) || !VALID_TYPES.includes(type as LaserType)) {
-    return { title: localeParam === "fr" ? "Introuvable" : "Not found" };
+    return { title: isLocale(localeParam) ? pick(localeParam, NOT_FOUND_TITLE) : "Not found" };
   }
   const dict = getDictionary(localeParam);
   const label = laserTypeLabelLocalized(type, dict);
@@ -69,7 +70,7 @@ export default async function LaserTypePage({ params }: PageProps) {
           <span className="text-stone-800 dark:text-stone-200">{label}</span>
         </nav>
         <h1 className="text-3xl font-bold text-stone-900 dark:text-stone-100">
-          {label} · {dict.lasers.title.toLowerCase()}
+          {label} · {inSentence(dict.lasers.title, locale)}
         </h1>
         <p className="mt-4 text-stone-600 dark:text-stone-400">{description}</p>
       </div>
@@ -132,9 +133,9 @@ export default async function LaserTypePage({ params }: PageProps) {
         locale={locale}
         dict={dict}
         initialType={laserType}
-        title={`${label} · ${dict.lasers.title.toLowerCase()}`}
+        title={`${label} · ${inSentence(dict.lasers.title, locale)}`}
         description={interpolate(dict.lasers.typePageIntro, {
-          type: label.toLowerCase(),
+          type: inSentence(label, locale),
         })}
       />
       <p className="mt-4 text-sm text-stone-500 dark:text-stone-400">

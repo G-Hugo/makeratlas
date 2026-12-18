@@ -1,4 +1,5 @@
 import { isLocale, type Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { getDictionary } from "@/i18n/get-dictionary";
 import {
   OG_COLORS,
@@ -21,10 +22,11 @@ export default async function Image({ params }: ImageProps) {
   const locale: Locale = isLocale(localeParam) ? localeParam : "en";
   const dict = getDictionary(locale);
 
-  const subtitle =
-    locale === "fr"
-      ? "Fiches honnêtes, comparateur, quiz et classements"
-      : "Honest specs, comparator, quiz, and rankings";
+  const subtitle = pick(locale, {
+    en: "Honest specs, comparator, quiz, and rankings",
+    fr: "Fiches honnêtes, comparateur, quiz et classements",
+    de: "Ehrliche Daten, Vergleich, Quiz und Bestenlisten",
+  });
 
   return ogImageResponse(
     <OgShell footer="maker-atlas.com">

@@ -1,4 +1,5 @@
 import { isLocale, type Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getMachineBySlug } from "@/lib/content";
 import { laserTypeLabelLocalized } from "@/lib/i18n-helpers";
@@ -37,17 +38,19 @@ export default async function Image({ params }: ImageProps) {
   const price = formatPriceRange(
     machine.priceRange.min,
     machine.priceRange.max,
-    locale === "fr" ? "EUR" : "USD",
+    pick(locale, { en: "USD", fr: "EUR", de: "EUR" }),
+    locale,
   ).replace(/[\u202f\u00a0]/g, " "); // the share-image font has no narrow no-break space
   const meta = [
     machine.brand,
     laserTypeLabelLocalized(machine.laserType, dict),
-    locale === "fr" ? `≈ ${price}` : price,
+    pick(locale, { en: price, fr: `≈ ${price}`, de: `≈ ${price}` }),
   ].join("  ·  ");
-  const footer =
-    locale === "fr"
-      ? "maker-atlas.com · avis et fiches techniques honnêtes"
-      : "maker-atlas.com · honest reviews & specs";
+  const footer = pick(locale, {
+    en: "maker-atlas.com · honest reviews & specs",
+    fr: "maker-atlas.com · avis et fiches techniques honnêtes",
+    de: "maker-atlas.com · ehrliche Bewertungen und technische Daten",
+  });
 
   return ogImageResponse(
     <OgShell footer={footer}>

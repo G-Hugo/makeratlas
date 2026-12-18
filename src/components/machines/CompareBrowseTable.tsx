@@ -2,6 +2,7 @@
 
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
 import { machineMatchesLaserType } from "@/lib/laser-capabilities";
@@ -148,9 +149,11 @@ export function CompareBrowseTable({
             <option value="all">{c.anyBudget}</option>
             {MAX_PRICE_OPTIONS.filter((o) => o.usd !== null).map((o) => (
               <option key={o.value} value={o.value}>
-                {locale === "fr"
-                  ? `≤ ${formatMoney(usdToEur(o.usd), "EUR")}`
-                  : `≤ $${o.usd}`}
+                {pick(locale, {
+                  en: `≤ $${o.usd}`,
+                  fr: `≤ ${formatMoney(usdToEur(o.usd), "EUR")}`,
+                  de: `≤ ${formatMoney(o.usd, "EUR", locale)}`,
+                })}
               </option>
             ))}
           </select>

@@ -1,4 +1,6 @@
 import type { Locale } from "@/i18n/config";
+import { INTL_LOCALE, pick } from "@/i18n/localized";
+import { detectionView } from "@/lib/machine-source-copy";
 import type { Machine, ModuleSystemOption } from "@/types/machine";
 
 export type TierChipVariant = "power" | "module";
@@ -8,7 +10,9 @@ export function parsePowerWattsFromText(text: string): number | null {
   return match ? Number(match[1]) : null;
 }
 
-function parsePowerWatts(machine: Machine): number | null {
+function parsePowerWatts(profile: Machine): number | null {
+  // German labels write "5,5 W": the watts are read from the English wording.
+  const machine = detectionView(profile);
   return (
     parsePowerWattsFromText(machine.powerRating ?? "") ??
     parsePowerWattsFromText(machine.specs.power ?? "")
@@ -28,10 +32,19 @@ function laserKindSuffix(
 
   if (kind === "co2") return "CO₂";
   if (kind === "uv") return "UV";
-  if (kind === "fiber") return locale === "fr" ? "fibre" : "fiber";
-  if (kind === "diode") return "diode";
-  if (kind === "hybrid") return locale === "fr" ? "hybride" : "hybrid";
+  if (kind === "fiber") return pick(locale, { en: "fiber", fr: "fibre", de: "Faser" });
+  if (kind === "diode") return pick(locale, { en: "diode", fr: "diode", de: "Diode" });
+  if (kind === "hybrid") return pick(locale, { en: "hybrid", fr: "hybride", de: "Hybrid" });
   return kind;
+}
+
+/** "20W" on the English and French chips; German writes "20 W", "5,5 W", "3.000 W". */
+function wattsLabel(watts: number, locale: Locale): string {
+  return pick(locale, {
+    en: `${watts}W`,
+    fr: `${watts}W`,
+    de: `${new Intl.NumberFormat(INTL_LOCALE.de).format(watts)} W`,
+  });
 }
 
 function laserKindForTier(machine: Machine): ModuleSystemOption["laserKind"] | Machine["laserType"] {
@@ -53,17 +66,17 @@ export function formatPowerTierChipLabel(
   const variant = tiers?.length ? getTierChipVariant(tiers) : undefined;
 
   if (variant === "power" && watts != null) {
-    return `${watts}W`;
+    return wattsLabel(watts, locale);
   }
 
   const kind = laserKindForTier(machine);
   const suffix = laserKindSuffix(kind, locale, {
     optionLabel: opt?.label,
-    specsPower: machine.specs.power,
+    specsPower: detectionView(machine).specs.power,
   });
 
-  if (watts != null && suffix) return `${watts}W ${suffix}`;
-  if (watts != null) return `${watts}W`;
+  if (watts != null && suffix) return `${wattsLabel(watts, locale)} ${suffix}`;
+  if (watts != null) return wattsLabel(watts, locale);
   return "—";
 }
 
@@ -73,8 +86,8 @@ export function formatModuleOptionChipLabel(
 ): string {
   const watts = parsePowerWattsFromText(opt.power);
   const suffix = laserKindSuffix(opt.laserKind, locale, { optionLabel: opt.label });
-  if (watts != null && suffix) return `${watts}W ${suffix}`;
-  if (watts != null) return `${watts}W`;
+  if (watts != null && suffix) return `${wattsLabel(watts, locale)} ${suffix}`;
+  if (watts != null) return wattsLabel(watts, locale);
   return opt.label;
 }
 

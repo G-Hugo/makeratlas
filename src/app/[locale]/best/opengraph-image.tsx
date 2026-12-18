@@ -1,4 +1,5 @@
 import { isLocale, type Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { BEST_OF_CATEGORIES, getBestOfRanking } from "@/lib/best-of";
 import {
@@ -26,11 +27,11 @@ export default async function Image({ params }: ImageProps) {
 
   return ogImageResponse(
     <OgShell
-      footer={
-        locale === "fr"
-          ? "maker-atlas.com · classements honnêtes, aucun placement sponsorisé"
-          : "maker-atlas.com · honest rankings, no sponsored placements"
-      }
+      footer={pick(locale, {
+        en: "maker-atlas.com · honest rankings, no sponsored placements",
+        fr: "maker-atlas.com · classements honnêtes, aucun placement sponsorisé",
+        de: "maker-atlas.com · ehrliche Bestenlisten, keine gesponserten Plätze",
+      })}
     >
       <div style={{ display: "flex", fontSize: 58, fontWeight: 700, lineHeight: 1.1 }}>
         {dict.bestOf.indexTitle}

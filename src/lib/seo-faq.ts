@@ -1,5 +1,6 @@
 import type { FaqItem } from "@/components/seo/SeoFaqSection";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { BEST_OF_YEAR, type BestOfCategory, type RankedEntry } from "@/lib/best-of";
 import { interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
@@ -9,7 +10,7 @@ import type { Machine } from "@/types/machine";
 import { formatScore } from "@/lib/utils";
 
 function price(amount: number, locale: Locale): string {
-  return formatMoney(amount, locale === "fr" ? "EUR" : "USD");
+  return formatMoney(amount, pick(locale, { en: "USD", fr: "EUR", de: "EUR" }), locale);
 }
 
 function focusLabel(focus: MachineWorkFocus, dict: Dictionary): string {

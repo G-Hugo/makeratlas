@@ -5,6 +5,7 @@ import { ContentFreshness } from "@/components/content/ContentFreshness";
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import { guideJsonLd, JsonLd } from "@/components/seo/JsonLd";
 import { isLocale, locales, type Locale } from "@/i18n/config";
+import { NOT_FOUND_TITLE, pick } from "@/i18n/localized";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { localizeGuideMarkdown } from "@/lib/i18n-helpers";
 import { getAllGuidesMeta, getGuideBySlug } from "@/lib/content";
@@ -24,7 +25,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { locale: localeParam, slug } = await params;
   if (!isLocale(localeParam)) return { title: "Not found" };
   const guide = getGuideBySlug(slug, localeParam);
-  if (!guide) return { title: localeParam === "fr" ? "Introuvable" : "Not found" };
+  if (!guide) return { title: pick(localeParam, NOT_FOUND_TITLE) };
 
   return buildGuideMetadata(guide, localeParam);
 }

@@ -2,6 +2,7 @@ import fs from "fs";
 import { isMachineIndexable } from "@/lib/seo";
 import path from "path";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { brandToSlug, normalizeBrandName } from "@/lib/brand-slug";
 import { getBrandLogoSrc } from "@/lib/brand-logos";
 import { getCatalogEntries } from "@/lib/catalog";
@@ -11,10 +12,13 @@ import type { BrandEditorial, BrandFlagship, BrandProfile } from "@/types/brand"
 import type { LaserType } from "@/types/machine";
 
 const brandsFile = path.join(process.cwd(), "content", "brands", "catalog.json");
-const frOverlayFile = path.join(process.cwd(), "content", "translations", "fr", "brands", "catalog.json");
+/** Translated brand texts: content/translations/<locale>/brands/catalog.json (fr, de). */
+function brandOverlayFile(locale: Exclude<Locale, "en">): string {
+  return path.join(process.cwd(), "content", "translations", locale, "brands", "catalog.json");
+}
 
 type BrandCatalogFile = { brands: BrandEditorial[] };
-type BrandFrOverlay = Record<
+type BrandOverlay = Record<
   string,
   Partial<
     Pick<
@@ -35,13 +39,14 @@ function readBrandEditorials(): BrandEditorial[] {
   return (data?.brands ?? []).filter((b) => b.status === "published");
 }
 
-function readFrBrandOverlays(): BrandFrOverlay {
-  return readJsonFile<BrandFrOverlay>(frOverlayFile) ?? {};
+function readBrandOverlays(locale: Exclude<Locale, "en">): BrandOverlay {
+  return readJsonFile<BrandOverlay>(brandOverlayFile(locale)) ?? {};
 }
 
+/** Overlay of the page's language; each field falls back to the English one. */
 function localizeBrandEditorial(brand: BrandEditorial, locale: Locale): BrandEditorial {
-  if (locale !== "fr") return brand;
-  const overlay = readFrBrandOverlays()[brand.slug];
+  if (locale === "en") return brand;
+  const overlay = readBrandOverlays(locale)[brand.slug];
   if (!overlay) return brand;
   return {
     ...brand,
@@ -97,10 +102,11 @@ function fallbackFlagship(name: string, entries: CatalogEntry[], locale: Locale)
   return {
     name: top?.name ?? name,
     machineSlug: top?.slug ?? "",
-    summary:
-      locale === "fr"
-        ? `Notre référence ${name} sur Maker Atlas : la gamme la mieux notée du catalogue pour débuter votre comparaison.`
-        : `Our top-rated ${name} line on Maker Atlas — start your comparison here.`,
+    summary: pick(locale, {
+      en: `Our top-rated ${name} line on Maker Atlas — start your comparison here.`,
+      fr: `Notre référence ${name} sur Maker Atlas : la gamme la mieux notée du catalogue pour débuter votre comparaison.`,
+      de: `Die bestbewertete ${name}-Serie auf Maker Atlas: Beginnen Sie Ihren Vergleich hier.`,
+    }),
   };
 }
 
@@ -113,18 +119,22 @@ function fallbackEditorial(
   return {
     slug,
     name,
-    tagline:
-      locale === "fr"
-        ? `${name} sur Maker Atlas : fiches et gammes laser.`
-        : `${name} on Maker Atlas: laser lines, specs, and honest limits.`,
-    knownFor:
-      locale === "fr"
-        ? `Graveuses laser ${name} référencées sur Maker Atlas`
-        : `${name} laser engravers in the Maker Atlas catalog`,
+    tagline: pick(locale, {
+      en: `${name} on Maker Atlas: laser lines, specs, and honest limits.`,
+      fr: `${name} sur Maker Atlas : fiches et gammes laser.`,
+      de: `${name} auf Maker Atlas: Laserserien, technische Daten und ehrliche Grenzen.`,
+    }),
+    knownFor: pick(locale, {
+      en: `${name} laser engravers in the Maker Atlas catalog`,
+      fr: `Graveuses laser ${name} référencées sur Maker Atlas`,
+      de: `${name}-Lasergravierer im Katalog von Maker Atlas`,
+    }),
     overview: [
-      locale === "fr"
-        ? `${name} propose ${entries.length} gamme${entries.length > 1 ? "s" : ""} sur Maker Atlas. Consultez les fiches pour comparer puissance, surface utile et matériaux réalistes.`
-        : `${name} has ${entries.length} catalog line${entries.length === 1 ? "" : "s"} on Maker Atlas. Use the profiles below to compare power tiers, work area, and honest material limits.`,
+      pick(locale, {
+        en: `${name} has ${entries.length} catalog line${entries.length === 1 ? "" : "s"} on Maker Atlas. Use the profiles below to compare power tiers, work area, and honest material limits.`,
+        fr: `${name} propose ${entries.length} gamme${entries.length > 1 ? "s" : ""} sur Maker Atlas. Consultez les fiches pour comparer puissance, surface utile et matériaux réalistes.`,
+        de: `${name} ist mit ${entries.length} ${entries.length === 1 ? "Serie" : "Serien"} im Katalog von Maker Atlas vertreten. Vergleichen Sie in den Profilen unten Leistungsvarianten, Arbeitsfläche und ehrliche Materialgrenzen.`,
+      }),
     ],
     strengths: [],
     weaknesses: [],

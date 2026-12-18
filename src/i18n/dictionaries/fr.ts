@@ -598,6 +598,7 @@ export const fr: Dictionary = {
   localeSwitcher: {
     en: "English",
     fr: "Français",
+    de: "Deutsch",
   },
   theme: {
     light: "Mode clair",

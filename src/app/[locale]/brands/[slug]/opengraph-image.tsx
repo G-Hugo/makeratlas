@@ -1,4 +1,5 @@
 import { isLocale, type Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { getBrandBySlug, getCatalogEntriesByBrand } from "@/lib/brands";
 import {
   OG_COLORS,
@@ -35,10 +36,11 @@ export default async function Image({ params }: ImageProps) {
     entries.length > 0
       ? entries.reduce((sum, e) => sum + e.primary.rating.overall, 0) / entries.length
       : 0;
-  const footer =
-    locale === "fr"
-      ? `maker-atlas.com · ${brand.lineCount} gammes · avis honnêtes`
-      : `maker-atlas.com · ${brand.lineCount} model lines · honest reviews`;
+  const footer = pick(locale, {
+    en: `maker-atlas.com · ${brand.lineCount} model lines · honest reviews`,
+    fr: `maker-atlas.com · ${brand.lineCount} gammes · avis honnêtes`,
+    de: `maker-atlas.com · ${brand.lineCount} Modellreihen · ehrliche Bewertungen`,
+  });
 
   return ogImageResponse(
     <OgShell footer={footer}>
@@ -53,7 +55,11 @@ export default async function Image({ params }: ImageProps) {
       {avgScore > 0 && (
         <div style={{ display: "flex", marginTop: 40, alignItems: "center", gap: 16 }}>
           <div style={{ display: "flex", fontSize: 24, color: OG_COLORS.muted }}>
-            {locale === "fr" ? "Note moyenne du catalogue" : "Average catalog score"}
+            {pick(locale, {
+              en: "Average catalog score",
+              fr: "Note moyenne du catalogue",
+              de: "Durchschnittliche Bewertung im Katalog",
+            })}
           </div>
           <OgScore score={avgScore} size={42} />
         </div>

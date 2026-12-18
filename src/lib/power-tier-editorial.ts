@@ -1,8 +1,10 @@
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { getCatalogDisplayName, parsePowerWatts } from "@/lib/catalog-display";
 import { dedupeBulletList, filterBulletsAgainstDepth } from "@/lib/editorial-dedupe";
 import { formatPowerTierChipLabel } from "@/lib/tier-chip";
 import { noEmDash } from "@/lib/copy-style";
+import { detectionView } from "@/lib/machine-source-copy";
 import type { Machine, MachineEditorialDepth } from "@/types/machine";
 
 export type PowerTierRole =
@@ -44,7 +46,8 @@ export function getPowerTierRole(machine: Machine): PowerTierRole {
   return "cut-flagship";
 }
 
-function enclosureSignals(machine: Machine): string {
+function enclosureSignals(profile: Machine): string {
+  const machine = detectionView(profile);
   return [machine.name, machine.specs?.power ?? "", machine.tagline, machine.tldr, machine.primaryUse]
     .join(" ")
     .toLowerCase();
@@ -61,11 +64,13 @@ function isEnclosed(machine: Machine): boolean {
 export function preserveProTips(machine: Machine, fallback: string): string {
   const tips = machine.proTips?.trim();
   if (!tips) return fallback;
-  if (tips.length >= 90) return tips;
-  if (new RegExp(machine.brand.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i").test(tips)) {
+  // Judged on the English wording (translated pages), the page keeps its own words.
+  const source = detectionView(machine).proTips?.trim() || tips;
+  if (source.length >= 90) return tips;
+  if (new RegExp(machine.brand.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i").test(source)) {
     return tips;
   }
-  if (/material test|LightBurn|Facebook|Reddit|firmware|rotary|extension kit|Creative Space/i.test(tips)) {
+  if (/material test|LightBurn|Facebook|Reddit|firmware|rotary|extension kit|Creative Space/i.test(source)) {
     return tips;
   }
   return fallback;
@@ -76,7 +81,7 @@ function hasInterchangeableModule(machine: Machine): boolean {
 }
 
 function cutThicknessHint(machine: Machine): string {
-  const cuts = machine.materials?.cut ?? [];
+  const cuts = detectionView(machine).materials?.cut ?? [];
   const joined = cuts.join(" ");
   const mm = joined.match(/(\d+)\s*mm/gi);
   if (mm?.length) {
@@ -94,11 +99,17 @@ function roleDefaultCutDepth(role: PowerTierRole): string {
 
 function formatWattList(watts: number[], locale: Locale): string {
   if (watts.length === 0) return "";
-  const suffix = locale === "fr" ? "W" : "W";
+  const suffix = pick(locale, { en: "W", fr: "W", de: "W" });
   const parts = watts.map((w) => `${w}${suffix}`);
   if (parts.length === 1) return parts[0];
-  if (parts.length === 2) return locale === "fr" ? `${parts[0]} ou ${parts[1]}` : `${parts[0]} or ${parts[1]}`;
-  return parts.slice(0, -1).join(", ") + (locale === "fr" ? " ou " : " or ") + parts.at(-1);
+  if (parts.length === 2) {
+    return pick(locale, {
+      en: `${parts[0]} or ${parts[1]}`,
+      fr: `${parts[0]} ou ${parts[1]}`,
+      de: `${parts[0]} oder ${parts[1]}`,
+    });
+  }
+  return parts.slice(0, -1).join(", ") + pick(locale, { en: " or ", fr: " ou ", de: " oder " }) + parts.at(-1);
 }
 
 function higherWattHint(machine: Machine, tiers: Machine[], locale: Locale): string {
@@ -164,10 +175,48 @@ const COPY = {
     mixedCut: (mm: string) => `Mix gravure + découpe légère : ~${mm} mm tilleul en plusieurs passes`,
     tldrLead: "Résumé pour ce SKU précis :",
   },
+  de: {
+    bestFor: {
+      "engrave-only": ["Feine Gravuren", "Fotos & Logos", "Geschenke & Untersetzer", "Erste Maschine"],
+      "engrave-first": [
+        "Werkstätten mit Gravur-Schwerpunkt",
+        "Geschenke aus Leder & Holz",
+        "Einstieg in die Modellreihe",
+        "Detailreiche Arbeiten",
+      ],
+      mixed: ["Gravieren & Schneiden gemischt", "Hobby-Nebengewerbe", "Schilder & Boxen", "Geschenke in Kleinserie"],
+      "cut-strong": ["Schnelleres Schneiden", "Dickeres Lindenholz", "Plattenarbeiten", "Umstieg von 10 W"],
+      "cut-flagship": [
+        "Maximale Schneidleistung der Reihe",
+        "Hobby mit Fokus auf Tempo",
+        "Dicke Weichhölzer",
+        "Wochen mit viel Schneidarbeit",
+      ],
+      "fiber-entry": ["Schmuckanhänger", "Kleine Metallteile", "Einstieg in Faserlaser", "Markieren am Arbeitsplatz"],
+      "fiber-mid": ["Tägliche Metallmarkierung", "Werkzeuge & Messer", "Werkstatt-Etiketten", "Serienfertigung"],
+      "fiber-pro": ["Tiefe Metallgravur", "Hoher Durchsatz", "Angebote für die Produktion", "Großflächige Markierungen"],
+    },
+    enclosed: "Integriertes Gehäuse hält Laserstrahl und alltäglichen Rauch besser zurück als offene Diodenlaser",
+    openFrame: "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz vom ersten Tag an ein",
+    swappable: "Wechselbarer Laserkopf auf demselben Rahmen: mehr Leistung, ohne die ganze Maschine zu ersetzen",
+    upgrade: (hint: string) =>
+      hint ? `Stärkere Module dieser Reihe (${hint}) schneiden schneller und tiefer` : "",
+    skipHigher: (hint: string) =>
+      hint ? `Überdimensioniert, wenn Sie nur gravieren: Vergleichen Sie ${hint} nur für intensives Schneiden` : "",
+    fiberNoCut: "Faserlaser markiert Metall: schneidet weder Holz noch Acryl",
+    co2Vent: "CO₂-Schneiden braucht Abluft nach draußen oder eine ernsthafte Filterung: vor dem Auspacken planen",
+    co2Acrylic: "Stark bei Acryl und Holz im Vergleich zu Diodenlasern derselben Preisklasse",
+    thinCutOnly: (mm: string) =>
+      `Für dünne Schnitte gedacht (etwa ${mm} mm Lindenholz): kein dickes Sperrholz für die Produktion`,
+    thickCut: (mm: string) => `Größte Schneidreserve der Reihe: etwa ${mm} mm Lindenholz in den Benchmarks`,
+    mixedCut: (mm: string) =>
+      `Alltagsmix aus Gravur und leichtem Schneiden: typisch ${mm} mm Lindenholz in mehreren Durchgängen`,
+    tldrLead: "Kurz gesagt zu genau dieser Variante:",
+  },
 } as const;
 
 function labels(locale: Locale) {
-  return locale === "fr" ? COPY.fr : COPY.en;
+  return COPY[locale];
 }
 
 const EN_TIPS_RESIDUE =
@@ -242,38 +291,50 @@ export function buildMachineTierEditorial(
   if (machine.laserType === "fiber") {
     pros.push(L.fiberNoCut);
     cons.push(
-      locale === "fr"
-        ? `Fibre ${wattLabel} : plus lent en profondeur que les modules supérieurs de la même gamme si vous marquez de gros inox`
-        : `${wattLabel} fiber: slower on deep marks than higher-watt siblings if you run large stainless jobs`,
+      pick(locale, {
+        en: `${wattLabel} fiber: slower on deep marks than higher-watt siblings if you run large stainless jobs`,
+        fr: `Fibre ${wattLabel} : plus lent en profondeur que les modules supérieurs de la même gamme si vous marquez de gros inox`,
+        de: `${wattLabel}-Faserlaser: bei tiefen Markierungen langsamer als die stärkeren Varianten, wenn Sie große Edelstahl-Aufträge fahren`,
+      }),
     );
     if (higher) {
       cons.push(
-        locale === "fr"
-          ? `Montée possible vers ${higher} si le débit métal devient critique`
-          : `Upgrade path to ${higher} if metal throughput becomes the bottleneck`,
+        pick(locale, {
+          en: `Upgrade path to ${higher} if metal throughput becomes the bottleneck`,
+          fr: `Montée possible vers ${higher} si le débit métal devient critique`,
+          de: `Umstieg auf ${higher} möglich, wenn der Metalldurchsatz zum Engpass wird`,
+        }),
       );
     }
   } else if (machine.laserType === "uv") {
     pros.push(
-      locale === "fr"
-        ? `${wattLabel} UV : marquage froid sur verre et plastiques sensibles à la chaleur`
-        : `${wattLabel} UV: cold marking on glass and heat-sensitive plastics`,
+      pick(locale, {
+        en: `${wattLabel} UV: cold marking on glass and heat-sensitive plastics`,
+        fr: `${wattLabel} UV : marquage froid sur verre et plastiques sensibles à la chaleur`,
+        de: `${wattLabel} UV: kalte Markierung auf Glas und hitzeempfindlichen Kunststoffen`,
+      }),
     );
     cons.push(
-      locale === "fr"
-        ? "Pas de découpe bois/métal : installez un autre module sur le châssis pour ces matériaux"
-        : "No wood/metal cutting : install another head on the chassis for those materials",
+      pick(locale, {
+        en: "No wood/metal cutting : install another head on the chassis for those materials",
+        fr: "Pas de découpe bois/métal : installez un autre module sur le châssis pour ces matériaux",
+        de: "Kein Schneiden von Holz oder Metall: Montieren Sie für diese Materialien einen anderen Kopf auf dem Rahmen",
+      }),
     );
-  } else if (machine.laserType === "hybrid" && /ir|1064|infrared/i.test(machine.specs.power)) {
+  } else if (machine.laserType === "hybrid" && /ir|1064|infrared/i.test(detectionView(machine).specs.power)) {
     pros.push(
-      locale === "fr"
-        ? `${wattLabel} IR : marquage métal sur le même châssis que les autres modules`
-        : `${wattLabel} IR: metal marking on the same chassis as other modules`,
+      pick(locale, {
+        en: `${wattLabel} IR: metal marking on the same chassis as other modules`,
+        fr: `${wattLabel} IR : marquage métal sur le même châssis que les autres modules`,
+        de: `${wattLabel} IR: Metallmarkierung auf demselben Rahmen wie die anderen Module`,
+      }),
     );
     cons.push(
-      locale === "fr"
-        ? "Nécessite le châssis complet : ce module seul ne remplace pas une machine dédiée"
-        : "Requires the full chassis : this module alone does not replace a dedicated machine",
+      pick(locale, {
+        en: "Requires the full chassis : this module alone does not replace a dedicated machine",
+        fr: "Nécessite le châssis complet : ce module seul ne remplace pas une machine dédiée",
+        de: "Benötigt den kompletten Rahmen: Dieses Modul allein ersetzt keine eigenständige Maschine",
+      }),
     );
   } else if (machine.laserType === "co2") {
     pros.push(L.co2Acrylic);
@@ -284,51 +345,65 @@ export function buildMachineTierEditorial(
     // Diode — lead with SKU-specific lines; enclosure note comes later
     if (role === "engrave-only" || role === "engrave-first") {
       pros.push(
-        locale === "fr"
-          ? `${wattLabel} sur ${shortName} : priorité gravure : remplissages photo et cuir`
-          : `${wattLabel} on ${shortName}: engraving-first : photo fills and leather at moderate speeds`,
+        pick(locale, {
+          en: `${wattLabel} on ${shortName}: engraving-first : photo fills and leather at moderate speeds`,
+          fr: `${wattLabel} sur ${shortName} : priorité gravure : remplissages photo et cuir`,
+          de: `${wattLabel} am ${shortName}, ausgelegt auf Gravur: Fotoflächen und Leder bei moderaten Geschwindigkeiten`,
+        }),
       );
       cons.push(L.thinCutOnly(cutMm));
       if (higher) cons.push(L.upgrade(higher));
       cons.push(
-        locale === "fr"
-          ? `Pas le SKU pour une boutique qui découpe du ${cutMm} mm+ toute la journée`
-          : `Not the SKU for a shop cutting ${cutMm} mm+ stock all day`,
+        pick(locale, {
+          en: `Not the SKU for a shop cutting ${cutMm} mm+ stock all day`,
+          fr: `Pas le SKU pour une boutique qui découpe du ${cutMm} mm+ toute la journée`,
+          de: `Nicht die richtige Variante für eine Werkstatt, die den ganzen Tag Material ab ${cutMm} mm schneidet`,
+        }),
       );
     } else if (role === "cut-flagship" || role === "cut-strong") {
       pros.push(L.thickCut(cutMm));
       pros.push(
-        locale === "fr"
-          ? `${wattLabel} : tête la plus orientée découpe de ${shortName}`
-          : `${wattLabel}: the most cut-focused head in the ${shortName} line`,
+        pick(locale, {
+          en: `${wattLabel}: the most cut-focused head in the ${shortName} line`,
+          fr: `${wattLabel} : tête la plus orientée découpe de ${shortName}`,
+          de: `${wattLabel}: der am stärksten aufs Schneiden ausgelegte Kopf der Reihe ${shortName}`,
+        }),
       );
       cons.push(
-        locale === "fr"
-          ? `Gravure photo très fine : ralentir vs un module 10W dédié gravure`
-          : `Ultra-fine photo engraving may need slower settings than a 10W engraving-first module`,
+        pick(locale, {
+          en: `Ultra-fine photo engraving may need slower settings than a 10W engraving-first module`,
+          fr: `Gravure photo très fine : ralentir vs un module 10W dédié gravure`,
+          de: `Sehr feine Fotogravuren brauchen eventuell langsamere Einstellungen als ein auf Gravur ausgelegtes 10-W-Modul`,
+        }),
       );
       if (machine.laserType === "diode") {
         cons.push(
-          locale === "fr"
-            ? "Toujours une diode : acrylique transparent et prod. acrylique = CO₂"
-            : "Still a diode : clear acrylic production wants CO₂",
+          pick(locale, {
+            en: "Still a diode : clear acrylic production wants CO₂",
+            fr: "Toujours une diode : acrylique transparent et prod. acrylique = CO₂",
+            de: "Immer noch ein Diodenlaser: Für transparentes Acryl in der Produktion braucht es CO₂",
+          }),
         );
       }
     } else {
       pros.push(L.mixedCut(cutMm));
       if (higher) cons.push(L.upgrade(higher));
       cons.push(
-        locale === "fr"
-          ? `Vérifiez le SKU ${wattLabel} : même châssis, modules différents`
-          : `Verify the ${wattLabel} SKU : same chassis, different modules`,
+        pick(locale, {
+          en: `Verify the ${wattLabel} SKU : same chassis, different modules`,
+          fr: `Vérifiez le SKU ${wattLabel} : même châssis, modules différents`,
+          de: `Prüfen Sie die ${wattLabel}-Variante: gleicher Rahmen, unterschiedliche Module`,
+        }),
       );
     }
 
     if (!enclosed) {
       cons.push(
-        locale === "fr"
-          ? "Châssis ouvert : enfants, animaux et fumées non confinées"
-          : "Open frame: kids, pets, and smoke are not contained",
+        pick(locale, {
+          en: "Open frame: kids, pets, and smoke are not contained",
+          fr: "Châssis ouvert : enfants, animaux et fumées non confinées",
+          de: "Offener Rahmen: kein Schutz für Kinder und Haustiere, Rauch wird nicht zurückgehalten",
+        }),
       );
     }
 
@@ -348,17 +423,21 @@ export function buildMachineTierEditorial(
     const area = machine.specs?.workArea?.trim();
     if (area) {
       uniqPros.push(
-        locale === "fr"
-          ? `Surface utile ${area} : validez vos formats de pièces avant achat`
-          : `Work area ${area} : confirm your typical job sizes fit the bed`,
+        pick(locale, {
+          en: `Work area ${area} : confirm your typical job sizes fit the bed`,
+          fr: `Surface utile ${area} : validez vos formats de pièces avant achat`,
+          de: `Arbeitsfläche ${area}: Prüfen Sie, ob Ihre üblichen Werkstückgrößen auf den Arbeitstisch passen`,
+        }),
       );
     }
   }
   if (uniqPros.length < 3) {
     uniqPros.push(
-      locale === "fr"
-        ? `Logiciels listés sur la fiche : testez votre flux (LightBurn ou app constructeur) sur chutes`
-        : `Software listed on the profile : test your workflow (LightBurn or maker app) on scrap first`,
+      pick(locale, {
+        en: `Software listed on the profile : test your workflow (LightBurn or maker app) on scrap first`,
+        fr: `Logiciels listés sur la fiche : testez votre flux (LightBurn ou app constructeur) sur chutes`,
+        de: `Im Profil aufgeführte Software: Testen Sie Ihren Workflow (LightBurn oder Hersteller-App) zuerst an Reststücken`,
+      }),
     );
   }
   const uniqCons = [...new Set(cons.filter(Boolean))].slice(0, 6);
@@ -366,32 +445,41 @@ export function buildMachineTierEditorial(
   const bestFor = [...L.bestFor[role]];
 
   const compareWord = swappable
-    ? locale === "fr"
-      ? "les autres modules via les pastilles"
-      : "other modules via the chips"
-    : locale === "fr"
-      ? "les autres puissances via les pastilles"
-      : "other power options via the chips";
+    ? pick(locale, {
+        en: "other modules via the chips",
+        fr: "les autres modules via les pastilles",
+        de: "die anderen Module über die Schaltflächen",
+      })
+    : pick(locale, {
+        en: "other power options via the chips",
+        fr: "les autres puissances via les pastilles",
+        de: "die anderen Leistungsvarianten über die Schaltflächen",
+      });
 
-  const beginnerNotes =
-    locale === "fr"
-      ? `Ce profil décrit le SKU ${wattLabel} de ${shortName}. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez ${compareWord} avant d’acheter.`
-      : `This profile is the ${wattLabel} SKU on ${shortName}. Read the TL;DR and benchmarks above, then compare ${compareWord} before buying.`;
+  const beginnerNotes = pick(locale, {
+    en: `This profile is the ${wattLabel} SKU on ${shortName}. Read the TL;DR and benchmarks above, then compare ${compareWord} before buying.`,
+    fr: `Ce profil décrit le SKU ${wattLabel} de ${shortName}. Lisez le résumé (TL;DR) et les benchmarks ci-dessus, puis comparez ${compareWord} avant d’acheter.`,
+    de: `Dieses Profil beschreibt die ${wattLabel}-Variante des ${shortName}. Lesen Sie „Kurz gesagt“ und die Benchmarks oben, und vergleichen Sie dann ${compareWord}, bevor Sie kaufen.`,
+  });
 
-  const proTipsFallback =
-    locale === "fr"
-      ? "Utilisez les benchmarks de cette fiche pour chiffrer vos devis. Testez sur chutes avant production."
-      : "Use the benchmarks on this profile for quotes. Test on scrap before production.";
+  const proTipsFallback = pick(locale, {
+    en: "Use the benchmarks on this profile for quotes. Test on scrap before production.",
+    fr: "Utilisez les benchmarks de cette fiche pour chiffrer vos devis. Testez sur chutes avant production.",
+    de: "Kalkulieren Sie Ihre Angebote mit den Benchmarks dieses Profils. Testen Sie vor der Produktion an Reststücken.",
+  });
 
   const proTips = buildLocalizedProTips(machine, role, locale, proTipsFallback);
 
   const genericPrimary =
     /^Engraving-focused diode profile|^Flagship high-power diode for cut-heavy|^Versatile hobby and side-business diode —|\d+W module ·/i;
+  // French always gets the generated line; English and German keep the profile's own unless generic.
   const primaryUse =
-    locale === "fr" || genericPrimary.test(machine.primaryUse)
-      ? locale === "fr"
-        ? `Module ${wattLabel} · ${shortName}`
-        : `${wattLabel} module · ${shortName}`
+    locale === "fr" || genericPrimary.test(detectionView(machine).primaryUse)
+      ? pick(locale, {
+          en: `${wattLabel} module · ${shortName}`,
+          fr: `Module ${wattLabel} · ${shortName}`,
+          de: `${wattLabel}-Modul · ${shortName}`,
+        })
       : machine.primaryUse;
 
   return {
@@ -419,19 +507,22 @@ export function buildEditorialDepth(
   const swappable = hasInterchangeableModule(machine);
   const higher = higherWattHint(machine, tiers, locale);
   const cutMm = cutThicknessHint(machine);
-  const fr = locale === "fr";
 
   if (machine.laserType === "fiber") {
     return {
       advantages: noEmDash(
-        fr
-          ? `${shortName} ${wattLabel} convient aux ateliers qui marquent inox, aluminium et outils au quotidien sans atelier CO₂. Bon compromis bureau pour bijoux, plaques et petites séries.`
-          : `${shortName} ${wattLabel} fits shops that mark stainless, aluminum, and tools daily without a CO₂ bay. A solid bench option for jewelry, tags, and small batches.`,
+        pick(locale, {
+          en: `${shortName} ${wattLabel} fits shops that mark stainless, aluminum, and tools daily without a CO₂ bay. A solid bench option for jewelry, tags, and small batches.`,
+          fr: `${shortName} ${wattLabel} convient aux ateliers qui marquent inox, aluminium et outils au quotidien sans atelier CO₂. Bon compromis bureau pour bijoux, plaques et petites séries.`,
+          de: `Der ${shortName} ${wattLabel} passt zu Werkstätten, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne eigenen CO₂-Bereich. Eine solide Lösung für den Arbeitsplatz bei Schmuck, Anhängern und Kleinserien.`,
+        }),
       ),
       limitations: noEmDash(
-        fr
-          ? `Passez votre chemin si le bois, le cuir ou l’acrylique coulé sont votre chiffre d’affaires. La découpe métal profonde et les gros formats industriels demandent souvent une fibre plus puissante${higher ? ` (${higher})` : ""} ou une autre machine.`
-          : `Skip if wood, leather, or cast acrylic pay your bills. Deep metal cutting and large industrial panels often need more fiber headroom${higher ? ` (${higher})` : ""} or a different machine class.`,
+        pick(locale, {
+          en: `Skip if wood, leather, or cast acrylic pay your bills. Deep metal cutting and large industrial panels often need more fiber headroom${higher ? ` (${higher})` : ""} or a different machine class.`,
+          fr: `Passez votre chemin si le bois, le cuir ou l’acrylique coulé sont votre chiffre d’affaires. La découpe métal profonde et les gros formats industriels demandent souvent une fibre plus puissante${higher ? ` (${higher})` : ""} ou une autre machine.`,
+          de: `Nichts für Sie, wenn Holz, Leder oder gegossenes Acryl Ihr Geschäft tragen. Tiefes Metallschneiden und große Industrieplatten brauchen oft mehr Faserleistung${higher ? ` (${higher})` : ""} oder eine andere Maschinenklasse.`,
+        }),
       ),
     };
   }
@@ -439,14 +530,18 @@ export function buildEditorialDepth(
   if (machine.laserType === "uv") {
     return {
       advantages: noEmDash(
-        fr
-          ? `${shortName} ${wattLabel} cible verre, films et plastiques sensibles à la chaleur : niche rentable quand vous avez déjà des commandes, pas pour “essayer l’UV”.`
-          : `${shortName} ${wattLabel} targets glass, films, and heat-sensitive plastics : profitable when you already sell those jobs, not for casual UV experiments.`,
+        pick(locale, {
+          en: `${shortName} ${wattLabel} targets glass, films, and heat-sensitive plastics : profitable when you already sell those jobs, not for casual UV experiments.`,
+          fr: `${shortName} ${wattLabel} cible verre, films et plastiques sensibles à la chaleur : niche rentable quand vous avez déjà des commandes, pas pour “essayer l’UV”.`,
+          de: `Der ${shortName} ${wattLabel} zielt auf Glas, Folien und hitzeempfindliche Kunststoffe: rentabel, wenn Sie solche Aufträge bereits verkaufen, nicht für gelegentliche UV-Experimente.`,
+        }),
       ),
       limitations: noEmDash(
-        fr
-          ? `Inutile comme première machine. Pas de découpe bois/métal. Vérifiez la liste matériaux du module avant d’investir dans le châssis.`
-          : `Poor first-laser purchase. No wood or metal cutting. Confirm the module material list before buying the chassis.`,
+        pick(locale, {
+          en: `Poor first-laser purchase. No wood or metal cutting. Confirm the module material list before buying the chassis.`,
+          fr: `Inutile comme première machine. Pas de découpe bois/métal. Vérifiez la liste matériaux du module avant d’investir dans le châssis.`,
+          de: `Schlechte Wahl als erster Laser. Kein Schneiden von Holz oder Metall. Prüfen Sie die Materialliste des Moduls, bevor Sie den Rahmen kaufen.`,
+        }),
       ),
     };
   }
@@ -454,14 +549,18 @@ export function buildEditorialDepth(
   if (machine.laserType === "co2") {
     return {
       advantages: noEmDash(
-        fr
-          ? `${shortName} est fait pour signalétique acrylique, bois épais et production atelier quand l’évacuation est installée. ${wattLabel} donne de la marge sur les panneaux et les passes multiples.`
-          : `${shortName} is built for acrylic signage, thick wood, and shop production once exhaust is sorted. ${wattLabel} adds headroom on panels and multi-pass jobs.`,
+        pick(locale, {
+          en: `${shortName} is built for acrylic signage, thick wood, and shop production once exhaust is sorted. ${wattLabel} adds headroom on panels and multi-pass jobs.`,
+          fr: `${shortName} est fait pour signalétique acrylique, bois épais et production atelier quand l’évacuation est installée. ${wattLabel} donne de la marge sur les panneaux et les passes multiples.`,
+          de: `Der ${shortName} ist für Acrylschilder, dickes Holz und die Produktion in der Werkstatt gebaut, sobald die Abluft geklärt ist. Mit ${wattLabel} haben Sie Reserven bei Platten und Aufträgen mit mehreren Durchgängen.`,
+        }),
       ),
       limitations: noEmDash(
-        fr
-          ? `À éviter en appartement sans gaine, pour des cadeaux occasionnels, ou si le budget n’inclut pas tube + électricité + place au sol. Le métal nu sans accessoire IR reste hors scope.`
-          : `Avoid without ducting, for occasional gifts only, or if budget ignores tube replacement, power, and floor space. Bare metal without an IR accessory stays out of scope.`,
+        pick(locale, {
+          en: `Avoid without ducting, for occasional gifts only, or if budget ignores tube replacement, power, and floor space. Bare metal without an IR accessory stays out of scope.`,
+          fr: `À éviter en appartement sans gaine, pour des cadeaux occasionnels, ou si le budget n’inclut pas tube + électricité + place au sol. Le métal nu sans accessoire IR reste hors scope.`,
+          de: `Meiden Sie ihn ohne Abluftschlauch, nur für gelegentliche Geschenke oder wenn das Budget Röhrenwechsel, Strom und Stellfläche nicht einrechnet. Blankes Metall bleibt ohne IR-Zubehör außen vor.`,
+        }),
       ),
     };
   }
@@ -472,41 +571,53 @@ export function buildEditorialDepth(
     if (role === "engrave-only" || role === "engrave-first") {
       return {
         advantages: noEmDash(
-          fr
-            ? `Le module ${moduleLabel} sur ${lineName} est le bon choix si vous gravez surtout bois, cuir et ardoise et n’achetez pas des watts de découpe inutiles. Même châssis, montée possible plus tard.`
-            : `The ${moduleLabel} module on ${lineName} is right when you mostly engrave wood, leather, and slate and should not pay for cut watts you will not use weekly. Same chassis, upgrade path later.`,
+          pick(locale, {
+            en: `The ${moduleLabel} module on ${lineName} is right when you mostly engrave wood, leather, and slate and should not pay for cut watts you will not use weekly. Same chassis, upgrade path later.`,
+            fr: `Le module ${moduleLabel} sur ${lineName} est le bon choix si vous gravez surtout bois, cuir et ardoise et n’achetez pas des watts de découpe inutiles. Même châssis, montée possible plus tard.`,
+            de: `Das Modul ${moduleLabel} am ${lineName} ist die richtige Wahl, wenn Sie vor allem Holz, Leder und Schiefer gravieren und nicht für Schneidleistung zahlen sollten, die Sie nicht jede Woche nutzen. Gleicher Rahmen, später aufrüstbar.`,
+          }),
         ),
         limitations: noEmDash(
-          fr
-            ? `Ne prenez pas ce module si vous découpez du ${cutMm} mm+ tous les jours${higher ? ` : ouvrez le profil ${higher}` : ""}. Acrylique coulé et métal sans spray restent frustrants sur diode.`
-            : `Skip this module if you cut ${cutMm} mm+ stock daily${higher ? ` : open the ${higher} profile` : ""}. Cast acrylic and bare metal without spray stay frustrating on diode.`,
+          pick(locale, {
+            en: `Skip this module if you cut ${cutMm} mm+ stock daily${higher ? ` : open the ${higher} profile` : ""}. Cast acrylic and bare metal without spray stay frustrating on diode.`,
+            fr: `Ne prenez pas ce module si vous découpez du ${cutMm} mm+ tous les jours${higher ? ` : ouvrez le profil ${higher}` : ""}. Acrylique coulé et métal sans spray restent frustrants sur diode.`,
+            de: `Lassen Sie dieses Modul aus, wenn Sie täglich Material ab ${cutMm} mm schneiden${higher ? `: Öffnen Sie das Profil ${higher}` : ""}. Gegossenes Acryl und blankes Metall ohne Spray bleiben mit einem Diodenlaser frustrierend.`,
+          }),
         ),
       };
     }
     if (role === "cut-flagship" || role === "cut-strong") {
       return {
         advantages: noEmDash(
-          fr
-            ? `Le module ${moduleLabel} est la tête la plus orientée découpe de ${lineName} : bois plus épais et remplissages plus rapides que les modules d’entrée sur le même châssis.`
-            : `The ${moduleLabel} module is the most cut-focused head on ${lineName} : thicker basswood and faster fills than entry modules on the same chassis.`,
+          pick(locale, {
+            en: `The ${moduleLabel} module is the most cut-focused head on ${lineName} : thicker basswood and faster fills than entry modules on the same chassis.`,
+            fr: `Le module ${moduleLabel} est la tête la plus orientée découpe de ${lineName} : bois plus épais et remplissages plus rapides que les modules d’entrée sur le même châssis.`,
+            de: `Das Modul ${moduleLabel} ist der am stärksten aufs Schneiden ausgelegte Kopf am ${lineName}: dickeres Lindenholz und schnellere Flächengravuren als die Einstiegsmodule auf demselben Rahmen.`,
+          }),
         ),
         limitations: noEmDash(
-          fr
-            ? `Surdimensionné si vous ne faites que gravure fine. Toujours une diode : acrylique transparent = CO₂. Prévoyez lunettes et extraction si le châssis est open-frame.`
-            : `Overkill if you only do fine engraving. Still a diode : clear cast acrylic means CO₂. Plan glasses and exhaust if the chassis is open-frame.`,
+          pick(locale, {
+            en: `Overkill if you only do fine engraving. Still a diode : clear cast acrylic means CO₂. Plan glasses and exhaust if the chassis is open-frame.`,
+            fr: `Surdimensionné si vous ne faites que gravure fine. Toujours une diode : acrylique transparent = CO₂. Prévoyez lunettes et extraction si le châssis est open-frame.`,
+            de: `Überdimensioniert, wenn Sie nur fein gravieren. Immer noch ein Diodenlaser: Transparentes gegossenes Acryl heißt CO₂. Planen Sie Laserschutzbrille und Abluft ein, wenn der Rahmen offen ist.`,
+          }),
         ),
       };
     }
     return {
       advantages: noEmDash(
-        fr
-          ? `Le module ${moduleLabel} équilibre gravure et découpe légère sur ${lineName} : le SKU le plus polyvalent avant de monter en tête plus puissante.`
-          : `The ${moduleLabel} module balances engraving and light cutting on ${lineName} : the most versatile SKU before stepping up to a stronger head.`,
+        pick(locale, {
+          en: `The ${moduleLabel} module balances engraving and light cutting on ${lineName} : the most versatile SKU before stepping up to a stronger head.`,
+          fr: `Le module ${moduleLabel} équilibre gravure et découpe légère sur ${lineName} : le SKU le plus polyvalent avant de monter en tête plus puissante.`,
+          de: `Das Modul ${moduleLabel} verbindet am ${lineName} Gravur und leichtes Schneiden: die vielseitigste Variante, bevor Sie zu einem stärkeren Kopf wechseln.`,
+        }),
       ),
       limitations: noEmDash(
-        fr
-          ? `Si la découpe épaisse domine votre semaine${higher ? `, comparez ${higher}` : ""}. Vérifiez le module dans la boîte : même châssis, têtes différentes.`
-          : `If thick cutting dominates your week${higher ? `, compare ${higher}` : ""}. Verify which module is in the box : same chassis, different heads.`,
+        pick(locale, {
+          en: `If thick cutting dominates your week${higher ? `, compare ${higher}` : ""}. Verify which module is in the box : same chassis, different heads.`,
+          fr: `Si la découpe épaisse domine votre semaine${higher ? `, comparez ${higher}` : ""}. Vérifiez le module dans la boîte : même châssis, têtes différentes.`,
+          de: `Wenn das Schneiden dicker Materialien Ihre Woche bestimmt${higher ? `, vergleichen Sie ${higher}` : ""}. Prüfen Sie, welches Modul im Karton liegt: gleicher Rahmen, unterschiedliche Köpfe.`,
+        }),
       ),
     };
   }
@@ -514,14 +625,18 @@ export function buildEditorialDepth(
   if (role === "engrave-only" || role === "engrave-first") {
     return {
       advantages: noEmDash(
-        fr
-          ? `${shortName} ${wattLabel} convient aux makers qui vendent surtout des marques, photos et cadeaux, pas des panneaux découpés chaque jour. ${enclosed ? "Format fermé plus rassurant à la maison." : "Prix d’entrée open-frame raisonnable."}`
-          : `${shortName} ${wattLabel} suits makers who sell marks, photos, and gifts more than daily panel cutting. ${enclosed ? "Enclosed format is easier to live with at home." : "Reasonable open-frame entry price."}`,
+        pick(locale, {
+          en: `${shortName} ${wattLabel} suits makers who sell marks, photos, and gifts more than daily panel cutting. ${enclosed ? "Enclosed format is easier to live with at home." : "Reasonable open-frame entry price."}`,
+          fr: `${shortName} ${wattLabel} convient aux makers qui vendent surtout des marques, photos et cadeaux, pas des panneaux découpés chaque jour. ${enclosed ? "Format fermé plus rassurant à la maison." : "Prix d’entrée open-frame raisonnable."}`,
+          de: `Der ${shortName} ${wattLabel} passt zu Makern, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zuzuschneiden. ${enclosed ? "Mit Gehäuse lässt er sich zu Hause leichter betreiben." : "Vernünftiger Einstiegspreis für einen offenen Rahmen."}`,
+        }),
       ),
       limitations: noEmDash(
-        fr
-          ? `À éviter si vous quotez déjà de la découpe ${cutMm} mm+ en série${higher ? ` : regardez ${higher} dans la gamme` : ""}. Pas pour l’acrylique coulé ni le métal nu sans spray.`
-          : `Skip if you already quote ${cutMm} mm+ cutting in production${higher ? ` : see ${higher} in the line` : ""}. Not for cast acrylic or bare metal without spray.`,
+        pick(locale, {
+          en: `Skip if you already quote ${cutMm} mm+ cutting in production${higher ? ` : see ${higher} in the line` : ""}. Not for cast acrylic or bare metal without spray.`,
+          fr: `À éviter si vous quotez déjà de la découpe ${cutMm} mm+ en série${higher ? ` : regardez ${higher} dans la gamme` : ""}. Pas pour l’acrylique coulé ni le métal nu sans spray.`,
+          de: `Nichts für Sie, wenn Sie bereits Schnitte ab ${cutMm} mm in Serie anbieten${higher ? `: Sehen Sie sich ${higher} in der Reihe an` : ""}. Nicht für gegossenes Acryl oder blankes Metall ohne Spray.`,
+        }),
       ),
     };
   }
@@ -529,28 +644,36 @@ export function buildEditorialDepth(
   if (role === "cut-flagship" || role === "cut-strong") {
     return {
       advantages: noEmDash(
-        fr
-          ? `${shortName} ${wattLabel} vise les semaines mixtes gravure + découpe bois : moins de passes sur tilleul et acrylique foncé que les SKUs faibles de la même gamme.`
-          : `${shortName} ${wattLabel} targets mixed engraving and wood-cutting weeks : fewer passes on basswood and dark acrylic than weaker SKUs in the same line.`,
+        pick(locale, {
+          en: `${shortName} ${wattLabel} targets mixed engraving and wood-cutting weeks : fewer passes on basswood and dark acrylic than weaker SKUs in the same line.`,
+          fr: `${shortName} ${wattLabel} vise les semaines mixtes gravure + découpe bois : moins de passes sur tilleul et acrylique foncé que les SKUs faibles de la même gamme.`,
+          de: `Der ${shortName} ${wattLabel} zielt auf Wochen, in denen Sie gravieren und Holz schneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als schwächere Varianten derselben Reihe.`,
+        }),
       ),
       limitations: noEmDash(
-        fr
-          ? `Mauvais choix si vous ne gravez jamais et vouliez le prix le plus bas. Gravure photo ultra-fine : parfois mieux sur un module gravure-first. ${!enclosed ? "Châssis ouvert : sécurité et fumées à votre charge." : ""}`
-          : `Wrong pick if you never engrave and only wanted the lowest price. Ultra-fine photo work can look better on an engraving-first SKU. ${!enclosed ? "Open-frame : safety and smoke are on you." : ""}`,
+        pick(locale, {
+          en: `Wrong pick if you never engrave and only wanted the lowest price. Ultra-fine photo work can look better on an engraving-first SKU. ${!enclosed ? "Open-frame : safety and smoke are on you." : ""}`,
+          fr: `Mauvais choix si vous ne gravez jamais et vouliez le prix le plus bas. Gravure photo ultra-fine : parfois mieux sur un module gravure-first. ${!enclosed ? "Châssis ouvert : sécurité et fumées à votre charge." : ""}`,
+          de: `Falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Sehr feine Fotoarbeiten können auf einer gravurorientierten Variante besser aussehen. ${!enclosed ? "Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen." : ""}`,
+        }),
       ),
     };
   }
 
   return {
     advantages: noEmDash(
-      fr
-        ? `${shortName} ${wattLabel} est le SKU polyvalent hobby / petite activité : gravure propre et découpes légères sur bois et cuir, avec benchmarks comparables sur cette fiche.`
-        : `${shortName} ${wattLabel} is the versatile hobby / side-business SKU : clean engraving and light wood or leather cuts with comparable benchmarks on Maker Atlas.`,
+      pick(locale, {
+        en: `${shortName} ${wattLabel} is the versatile hobby / side-business SKU : clean engraving and light wood or leather cuts with comparable benchmarks on Maker Atlas.`,
+        fr: `${shortName} ${wattLabel} est le SKU polyvalent hobby / petite activité : gravure propre et découpes légères sur bois et cuir, avec benchmarks comparables sur cette fiche.`,
+        de: `Der ${shortName} ${wattLabel} ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravuren und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.`,
+      }),
     ),
     limitations: noEmDash(
-      fr
-        ? `${enclosed ? "" : "Châssis ouvert : lunettes et extraction obligatoires. "}${higher ? `Montée possible vers ${higher} si la découpe prend le dessus. ` : ""}Pas de remplacement CO₂ pour acrylique transparent ou grosses séries épaisses.`
-        : `${enclosed ? "" : "Open-frame : glasses and exhaust required. "}${higher ? `Upgrade path to ${higher} if cutting takes over. ` : ""}Not a CO₂ replacement for clear acrylic or heavy thick-stock production.`,
+      pick(locale, {
+        en: `${enclosed ? "" : "Open-frame : glasses and exhaust required. "}${higher ? `Upgrade path to ${higher} if cutting takes over. ` : ""}Not a CO₂ replacement for clear acrylic or heavy thick-stock production.`,
+        fr: `${enclosed ? "" : "Châssis ouvert : lunettes et extraction obligatoires. "}${higher ? `Montée possible vers ${higher} si la découpe prend le dessus. ` : ""}Pas de remplacement CO₂ pour acrylique transparent ou grosses séries épaisses.`,
+        de: `${enclosed ? "" : "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. "}${higher ? `Umstieg auf ${higher} möglich, wenn das Schneiden überhandnimmt. ` : ""}Kein CO₂-Ersatz für transparentes Acryl oder Serienfertigung mit dickem Material.`,
+      }),
     ),
   };
 }
@@ -585,34 +708,42 @@ export function buildSingleMachineEditorial(
 
   if (derived) {
     const pros = derived.pros.filter(
-      (p) => p !== machine.tagline && !/^Work area \d/i.test(p) && !/^Software:/i.test(p),
+      // The German alternative drops the German "Arbeitsfläche …" line exactly like the English one.
+      (p) => p !== machine.tagline && !/^Work area \d|^Arbeitsfläche \d/i.test(p) && !/^Software:/i.test(p),
     );
     while (pros.length < 4) {
       pros.push(
-        locale === "fr"
-          ? `${shortName} : limites matériaux, benchmarks et conseils pratiques sur cette fiche`
-          : `${shortName} : full profile with material limits and benchmarks on Maker Atlas`,
+        pick(locale, {
+          en: `${shortName} : full profile with material limits and benchmarks on Maker Atlas`,
+          fr: `${shortName} : limites matériaux, benchmarks et conseils pratiques sur cette fiche`,
+          de: `${shortName}: vollständiges Profil mit Materialgrenzen und Benchmarks auf Maker Atlas`,
+        }),
       );
     }
     return {
       ...derived,
       pros: [...new Set(pros)].slice(0, 6),
-      beginnerNotes:
-        locale === "fr"
-          ? `Cette fiche décrit ${machine.name}. Lisez le résumé (TL;DR) et les benchmarks avant d’acheter, puis comparez des modèles proches via la page Comparer.`
-          : `This profile covers ${machine.name}. Read the TL;DR and benchmarks before buying, then compare nearby models on the Compare page.`,
+      beginnerNotes: pick(locale, {
+        en: `This profile covers ${machine.name}. Read the TL;DR and benchmarks before buying, then compare nearby models on the Compare page.`,
+        fr: `Cette fiche décrit ${machine.name}. Lisez le résumé (TL;DR) et les benchmarks avant d’acheter, puis comparez des modèles proches via la page Comparer.`,
+        de: `Dieses Profil beschreibt den ${machine.name}. Lesen Sie „Kurz gesagt“ und die Benchmarks vor dem Kauf, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.`,
+      }),
       proTips: preserveProTips(
         machine,
-        locale === "fr"
-          ? "Faites des tests sur chutes. Utilisez les temps de référence de cette fiche pour vos devis, pas les promesses marketing."
-          : "Run scrap tests first. Use this profile’s reference times for quotes, not marketing claims.",
+        pick(locale, {
+          en: "Run scrap tests first. Use this profile’s reference times for quotes, not marketing claims.",
+          fr: "Faites des tests sur chutes. Utilisez les temps de référence de cette fiche pour vos devis, pas les promesses marketing.",
+          de: "Testen Sie zuerst an Reststücken. Kalkulieren Sie Ihre Angebote mit den Referenzzeiten dieses Profils, nicht mit Werbeversprechen.",
+        }),
       ),
       primaryUse:
-        machine.primaryUse?.trim() && !/^Engraving-focused diode profile/i.test(machine.primaryUse)
+        machine.primaryUse?.trim() && !/^Engraving-focused diode profile/i.test(detectionView(machine).primaryUse)
           ? machine.primaryUse
-          : locale === "fr"
-            ? `Profil ${wattLabel} · ${shortName}`
-            : `${wattLabel} profile · ${shortName}`,
+          : pick(locale, {
+              en: `${wattLabel} profile · ${shortName}`,
+              fr: `Profil ${wattLabel} · ${shortName}`,
+              de: `${wattLabel}-Profil · ${shortName}`,
+            }),
       bestFor: machine.bestFor?.length ? machine.bestFor : [...L.bestFor[role]],
     };
   }
@@ -641,17 +772,22 @@ function augmentModuleEditorial(
   const moduleLabel = formatPowerTierChipLabel(machine, locale, tiers);
   const lineName = getCatalogDisplayName(machine, tiers.length);
 
-  const beginnerNotes =
-    locale === "fr"
-      ? `Cette fiche décrit le module ${moduleLabel} sur ${lineName}. Même châssis pour les autres têtes : comparez via les pastilles avant d’acheter un module.`
-      : `This profile is the ${moduleLabel} module on ${lineName}. Same chassis for other heads : compare via the chips before buying a module.`;
+  const beginnerNotes = pick(locale, {
+    en: `This profile is the ${moduleLabel} module on ${lineName}. Same chassis for other heads : compare via the chips before buying a module.`,
+    fr: `Cette fiche décrit le module ${moduleLabel} sur ${lineName}. Même châssis pour les autres têtes : comparez via les pastilles avant d’acheter un module.`,
+    de: `Dieses Profil beschreibt das Modul ${moduleLabel} am ${lineName}. Gleicher Rahmen für die anderen Köpfe: Vergleichen Sie sie über die Schaltflächen, bevor Sie ein Modul kaufen.`,
+  });
 
+  // copy.primaryUse is the profile's own line here: judged on its English wording.
+  const sourcePrimary = machine.sourceCopy ? detectionView(machine).primaryUse : copy.primaryUse;
   const primaryUse =
-    copy.primaryUse?.includes("module") || copy.primaryUse?.includes("Module")
+    sourcePrimary?.includes("module") || sourcePrimary?.includes("Module")
       ? copy.primaryUse
-      : locale === "fr"
-        ? `Module ${moduleLabel} · ${lineName}`
-        : `${moduleLabel} module · ${lineName}`;
+      : pick(locale, {
+          en: `${moduleLabel} module · ${lineName}`,
+          fr: `Module ${moduleLabel} · ${lineName}`,
+          de: `Modul ${moduleLabel} · ${lineName}`,
+        });
 
   return {
     ...copy,
@@ -688,9 +824,10 @@ function normalizeEditorial<T extends TierEditorialCopy>(slice: T): T {
  * Placeholder copy that says nothing about the machine ("Read the TL;DR…", "compare via the
  * chips…"). Shown on 130 of 191 indexable profiles in Dec 2026: Google reads it as boilerplate.
  */
-const FILLER_NOTES = /TL;DR|via the chips before buying|via les pastilles avant d/;
+const FILLER_NOTES =
+  /TL;DR|via the chips before buying|via les pastilles avant d|„Kurz gesagt“|über die Schaltflächen, bevor Sie/;
 const FILLER_PROS =
-  /^Software listed on the profile|^Logiciels listés sur la fiche|full profile with material limits|limites matériaux, benchmarks et conseils pratiques/;
+  /^Software listed on the profile|^Logiciels listés sur la fiche|full profile with material limits|limites matériaux, benchmarks et conseils pratiques|^Im Profil aufgeführte Software|vollständiges Profil mit Materialgrenzen/;
 
 function isFillerNotes(text: string | undefined): boolean {
   return !text?.trim() || FILLER_NOTES.test(text);
@@ -701,11 +838,21 @@ function finalizeEditorialLists(
   machine: Machine,
 ): TierEditorialCopy {
   const depth = machine.editorialDepth;
-  const pros = slice.pros.filter((p) => !FILLER_PROS.test(p));
+  // The profile's own lines are judged on their English wording (translated pages).
+  const source = detectionView(machine);
+  const fillerOwnPros = new Set(
+    machine.pros.filter((_, i) => FILLER_PROS.test(source.pros[i] ?? "")).map(noEmDash),
+  );
+  const pros = slice.pros.filter((p) => !FILLER_PROS.test(p) && !fillerOwnPros.has(p));
+  const ownNotesAreFiller = isFillerNotes(source.beginnerNotes);
+  const sliceNotesAreFiller =
+    slice.beginnerNotes === noEmDash(machine.beginnerNotes ?? "")
+      ? ownNotesAreFiller
+      : isFillerNotes(slice.beginnerNotes);
   // A real note written in the profile beats a generated placeholder; no note at all beats both.
-  const beginnerNotes = !isFillerNotes(slice.beginnerNotes)
+  const beginnerNotes = !sliceNotesAreFiller
     ? slice.beginnerNotes
-    : !isFillerNotes(machine.beginnerNotes)
+    : !ownNotesAreFiller
       ? noEmDash(machine.beginnerNotes)
       : "";
   return {

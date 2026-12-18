@@ -1,4 +1,5 @@
 import { copyMentions } from "@/lib/machine-copy-detect";
+import { detectionView } from "@/lib/machine-source-copy";
 import type { AccessoryAvailability, Machine, MachineAccessory } from "@/types/machine";
 
 export const ACCESSORY_ORDER = [
@@ -47,7 +48,8 @@ const CATEGORY_ORDER: AccessoryCategory[] = [
   "software",
 ];
 
-export function machineIsEnclosed(machine: Machine): boolean {
+export function machineIsEnclosed(profile: Machine): boolean {
+  const machine = detectionView(profile);
   if (machine.enclosed !== undefined) return machine.enclosed;
   if (machine.laserType === "co2") {
     return !copyMentions(machine, /\bk40\b/, /\bopen[- ]?frame\b/, /\bstructure\s+ouverte\b/);
@@ -99,7 +101,8 @@ function cameraMentionedInCopy(machine: Machine): boolean {
 }
 
 /** True when the profile documents a camera (included, or clearly part of the product). */
-export function machineHasCamera(machine: Machine): boolean {
+export function machineHasCamera(profile: Machine): boolean {
+  const machine = detectionView(profile);
   if (cameraMentionedInCopy(machine)) return true;
 
   const jsonCam = machine.accessories?.find((a) => a.id === "camera");
@@ -347,7 +350,8 @@ function mergeAccessories(
 
 /** Resolved accessories for display (inferred + JSON overrides). */
 export function getMachineAccessories(machine: Machine): MachineAccessory[] {
-  const merged = mergeAccessories(inferAccessories(machine), machine.accessories);
+  // Inferred from the English copy on translated pages; the profile's own (translated) notes win.
+  const merged = mergeAccessories(inferAccessories(detectionView(machine)), machine.accessories);
   return merged.filter((a) => a.availability !== "not_applicable");
 }
 

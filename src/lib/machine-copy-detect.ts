@@ -1,7 +1,9 @@
+import { detectionView } from "@/lib/machine-source-copy";
 import type { Machine } from "@/types/machine";
 
-/** Lowercase copy used for keyword detection (works for EN and FR overlays). */
-export function machineCopyText(machine: Machine): string {
+/** Lowercase copy used for keyword detection (works for EN and FR overlays; DE reads its English source). */
+export function machineCopyText(profile: Machine): string {
+  const machine = detectionView(profile);
   return [
     machine.name,
     machine.tagline,

@@ -77,7 +77,12 @@ export function getAllGuidesMeta(locale: Locale = "en"): GuideMeta[] {
     .readdirSync(scanDir)
     .filter((file) => file.endsWith(".md"))
     .map((file) => {
-      const raw = fs.readFileSync(path.join(scanDir, file), "utf-8");
+      // German lists the English guides, each one in German when content/guides/de has it.
+      const filePath =
+        locale === "de"
+          ? (resolveGuideFile(file.replace(/\.md$/, ""), locale) ?? path.join(scanDir, file))
+          : path.join(scanDir, file);
+      const raw = fs.readFileSync(filePath, "utf-8");
       const { data } = matter(raw);
       return data as GuideMeta;
     })

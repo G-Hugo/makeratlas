@@ -4,6 +4,8 @@ import type { Locale } from "@/i18n/config";
 import { translateMaterialLine } from "@/lib/editorial-materials-fr";
 import { polishFrenchEditorialText } from "@/lib/editorial-fr-polish";
 import { sanitizePowerLabel } from "@/lib/power-display";
+import { captureSourceCopy } from "@/lib/machine-source-copy";
+import { translateSpecTextDe } from "@/lib/spec-text-de";
 import type {
   Machine,
   MachineEditorialDepth,
@@ -12,9 +14,17 @@ import type {
   ModuleSystem,
 } from "@/types/machine";
 
-const translationsRoot = path.join(process.cwd(), "content", "translations", "fr", "machines");
+/** Languages that have a machine overlay folder (content/translations/<locale>/machines). */
+type OverlayLocale = Exclude<Locale, "en">;
 
-/** French overlay for a machine profile (English remains source of truth). */
+function translationsRoot(locale: OverlayLocale): string {
+  return path.join(process.cwd(), "content", "translations", locale, "machines");
+}
+
+/**
+ * Translated overlay for a machine profile (English remains source of truth). French overlays
+ * may be partial; German ones carry every field, plus example times and accessory notes.
+ */
 export interface MachineTranslation {
   tagline?: string;
   tldr?: string;
@@ -32,10 +42,12 @@ export interface MachineTranslation {
   };
   specs?: {
     performance?: {
-      engraveExample?: { description?: string };
-      cutExample?: { description?: string };
+      engraveExample?: { description?: string; time?: string };
+      cutExample?: { description?: string; time?: string };
     };
   };
+  /** Same order and length as the English `accessories` list; {} where it has no note. */
+  accessories?: Array<{ note?: string }>;
   priceRange?: { note?: string };
   images?: Array<{ alt?: string }>;
   editorialDepth?: MachineEditorialDepth;
@@ -374,29 +386,34 @@ function pickFaq(en: MachineFaq[], fr?: MachineFaq[]): MachineFaq[] {
   }));
 }
 
-export function loadMachineTranslation(slug: string): MachineTranslation | null {
-  if (translationCache.has(slug)) {
-    return translationCache.get(slug) ?? null;
+export function loadMachineTranslation(
+  slug: string,
+  locale: OverlayLocale = "fr",
+): MachineTranslation | null {
+  const key = `${locale}:${slug}`;
+  if (translationCache.has(key)) {
+    return translationCache.get(key) ?? null;
   }
 
-  const filePath = path.join(translationsRoot, `${slug}.json`);
+  const filePath = path.join(translationsRoot(locale), `${slug}.json`);
   if (!fs.existsSync(filePath)) {
-    translationCache.set(slug, null);
+    translationCache.set(key, null);
     return null;
   }
 
   try {
-    const data = JSON.parse(fs.readFileSync(filePath, "utf-8")) as MachineTranslation;
-    translationCache.set(slug, data);
+    const raw = fs.readFileSync(filePath, "utf-8").replace(/^\uFEFF/, "");
+    const data = JSON.parse(raw) as MachineTranslation;
+    translationCache.set(key, data);
     return data;
   } catch {
-    translationCache.set(slug, null);
+    translationCache.set(key, null);
     return null;
   }
 }
 
-export function hasMachineTranslation(slug: string): boolean {
-  const tr = loadMachineTranslation(slug);
+export function hasMachineTranslation(slug: string, locale: OverlayLocale = "fr"): boolean {
+  const tr = loadMachineTranslation(slug, locale);
   if (!tr) return false;
   const sample = tr.tagline ?? tr.tldr ?? tr.mainObjective;
   return Boolean(sample && !isBrokenTranslation(sample));
@@ -413,8 +430,153 @@ function mergeImages(
   }));
 }
 
-/** Apply French overlay when locale is fr and a translation file exists. */
+/** Translated text, or the English when the overlay lacks it (German: field by field). */
+function pickGerman(en: string, de?: string): string {
+  return de?.trim() && !isBrokenTranslation(de) ? de : en;
+}
+
+function pickGermanList(en: string[], de?: string[]): string[] {
+  return en.map((item, i) => pickGerman(item, de?.[i]));
+}
+
+/**
+ * German overlay (content/translations/de/machines). Every field falls back to the English one
+ * when the overlay lacks it; none of the French heuristics apply. The English wording stays on
+ * the profile (`sourceCopy`) for the keyword heuristics.
+ */
+function localizeMachineGerman(machine: Machine): Machine {
+  const tr = loadMachineTranslation(machine.slug, "de");
+  const sourceCopy = captureSourceCopy(machine);
+  const perf = machine.specs.performance;
+  const trPerf = tr?.specs?.performance;
+
+  const localized: Machine = {
+    ...machine,
+    tagline: pickGerman(machine.tagline, tr?.tagline),
+    tldr: pickGerman(machine.tldr, tr?.tldr),
+    mainObjective: pickGerman(machine.mainObjective, tr?.mainObjective),
+    primaryUse: pickGerman(machine.primaryUse, tr?.primaryUse),
+    beginnerNotes: pickGerman(machine.beginnerNotes, tr?.beginnerNotes),
+    proTips: pickGerman(machine.proTips, tr?.proTips),
+    bestFor: pickGermanList(machine.bestFor, tr?.bestFor),
+    pros: pickGermanList(machine.pros, tr?.pros),
+    cons: pickGermanList(machine.cons, tr?.cons),
+    materials: {
+      engrave: pickGermanList(machine.materials.engrave, tr?.materials?.engrave),
+      cut: pickGermanList(machine.materials.cut, tr?.materials?.cut),
+      cannot: pickGermanList(machine.materials.cannot, tr?.materials?.cannot),
+    },
+    ...(machine.faq
+      ? {
+          faq: machine.faq.map((item, i) => ({
+            question: pickGerman(item.question, tr?.faq?.[i]?.question),
+            answer: pickGerman(item.answer, tr?.faq?.[i]?.answer),
+          })),
+        }
+      : {}),
+    ...(machine.images
+      ? {
+          images: machine.images.map((img, i) => ({
+            ...img,
+            alt: pickGerman(img.alt, tr?.images?.[i]?.alt),
+          })),
+        }
+      : {}),
+    ...(machine.standoutFeatures?.length
+      ? {
+          standoutFeatures: machine.standoutFeatures.map((feature, i) => ({
+            ...feature,
+            title: pickGerman(feature.title, tr?.standoutFeatures?.[i]?.title),
+            body: pickGerman(feature.body, tr?.standoutFeatures?.[i]?.body),
+          })),
+        }
+      : {}),
+    ...(machine.editorialDepth
+      ? {
+          editorialDepth: {
+            advantages: pickGerman(
+              machine.editorialDepth.advantages,
+              tr?.editorialDepth?.advantages,
+            ),
+            limitations: pickGerman(
+              machine.editorialDepth.limitations,
+              tr?.editorialDepth?.limitations,
+            ),
+          },
+        }
+      : {}),
+    ...(machine.accessories
+      ? {
+          accessories: machine.accessories.map((item, i) =>
+            item.note ? { ...item, note: pickGerman(item.note, tr?.accessories?.[i]?.note) } : item,
+          ),
+        }
+      : {}),
+    priceRange: {
+      ...machine.priceRange,
+      ...(machine.priceRange.note
+        ? { note: pickGerman(machine.priceRange.note, tr?.priceRange?.note) }
+        : {}),
+    },
+    specs: {
+      ...machine.specs,
+      power: sanitizePowerLabel(machine.specs.power, "de"),
+      workArea: translateSpecTextDe(machine.specs.workArea),
+      ...(machine.specs.dimensions !== undefined
+        ? { dimensions: translateSpecTextDe(machine.specs.dimensions) }
+        : {}),
+      ...(machine.specs.weight !== undefined
+        ? { weight: translateSpecTextDe(machine.specs.weight) }
+        : {}),
+      ...(machine.specs.connectivity
+        ? { connectivity: machine.specs.connectivity.map(translateSpecTextDe) }
+        : {}),
+      performance: {
+        ...perf,
+        precision: translateSpecTextDe(perf.precision),
+        technical: {
+          spotSize: translateSpecTextDe(perf.technical.spotSize),
+          maxSpeed: translateSpecTextDe(perf.technical.maxSpeed),
+          avgEngraveSpeed: translateSpecTextDe(perf.technical.avgEngraveSpeed),
+          avgCutSpeed: translateSpecTextDe(perf.technical.avgCutSpeed),
+        },
+        engraveExample: {
+          ...perf.engraveExample,
+          description: pickGerman(perf.engraveExample.description, trPerf?.engraveExample?.description),
+          time: pickGerman(perf.engraveExample.time, trPerf?.engraveExample?.time),
+        },
+        cutExample: {
+          ...perf.cutExample,
+          description: pickGerman(perf.cutExample.description, trPerf?.cutExample?.description),
+          time: pickGerman(perf.cutExample.time, trPerf?.cutExample?.time),
+        },
+      },
+    },
+    sourceCopy,
+  };
+
+  if (machine.powerRating) {
+    localized.powerRating = sanitizePowerLabel(machine.powerRating, "de");
+  }
+
+  if (machine.moduleSystem) {
+    localized.moduleSystem = {
+      ...machine.moduleSystem,
+      headline: pickGerman(machine.moduleSystem.headline, tr?.moduleSystem?.headline),
+      description: pickGerman(machine.moduleSystem.description, tr?.moduleSystem?.description),
+      options: machine.moduleSystem.options.map((opt, i) => ({
+        ...opt,
+        label: pickGerman(opt.label, tr?.moduleSystem?.options?.[i]?.label),
+      })),
+    };
+  }
+
+  return localized;
+}
+
+/** Apply the overlay of the page's language (English is the source and comes back unchanged). */
 export function localizeMachine(machine: Machine, locale: Locale): Machine {
+  if (locale === "de") return localizeMachineGerman(machine);
   if (locale !== "fr") return machine;
 
   const tr = loadMachineTranslation(machine.slug);

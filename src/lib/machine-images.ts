@@ -1,8 +1,20 @@
+import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Machine, MachinePhoto } from "@/types/machine";
 import cardThumbs from "./card-thumbs.json";
 
-function heroAlt(machine: Pick<Machine, "name" | "brand">, fallback?: string): string {
-  return fallback?.trim() || `${machine.name} laser engraver by ${machine.brand}`;
+/** Default photo alt text. English and French pages keep the English wording they always had. */
+export function machineImageAlt(machine: Pick<Machine, "name" | "brand">, locale: Locale = "en"): string {
+  const english = `${machine.name} laser engraver by ${machine.brand}`;
+  return pick(locale, {
+    en: english,
+    fr: english,
+    de: `Lasergravierer ${machine.name} von ${machine.brand}`,
+  });
+}
+
+function heroAlt(machine: Pick<Machine, "name" | "brand">, fallback?: string, locale?: Locale): string {
+  return fallback?.trim() || machineImageAlt(machine, locale);
 }
 
 /** Card + detail page hero : same path as `machine.image`. */
@@ -26,6 +38,8 @@ export function getCardThumb(machine: Pick<Machine, "slug" | "image" | "images">
 export interface MachinePhotosOptions {
   /** Pin the first slide to this URL (catalog card hero). */
   cardHeroSrc?: string;
+  /** Language of the default alt text. */
+  locale?: Locale;
 }
 
 /**
@@ -44,7 +58,7 @@ export function getMachinePhotos(
     ? { ...match, src: heroSrc }
     : {
         src: heroSrc,
-        alt: heroAlt(machine, list[0]?.alt),
+        alt: heroAlt(machine, list[0]?.alt, options?.locale),
       };
 
   const rest = list.filter((p) => p.src !== heroSrc);

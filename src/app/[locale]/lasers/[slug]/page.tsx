@@ -10,6 +10,7 @@ import {
 import { getCatalogRedirectSlug } from "@/lib/catalog";
 import { getShopOffer, type ShopOffer } from "@/lib/shop-links";
 import { isLocale, locales, type Locale } from "@/i18n/config";
+import { NOT_FOUND_TITLE, pick } from "@/i18n/localized";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { localizedPath } from "@/i18n/navigation";
 import { laserTypeLabelLocalized } from "@/lib/i18n-helpers";
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!isLocale(localeParam)) return { title: "Not found" };
   const locale = localeParam as Locale;
   const machine = getMachineBySlug(slug, locale);
-  if (!machine) return { title: locale === "fr" ? "Introuvable" : "Not found" };
+  if (!machine) return { title: pick(locale, NOT_FOUND_TITLE) };
 
   const redirectSlug = getCatalogRedirectSlug(machine, locale);
 
@@ -73,7 +74,8 @@ export default async function MachinePage({ params }: PageProps) {
   // Related lists only for the tier being rendered: switching tier navigates to its own page.
   const similarBySlug = { [machine.slug]: getSimilarMachines(machine, locale) };
   const hasTranslationBySlug = Object.fromEntries(
-    tiers.map((tier) => [tier.slug, hasMachineTranslation(tier.slug)]),
+    // Each language checks its own overlay (English pages keep the historical French check).
+    tiers.map((tier) => [tier.slug, hasMachineTranslation(tier.slug, locale === "de" ? "de" : "fr")]),
   );
   const alternativesBySlug = { [machine.slug]: getMachineAlternatives(machine, locale) };
   const compareDuelsBySlug = { [machine.slug]: getMachineCompareDuels(machine, locale) };

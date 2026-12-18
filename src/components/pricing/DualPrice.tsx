@@ -1,4 +1,5 @@
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { formatDualPriceRange } from "@/lib/pricing";
 
 interface DualPriceProps {
@@ -25,8 +26,8 @@ export function DualPrice({
   primaryClassName,
   usdClassName,
 }: DualPriceProps) {
-  const { usd, eurApprox } = formatDualPriceRange(min, max);
-  const primary = locale === "fr" ? eurApprox : usd;
+  const { usd, eurApprox } = formatDualPriceRange(min, max, locale);
+  const primary = pick(locale, { en: usd, fr: eurApprox, de: eurApprox });
   const primaryCls = primaryClassName ?? usdClassName ?? "";
 
   if (layout === "inline") {

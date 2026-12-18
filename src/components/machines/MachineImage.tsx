@@ -1,4 +1,5 @@
-import { getCatalogCardHero } from "@/lib/machine-images";
+import type { Locale } from "@/i18n/config";
+import { getCatalogCardHero, machineImageAlt } from "@/lib/machine-images";
 import { MachinePhotoImg } from "@/components/machines/MachinePhotoImg";
 import type { Machine } from "@/types/machine";
 
@@ -13,6 +14,8 @@ interface MachineImageProps {
   qualityClassName?: string;
   /** Force img remount / bust browser cache when hero processing changes. */
   imageKey?: string;
+  /** Language of the alt text. */
+  locale?: Locale;
 }
 
 export function MachineImage({
@@ -23,9 +26,10 @@ export function MachineImage({
   sizes = "(max-width: 768px) 100vw, 400px",
   qualityClassName,
   imageKey,
+  locale,
 }: MachineImageProps) {
   const src = heroSrc ?? getCatalogCardHero(machine);
-  const alt = `${machine.name} laser engraver by ${machine.brand}`;
+  const alt = machineImageAlt(machine, locale);
 
   if (!src) return null;
 

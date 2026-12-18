@@ -10,7 +10,7 @@ const GENERIC_PRO_PATTERNS = [
 function normalizeKey(text: string): string {
   return text
     .toLowerCase()
-    .replace(/[^a-z0-9àâäçéèêëîïôùûüœæ\s]/gi, " ")
+    .replace(/[^a-z0-9àâäçéèêëîïôöùûüœæß\s]/gi, " ")
     .replace(/\s+/g, " ")
     .trim();
 }

@@ -1,4 +1,5 @@
 import { isLocale, type Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { resolveBrandDuel } from "@/lib/compare-brand-duels";
 import {
   OG_COLORS,
@@ -21,10 +22,11 @@ export default async function Image({ params }: ImageProps) {
   const locale: Locale = isLocale(localeParam) ? localeParam : "en";
   const duel = resolveBrandDuel(duelSlug, locale);
 
-  const subtitle =
-    locale === "fr"
-      ? "Quelle marque choisir ? Positionnement, gamme et modèles phares"
-      : "Which brand to choose? Positioning, lineup, and flagship picks";
+  const subtitle = pick(locale, {
+    en: "Which brand to choose? Positioning, lineup, and flagship picks",
+    fr: "Quelle marque choisir ? Positionnement, gamme et modèles phares",
+    de: "Welche Marke passt? Positionierung, Sortiment und Spitzenmodelle",
+  });
 
   return ogImageResponse(
     <OgShell footer="maker-atlas.com">

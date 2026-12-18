@@ -1,6 +1,7 @@
 "use client";
 
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import type { CatalogEntry } from "@/lib/catalog-types";
@@ -33,9 +34,10 @@ const cardShellClassName =
 const profileLinkClassName =
   "block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500";
 
-/** "Hybrid (diode + IR)" → "hybrid (diode + IR)" after a comma; leaves "CO₂", "UV" alone. */
-function lowerFirst(label: string): string {
-  return /^[A-Z][a-zà-ÿ]/.test(label) ? label[0].toLowerCase() + label.slice(1) : label;
+/** "Hybrid (diode + IR)" → "hybrid (diode + IR)" after a comma; leaves "CO₂", "UV" alone. German nouns keep their capital. */
+function lowerFirst(label: string, locale: Locale): string {
+  const lower = /^[A-Z][a-zà-ÿ]/.test(label) ? label[0].toLowerCase() + label.slice(1) : label;
+  return pick(locale, { en: lower, fr: lower, de: label });
 }
 
 /** Keeps "220 × 220 mm" and "10 W" on one line. */
@@ -55,8 +57,11 @@ export function MachineCard({
   const { primary, powerTiers, displayName } = entry;
   const multiTier = powerTiers.length > 1;
   const tierChipVariant = multiTier ? getTierChipVariant(powerTiers) : "power";
-  const moduleBadgeLabel =
-    locale === "fr" ? "Modules interchangeables" : "Interchangeable modules";
+  const moduleBadgeLabel = pick(locale, {
+    en: "Interchangeable modules",
+    fr: "Modules interchangeables",
+    de: "Wechselbare Module",
+  });
   const workAreaLabel = primary.specs.workArea.split(" (")[0];
   const powerBubbleLabel = formatMachinePowerBubble(primary, locale);
   const cardPhoto = getCardThumb(primary);
@@ -83,6 +88,7 @@ export function MachineCard({
       >
         <MachineImage
           machine={primary}
+          locale={locale}
           heroSrc={cardPhoto}
           imageKey={`${primary.slug}:${cardPhoto}`}
           qualityClassName="object-contain"
@@ -101,7 +107,7 @@ export function MachineCard({
       <div className="flex flex-1 flex-col gap-1 p-3 sm:gap-1.5 sm:p-4">
         {status && <p className={`text-[13px] sm:hidden ${status.className} dark:text-stone-300`}>{status.label}</p>}
         <p className="text-[13px] text-stone-600 dark:text-stone-400">
-          {primary.brand}, {lowerFirst(formatMachineLaserLabel(primary, locale))}
+          {primary.brand}, {lowerFirst(formatMachineLaserLabel(primary, locale), locale)}
         </p>
         <div className="flex items-baseline justify-between gap-3">
           <LocaleLink

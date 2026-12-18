@@ -11,6 +11,7 @@ import { AddToCompareLink } from "@/components/machines/AddToCompareLink";
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import type { Dictionary } from "@/i18n/dictionaries/types";
 import type { Locale } from "@/i18n/config";
+import { pick } from "@/i18n/localized";
 import { localizedPath } from "@/i18n/navigation";
 import { interpolate, laserTypeLabelLocalized } from "@/lib/i18n-helpers";
 import { getDetailDisplayTitle, powerTierLabel } from "@/lib/catalog-display";
@@ -91,7 +92,7 @@ export function MachineDetailView({
   const alternatives = alternativesBySlug[machine.slug] ?? alternativesBySlug[initialSlug] ?? [];
   const compareDuels = compareDuelsBySlug[machine.slug] ?? compareDuelsBySlug[initialSlug] ?? [];
   const compareDuelSlugs = new Set(compareDuels.map((d) => d.partner.slug));
-  const photos = useMemo(() => getMachinePhotos(machine), [machine]);
+  const photos = useMemo(() => getMachinePhotos(machine, { locale }), [machine, locale]);
 
   const handleSelectTier = useCallback(
     (slug: string) => {
@@ -103,7 +104,7 @@ export function MachineDetailView({
   );
 
   const showContentNotice =
-    locale === "fr" &&
+    locale !== "en" &&
     !hasTranslationBySlug[machine.slug] &&
     Boolean(m.contentNotice);
 
@@ -144,6 +145,7 @@ export function MachineDetailView({
             name={machine.name}
             layout="detail"
             countLabel={m.galleryCount}
+            locale={locale}
           />
 
           <div>
@@ -516,7 +518,7 @@ export function MachineDetailView({
           <p className="mt-2 text-stone-600 dark:text-stone-300">{m.alternativesSubtitle}</p>
           <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {alternatives.map(({ machine: alt, compareHref }) => {
-              const prices = formatDualPriceRange(alt.priceRange.min, alt.priceRange.max);
+              const prices = formatDualPriceRange(alt.priceRange.min, alt.priceRange.max, locale);
               return (
                 <div
                   key={alt.slug}
@@ -525,6 +527,7 @@ export function MachineDetailView({
                   <LocaleLink href={`/lasers/${alt.slug}`} locale={locale} className="block">
                     <MachineImage
                       machine={alt}
+                      locale={locale}
                       className="aspect-[4/3] w-full"
                       sizes="(max-width: 640px) 100vw, 33vw"
                     />
@@ -546,7 +549,11 @@ export function MachineDetailView({
                     </div>
                     <p className="text-xs text-stone-500 dark:text-stone-400">
                       {alt.brand} · {laserTypeLabelLocalized(alt.laserType, dict)} ·{" "}
-                      {locale === "fr" ? `≈ ${prices.eurApprox}` : prices.usd}
+                      {pick(locale, {
+                        en: prices.usd,
+                        fr: `≈ ${prices.eurApprox}`,
+                        de: `≈ ${prices.eurApprox}`,
+                      })}
                     </p>
                     <p className="line-clamp-2 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
                       {alt.tldr}

@@ -7,10 +7,11 @@ import { getMachineBySlug } from "@/lib/content";
 import { LocaleLink } from "@/components/layout/LocaleLink";
 import { LasersBrowse } from "@/components/machines/LasersBrowse";
 import { isLocale, locales, type Locale } from "@/i18n/config";
+import { NOT_FOUND_TITLE, pick } from "@/i18n/localized";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getAllBrandProfiles, getBrandBySlug, getCatalogEntriesByBrand, isBrandIndexable } from "@/lib/brands";
 import { getBrandDuelsForBrand } from "@/lib/compare-brand-duels";
-import { interpolate } from "@/lib/i18n-helpers";
+import { inSentence, interpolate } from "@/lib/i18n-helpers";
 import { buildPageMetadata, NOINDEX_ROBOTS } from "@/lib/seo";
 
 interface PageProps {
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { locale: localeParam, slug } = await params;
   if (!isLocale(localeParam)) return {};
   const brand = getBrandBySlug(slug, localeParam as Locale);
-  if (!brand) return { title: localeParam === "fr" ? "Introuvable" : "Not found" };
+  if (!brand) return { title: pick(localeParam, NOT_FOUND_TITLE) };
   const dict = getDictionary(localeParam);
   return buildPageMetadata({
     locale: localeParam,
@@ -105,7 +106,7 @@ export default async function BrandDetailPage({ params }: PageProps) {
             entries={entries}
             locale={locale}
             dict={dict}
-            title={`${brand.name} · ${dict.lasers.title.toLowerCase()}`}
+            title={`${brand.name} · ${inSentence(dict.lasers.title, locale)}`}
           />
         </div>
       </section>

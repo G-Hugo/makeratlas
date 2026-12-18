@@ -100,7 +100,7 @@ function FeaturedMachineCard({
       locale={locale}
       className="flex items-center gap-4 rounded-xl border border-stone-200 bg-white p-3 transition hover:border-amber-300 dark:border-stone-700 dark:bg-stone-900 dark:hover:border-amber-600"
     >
-      <MachineImage machine={machine} className="h-16 w-20 shrink-0 rounded-lg" sizes="80px" />
+      <MachineImage machine={machine} locale={locale} className="h-16 w-20 shrink-0 rounded-lg" sizes="80px" />
       <div className="min-w-0">
         <p className="truncate font-semibold text-stone-900 dark:text-stone-100">{machine.name}</p>
         <p className="text-sm text-amber-700 dark:text-amber-400">
