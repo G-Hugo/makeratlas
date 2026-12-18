@@ -1,0 +1,97 @@
+{
+  "tagline": "Schneller tragbarer Longer: 12 W mit hoher Verfahrgeschwindigkeit und Optionen für Drehachse",
+  "tldr": "Der Longer Nano Pro 12W ist ein hochwertiger tragbarer Diodenlaser mit sehr hohen beworbenen Geschwindigkeiten und Zubehör für Drehachse und Schlitten. Nischenmaschine für Maker, die Mobilität mit mehr Biss als bei den 6-W-Minis brauchen.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und kleines Gewerbe mit leichtem, langsamem Schneiden",
+  "primaryUse": "12-W-Modul · Longer Nano Pro",
+  "beginnerNotes": "Dieses Profil ist die 12-W-Variante des Longer Nano Pro. Lesen Sie oben das „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsstufen über die Schaltflächen.",
+  "proTips": "Führen Sie Materialtestraster zuerst mit Gravurgeschwindigkeiten durch. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie das Profil mit mehr Watt auf dieser Seite und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Gravur-Schwerpunkt",
+    "Geschenke aus Leder & Holz",
+    "Einstieg in die Serie",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "F-Theta-Feldlinse und Präzisionsangabe von 0,01 mm für saubere kleine Markierungen",
+    "Zwei Dioden: Quadrate aus 3 mm Lindenholz in unseren Benchmarks in ~6–10 min",
+    "Füllt mit ~60–150 mm/s, Galvo-Bewegungen mit bis zu 5.000 mm/s angegeben"
+  ],
+  "cons": [
+    "Kleines Feld von 100 × 100 mm, sofern Sie nicht die Schlittenverlängerung hinzufügen",
+    "Die Preise schwanken stark zwischen dem Shop von Longer und Händlern: Vergleichen Sie die Bundles",
+    "Galvo-Schneiden erreicht Tiefe über viele Durchgänge, dicke Schnitte bleiben daher langsam"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Kunststoff",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Lindenholz (bis 5 mm)",
+      "Papier",
+      "Dünnes Leder"
+    ],
+    "cannot": [
+      "Große Beschilderung",
+      "Produktion in der Werkstatt",
+      "CO₂-Materialien"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was ändert die Feldlinse beim Nano Pro 12W?",
+      "answer": "Der Pro kombiniert zwei Dioden mit einer F-Theta-Feldlinse, die den Spot über das gesamte Galvo-Feld fokussiert hält. Longer nennt für den Pro eine Gravurpräzision von 0,01 × 0,01 mm, gegenüber 0,05 × 0,05 mm beim 6W, was sich bei kleiner Schrift, QR-Codes und Foto-Details zeigt."
+    },
+    {
+      "question": "Wie dick kann der Nano Pro 12W schneiden?",
+      "answer": "Longer gibt eine Schnitttiefe von 10 mm in Holz an. In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 6–10 min bei 4–10 mm/s, und Lindenholz bis etwa 5 mm ist realistisch. Das Feld von 100 × 100 mm (100 × 300 mm mit dem Schlitten) begrenzt die Teilegröße stärker als die Leistung."
+    },
+    {
+      "question": "Was kostet der Nano Pro 12W?",
+      "answer": "Der eigene Shop von Longer führte ihn im Oktober 2026 ab 559,99 $ (Basic) bis 689,99 $ (Pro-Set oder Erweiterungspaket) und 969,99 $ (Pro-Max-Set). Die Preise bei Händlern und für Bundles schwanken stark, vergleichen Sie daher vor dem Kauf, was jedes Set enthält."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 560 $ bis 970 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "Longer Nano Pro 12W Lasergravierer: Longer"
+    },
+    {
+      "alt": "Longer Nano Pro 12W Lasergravierer: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Longer Nano Pro 12W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie in der Produktion bereits Schnitte ab 5 mm anbieten. Nicht für Gussacryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Präzision der Feldlinse",
+      "body": "Longer nennt dank der F-Theta-Feldlinse eine Gravurpräzision von 0,01 × 0,01 mm."
+    },
+    {
+      "title": "Zwei Dioden",
+      "body": "Zwei kombinierte Diodenlaser für eine Schnitttiefe von 10 mm in Holz laut Longer."
+    },
+    {
+      "title": "Schlittenverlängerung",
+      "body": "Das Arbeitsfeld wächst mit der Schlittenverlängerung von Longer von 100 × 100 mm auf 100 × 300 mm."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "tagline": "20-W-Budget-Diodenlaser von Comgrow: oft in Angeboten mit 3D-Druckern gebündelt",
+  "tldr": "Der Comgrow Z1 20W ist die 20-W-Variante der Comgrow-Z1-Reihe. Der Z1 von Comgrow richtet sich an Einsteiger und wird oft zusammen mit Ender-3D-Druckern verkauft. Prüfen Sie die optische Leistung im Angebot: Verlassen Sie sich nicht auf Werbung mit kombinierten Watt.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · Comgrow Z1",
+  "beginnerNotes": "Dieses Profil ist die 20-W-Variante des Comgrow Z1. Lesen Sie „Kurz gesagt“ und die Benchmarks oben und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Nutzen Sie Air Assist zum Schneiden und eine niedrigere Scan-Geschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mäßiger Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Spitzenvariante, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gemischtes Gravieren & Schneiden",
+    "Hobby-Nebengewerbe",
+    "Schilder & Boxen",
+    "Geschenke in Kleinserie"
+  ],
+  "pros": [
+    "Kürzeste Zeiten der Z1-Reihe in unserem Benchmark: ~12–18 min für ein Foto von 10 × 10 cm, ~6–10 min für ein Quadrat aus 3 mm Lindenholz",
+    "Lindenholz bis 8 mm in unserem Profil, gegenüber nur dünnem Material bei den unteren Varianten",
+    "Füllgeschwindigkeiten von 50–120 mm/s, ein Mehrfaches der Werte des 10W"
+  ],
+  "cons": [
+    "Das eigene Z1-Handbuch von Comgrow nennt nur Module bis 10 W: Prüfen Sie optische Leistung und Verkäufer bei jedem „20W“-Angebot für den Z1",
+    "Breitester Spot der Reihe (~0,10 mm): weniger geeignet für sehr feine Fotodetails",
+    "Mehr Rauch bei offenem Rahmen: Air Assist und Abluft werden für saubere Schnitte nötig"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Papier"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Blankes Metall",
+      "Gewerbliche Produktion"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Baut Comgrow offiziell einen Z1 mit 20 W?",
+      "answer": "Das Z1-Handbuch von Comgrow dokumentiert Laseroptionen mit 1,6 W, 5 W und 10 W. Angebote für einen Z1 mit 20 W erscheinen vor allem bei Marktplatz-Verkäufern (manchmal als „Z1 Pro“). Prüfen Sie daher, ob das Angebot die optische Ausgangsleistung statt der elektrischen Eingangsleistung nennt und wer die Garantie abwickelt."
+    },
+    {
+      "question": "Wie dick schneidet der Z1 20W?",
+      "answer": "Unser Profil nennt Lindenholz bis 8 mm, mit mehreren Durchgängen nahe dieser Grenze, und unser Benchmark schneidet ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in ~6–10 min bei 3–8 mm/s. Für diese Variante gibt es keine offizielle Schneidtabelle von Comgrow."
+    },
+    {
+      "question": "Ist der 20W die etwa 60 $ Aufpreis gegenüber dem 10W wert?",
+      "answer": "Zum Schneiden ja: Unser 3-mm-Testquadrat sinkt von ~9–15 min auf ~6–10 min, und die Materialgrenze steigt von dünnem Material auf etwa 8 mm. Nur zum Gravieren bietet der 10W (219–299 $) einen etwas feineren Spot für weniger als die 279–379 $ des 20W."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "20-W-Optikmodul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "Comgrow Z1 20W Lasergravierer: Comgrow"
+    },
+    {
+      "alt": "Comgrow Z1 20W Lasergravierer: Comgrow"
+    },
+    {
+      "alt": "Comgrow Z1 20W Lasergravierer: Comgrow"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Comgrow Z1 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravuren und leichte Schnitte in Holz oder Leder mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Schnellste Z1-Variante",
+      "body": "~12–18 min für ein Foto von 10 × 10 cm und ~6–10 min für ein Quadrat aus 3 mm Lindenholz in unserem Benchmark."
+    },
+    {
+      "title": "Schneidet Lindenholz bis 8 mm",
+      "body": "Die einzige Z1-Variante in unserem Profil, die über dünnes Material hinausgeht, mit Air Assist und mehreren Durchgängen am oberen Ende des Bereichs."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "tagline": "Der Sweet Spot des H20: 20-W-Diodenlaser auf dem integrierten H-Serien-Rahmen von Ortur",
+  "tldr": "Der Ortur H20 20W bringt auf der H20-Plattform Schneidfähigkeit und Preis ins Gleichgewicht. Ein starker Hobby-Gravierer mit schnellerem Rahmen als der LM3: Prüfen Sie die optische Leistung, nicht die Werbeangaben „Klasse 40 W“ auf Zubehör.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · Ortur H20",
+  "beginnerNotes": "Dieses Profil ist die Variante mit 20 W des Ortur H20. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf über die Schaltflächen die anderen Module.",
+  "proTips": "Nutzen Sie beim H20 Air Assist zum Schneiden und eine niedrigere Scangeschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mäßiger Geschwindigkeit sind bei Lindenholz besser als ein einziger aggressiver Durchgang. Sehen Sie sich den Benchmark des 40-W-Moduls an, wenn Sie Produktionszeiten kalkulieren.",
+  "bestFor": [
+    "Gemischtes Gravieren & Schneiden",
+    "Hobby-Nebengewerbe",
+    "Schilder & Boxen",
+    "Geschenke in Kleinserien"
+  ],
+  "pros": [
+    "Kostenlose Luftpumpe im Bundle von Ortur für dieses Modul",
+    "Größere Arbeitsfläche als mit dem obersten Modul: 420 × 300 mm laut Ortur",
+    "Schneidet 3 mm dunkles Acryl und Lindenholz bis ~8 mm in mehreren Durchgängen"
+  ],
+  "cons": [
+    "Manueller Fokus: Nur das oberste H20-Modul hat Autofokus",
+    "Füllungen mit ~16–42 mm/s in unseren Tests: Fotos bleiben für eine geschlossene Maschine zu diesem Preis langsam",
+    "Im Oktober 2026 im US-Shop von Ortur nicht lieferbar: Prüfen Sie die Verfügbarkeit"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl (dunkel)",
+      "Edelstahl (mit IR-Bundle)"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "3 mm Acryl (dunkel)",
+      "Leder"
+    ],
+    "cannot": [
+      "Beschilderung in der Produktion",
+      "Dickes Hartholz in einem Durchgang",
+      "Blankes Kupfer"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wird der H20 20W mit Air Assist geliefert?",
+      "answer": "Ja. Das Angebot von Ortur für die 20 W enthält eine kostenlose Luftpumpe; im Ortur-Shop kostete er im Oktober 2026 1.379 $, damals nicht lieferbar. Eine Version mit 20 W + 2 W IR wurde für 1.988 $ aufgeführt, für alle, die auch Metall markieren wollen."
+    },
+    {
+      "question": "Was schneidet der H20 20W?",
+      "answer": "In unseren Benchmarks braucht ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 9–15 min. Lindenholz bis etwa 8 mm ist in mehreren Durchgängen realistisch, ebenso 3 mm dunkles Acryl. Ortur stellt dieses Modul als ausgewogen zwischen Gravieren und Schneiden dar."
+    },
+    {
+      "question": "H20 20W oder 40W: Welchen sollte ich wählen?",
+      "answer": "Die 40 W bringen Autofokus und schneiden unser Quadrat von 3 mm in etwa 6–10 min, für etwa 530 $ mehr im Ortur-Shop (1.909 $ gegenüber 1.379 $). Außerdem hat sie eine etwas kleinere Arbeitsfläche (410 × 275 mm gegenüber 420 × 300 mm laut Ortur). Die 20 W bleiben die bessere Balance, wenn Sie ebenso viel gravieren wie schneiden."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Dioden- & IR-Module",
+    "description": "Der H20 wird als Chassis mit austauschbaren Diodenmodulen mit 10 W, 20 W oder 40 W und optionalen 2-W-IR-Köpfen zum Metallmarkieren geliefert: Prüfen Sie, welches Modul im Karton liegt.",
+    "options": [
+      {
+        "label": "10-W-Diodenlaser"
+      },
+      {
+        "label": "20-W-Diodenlaser"
+      },
+      {
+        "label": "40-W-Diodenlaser"
+      },
+      {
+        "label": "2-W-IR (optional)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Oft im Bundle mit Luftpumpe"
+  },
+  "images": [
+    {
+      "alt": "Ortur H20 20W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur H20 20W Lasergravierer: Ortur"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das H20-Modul mit 20 W ist die ausgewogene Wahl von Ortur auf dem integrierten Chassis der H-Serie: genug Schnitttiefe für typische Hobby-Boxen und Schilder, ohne für 40-W-Optik zu zahlen, die Sie vielleicht nicht wöchentlich brauchen. Die Unterstützung durch LightBurn und die Integration im fast geschlossenen H-Rahmen schlagen das Jonglieren mit offenen LM3-Schienen, wenn der Platz auf dem Schreibtisch zählt.",
+    "limitations": "Weiterhin ein Diodenlaser in einem geschlossenen Chassis: Planen Sie an rauchigen Schneidtagen die Absaugung ein. Dickes Hartholz und gegossenes Acryl bleiben das Terrain von CO₂. Wenn Ihre Produktionskalkulation auf schnellen Schnitten ab 8 mm beruht, öffnen Sie vor dem Kauf das Profil des 40-W-Moduls."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Ausgewogenes Modul",
+      "body": "Schneidet 3 mm Lindenholz in etwa 9–15 min und behält zum Gravieren einen Spot von ~0,09 × 0,10 mm."
+    },
+    {
+      "title": "Luftpumpe inklusive",
+      "body": "Ortur legt diesem Modul eine kostenlose Luftpumpe bei, sodass das Schneiden direkt ab Werk funktioniert."
+    },
+    {
+      "title": "Volle Fläche von 420 × 300 mm",
+      "body": "Ortur gibt für dieses Modul eine größere Arbeitsfläche an als für den obersten 40-W-Kopf."
+    }
+  ]
+}

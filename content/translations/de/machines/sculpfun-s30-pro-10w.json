@@ -1,0 +1,69 @@
+{
+  "tagline": "Mittlerer Sculpfun S30 Pro: 10 W in der Rahmenfamilie des S30",
+  "tldr": "Der Sculpfun S30 Pro 10W ist die Variante des S30 Pro mit weniger Leistung: gleiche Rahmenklasse wie der Pro Max, aber weniger Schneidtiefe. Ein günstiger Sculpfun, wenn Sie keine 20 W brauchen.",
+  "mainObjective": "Erschwinglicher Sculpfun mit S30-Rahmen für Arbeiten mit Schwerpunkt Gravur",
+  "primaryUse": "Gravieren mit Sculpfun im mittleren Preisbereich auf einem Arbeitstisch von 400 mm.",
+  "beginnerNotes": "Dieses Profil behandelt den Sculpfun S30 Pro 10W. Lesen Sie vor dem Kauf die Kurzfassung und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Führen Sie zuerst Tests an Restmaterial durch. Nutzen Sie für Angebote die Referenzzeiten dieses Profils, nicht die Marketingangaben.",
+  "bestFor": [
+    "Günstiger Sculpfun",
+    "Schwerpunkt Gravur",
+    "S30-Zubehör"
+  ],
+  "pros": [
+    "10 W am Sculpfun S30 Pro: Gravur im Vordergrund: Fotofüllungen und Leder mit mäßigen Geschwindigkeiten",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow an Restmaterial, bevor Sie in die Produktion gehen"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier"
+    ],
+    "cut": [
+      "3 mm Lindenholz"
+    ],
+    "cannot": [
+      "Dickes Schneiden",
+      "Geschwindigkeiten der Ultra-Stufe"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop (US-Abverkauf), Dez. 2026: 329,99 $ nur die Maschine, 449,99 $ mit Wabe und Drehrolle, 609,99 $ mit Luftpumpe H3 und Drehachse RA Pro Max"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S30 Pro 10W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Pro 10W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Pro 10W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Pro 10W Lasergravierer: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Sculpfun S30 Pro 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Vernünftiger Einstiegspreis für einen Open-Frame-Laser.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 3 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

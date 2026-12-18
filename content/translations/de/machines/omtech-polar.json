@@ -1,0 +1,75 @@
+{
+  "tagline": "CO₂-Tischlaser Polar: kompakter CO₂-Laser für Maker, die vom Diodenlaser umsteigen",
+  "tldr": "Der OMTech Polar bringt CO₂-Schneiden auf eine kleinere Stellfläche als klassische K40-Kästen. Eine gute Brücke zwischen der Frustration mit Diodenlasern und dem vollwertigen CO₂-Laser für die Werkstatt. Er braucht weiterhin Belüftung und eine Lernkurve.",
+  "mainObjective": "Kompakter CO₂-Tischlaser für Acryl und Holz ohne den Umfang eines K40",
+  "primaryUse": "Kompakter CO₂-Laser für Maker, die vom Diodenlaser zum echten Acrylschneiden wechseln.",
+  "beginnerNotes": "Dieses Profil behandelt den OMTech Polar. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Abfallmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Kompakter CO₂-Laser",
+    "Umsteiger vom Diodenlaser",
+    "Acryl schneiden",
+    "CO₂ in Schreibtischgröße"
+  ],
+  "pros": [
+    "Stark bei Acryl und Holz im Vergleich zu Diodenlasern derselben Preisklasse",
+    "Das integrierte Gehäuse hilft, den Strahl und den alltäglichen Rauch einzudämmen, anders als bei Diodenlasern mit offenem Rahmen",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Abfallmaterial"
+  ],
+  "cons": [
+    "Belüftung nach draußen ist für regelmäßiges Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer und Ersatzkosten der Laserröhre gehören zum echten Budget des Besitzes"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Gummi"
+    ],
+    "cut": [
+      "Acryl bis ~10 mm",
+      "Holz bis ~12 mm",
+      "Leder"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Wohnung ohne Belüftung",
+      "Wartungsfreiheit"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~5–8 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~2–4 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "OMTech Polar Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech Polar Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech Polar Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech Polar Lasergravierer: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der OMTech Polar ist für Acryl-Beschilderung, dickes Holz und die Werkstattproduktion gebaut, sobald die Abluft geklärt ist. 50 W bieten zusätzliche Reserven bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Nicht geeignet ohne Abluftleitung, nur für gelegentliche Geschenke, oder wenn das Budget Röhrenersatz, Strom und Stellfläche außer Acht lässt. Blankes Metall ohne IR-Zubehör bleibt außerhalb des Machbaren."
+  }
+}

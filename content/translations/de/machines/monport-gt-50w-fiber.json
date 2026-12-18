@@ -1,0 +1,85 @@
+{
+  "tagline": "50-W-Faserlasergravierer mit getrenntem Aufbau und Autofokus von Monport",
+  "tldr": "Der Monport GT 50W Fiber ist die 50-W-Ausführung der Monport-GT-Reihe. Der Monport GT 30W bringt Markieren mit Faserlaser im getrennten Aufbau mit Autofokus: nützlich bei wechselnden Teilehöhen. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von zusammengerechneten Watt-Angaben aus der Werbung aus.",
+  "mainObjective": "Markieren mit Faserlaser, ausgerichtet auf die Fertigung, für kleine Unternehmen",
+  "primaryUse": "Faserlaser der mittleren Leistungsklasse für Betriebe, die täglich Metall markieren",
+  "beginnerNotes": "Dieses Profil beschreibt die 50-W-Ausführung des Monport GT Fiber. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf über die Schaltflächen die anderen Leistungsstufen.",
+  "proTips": "Bündeln Sie ähnliche Aufträge, um Rüstzeit zu sparen. Nutzen Sie die Drehachse nur, wenn Ihre Angebote Arbeiten an Zylindern enthalten: Sie bremst Tage mit flachem Material.",
+  "bestFor": [
+    "Tägliches Markieren von Metall",
+    "Werkzeuge & Messer",
+    "Etiketten für die Werkstatt",
+    "Serienläufe"
+  ],
+  "pros": [
+    "Größtes Feld der GT-Reihe: 200 × 200 mm, laut Monports Datentabelle",
+    "1,25 mJ Pulsenergie, etwa 65 % mehr als beim Einstiegs-GT",
+    "Dieselbe angegebene Markiertiefe von 0,10 mm wie beim GT 60W MOPA, für etwa 1.100 $ weniger"
+  ],
+  "cons": [
+    "Keine Farbmarkierung: fester Puls von 100–140 ns aus einer gütegeschalteten Quelle",
+    "Strahlqualität mit M² unter 1,8 angegeben, etwas lockerer als beim Einstiegs-GT mit unter 1,5",
+    "Preise für Vorbestellung und lieferbare Ware unterscheiden sich (3.529,99 $ gegenüber 3.599,99 $ im Oktober 2026): Prüfen Sie die Liefertermine"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Kunststoffe"
+    ],
+    "cut": [],
+    "cannot": [
+      "Arbeiten einer Holzwerkstatt",
+      "Schneiden von Acryl"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was bietet der GT 50W mehr als der GT 30W?",
+      "answer": "Pulsenergie und Feldgröße. Monport nennt 1,25 mJ pro Puls (0,75 mJ beim GT 30W), einen breiteren Frequenzbereich von 20–80 kHz, eine Gravurfläche von 200 × 200 mm und eine maximale Markiertiefe von 0,10 mm. In unserem Benchmark dauert ein gefülltes Logo von 10 × 10 cm auf Edelstahl etwa 3–8 Minuten, gegenüber 4–11 beim 30W."
+    },
+    {
+      "question": "Kann der GT 50W dünnes Blech schneiden?",
+      "answer": "Monport wirbt für die GT-Serie mit Schnitten in dünnen Metallen unter 3 mm, veröffentlicht aber keine Tabelle je Modell. Die zusätzliche Pulsenergie macht Ausschnitte in dünnem Messing, Edelstahl oder Aluminium in mehreren Durchgängen schneller als beim 30W; rechnen Sie am oberen Ende dieses Bereichs mit vielen Durchgängen und nutzen Sie für regelmäßige Blecharbeiten einen speziellen Faserlaser-Schneider."
+    },
+    {
+      "question": "GT 50W oder GT 60W MOPA?",
+      "answer": "Der GT 50W kostet in Monports Shop (Oktober 2026) 3.529,99–3.599,99 $, etwa 1.100 $ weniger als der GT 60W MOPA mit 4.699,99 $. Beide nennen 0,10 mm Markiertiefe. Zahlen Sie für den MOPA nur, wenn Sie Farbe auf Edelstahl oder feinere Pulskontrolle für Kunststoffe und eloxiertes Aluminium brauchen; für schwarze Markierung und Tiefe ist der 50W die bessere Preis-Leistung."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~3–8 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 3.530 $ bis 3.850 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "Monport GT 50W Fiber, Faserlasergravierer: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Monport GT Fiber 50W passt zu Betrieben, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne eine CO₂-Station zu haben. Eine solide Tischlösung für Schmuck, Anhänger und Kleinserien.",
+    "limitations": "Lassen Sie ihn aus, wenn Holz, Leder oder gegossenes Acryl Ihr Geld verdienen. Tiefes Schneiden von Metall und große Industrieplatten brauchen oft mehr Faserlaser-Reserve (60W oder 100W) oder eine andere Maschinenklasse."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Feld von 200 × 200 mm",
+      "body": "Monport stattet den GT 50W mit der größten Linse der GT-Reihe aus. Mehr Teile pro Charge auf einer Aufnahmeplatte oder größere Schilder in einem Durchgang ohne Zusammensetzen."
+    },
+    {
+      "title": "Mehr Energie pro Puls",
+      "body": "1,25 mJ pro Puls gegenüber 0,75 mJ beim GT 30W, bei einem Frequenzbereich von 20–80 kHz. Tiefere Logos und Ausschnitte in mehreren Durchgängen sind schneller fertig, bei derselben Höchstgeschwindigkeit von 10.000 mm/s."
+    }
+  ]
+}

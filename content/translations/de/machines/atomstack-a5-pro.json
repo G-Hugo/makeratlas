@@ -1,0 +1,76 @@
+{
+  "tagline": "Diodenlaser der Ultra-Budget-Klasse: der minimal sinnvolle Einstieg",
+  "tldr": "Eine der günstigsten Möglichkeiten, das Lasergravieren auszuprobieren. Bis zu 40 W erhältlich (kombinierte Diodenmodule). Gut zum Lernen und für kleine Geschenke, aber rechnen Sie mit Kompromissen bei Verarbeitung, Sicherheitsfunktionen und Gleichmäßigkeit.",
+  "mainObjective": "Günstigster Einstieg, um das Lasergravieren zu Hause auszuprobieren",
+  "primaryUse": "Experimentieren mit Diodenlaser-Gravur zu geringsten Kosten an kleinen Holz- und Lederprojekten.",
+  "beginnerNotes": "Ehrlicher Rat: Wenn Sie sich 500–700 $ leisten können, lassen Sie dieses Modell aus und holen Sie sich einen Ortur LM3 oder Sculpfun S30. Kaufen Sie Atomstack nur, wenn das Budget wirklich feststeht und Sie akzeptieren, dass Sie in wenigen Monaten herauswachsen könnten.",
+  "proTips": "Richten Sie den Rahmen vor dem ersten Einsatz rechtwinklig aus. Ersetzen Sie die Standard-Platine, wenn Sie an Firmware-Grenzen stoßen. Verlassen Sie sich für die Geschäftsplanung nicht auf „40W“: Testen Sie die Schneidtiefe selbst an Ihrem Gerät.",
+  "bestFor": [
+    "Knappes Budget",
+    "Das Hobby testen",
+    "Kleine Geschenke",
+    "Schüler und Studenten"
+  ],
+  "pros": [
+    "Günstigster Einstieg ins Lasergravieren",
+    "Große Arbeitsfläche für den Preis",
+    "Upgrade-Weg durch Modultausch",
+    "Riesige Menge an Community-Inhalten",
+    "Gute Maschine zum Ausprobieren, bevor man investiert"
+  ],
+  "cons": [
+    "Verarbeitung und Ausrichtung schwanken von Gerät zu Gerät",
+    "Die Angabe 40 W ist Marketing: Die echte Leistung ist deutlich niedriger",
+    "Kein Gehäuse, wenige Sicherheitsfunktionen",
+    "Kann direkt nach dem Auspacken viel Bastelarbeit erfordern",
+    "Niedriger Wiederverkaufswert, wenn Sie schnell aufrüsten"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Dünnes Lindenholz 2–4 mm",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Zuverlässige dicke Schnitte",
+      "Metall ohne Spray",
+      "Transparentes Acryl",
+      "Produktionsarbeit"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~14–20 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~7–11 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "40-W-Versionen ~350–500 $"
+  },
+  "images": [
+    {
+      "alt": "Atomstack A5 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A5 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A5 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A5 Pro Lasergravierer: Atomstack"
+    }
+  ]
+}

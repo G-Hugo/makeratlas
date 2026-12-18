@@ -1,0 +1,122 @@
+{
+  "tagline": "12-W-Diodenlaser der Laserklasse 1 mit Gehäuse, Autofokus und integriertem Rauchfilter für 299 $, IR-Modul optional",
+  "tldr": "Der iCube Ultra ist Sculpfuns kompakter Laser mit Gehäuse: eine 12-W-Diode in einer Box der Laserklasse 1 mit Türverriegelung, Not-Aus, Temperatursensor, Autofokus und integriertem Kohlefilter für den Rauch, über einem Arbeitstisch von 150 × 150 mm. Die Dual-Version ergänzt ein 1,2-W-Infrarotmodul mit 1064 nm für blankes Metall und Kunststoffe. Sculpfun gibt 10 mm Paulownia in einem Durchgang an; ein unabhängiger Test schnitt 3 mm und 5 mm Sperrholz bei langsamer Geschwindigkeit sauber. Der kleine Arbeitstisch und die fehlende Wabe sind die Kompromisse.",
+  "mainObjective": "Sicheres Gravieren im Gehäuse und leichtes Schneiden zu Hause, mit optionalem Infrarotmodul für Metall",
+  "primaryUse": "12-W-Diode im Gehäuse zum Gravieren und für leichtes Schneiden zu Hause, mit optionalem 1,2-W-IR-Modul für Metall",
+  "beginnerNotes": "Dies ist der iCube Ultra mit 12 W. Wählen Sie die Einzelversion, wenn Sie nur Holz, Leder und Papier bearbeiten; das Dual für 200 $ mehr ergänzt ein 1,2-W-Infrarotmodul für blankes Metall und Kunststoffe, und das Modul lässt sich auch später für 200 $ nachkaufen. Planen Sie das Air-Assist-Set ein, wenn Sie regelmäßig schneiden wollen.",
+  "proTips": "Führen Sie vor jedem Auftrag den Autofokus aus und halten Sie gewölbte Gegenstände mit Magneten flach, da unebene Oberflächen den Fokus stören. Schneiden Sie langsam in mehreren Durchgängen statt in einem sehr langsamen und ergänzen Sie das Air-Assist-Set für sauberere Kanten. Schließen Sie für kräftigeres Schneiden den Abluftschlauch an ein Fenster oder den Luftreiniger SP1 an: Der integrierte Filter ist auf das Gravieren ausgelegt.",
+  "bestFor": [
+    "Erster Laser für zu Hause",
+    "Kleine Geschenke und Anhänger",
+    "Klassenzimmer und Büros",
+    "Kinder oder Haustiere in der Nähe"
+  ],
+  "pros": [
+    "Gehäuse der Laserklasse 1 mit Türverriegelung, Not-Aus, Temperatursensor und USB-Sicherheitsschlüssel für 299 $",
+    "Autofokus und integrierter Kohlefilter für den Rauch: keine Fühlerlehre und weniger Geruch in Innenräumen",
+    "Schnitt 3 mm und 5 mm Sperrholz in einem unabhängigen Test sauber (100 % Leistung, 500 und 200 mm/min)"
+  ],
+  "cons": [
+    "Arbeitstisch von 150 × 150 mm (150 × 135 mm mit dem IR-Modul) und keine Wabe im Karton",
+    "Zum Wechsel zwischen Dioden- und IR-Modul muss die Maschine auf die Seite gelegt werden",
+    "Kein WLAN und kein Touchscreen: nur USB-C oder Bluetooth von Smartphone oder Computer"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz und Sperrholz",
+      "Leder",
+      "Bambus und Kork",
+      "Schiefer und Stein",
+      "Papier und Karton",
+      "Edelstahl, Messing, Aluminium und Kunststoffe (IR-Modul des Dual)"
+    ],
+    "cut": [
+      "Sperrholz bis 5 mm (langsamer Durchgang, unabhängiger Test)",
+      "Paulownia bis 10 mm (Angabe von Sculpfun, ein Durchgang)",
+      "Dünnes schwarzes Acryl",
+      "Papier, Karton und Filz"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Objekte breiter als 150 mm",
+      "Blankes Metall ohne das IR-Modul",
+      "Große Schilder oder Produktionsserien"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der iCube Ultra schneiden?",
+      "answer": "Sculpfun gibt 10 mm Paulownia, ein sehr leichtes Holz, in einem Durchgang an. In einem unabhängigen Test (3DWithUs, 2026) schnitt die 12-W-Diode 3 mm Sperrholz bei 100 % Leistung und 500 mm/min und 5 mm Sperrholz bei 200 mm/min mit sauberem Ergebnis. Betrachten Sie 3–5 mm Sperrholz als realistischen Bereich."
+    },
+    {
+      "question": "Einzel oder Dual: Lohnt sich das Infrarotmodul für 200 $?",
+      "answer": "Nur, wenn Sie blanken Edelstahl, Messing, Aluminium oder Kunststoffe markieren wollen. Das 1,2-W-Modul mit 1064 nm markiert eine Hundemarke aus Edelstahl gut, hinterlässt aber Rückstände, die gereinigt werden müssen. Es kostet im Dual-Bundle 200 $ extra (499 $ gegenüber 299 $, Oktober 2026) und später einzeln denselben Preis, Sie können also mit der Einzelversion beginnen."
+    },
+    {
+      "question": "Ist der iCube Ultra in Innenräumen ohne Laserschutzbrille sicher?",
+      "answer": "Er ist als Laserklasse 1 zertifiziert: Der Laser stoppt, wenn die Tür geöffnet wird, und es gibt einen Not-Aus, einen Temperaturalarm und einen USB-Sicherheitsschlüssel. Der Rauch muss trotzdem irgendwohin: Der integrierte Kohlefilter bewältigt leichtes Gravieren, leiten Sie aber beim Schneiden den Abluftschlauch nach draußen oder zu einem Luftreiniger."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "12-W-Diode, mit einem 1,2-W-Infrarotmodul als Option",
+    "description": "Der iCube Ultra wird mit einer 12-W-Diode geliefert. Das Dual-Bundle ergänzt ein 1,2-W-Infrarotmodul mit 1064 nm, das auch einzeln verkauft wird. Die Module wechseln einzeln an derselben Kopfhalterung: Es ist keine Maschine mit zwei Quellen, und die Arbeitsfläche sinkt mit dem IR-Modul auf 150 × 135 mm.",
+    "options": [
+      {
+        "label": "12-W-Diode"
+      },
+      {
+        "label": "1,2-W-IR-Modul (Dual-Bundle oder Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~11–17 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~5–8 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Okt. 2026: 299 $ für die einzelne 12-W-Diode, 499 $ für das Dual mit 1,2-W-Infrarotmodul (Listenpreise 599 $ und 799 $)"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun iCube Ultra 12W Lasergravierer mit Gehäuse: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun iCube Ultra Abmessungen, 335 × 357 × 289 mm: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun iCube Ultra Arbeitsfläche von 150 mm und Höhe von 80 mm: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun iCube Ultra 12-W-Diodenmodul beim Schneiden und Gravieren: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun iCube Ultra Dual mit 12-W-Dioden- und 1,2-W-Infrarotmodul: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Für 299 $ ist der iCube Ultra einer der günstigsten zertifizierten Laser der Laserklasse 1 mit Gehäuse, und er bringt Autofokus, einen integrierten Rauchfilter und eine 12-W-Diode mit, die dünnes Sperrholz wirklich schneidet. Das optionale IR-Modul erschließt blankes Metall und Kunststoffe, ohne die Maschine zu wechseln.",
+    "limitations": "Der Arbeitstisch von 150 × 150 mm beschränkt ihn auf kleine Gegenstände, im Karton liegen weder Wabe noch Air Assist, und der Modulwechsel ist umständlich. Die Verbindung läuft nur über USB-C oder Bluetooth, ohne Touchscreen für den Betrieb ohne Rechner."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Laserklasse 1 für 299 $",
+      "body": "Türverriegelung, Not-Aus, Temperaturalarm und USB-Schlüssel in einer geschlossenen Box: sicher für Wohnungen, Büros und Klassenzimmer ohne Laserschutzbrille."
+    },
+    {
+      "title": "Autofokus und integrierter Filter",
+      "body": "Ein Knopf stellt den Fokus ein, und ein Kohlefilter reinigt den Rauch des alltäglichen Gravierens, bevor er das Gehäuse verlässt."
+    },
+    {
+      "title": "Infrarotmodul für Metall",
+      "body": "Das 1,2-W-Modul mit 1064 nm markiert Edelstahl, Messing und viele Kunststoffe an derselben Maschine, im Dual-Bundle oder später nachgekauft."
+    }
+  ]
+}

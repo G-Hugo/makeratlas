@@ -1,0 +1,97 @@
+{
+  "tagline": "Die beliebte TS2-Plattform von TwoTrees: 20 W mit offenem Rahmen und aktiver Community",
+  "tldr": "Der TS2 20W gehört zu den bekanntesten Laserreihen von TwoTrees: Er wird bei aggressiven Aktionspreisen oft mit Ortur und Sculpfun verglichen. Gut für Hobby-Anwender, denen der Preis wichtig ist und die weniger ausgereiften Support als bei xTool verkraften.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · TwoTrees TS2",
+  "beginnerNotes": "Der Autofokus macht den Einstieg mit dem TS2 leicht: Ein falscher Fokus ist der häufigste Anfängerfehler bei Diodenlasern. Rechnen Sie mit langsameren Aufträgen, als die Verpackung verspricht: etwa 18 bis 28 Minuten für ein Foto von 10 × 10 cm, und 3 mm Lindenholz wird in mehreren Durchgängen geschnitten. Die Angaben zu dicken Schnitten im Handbuch sind ein Maximum über viele Durchgänge, keine Alltagsergebnisse. Nehmen Sie ein Bundle mit Air Assist, wenn Sie schneiden wollen.",
+  "proTips": "Nutzen Sie Air Assist für Schnitte und eine niedrigere Scan-Geschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mäßiger Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Spitzenstufe, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gravieren und Schneiden gemischt",
+    "Hobby-Nebengewerbe",
+    "Schilder und Boxen",
+    "Geschenke in Kleinserien"
+  ],
+  "pros": [
+    "Automatischer Fokus, der den häufigsten Anfängerfehler bei Diodenlasern beseitigt",
+    "Fokuspunkt von 0,08 × 0,08 mm laut Handbuch des TS2-20W",
+    "Offizielle Bundles ab 647 $ (Wabentisch und Air Assist) bis 707 $ (Drehachse und Air Assist) im Oktober 2026"
+  ],
+  "cons": [
+    "In unserem Benchmark langsamer, als die Leistungsangabe vermuten lässt: ~18–28 min für ein Foto von 10 × 10 cm und ~9–15 min für ein Quadrat aus 3 mm Lindenholz",
+    "Die Angaben „15 mm Holz, 10 mm Acryl“ im Handbuch sind die maximale Kapazität über mehrere Durchgänge, keine Schnitte in einem Durchgang",
+    "Dunkles Acryl endet in unserem Profil bei etwa 5 mm, und transparentes Acryl erfordert einen CO₂-Laser"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Serienfertigung mit CO₂-Laser",
+      "Garantierter Premium-Support"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der TwoTrees TS2 20W schneiden?",
+      "answer": "Das Handbuch des TS2-20W nennt Holz bis 15 mm und undurchsichtiges Acryl bis 10 mm, das sind Maximalwerte über mehrere Durchgänge. In unserem Benchmark dauert ein Quadrat von 10 × 10 cm in 3 mm Lindenholz ~9–15 min bei 2–3 mm/s, und unser Profil nennt Lindenholz bis 8 mm und dunkles Acryl bis 5 mm als praktische Grenzen."
+    },
+    {
+      "question": "Welches Bundle des TS2 20W sollte ich kaufen?",
+      "answer": "Shop von TwoTrees im Oktober 2026: 647 $ mit Wabentisch und Air Assist, 657 $ mit TR2-Pro-Drehachse und Erhöhungsfüßen, 677 $ mit Erweiterungsset, 707 $ mit Drehachse und Air Assist. Zum Schneiden zählt das Bundle mit Wabentisch und Air Assist; nehmen Sie die Drehachse nur, wenn Sie Becher oder Gläser gravieren."
+    },
+    {
+      "question": "TS2 20W oder TS2 40W: Wer sollte bei 20 W bleiben?",
+      "answer": "Alle, deren Arbeit hauptsächlich aus Gravieren mit gelegentlichen Schnitten unter 5 mm besteht. Der 40W verkürzt unseren Fototest auf ~12–18 min und den Schnitt in 3 mm auf ~6–10 min, aber TwoTrees hat ihn im Oktober 2026 für 1.097 $ (nur USA) gelistet, daher bleibt der 20W die vernünftige Wahl für den Hobbyeinsatz."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "TwoTrees TS2 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TS2 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TS2 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TS2 20W Lasergravierer: TwoTrees"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der TwoTrees TS2 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Ein Upgrade auf 40 W ist möglich, wenn das Schneiden überhandnimmt. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Automatischer Fokus",
+      "body": "Der TS2 stellt den Fokus automatisch ein, eine echte Zeitersparnis beim Wechsel zwischen Materialien unterschiedlicher Dicke."
+    },
+    {
+      "title": "Komplette Bundles",
+      "body": "647 $ im Oktober 2026 für die Maschine, den Wabentisch und das Air-Assist-Set im Shop von TwoTrees: sofort einsatzbereit zum Schneiden."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "tagline": "20W: Ultra-günstiger Diodenlaser mit überraschender Verarbeitungsqualität für den Preis",
+  "tldr": "Der TwoTrees TTS-55 20W ist die 20-W-Variante der TwoTrees-TTS-55-Reihe. TwoTrees unterbietet Atomstack und Ortur beim Preis und bietet dabei eine brauchbare 5. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von kombinierten Watt-Angaben aus.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · TwoTrees TTS-55",
+  "beginnerNotes": "Dieses Profil beschreibt die 20-W-Variante des TwoTrees TTS-55. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Nutzen Sie Air Assist für Schnitte und eine niedrigere Scan-Geschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mäßiger Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Spitzenstufe, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gravieren und Schneiden gemischt",
+    "Hobby-Nebengewerbe",
+    "Schilder und Boxen",
+    "Geschenke in Kleinserien"
+  ],
+  "pros": [
+    "Lindenholz bis 8 mm in unserem Profil, gegenüber 5 mm mit dem 10-W-Modul",
+    "In unserem Benchmark etwa ein Drittel schneller als der 10W: ~18–28 min für ein Foto von 10 × 10 cm, ~9–15 min für ein Quadrat aus 3 mm Lindenholz",
+    "TwoTrees verkauft das 20-W-Modul für den TTS-55 weiterhin (359 $, Oktober 2026), daher gibt es Ersatzteile"
+  ],
+  "cons": [
+    "Langsamer als neuere 20-W-Maschinen: Füllgeschwindigkeiten von 12–31 mm/s und Schnitte mit 2–3 mm/s in unseren Tests",
+    "Die Preisspanne ist sehr groß (159–433 $): Angebote mischen komplette Maschinen, reine Module und Altbestand",
+    "Rahmen mit 200 mm/s und Arbeitstisch von 300 × 300 mm stammen aus dem ursprünglichen Design des TTS-55"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Blankes Metall",
+      "Transparentes Acryl",
+      "Verlässliche Produktion im Gewerbe"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was ändert das 20-W-Modul beim TTS-55?",
+      "answer": "Vor allem Schnitttiefe und Zeit. Unser Profil hebt die Grenze für Lindenholz von 5 mm (10W) auf 8 mm an, und unser Benchmark schneidet das Testquadrat von 3 mm in ~9–15 min statt in ~14–24 min. Fotofüllungen sinken von ~28–43 min auf ~18–28 min."
+    },
+    {
+      "question": "Ist ein TTS-55 20W ein besserer Kauf als eine neuere 20-W-Maschine?",
+      "answer": "Nur, wenn er deutlich günstiger ist. Der Rahmen des TTS-55 ist in unserem Profil auf 200 mm/s und einen Arbeitstisch von 300 × 300 mm begrenzt, und unsere Füllgeschwindigkeiten (12–31 mm/s) liegen hinter neueren 20-W-Konstruktionen. Am unteren Ende seiner Preisspanne von 159–433 $ ist er ein gutes Preis-Leistung-Angebot; am oberen Ende sind neuere Maschinen sinnvoller."
+    },
+    {
+      "question": "TTS-55 20W oder 40W: Welchen sollte ein Käufer wählen?",
+      "answer": "Der 20W passt zu Hobby-Anwendern, die bis etwa 5 mm schneiden und regelmäßig gravieren. Die Angebote für den 40W (349–499 $) verkürzen unseren Fototest auf ~12–18 min und erreichen 10 mm Lindenholz, aber klären Sie die Herkunft des Moduls, denn der eigene Shop von TwoTrees führt für die TTS-Familie 20-W-Module, keine 40-W-Module."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Optisches 20-W-Modul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "TwoTrees TTS-55 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 20W Lasergravierer: TwoTrees"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der TwoTrees TTS-55 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. TwoTrees führt kein 40-W-Modul für den TTS-55: Wenn das Schneiden überhandnimmt, wechseln Sie zu einer 40-W-Maschine. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "8 mm Lindenholz auf einem Budget-Rahmen",
+      "body": "Unser Profil nennt mit dem 20-W-Modul Lindenholz bis 8 mm, mit mehreren Durchgängen nahe der Grenze."
+    },
+    {
+      "title": "Modul weiterhin erhältlich",
+      "body": "TwoTrees führt das 20-W-Modul für den TTS-55 für 359 $ (Oktober 2026), was Reparaturen an einem älteren Rahmen möglich hält."
+    }
+  ]
+}

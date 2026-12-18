@@ -1,0 +1,73 @@
+{
+  "tagline": "Atomstacks 24-W-Diodenlaser mit Unibody-Rahmen: in Minuten aufgebaut, Arbeitstisch förderbandtauglich",
+  "tldr": "Der AtomStack A24 Pro ist ein 24-W-Diodenlaser zum Gravieren und Schneiden (vier 6-W-Dioden) auf einem Unibody-Rahmen, den Sie in Minuten aufbauen. Der Arbeitstisch von 360 × 280 mm ist für diese Leistungsklasse klein, doch das optionale Förderband erweitert ihn auf 360 × 800 mm. Nur Diodenlaser: Zum Markieren von Metall verkauft Atomstack eine separate Faserlaser-Version, den A24 Pro 1064nm.",
+  "mainObjective": "Gravieren und Schneiden mit 24 W Diodenlaser in einem Unibody-Rahmen mit schnellem Aufbau",
+  "primaryUse": "Gravieren und Schneiden mit 24-W-Diodenlaser für Hobby und kleine Unternehmen.",
+  "beginnerNotes": "Prüfen Sie vor dem Kauf die Größe des Arbeitstischs: 360 × 280 mm sind für eine 24-W-Maschine klein und liegen unter den üblichen 400 × 400 mm dieser Klasse. Das optionale Förderband erweitert ihn für lange Werkstücke auf 360 × 800 mm. Der Rahmen kommt fast fertig montiert an, was für eine erste Maschine gut passt. Zum Markieren von Metall ist dies nicht die richtige Version: Atomstack verkauft einen separaten A24 Pro mit einer 1064-nm-Faserlaserquelle.",
+  "proTips": "Machen Sie zuerst Tests an Restmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Holz schneiden",
+    "Schilder und Boxen",
+    "Schneller Aufbau",
+    "Geschenke in Kleinserie"
+  ],
+  "pros": [
+    "Ausgewogene Mischung aus Gravieren und leichtem Schneiden: typisch 6 mm Lindenholz in mehreren Durchgängen",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Beschichtetes Metall",
+      "Kunststoffe"
+    ],
+    "cut": [
+      "Holz",
+      "Dunkles Acryl",
+      "Papier"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Markieren von blankem Metall",
+      "CO₂-Arbeiten"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–12 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Atomstack-Shop, Okt. 2026: 459 $ bis 1.119 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "AtomStack A24 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A24 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A24 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A24 Pro Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der AtomStack A24 Pro 24W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravuren und Schnitte in Holz oder Leder mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  }
+}

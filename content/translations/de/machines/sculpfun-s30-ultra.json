@@ -1,0 +1,75 @@
+{
+  "tagline": "Starke Schneidleistung für eine Diode: beliebtes Upgrade von Einstiegsmaschinen",
+  "tldr": "Sculpfuns Flaggschiff mit Diode und offenem Rahmen, verkauft mit Köpfen mit 11 W, 22 W oder 33 W auf einem robusten Rahmen. Bekannt für überdurchschnittliches Schneiden von dünnem Holz dank Strahlkompression. Eine häufige Wahl für Maker, die mehr Leistung ohne CO₂-Preise wollen.",
+  "mainObjective": "Starkes Schneiden und Gravieren mit einer Diode ohne CO₂-Preise",
+  "primaryUse": "Diodenlaser der Mittelklasse für Hobby-Anwender, ausgerichtet auf Gravur und mäßiges Schneiden organischer Materialien.",
+  "beginnerNotes": "Wählen Sie den S30 Ultra statt eines einfachen Ortur, wenn Ihnen das Schneiden von dünnem Holz wichtig ist. Für Projekte nur mit Gravur sparen Sie Geld mit dem 11-W-Kopf. Planen Sie Budget für Air Assist, Wabentisch und Laserschutzbrille ein.",
+  "proTips": "Sculpfun veröffentlicht Material-Testkarten: Nutzen Sie sie. Mehrere langsame Durchgänge sind für die Schnittqualität besser als ein schneller Durchgang. Erweiterungssets sind nützlich, aber prüfen Sie die Steifigkeit des Rahmens, bevor Sie ihn überdimensionieren.",
+  "bestFor": [
+    "Schneiden von dünnem Holz",
+    "Hobby-Upgrades",
+    "Produktion mit kleinem Budget",
+    "Holz und Leder"
+  ],
+  "pros": [
+    "Starke Schneidleistung in der Diodenklasse",
+    "Der stabile Rahmen verringert das Durchbiegen bei höheren Geschwindigkeiten",
+    "Gutes Preis-Leistungs-Verhältnis zwischen Ortur und xTool",
+    "Großes Zubehör-Ökosystem (Drehachse, Erweiterungssets)",
+    "Aktive Nutzergemeinde mit erprobten Einstellungen"
+  ],
+  "cons": [
+    "Offener Rahmen: Die gesamte Verantwortung für die Sicherheit liegt bei Ihnen",
+    "Bei vielen Konfigurationen nur USB (kein WLAN)",
+    "Support und Dokumentation weniger ausgereift als bei xTool",
+    "Weiterhin eine Diode: Dämpfen Sie die Erwartungen im Vergleich zu CO₂",
+    "Aufbau und Ausrichten erfordern Geduld"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz bis ~8 mm (22 W, mehrere Durchgänge)",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Dicke Acrylplatten",
+      "Blankes Metall",
+      "Glasgravur (zuverlässig)"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S30 Ultra Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Ultra Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Ultra Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Ultra Lasergravierer: Sculpfun"
+    }
+  ]
+}

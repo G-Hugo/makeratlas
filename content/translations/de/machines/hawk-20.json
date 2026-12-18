@@ -1,0 +1,67 @@
+{
+  "tagline": "Offener Rahmen mit 20 W einer neueren Marke: konkurrenzfähige Daten, ungeprüfter Langzeit-Support",
+  "tldr": "Hawk steigt mit aggressiven Preisen und modernem Design in den umkämpften Markt der 20-W-Open-Frame-Laser ein. Auf dem Papier sehen die Daten konkurrenzfähig aus. Offene Fragen sind Langzeitzuverlässigkeit und Community-Support: Betrachten Sie ihn als kalkuliertes Risiko im Vergleich zu den etablierten Marken Ortur und Sculpfun.",
+  "mainObjective": "Günstiger 20-W-Open-Frame-Laser für Maker, die auf eine neuere Marke setzen wollen",
+  "primaryUse": "Günstige 20-W-Open-Frame-Alternative zum Gravieren und leichten Schneiden, wenn etablierte Marken zu teuer sind.",
+  "beginnerNotes": "Sicherere Wahl für den ersten Laser: Ortur LM3 oder Sculpfun S30 Ultra. Entscheiden Sie sich nur dann für Hawk, wenn der Preisunterschied erheblich ist und Sie das Support-Risiko akzeptieren.",
+  "proTips": "Dokumentieren Sie Ihre Einstellungen und Hardware-Modifikationen: Die Wissensbasis der Community wächst noch. Kaufen Sie bei einem Verkäufer mit klarer Rückgabefrist.",
+  "bestFor": [
+    "Günstiger 20-W-Laser",
+    "Early Adopter",
+    "Holzgravur",
+    "Risikobereite Käufer"
+  ],
+  "pros": [
+    "Aggressiver Preis für 20 W",
+    "Modernes Rahmendesign",
+    "WLAN inklusive",
+    "LightBurn-Unterstützung",
+    "Arbeitsfläche in voller Größe"
+  ],
+  "cons": [
+    "Kleine Community im Vergleich zu Ortur/Sculpfun",
+    "Langzeitzuverlässigkeit unbewiesen",
+    "Reaktionszeit des Supports schwankt",
+    "Wenige unabhängige Tests im Vergleich zu etablierten Modellen",
+    "Sicherheitsanforderungen eines offenen Rahmens"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz 3–6 mm",
+      "Schwarzes Acryl (dünn)",
+      "Papier"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Nachgewiesene langfristige Ersatzteilversorgung",
+      "Garantierte Schnitttiefen"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~11–16 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–8 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "Hawk 20W Lasergravierer von Hawk"
+    }
+  ]
+}

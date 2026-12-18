@@ -1,0 +1,69 @@
+{
+  "tagline": "UV-Desktop-Gravierer für den Einstieg, für Glas und Kunststoffe",
+  "tldr": "Der ComMarker Omni 1 ist die kompaktere UV-Reihe für Maker, die in die Markierung von Glas und Kunststoff einsteigen. Dieselben Vorbehalte wie bei jedem UV-Laser: Materialtests, Augenschutz und realistische Erwartungen an die Geschwindigkeit.",
+  "mainObjective": "UV-Gravur für den Einstieg, für Geschenke aus Glas und Kunststoff",
+  "primaryUse": "UV-Markierung auf Glas und Kunststoffen für Hobby und kleine Unternehmen.",
+  "beginnerNotes": "Dieses Profil behandelt den ComMarker Omni 1 UV. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Restmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Geschenke aus Glas",
+    "Kunststoffe",
+    "Hobby-UV",
+    "Feine Details"
+  ],
+  "pros": [
+    "3 W UV: kalte Markierung auf Glas und hitzeempfindlichen Kunststoffen",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Glas",
+      "Kunststoffe",
+      "Leder (leicht)",
+      "Papier"
+    ],
+    "cut": [],
+    "cannot": [
+      "Metall",
+      "Dickes Holz",
+      "Großes Schneiden wie mit CO₂"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–14 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "ComMarker Omni 1 UV Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker Omni 1 UV Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker Omni 1 UV Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker Omni 1 UV Lasergravierer: ComMarker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der ComMarker Omni 1 UV 3W zielt auf Glas, Folien und hitzeempfindliche Kunststoffe: rentabel, wenn Sie solche Aufträge bereits verkaufen, nicht für gelegentliche UV-Experimente.",
+    "limitations": "Als erster Laser eine schlechte Wahl. Kein Schneiden von Holz oder Metall. Prüfen Sie die Materialliste des Moduls, bevor Sie das Gerät kaufen."
+  }
+}

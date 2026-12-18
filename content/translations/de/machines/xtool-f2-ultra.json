@@ -1,0 +1,99 @@
+{
+  "tagline": "60-W-MOPA-Faserlaser + 40-W-Diode unter einer Haube: Farbmarkierung auf Metall mit größerem Arbeitstisch als beim F1 Ultra",
+  "tldr": "Der Desktop-Doppellaser als Flaggschiff von xTool: 60-W-MOPA-Faserlaser für Farb- und Tiefenmarkierung von Metall, plus eine 40-W-Diode für Holz und Leder, in einer geschlossenen Maschine mit 220 × 220 mm. Schnell und präzise, aber preislich für kleine Unternehmen gemacht, nicht fürs Hobby.",
+  "mainObjective": "Schnelles kompaktes Markieren von Metall plus Bonus-Diode für Holz und Leder",
+  "primaryUse": "Professioneller kompakter Doppellaser zum schnellen Markieren von Metall und Gravieren kleiner organischer Materialien.",
+  "beginnerNotes": "Dieses Profil behandelt den xTool F2 Ultra. Lesen Sie „Kurz gesagt“ und die Benchmarks, bevor Sie kaufen, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Nutzen Sie das Förderband für Hundemarken und flache Rohlinge. Halten Sie die Einstellungsbibliotheken für Faser und Diode getrennt: Die Leistungskurven sind nicht austauschbar.",
+  "bestFor": [
+    "Serienmarkierung von Metall",
+    "Schmuckfertigung",
+    "Messerbauer",
+    "Kompakter Profi-Aufbau"
+  ],
+  "pros": [
+    "60-W-MOPA markiert Farben, graviert tief und schneidet dünnes Messing oder Edelstahl",
+    "Geschlossene Haube mit Augenschutz und Brandstopp: in einer gemeinsam genutzten Werkstatt sicherer als offene Galvo-Markierer",
+    "Zwei 48-MP-Kameras zum präzisen Platzieren auf kleinen Teilen und Schmuck",
+    "Die 40-W-Diode in derselben Maschine bewältigt Holz, Leder und beschichtete Materialien"
+  ],
+  "cons": [
+    "Teuer: Die Doppellaser-Version beginnt bei über 5.000 $",
+    "Der Arbeitstisch von 220 × 220 mm ist für kleine Teile gemacht, nicht für Schilder oder Plattenware",
+    "Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder dickem Holz"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Titan",
+      "Holz",
+      "Leder"
+    ],
+    "cut": [
+      "Dünnes Holz und Leder (Diode, eingeschränkt)"
+    ],
+    "cannot": [
+      "Große Schilder",
+      "Schneiden von Acryl wie mit CO₂",
+      "Produktion mit dickem Material",
+      "Gleichzeitiger Betrieb beider Laser"
+    ]
+  },
+  "faq": [
+    {
+      "question": "F2 Ultra oder F1 Ultra: Lohnt sich das Upgrade?",
+      "answer": "Der F2 Ultra wechselt von einem 20-W-Faserlaser auf einen 60-W-MOPA, was Farbmarkierung, tiefere Gravuren und das Schneiden dünnen Metalls ergänzt, dazu eine größere Fläche von 220 × 220 mm und zwei Kameras. Wenn Sie nur einfache schwarze Markierungen auf Metall anbringen, erledigt ein reduzierter F1 Ultra die Aufgabe weiterhin für deutlich weniger Geld."
+    },
+    {
+      "question": "Kann der F2 Ultra Metall schneiden?",
+      "answer": "Nur dünnes Blech: xTool zeigt Ausschnitte aus Messing und Edelstahl mit dem 60-W-MOPA. Dickeres Metall braucht einen industriellen Faserlaser-Schneider."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Doppellaser mit hoher Leistung (MOPA-Faserlaser + Diode)",
+    "description": "Der F2 Ultra kombiniert einen MOPA-Faserlaser zum Markieren von Metall und Farbe mit einer Diode der 40-W-Klasse für organische Materialien. Hybrid mit zwei Quellen, keine austauschbaren Leistungsstufen.",
+    "options": [
+      {
+        "label": "60-W-Faserlaser"
+      },
+      {
+        "label": "40-W-Diode"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller xTool-Shop, Okt. 2026: 4.299 $ nur MOPA, 5.299 $ Doppellaser, bis zu 6.969 $ für das Deluxe-Bundle"
+  },
+  "images": [
+    {
+      "alt": "xTool F2 Ultra Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F2 Ultra Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F2 Ultra Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F2 Ultra Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der F2 Ultra ist sinnvoll für ein Unternehmen, das täglich Metall markiert: Farbergebnisse mit MOPA, Galvo-Geschwindigkeit, Kameraplatzierung und ein Gehäuse in einem Desktop-Gerät. Die Diode macht ihn zu einem Zwei-in-eins für Holz- und Lederwaren.",
+    "limitations": "Zu viel Maschine für gelegentliche Geschenke, und der kleine Arbeitstisch schließt große Gegenstände aus. Käufer, die nur Holz und Leder brauchen, bekommen mit einem Diodenlaser mit Gehäuse oder einem CO₂-Laser mehr für ihr Geld."
+  }
+}

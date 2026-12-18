@@ -1,0 +1,439 @@
+{
+  "xtool": {
+    "tagline": "Hochwertige Dioden-, CO₂-, Faser- und modulare Galvo-Plattformen für Maker und kleine Werkstätten.",
+    "knownFor": "Ausgereifte Consumer-Laser mit starker Software und einem der breitesten Kataloge für Maker.",
+    "overview": [
+      "xTool begann mit zugänglichen Diodengraviergeräten und wuchs zu einer Lasermarke mit komplettem Angebot: Geräte mit offenem Rahmen, geschlossene P-Serie, CO₂-Geräte der F-Serie, Faser-/MOPA-Bundles und die modulare Galvo-Plattform T1.",
+      "Die Marke ist bekannt dafür, Hardware mit brauchbarer Software zu verbinden (xTool Creative Space, LightBurn bei vielen Artikeln) und komplette Einsteigerpakete statt bloßer Rahmen zu liefern."
+    ],
+    "strengths": [
+      "Der breiteste Katalog im Maker-Bereich: Diode, CO₂, Faser, UV und modularer Galvo",
+      "Einheitlichere Bedienung und Dokumentation als bei vielen Budget-OEM-Marken",
+      "Starke Community und häufige Firmware-Updates bei den Hauptlinien",
+      "Geschlossene Varianten (P, S, F) für mehr Sicherheit zu Hause und im Unterricht"
+    ],
+    "weaknesses": [
+      "Aufpreis gegenüber chinesischen Geräten mit offenem Rahmen bei vergleichbarer Wattzahl",
+      "Die T1-Modul-Roadmap kann mehr kosten als ein einzelner integrierter Hybrid, wenn Sie jeden Kopf kaufen",
+      "Proprietäre Abläufe bei einigen Modellen; prüfen Sie die LightBurn-Unterstützung vor dem Kauf",
+      "Ersatzteile und offizielle Module kosten mehr als bei Marken mit Selbstbaurahmen"
+    ],
+    "flagship": {
+      "summary": "Der D1 Pro ist der Referenz-Diodenlaser mit offenem Rahmen von xTool: mehrere Leistungsstufen, große Community, und das Gerät, das die meisten Maker meinen, wenn sie sagen, sie hätten einen xTool gekauft. Er verbindet Arbeitsfläche, Geschwindigkeit und Verarbeitung, ohne in die Preisklasse geschlossener CO₂-Geräte zu springen."
+    }
+  },
+  "atomstack": {
+    "tagline": "Diodenschneider mit aggressivem Preis pro Watt, dazu Faser- und Hybridoptionen.",
+    "knownFor": "Diodenleistung mit gutem Preis-Leistungs-Verhältnis und schnelle Produktauffrischungen, die Premiummarken unterbieten.",
+    "overview": [
+      "Atomstack machte sich einen Namen mit Diodenlasern mit offenem Rahmen, hoher Wattzahl und häufigen Rabattaktionen. Die Serien A, X und verwandte richten sich an Etsy-Verkäufer und Hobby-Anwender, die Holz, Leder und Acryl gravieren.",
+      "Die Marke verkauft inzwischen auch Faser-Galvo-Markierer und geschlossene Hybridgeräte, aber die meisten Käufer begegnen Atomstack weiterhin als Alternative zu Sculpfun/Ortur mit ähnlichen Daten zu einem niedrigeren Preis."
+    ],
+    "strengths": [
+      "Starkes Verhältnis von Preis zu Watt bei Diodenrahmen",
+      "Große Auswahl an Leistungsstufen und Arbeitsflächen",
+      "Faser- und Hybridartikel, ohne in industrielle Preise zu springen",
+      "LightBurn-Unterstützung bei vielen neueren Modellen"
+    ],
+    "weaknesses": [
+      "Steifigkeit des Rahmens und langfristige Ausrichtung schwanken je nach Generation",
+      "Dokumentation und Support weniger ausgereift als bei xTool oder Glowforge",
+      "Die beworbene Wattzahl verlangt genaues Lesen von optischer und elektrischer Leistung",
+      "Sicherheit und Rauchkontrolle bei offenem Rahmen bleiben Sache des Käufers"
+    ],
+    "flagship": {
+      "summary": "Die Linie A24 Pro ist der Sweet Spot von Atomstack für Maker, die eine große Diodenarbeitsfläche und hohe angegebene Leistung wollen, ohne die Preise geschlossener Laser zu zahlen. Vergleichen Sie Air Assist und Rahmengröße vor dem Kauf mit dem Sculpfun S30."
+    }
+  },
+  "creality": {
+    "tagline": "Falcon-Lasergravierer von der Budget-Diode bis zum modularen Galvo und zu Hybrid-Bundles.",
+    "knownFor": "Nutzt den 3D-Drucker-Vertrieb von Creality, um zugängliche Falcon-Laser in großer Stückzahl zu verkaufen.",
+    "overview": [
+      "Creality stieg unter der Untermarke Falcon in den Laserbereich ein und nutzte dabei Vertriebskanäle und Firmware-Know-how aus dem 3D-Druck. Das Angebot reicht von Falcon-Dioden für Einsteiger über den modularen T1-Galvo bis zu den integrierten Hybriden Falcon 2 Pro.",
+      "Käufer wählen Creality wegen Verfügbarkeit, Bundle-Angeboten und Markenbekanntheit, nicht immer wegen der besten Optik bei jedem Artikel."
+    ],
+    "strengths": [
+      "Leicht online und in regionalen Geschäften zu finden",
+      "Wettbewerbsfähige Bundle-Preise bei Falcon-Einsteigersets",
+      "Modulare T1-Plattform und Hybrid Falcon 2 Pro für anspruchsvolle Abläufe",
+      "Große Nutzerbasis bei der Fehlersuche"
+    ],
+    "weaknesses": [
+      "Die Laserlinie wirkt jünger als die 3D-Drucker von Creality; die Qualitätskontrolle schwankt je nach Charge",
+      "Stillstand beim Modulwechsel am T1 im Vergleich zu integrierten Hybriden",
+      "Software verteilt auf das Creality-Umfeld und Werkzeuge von Drittanbietern",
+      "Nicht immer das beste Preis-Leistungs-Verhältnis, sobald Faser- oder MOPA-Module dazukommen"
+    ],
+    "flagship": {
+      "summary": "Der Falcon T1 ist die Wette von Creality auf den modularen Galvo: eine Basis mit wechselbaren Köpfen für Diode, Faser, MOPA und UV. Er ist das Aushängeschild für Käufer, die in Metall oder UV hineinwachsen wollen, ohne das ganze Gerät zu ersetzen, sofern Sie den gesamten Modulweg von Anfang an einrechnen."
+    }
+  },
+  "ortur": {
+    "tagline": "Diodengravierer mit offenem Rahmen, die die Kategorie der Hobbylaser mitgeprägt haben.",
+    "knownFor": "Erschwingliche Laser-Master-Rahmen, die Tausende Maker an das Gravieren mit Dioden herangeführt haben.",
+    "overview": [
+      "Ortur gehörte zu den ersten Marken, die Diodenlaser mit Rahmenbauweise mit der Serie Laser Master massentauglich machten. Heute bleibt der Katalog auf Dioden ausgerichtet: die Linien LM, H und Aufero für Einsteiger und Aufrüster.",
+      "Ortur ist eine praktische Marke für den ersten Laser, wenn Sie die Sicherheit eines offenen Rahmens, manuelles Feintuning und Community-Unterstützung statt ausgereifter Gehäuse-Umfelder akzeptieren."
+    ],
+    "strengths": [
+      "Niedriger Einstiegspreis und riesiger Gebrauchtmarkt",
+      "Einfaches Programm nur mit Dioden, ohne verwirrende Hybridartikel",
+      "Aktive Community für Mods und Firmware",
+      "Mehrere Leistungsstufen auf bewährten Rahmenkonstruktionen"
+    ],
+    "weaknesses": [
+      "Weder CO₂ noch Faser im Katalog für dicke Schnitte oder tiefe Metallmarkierung",
+      "Verarbeitung und Kundendienst liegen hinter Premiummarken zurück",
+      "Rauch und Augensicherheit bei offenem Rahmen erfordern Disziplin",
+      "Die Produktnamen über die Generationen LM/H hinweg verwirren Neulinge"
+    ],
+    "flagship": {
+      "summary": "Der Laser Master 3 ist der moderne Referenzrahmen von Ortur: aktualisierte Elektronik, übliche Stufen mit 10–20 W und das Modell, das die meisten Käufer beim Preisvergleich mit Sculpfun und Atomstack heranziehen."
+    }
+  },
+  "sculpfun": {
+    "tagline": "Diodengravierer vom kompakten Schreibtischgerät bis zum Großformat S9 und zu den geschlossenen iCube-Linien.",
+    "knownFor": "Zuverlässige Diodenschneider mit gutem Preis-Leistungs-Verhältnis, ausgeprägter Air-Assist-Kultur und Großformatoptionen mit dem S9.",
+    "overview": [
+      "Sculpfun liegt im selben Preissegment wie Ortur und Atomstack, setzt aber auf konsistente Rahmen, Air Assist und eine klare Benennung der S-Serie. Die Familie S30 ist ein häufiger Aufstiegsweg von Hobbygeräten mit 10 W.",
+      "Die geschlossenen iCube-Modelle richten sich an Maker, die Rauchkontrolle ohne CO₂-Preise wollen."
+    ],
+    "strengths": [
+      "Gut verständliche Stufenstruktur S6/S9/S30",
+      "Starke Schneidleistung für den Preis, mit passendem Air Assist",
+      "Großformatoptionen für Schilderhersteller",
+      "iCube-Linie mit Gehäuse für sauberere Werkstätten zu Hause"
+    ],
+    "weaknesses": [
+      "Bei den meisten Bestsellern weiterhin offener Rahmen; kein Betrieb in Laserklasse 1",
+      "Höhere Stufen überschneiden sich mit Atomstack und xTool, ohne deren Software-Feinschliff zu erreichen",
+      "Für Faser-/Metallmarkierung sind separate Geräte oder IR-Module nötig",
+      "Die Qualität der Dokumentation schwankt je nach Händlerregion"
+    ],
+    "flagship": {
+      "summary": "Der S30 Pro ist das Arbeitstier von Sculpfun: Diode mit hoher Wattzahl, beliebter Aufstiegsweg und die Linie, die in Diskussionen über günstiges Schneiden am häufigsten verglichen wird. Stimmen Sie die Wattzahl auf Ihr dickstes geplantes Sperrholz oder Acryl ab."
+    }
+  },
+  "gweike": {
+    "tagline": "Desktop-Systeme mit CO₂ und Faser als Brücke zwischen Hobby-Dioden und Werkstattschneidern.",
+    "knownFor": "Zugängliche CO₂-Schneider für den Schreibtisch und Cloud-Optionen, wenn die Diodenleistung nicht mehr reicht.",
+    "overview": [
+      "Gweike verkauft CO₂- und Fasersysteme für Maker, die an die Grenzen der Dioden stoßen. Modelle mit Cloud-Anbindung ergänzen App-Abläufe; die klassischen Geräte der K-Serie konzentrieren sich auf das Schneiden organischer Materialien.",
+      "Wählen Sie Gweike, wenn Sie echte CO₂-Schneidtiefe oder Faser-Metallmarkierung brauchen, nicht für den kleinsten Platzbedarf auf dem Schreibtisch."
+    ],
+    "strengths": [
+      "Echtes CO₂-Schneiden von Acryl und Holz jenseits der Grenzen von Dioden",
+      "Faser-Galvo-Optionen für die Metallmarkierung",
+      "Cloud-Funktionen bei ausgewählten Modellen zur Fernüberwachung",
+      "Oft günstiger als umgelabelte CO₂-Geräte aus den USA"
+    ],
+    "weaknesses": [
+      "Größerer Platzbedarf, Lärm und höhere Anforderungen an die Belüftung",
+      "Support und Dokumentation weniger fürsorglich als bei Glowforge",
+      "Gemischter Ruf bei der Röhrenqualität je nach Stufe; prüfen Sie die Garantiebedingungen",
+      "Im Vergleich zu geschlossenen Dioden nicht einsteigerfreundlich"
+    ],
+    "flagship": {
+      "summary": "Der Cloud Pro steht für die vernetzte CO₂-Richtung von Gweike: Schneiden auf Desktop-Niveau mit App-Anbindung. Planen Sie Abluftschlauch, Brandschutz und Platz ein, nicht nur den Preis des Geräts."
+    }
+  },
+  "longer": {
+    "tagline": "Diodenlaser und Hybride der Marke Ray neben dem 3D-Druck-Geschäft von Longer.",
+    "knownFor": "Bundle-freundliche Diodenrahmen Ray5/Ray6 und Hybridartikel für Experimente mit gemischten Materialien.",
+    "overview": [
+      "Longer vertreibt Diodengravierer der Ray-Serie und ausgewählte Hybridmodelle, oft im Cross-Selling mit Kunden von 3D-Druckern. Die Positionierung setzt auf Preis-Leistung und Zubehör-Bundles statt auf Premium-Gehäuse.",
+      "Prüfen Sie vor dem Kauf für Abläufe mit Metall und Holz, ob die Hybridmodelle mehrere Quellen gleichzeitig betreiben oder wechselbare Module nutzen."
+    ],
+    "strengths": [
+      "Wettbewerbsfähige Preise bei Diodenrahmen der 20-W-Klasse",
+      "Die Benennung Ray5/Ray6 ist relativ leicht zu durchschauen",
+      "Hybridartikel für Werkstätten, die Metallmarkierung testen",
+      "LightBurn bei vielen Konfigurationen"
+    ],
+    "weaknesses": [
+      "Geringere Markenbekanntheit als bei den Lasern von xTool oder Creality",
+      "Das Hybridmarketing kann verschleiern, wie die Metallmarkierung tatsächlich funktioniert",
+      "Qualitätskontrolle und Support in Community-Berichten uneinheitlich",
+      "Weniger geschlossene Optionen als Sculpfun iCube oder xTool P"
+    ],
+    "flagship": {
+      "summary": "Der Ray5 ist die am häufigsten genannte Diodenplattform von Longer: mehrere Wattzahlen, vertrauter Rahmenaufbau und der Standardvergleichspunkt innerhalb der Marke, bevor man zu den Hybridmodellen Nano oder Duo springt."
+    }
+  },
+  "acmer": {
+    "tagline": "Budget-Diodengravierer für Käufer des ersten Lasers.",
+    "knownFor": "Häufige Rabatte auf Einsteigergeräte mit offenem Rahmen und 10–20 W.",
+    "overview": [
+      "Acmer konkurriert am unteren Ende des Diodenmarkts mit Rahmen der Serien P, S und M. Die Marke taucht oft in Angebotslisten auf, bei Makern, die testen, ob sie überhaupt einen Laser brauchen.",
+      "Erwarten Sie manuelle Montage, einfache Dokumentation und eine Leistung, die dem Preis entspricht, nicht den Feinschliff von xTool."
+    ],
+    "strengths": [
+      "Unter den niedrigsten Preisen für Rahmen mit 10–20 W",
+      "Ausreichend für leichte Gravur und Schnitte in dünnem Material",
+      "Einfacher Katalog ohne komplexe Modul-Umfelder",
+      "Leicht direkt mit Ortur und TwoTrees zu vergleichen"
+    ],
+    "weaknesses": [
+      "Rahmenausrichtung und Bauteilqualität schwanken",
+      "Eingeschränkter Support und unklare Ersatzteillage auf lange Sicht",
+      "Sicherheit bei offenem Rahmen liegt ganz beim Nutzer",
+      "Geringerer Wiederverkaufswert als bei etablierten Marken"
+    ],
+    "flagship": {
+      "summary": "Der P2 ist der Sweet Spot der mittleren Stufe von Acmer: mehr Arbeitsfläche und Leistung als die Einsteigergeräte S/M, ohne in Premiumpreise zu springen. Behandeln Sie ihn als Einstiegsrahmen und planen Sie Air Assist und Abluft ein."
+    }
+  },
+  "monport": {
+    "tagline": "CO₂- und Faserlaser mit Vertrieb und Support für den US-Markt.",
+    "knownFor": "CO₂-Schneider für den Schreibtisch mit Ausrichtung auf Nordamerika, für kleine Unternehmen, die Dioden hinter sich lassen.",
+    "overview": [
+      "Monport richtet sich an US-Käufer, die CO₂ oder Faser mit englischem Support und klareren Garantiewegen als bei direkt importierten OEM-Marken wollen. Desktop-CO₂ und Faser-Galvo-Linien dominieren den Katalog.",
+      "Planen Sie dennoch Belüftung, Platz und Lernkurve ein: Monport vereinfacht den Kauf, nicht die Physik."
+    ],
+    "strengths": [
+      "Support-Kanal und Dokumentation in den USA für CO₂-Käufer",
+      "Spanne von Desktopgeräten der K40-Klasse bis zu größeren CO₂-Geräten",
+      "Faser-Markierer für Schmuck und Metallwaren",
+      "Transparent genug für die Budgetplanung kleiner Unternehmen"
+    ],
+    "weaknesses": [
+      "Preise über denen reiner chinesischer CO₂-Geräte auf Marktplätzen",
+      "Keine Marke mit Fokus auf Dioden für den Hobbyschreibtisch",
+      "Wartung des CO₂-Lasers (Röhren, Spiegel, Wasser) bleibt nötig",
+      "Fasermodelle sind Markierstationen, keine Allround-Gravierer"
+    ],
+    "flagship": {
+      "summary": "Der Desktop-CO₂ mit 55 W ist der Referenz-Umstieg von Monport weg von der Diode: echte Schneidtiefe bei Acryl und Holz, mit einem Platzbedarf, der in einer Garagenwerkstatt noch gut machbar ist, wenn die Abluft geklärt ist."
+    }
+  },
+  "omtech": {
+    "tagline": "Werkstatt-Systeme mit CO₂ und Faser für Schilderwerkstätten und produktionsorientierte Käufer.",
+    "knownFor": "Geschäftsorientierte Laserangebote mit größeren Arbeitsflächen und Präsenz bei US-Händlern.",
+    "overview": [
+      "OMTech verkauft CO₂-Schneider und Fasermarkierer für Schilderwerkstätten, Pokalhersteller und Maker, die über Dioden hinauswachsen. Die Linien Polar und Schrankgeräte betonen den Durchsatz statt der Tragbarkeit am Schreibtisch.",
+      "Käufer sollten Stellplatz, Elektroinstallation und Absaugung einplanen, nicht nur den Preis im Angebot."
+    ],
+    "strengths": [
+      "Größere CO₂-Optionen als bei typischen Hobbymarken",
+      "Fasermarkierung für Metallarbeiten in der Produktion",
+      "Auf Geschäftskunden ausgerichtet, mit klareren Artikeln",
+      "Ersatzteile und Support für Kunden in den USA"
+    ],
+    "weaknesses": [
+      "Überdimensioniert und zu groß für Gelegenheits-Hobbyisten",
+      "Höhere Gesamtkosten im Betrieb (Kühler, Abluft, Platz)",
+      "Steilere Lernkurve als bei geschlossenen Consumer-CO₂-Geräten",
+      "Wer sich für Dioden interessiert, sollte sich zuerst anderswo umsehen"
+    ],
+    "flagship": {
+      "summary": "Der Polar steht für die kompakte CO₂-Richtung von OMTech für Werkstätten, die mehr als Dioden brauchen, aber kein vollständiges Industriegerät. Gleichen Sie Arbeitsfläche und Bedarf an Durchlass mit Ihren typischen Auftragsgrößen ab."
+    }
+  },
+  "twotrees": {
+    "tagline": "Günstige Diodengravierer, die neben den 3D-Druckern von TwoTrees verkauft werden.",
+    "knownFor": "Rahmen der Serie TTS zu Aktionspreisen für Käufer, die das Lasergravieren mit minimalem Budget testen.",
+    "overview": [
+      "Der Laserkatalog von TwoTrees konzentriert sich auf erschwingliche Dioden mit offenem Rahmen der Serien TTS und TS, die oft zusammen mit Druckerbundles gekauft werden. Die Marke optimiert auf den Preis, nicht auf Premium-Passform und -Verarbeitung.",
+      "Lesen Sie vor dem Kauf Bewertungen zur jeweiligen Generation; Firmware und Rahmen ändern sich schnell."
+    ],
+    "strengths": [
+      "Sehr niedriger Einstiegspreis bei Aktionen",
+      "Ausreichend, um LightBurn und einfache Aufträge zu lernen",
+      "Mehrere Arbeitsflächen in der TTS-Familie",
+      "Unkomplizierter Vergleich mit den Einstiegsmodellen von Acmer und Ortur"
+    ],
+    "weaknesses": [
+      "Verarbeitung und Lebensdauer liegen hinter Marken der mittleren Klasse",
+      "Die Supportdokumentation ist oft minimal",
+      "Nicht für die Produktion oder dicke Schnitte geeignet",
+      "Geringeres Vertrauen in die Marke als bei Sculpfun oder xTool, wenn es um Upgrades geht"
+    ],
+    "flagship": {
+      "summary": "Der TTS-55 ist die Option mit größerem Rahmen von TwoTrees, wenn Sie mehr Arbeitsfläche wollen, ohne den Preis eines Sculpfun S9 zu zahlen. Prüfen Sie die Rechtwinkligkeit des Rahmens und rüsten Sie den Air Assist früh auf."
+    }
+  },
+  "laserpecker": {
+    "tagline": "Tragbare und kompakte Gravierer für Desktop und Personalisierung.",
+    "knownFor": "Laser in Handflächengröße, die das Gravieren unterwegs für Geschenke und Handyhüllen populär gemacht haben.",
+    "overview": [
+      "LaserPecker hat sich eine eigene Nische geschaffen: ultrakompakte Dioden- (und einzelne Hybrid-)Gravierer, die per Handy-App gesteuert werden. Die Geräte der LP-Serie stellen die Tragbarkeit über das Schneiden großer Platten.",
+      "Sie sind ergänzende Werkzeuge, kein Ersatz für Werkstattschneider mit 400×400 mm."
+    ],
+    "strengths": [
+      "Extrem kleine Stellfläche und reisefreundliches Design",
+      "Schnelle Einrichtung für kleine Geschenke und Lederpatches",
+      "App-Ablauf, der auch Nicht-Techniker anspricht",
+      "Hybride der LP-Reihe ergänzen leichte Metallmarkierung"
+    ],
+    "weaknesses": [
+      "Winzige Arbeitsfläche begrenzt Schilder und große Bastelarbeiten",
+      "Minimale Schneidfähigkeit im Vergleich zu Lasern mit Rahmen",
+      "Abhängigkeit von der proprietären App bei einigen Modellen",
+      "Hoher Preis pro Watt im Vergleich zu Konkurrenten mit offenem Rahmen"
+    ],
+    "flagship": {
+      "summary": "Der LaserPecker 5 setzt die kompakte Hauptlinie mit aktualisierter Optik und App-Funktionen fort. Kaufen Sie ihn wegen Tragbarkeit und Personalisierung, nicht für die Produktion in der Werkstatt."
+    }
+  },
+  "algolaser": {
+    "tagline": "Bausätze zum Selbstaufbau und geschlossene Alpha-Diodengravierer.",
+    "knownFor": "Bietet sowohl Bausätze als auch geschlossene Rahmen Alpha MK2 für preisbewusste Maker.",
+    "overview": [
+      "AlgoLaser hebt sich mit Bausätzen zum Selbstaufbau und der geschlossenen Linie Alpha MK2 ab. Käufer können Geld sparen, indem sie selbst montieren, oder für ein fertiges Gehäuse mit Rauchkontrolle zahlen.",
+      "Die Serie Delta deckt klassisches Schneiden mit offenem Rahmen in mehreren Wattzahlen ab."
+    ],
+    "strengths": [
+      "Bausatzpreise für Maker, die selbst Hand anlegen",
+      "Gehäuse Alpha MK2 ohne Preise auf Glowforge-Niveau",
+      "Klare Wattstufen bei der Plattform MK2",
+      "Linie Delta für große Arbeiten mit offenem Rahmen"
+    ],
+    "weaknesses": [
+      "Bausätze erfordern Zeit, Rechtwinkligkeit und Fehlersuche",
+      "Uneinheitliche Schreibweise der Marke und der Angebote (AlgoLaser/Algolaser)",
+      "Umfeld und Community kleiner als bei Ortur oder xTool",
+      "Die Supporterfahrung schwankt je nach Region und Händler"
+    ],
+    "flagship": {
+      "summary": "Der Alpha MK2 ist das geschlossene Aushängeschild: Rauchkontrolle und sichererer Betrieb für Heimanwender, die dennoch Diodenpreise wollen. Vergleichen Sie die Gesamtkosten mit xTool P2 oder Sculpfun iCube."
+    }
+  },
+  "commarker": {
+    "tagline": "Faser- und UV-Galvo-Markierer für Metall und präzise industrielle Markierung.",
+    "knownFor": "Erschwingliche Faser-Galvo-Markierer, beliebt bei Schmuck und kleinen Metallserien.",
+    "overview": [
+      "ComMarker konzentriert sich auf Galvo-Markierung, nicht auf Schneiden mit großer Fläche. Die Faserlinie der B-Serie und die UV-Linie Omni zielen auf dauerhafte Markierungen auf Metall, Werkzeugen und empfindlichen Kunststoffen.",
+      "Käufer brauchen Absaugung, Sicherheitsunterweisung und realistische Erwartungen: Das sind Markierstationen, keine Bastelschneider im Stil von Sculpfun."
+    ],
+    "strengths": [
+      "Einstiegspreise für Faser-Galvo gegenüber Industriemarken",
+      "UV-Optionen für Kunststoffe, die ein Faserlaser nicht sauber markiert",
+      "Kompakte Stellfläche für die Markierung auf dem Tisch",
+      "Beliebt in den Communities für Schmuck und individuelle Messer"
+    ],
+    "weaknesses": [
+      "Kleines Feld im Vergleich zu Gravierern mit Portal",
+      "Nicht zum Schneiden von Sperrholz, Acrylplatten oder großen Schildern",
+      "Absaugung der Dämpfe Pflicht; Metallmarkierung erzeugt Partikel",
+      "Lernkurve bei Software und Parametern für neue Bediener"
+    ],
+    "flagship": {
+      "summary": "Der B4 20W Faser ist der Referenz-Tischmarkierer von ComMarker: tiefe Metallgravur und schnelle Serienmarkierung in einem kompakten Galvo-Paket. Kombinieren Sie ihn mit geeigneter Abluft und Laserschutzbrille."
+    }
+  },
+  "comgrow": {
+    "tagline": "Budget-Diodengravierer Z1, oft im Bundle mit 3D-Druckern.",
+    "knownFor": "Einsteigerrahmen Z1 in Starterbundles für Maker-Anfänger.",
+    "overview": [
+      "Die Laserpräsenz von Comgrow dreht sich um die Diode Z1 mit offenem Rahmen in einigen Wattzahlen. Die Marke betreibt viel Cross-Selling mit Druckerkunden und saisonalen Aktionen.",
+      "Funktional ähnlich wie die Einstiegsgeräte von Acmer und Ortur: Vergleichen Sie Preis, Arbeitsfläche und mitgeliefertes Zubehör."
+    ],
+    "strengths": [
+      "Niedriger Preis bei Bundle-Angeboten",
+      "Einfacher Katalog mit einer Plattform (Z1)",
+      "Gut zum Lernen und für leichte Gravur",
+      "Leichter direkter Vergleich mit anderen Einstiegsdioden"
+    ],
+    "weaknesses": [
+      "Wenig Abgrenzung außer über den Preis",
+      "Support und Ersatzteile weniger etabliert",
+      "Nicht geeignet für dicke Schnitte oder Metallarbeiten",
+      "Sicherheit und Rauch bei offenem Rahmen werden von der Hardware nicht abgedeckt"
+    ],
+    "flagship": {
+      "summary": "Der Z1 ist die ganze Comgrow-Laser-Geschichte in einer Linie: Wählen Sie Ihre Wattstufe und behandeln Sie ihn als Einstiegsrahmen. Planen Sie Air Assist und Abluft ins Freie ein, wenn Sie mehr schneiden als gravieren."
+    }
+  },
+  "foxalien": {
+    "tagline": "Kompakte Diodengravierer für Werkstätten in Schreibtischgröße.",
+    "knownFor": "Rahmen Reisler und LE mit kleiner Stellfläche für enge Schreibtische.",
+    "overview": [
+      "FoxAlien führt einen schmalen Katalog kompakter Diodengeräte. Die Serien Reisler und LE richten sich an Käufer mit wenig Platz, die dennoch mehr Arbeitsfläche als bei einem LaserPecker wollen.",
+      "Konkurriert mit Acmer und TwoTrees, nicht mit Premiummarken mit Gehäuse."
+    ],
+    "strengths": [
+      "Kompakte Größen für Schreibtische in Wohnungen",
+      "Unkomplizierte Artikel ohne Modulkomplexität",
+      "Bei Einstiegsangeboten oft rabattiert",
+      "Ausreichend für leichte Gravur und dünne Schnitte"
+    ],
+    "weaknesses": [
+      "Kleiner Katalog mit weniger Tiefe in der Community",
+      "Verarbeitung uneinheitlich im Vergleich zu den günstigsten Mitbewerbern",
+      "Innerhalb der Marke kaum Aufstieg zu CO₂, Faser oder Großformat",
+      "Dokumentation und langfristiger Support sind dünn"
+    ],
+    "flagship": {
+      "summary": "Der Reisler 2 ist der am häufigsten genannte kompakte Rahmen von FoxAlien: genug Arbeitsfläche für typische Bastelgrößen, ohne den Schreibtisch zu beherrschen. Vergleichen Sie Steifigkeit und mitgeliefertes Zubehör mit dem Acmer P2."
+    }
+  },
+  "glowforge": {
+    "tagline": "Geschlossene CO₂-Schneider mit Cloud-Anbindung und ausgereifter Bedienung für den Craft-Markt.",
+    "knownFor": "Macht CO₂ für nicht technisch versierte Bastler zugänglich, mit Kameraausrichtung und Materialvorgaben.",
+    "overview": [
+      "Glowforge verkauft geschlossene CO₂-Geräte mit einem Cloud-Workflow, Kameraregistrierung und einem proprietären Materialumfeld. Die Stufen Aura und Pro zielen auf Etsy-Verkäufer und Schulen, denen Einfachheit wichtiger ist als Anpassbarkeit.",
+      "Sie zahlen mehr für das Erlebnis: Gerät, Materialien und Abo-Funktionen summieren sich im Vergleich zu chinesischen CO₂-Geräten."
+    ],
+    "strengths": [
+      "Beste Bedienbarkeit seiner Klasse für nicht technisch versierte Bastler",
+      "Geschlossener Betrieb mit integrierten Abluftoptionen",
+      "Kameraausrichtung beschleunigt wiederholbare Aufträge",
+      "Hohe Markenbekanntheit auf den US-Craft-Märkten"
+    ],
+    "weaknesses": [
+      "Höhere Kosten für Gerät und Material als bei importierten CO₂-Geräten",
+      "Cloud-Abhängigkeit und gesperrte Funktionen frustrieren Power-User",
+      "Weniger flexibel als Werkstattgeräte mit LightBurn-Vorrang",
+      "Das Modell mit proprietären Material-QR-Codes passt nicht für jede Werkstatt"
+    ],
+    "flagship": {
+      "summary": "Der Glowforge Pro ist das Aushängeschild mit Durchlass für Aufträge in Schilderlänge, mit der einfachsten Bedienung der Kategorie. Wählen Sie ihn, wenn Support und Gehäuse wichtiger sind als die Kosten pro Watt."
+    }
+  },
+  "atezr": {
+    "tagline": "Budget-Diodengravierer mit nur einer Linie.",
+    "knownFor": "Konkurriert bei den niedrigsten Preisen im Segment der Geräte mit offenem Rahmen und 10 W.",
+    "overview": [
+      "Atezr erscheint auf Maker Atlas mit der Diodenplattform P2, als Vergleichspunkt im überfüllten Einstiegsmarkt statt als breit aufgestelltes Umfeld.",
+      "Käufer sollten direkt mit den Stufen von Acmer, Comgrow Z1 und Ortur LM bei Arbeitsfläche und mitgeliefertem Zubehör vergleichen."
+    ],
+    "strengths": [
+      "Minimaler Katalog, leicht zu überblicken",
+      "Niedriger Angebotspreis bei Aktionen",
+      "Gut für erste Experimente mit dem Lasergravieren",
+      "Keine Komplexität durch Modul-Zusatzverkäufe"
+    ],
+    "weaknesses": [
+      "Sehr begrenzte Markenpräsenz und Community",
+      "Support und Ersatzteile auf lange Sicht ungewiss",
+      "Leistung und Ausrichtung schwanken; wenige unabhängige Tests",
+      "Innerhalb der Marke kein Aufstieg zu größeren Formaten"
+    ],
+    "flagship": {
+      "summary": "Der P2 ist die einzige nennenswerte Referenz von Atezr auf Maker Atlas: Behandeln Sie ihn als Datenpunkt für eine Budget-Diode und vergleichen Sie die Daten Zeile für Zeile mit besser dokumentierten Rahmen von Ortur oder Acmer."
+    }
+  },
+  "wecreat": {
+    "tagline": "Geschlossene Diodenschneider der Linie Vision mit kamerabasierten Abläufen.",
+    "knownFor": "Geschlossene Diodengeräte, die einen saubereren Betrieb und visuelle Ausrichtung in den Vordergrund stellen.",
+    "overview": [
+      "WeCreat verkauft geschlossene Diodensysteme mit Kamera-/Vision-Funktionen für Ausrichtung und Personalisierung in Serie. Der Katalog ist klein, hebt sich aber von Preis-Leistungs-Marken mit offenem Rahmen ab.",
+      "Das Gehäuse hilft beim Umgang mit Rauch; prüfen Sie dennoch Filterwartung und Rohrführung für Ihren Arbeitsplatz."
+    ],
+    "strengths": [
+      "Geschlossene Bauform ohne CO₂-Preise",
+      "Kamerafunktionen beschleunigen die wiederholbare Platzierung",
+      "Sauberer Betrieb am Schreibtisch als bei offenen Geräten mit mehr als 20 W",
+      "Spricht Bastler an, die von kompakten Tragbaren aufsteigen"
+    ],
+    "weaknesses": [
+      "Kleine Marke mit wenigen Tests von Dritten",
+      "Schneidgrenzen weiterhin auf Diodenniveau; keine CO₂-Tiefe",
+      "Umfeld und Zubehör kleiner als bei xTool",
+      "Die Bilanz beim Support ist noch kurz"
+    ],
+    "flagship": {
+      "summary": "Der Vision ist das prägende Produkt von WeCreat: geschlossene Diode mit kamerabasierten Aufträgen. Vergleichen Sie ihn mit xTool P2 oder Sculpfun iCube bei Preis, Filterkosten und Offenheit der Software."
+    }
+  }
+}

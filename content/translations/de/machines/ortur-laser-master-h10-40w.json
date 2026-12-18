@@ -1,0 +1,102 @@
+{
+  "tagline": "Inoffizielle 40-W-Kombination auf dem H10-Rahmen: Ortur verkauft diese Maschine nur mit 10 W oder 20 W",
+  "tldr": "Ortur verkauft keinen H10 40W: Die H10-Seite bietet nur Module mit 10 W und 20 W an, und das separate 40-W-Modul LU3-40A ist für den LM3 und den F10 aufgeführt, nicht für den H10. Dieses Profil behandelt Angebote, die den H10-Rahmen mit einem 40-W-Modul kombinieren. Betrachten Sie es als inoffizielle Konfiguration und lassen Sie sich Kompatibilität und Garantie vom Verkäufer schriftlich bestätigen.",
+  "mainObjective": "Maximale Schneidgeschwindigkeit und -tiefe der Reihe: Das Gravieren bleibt bei abgestimmten Geschwindigkeiten stark",
+  "primaryUse": "Inoffizielle 40-W-Kombination · Ortur Laser Master H10",
+  "beginnerNotes": "Dieses Profil behandelt eine inoffizielle 40-W-Konfiguration: Ortur verkauft den H10 nur mit Modulen mit 10 W oder 20 W. Lesen Sie die FAQ unten und vergleichen Sie vor dem Kauf über die Schaltflächen die offiziellen Profile 10W und 20W.",
+  "proTips": "Behandeln Sie Gravieren und Schneiden als getrennte Profile. Erhöhen Sie die Schneidgeschwindigkeiten erst nach Testquadraten auf Ihrem Material. Ziehen Sie einen CO₂-Laser nur in Betracht, wenn transparentes Acryl oder ganztägige Produktion ins Spiel kommt.",
+  "bestFor": [
+    "Maximale Schnitte in der Reihe",
+    "Hobby mit Fokus auf Geschwindigkeit",
+    "Dicke Weichhölzer",
+    "Wochen mit viel Schneidarbeit"
+  ],
+  "pros": [
+    "Schnellste Füllungen der von uns gelisteten H10-Profile: ~80–180 mm/s",
+    "Schneidet Quadrate aus 3 mm Lindenholz in unseren Benchmarks in ~6–10 min",
+    "Bewältigt Lindenholz bis etwa 10 mm in mehreren Durchgängen"
+  ],
+  "cons": [
+    "Die H10-Seite von Ortur führt kein 40-W-Modul auf: Lassen Sie sich Kompatibilität und Garantie vom Verkäufer bestätigen",
+    "Mehr Rauch und Verkohlung: Air Assist und Abluft über einen Schlauch sind Pflicht",
+    "Höchster Preis der H10-Reihe: 649–899 $ bei unseren erfassten Angeboten"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz (bis 10 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Acrylproduktion auf CO₂-Niveau",
+      "Blankes Metall ohne Spray",
+      "Sicherheit eines vollständigen Gehäuses (offener Rahmen)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Verkauft Ortur tatsächlich einen H10 40W?",
+      "answer": "Nicht als gelistete Konfiguration: Die H10-Seite von Ortur bietet nur Module mit 10 W und 20 W an, und die Kompatibilitätsliste enthält nicht das separate 40-W-Modul LU3-40A. Ein Angebot, das als H10 40W verkauft wird, ist wahrscheinlich eine Kombination eines Wiederverkäufers; lassen Sie sich vor dem Kauf vom Verkäufer das Modul bestätigen und dass es auf dem H10-Rahmen unterstützt wird."
+    },
+    {
+      "question": "Was würde ein 40-W-Modul auf diesem Rahmen schneiden?",
+      "answer": "In unserem Benchmark-Profil dauert ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz etwa 6–10 min bei 4–12 mm/s. Lindenholz bis etwa 10 mm und dunkles Acryl bis etwa 5 mm sind in mehreren Durchgängen mit Air Assist realistisch. Transparentes Acryl bleibt außer Reichweite."
+    },
+    {
+      "question": "40W oder der unterstützte H10 20W?",
+      "answer": "Bei unseren erfassten Angeboten kostet das 40W 649–899 $ gegenüber 499–699 $ für das 20W. Es lohnt sich nur, wenn Sie täglich 6 mm und mehr schneiden. Das 20W kommt von Ortur mit einer kostenlosen Luftpumpe und ist die offiziell unterstützte Konfiguration, was für Garantie und Ersatzteile zählt."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Inoffizielle Konfiguration: Ortur führt keinen H10 40W (Okt. 2026), daher sind dies Preise von Wiederverkäufern"
+  },
+  "images": [
+    {
+      "alt": "Ortur Laser Master H10 40W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master H10 40W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master H10 40W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master H10 40W Lasergravierer: Ortur"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ortur Laser Master H10 40W richtet sich an Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Besonders feine Fotoarbeiten können mit einer Variante, die auf Gravur ausgelegt ist, besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Schnellstes Schneiden am H10",
+      "body": "Quadrate aus 3 mm Lindenholz in etwa 6–10 min in unserem Benchmark-Profil, mit Schneidgeschwindigkeiten bis ~12 mm/s."
+    },
+    {
+      "title": "Schnelle Füllungen",
+      "body": "Etwa 80–180 mm/s bei Foto- und Logofüllungen, die schnellsten der H10-Profile auf dieser Seite."
+    }
+  ]
+}

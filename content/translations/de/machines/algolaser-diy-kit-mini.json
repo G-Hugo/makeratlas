@@ -1,0 +1,63 @@
+{
+  "tagline": "AlgoLaser DIY Kit Mini: kleinste modulare AlgoLaser-Reihe",
+  "tldr": "Das AlgoLaser DIY Kit Mini ist der kompakte Set-Gravierer: minimale Grundfläche, Module der Klasse 5 W/10 W, für Geschenke am Schreibtisch und zum Lernen ohne die volle Größe des MK2.",
+  "mainObjective": "Ultrakompaktes AlgoLaser-Set für kleine Gravuren",
+  "primaryUse": "Gravieren mit kompaktem Set.",
+  "beginnerNotes": "Wählen Sie das 10W Mini, wenn das Schneiden von dünnem Holz wichtig ist; das 5W hat den Schwerpunkt Gravur.",
+  "proTips": "Das Mini eignet sich hervorragend für Projekte mit Kindern unter Aufsicht: Die Lasersicherheit bleibt trotzdem real.",
+  "bestFor": [
+    "Platz auf dem Schreibtisch",
+    "Geschenke",
+    "Laser kennenlernen"
+  ],
+  "pros": [
+    "Winzige Grundfläche",
+    "Niedriger Einstiegspreis",
+    "Support von AlgoLaser"
+  ],
+  "cons": [
+    "Kleiner Arbeitstisch",
+    "Weniger Leistung als MK2/Alpha",
+    "Montage erforderlich"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier"
+    ],
+    "cut": [
+      "Dünnes Holz (10W)"
+    ],
+    "cannot": [
+      "Große Platten",
+      "Produktionsarbeit"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "AlgoLaser DIY Kit Mini Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser DIY Kit Mini Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser DIY Kit Mini Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser DIY Kit Mini Lasergravierer: AlgoLaser"
+    }
+  ]
+}

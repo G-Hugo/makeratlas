@@ -1,0 +1,108 @@
+{
+  "tagline": "20-W-Faser-Galvo-Modul für Edelstahl und Aluminium auf dem T1-Chassis",
+  "tldr": "Crealitys 20-W-Faser-WaveSync-Modul macht den Falcon T1 zu einem Galvo für die Metallmarkierung, ohne dass Sie eine separate Faserlaser-Maschine kaufen müssen. Ideal, wenn Aufträge in Stahl und Aluminium die Modulkosten rechtfertigen, nachdem Sie das T1-Gehäuse bereits besitzen.",
+  "mainObjective": "Faser-Markierung auf dem Schreibtisch mit der modularen T1-Plattform",
+  "primaryUse": "20-W-Faser-Galvo-Modul zum Markieren von Metall auf der modularen Creality-Falcon-T1-Werkstation.",
+  "beginnerNotes": "Dieses Profil beschreibt die 20-W-Variante des Creality Falcon T1 Fiber. Lesen Sie oben „Kurz gesagt“ und die Benchmarks, und vergleichen Sie vor dem Kauf über die Schaltflächen weitere Module.",
+  "proTips": "Führen Sie getrennte Materialbibliotheken für Faser- und Diodenköpfe. Prüfen Sie vor dem Kauf, ob EZCAD/LightBurn Ihre genaue Modulvariante unterstützt.",
+  "bestFor": [
+    "Schmuckanhänger",
+    "Kleine Metallteile",
+    "Faserlaser lernen",
+    "Markieren am Arbeitsplatz"
+  ],
+  "pros": [
+    "Markieren von blankem Metall ohne separate Faserlaser-Maschine",
+    "Sehr feiner Spot (etwa 0,02 mm) für Seriennummern und kleine Schrift",
+    "Günstigstes Metallmodul für das T1 (1.099 $ einzeln, Oktober 2026)"
+  ],
+  "cons": [
+    "Kein Schneiden von Holz, Leder oder Acryl",
+    "Keine Farbmarkierung auf Edelstahl: Dafür braucht es eine MOPA-Quelle mit Pulssteuerung",
+    "Beschichtete Metalle und Markiersprays erfordern weiterhin eine Rauchabsaugung"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Einige Kunststoffe",
+      "Beschichtete Metalle"
+    ],
+    "cut": [],
+    "cannot": [
+      "Schneiden von Holz",
+      "Dicke Acryl-Schilder",
+      "Gleichzeitiger Einsatz mit dem Diodenmodul ohne Wechsel"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann das T1-Fasermodul, was der Diodenlaser nicht kann?",
+      "answer": "Es markiert und graviert blanke Metalle (Edelstahl, Aluminium, Messing) und einige harte Kunststoffe, mit einem Spot von etwa 0,02 mm. Ein gefülltes Logo von 10 × 10 cm auf Edelstahl dauerte in unserem Benchmark etwa 2–5 min. Holz, Leder und Acryl schneidet es nicht."
+    },
+    {
+      "question": "Wie viel kostet das T1 mit dem Fasermodul?",
+      "answer": "Im US-Shop von Creality kostete das T1 mit dem 20-W-Fasermodul im Oktober 2026 2.699 $, das Fasermodul allein 1.099 $ für Besitzer eines anderen T1-Bundles. Die Preise schwanken mit Aktionen, prüfen Sie den Shop also am Tag des Kaufs."
+    },
+    {
+      "question": "20W-Faser oder 60W-MOPA auf dem T1?",
+      "answer": "Der 20-W-Faserlaser deckt Logos, Seriennummern und leichte Gravuren auf Metall ab. Der 60-W-MOPA (4.299 $ als Bundle, 1.600 $ mehr) bringt Pulssteuerung für Farbmarkierungen auf Edelstahl mit und ist bei tiefen Gravuren schneller. Nehmen Sie den Faserlaser, es sei denn, Farbe oder tiefe Gravur sind bezahlte Arbeit."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Wechselbare WaveSync-Galvo-Module",
+    "description": "Ein geschlossenes T1-Chassis nimmt Creality-Module als Diode (20 W/40 W), Faser (20 W), MOPA (60 W) und UV (5 W) auf: Es wird immer nur ein Kopf installiert.",
+    "options": [
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "40-W-Diode"
+      },
+      {
+        "label": "20-W-Faser"
+      },
+      {
+        "label": "60-W-MOPA"
+      },
+      {
+        "label": "5-W-UV"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Creality-Shop, Okt. 2026: 2.699 $, komplette Maschine"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon T1 20-W-Fasermodul"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Creality Falcon T1 Fiber 20W passt zu Werkstätten, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne eine CO₂-Maschine. Eine solide Option für den Arbeitsplatz bei Schmuck, Anhängern und kleinen Serien.",
+    "limitations": "Verzichten Sie darauf, wenn Holz, Leder oder gegossenes Acryl Ihr Einkommen sichern. Tiefes Schneiden von Metall und große Industrieplatten erfordern oft mehr Faserleistung (40 W oder 60 W) oder eine andere Maschinenklasse."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Metallmarkierung im T1-Gehäuse",
+      "body": "Das Fasermodul macht das T1 zu einem Markierer für Edelstahl, Aluminium und Messing, ohne eine zweite Maschine auf dem Arbeitsplatz."
+    },
+    {
+      "title": "Sehr feiner Spot",
+      "body": "Mit einem Spot von etwa 0,02 mm bleiben QR-Codes, Seriennummern und kleine Logos auf Anhängern und Werkzeugen scharf."
+    }
+  ]
+}

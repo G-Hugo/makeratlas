@@ -1,0 +1,72 @@
+{
+  "tagline": "Orturs H-Serie im Gehäuse-Stil: schnellerer Rahmen, stärker integriert als der LM3",
+  "tldr": "Der H10 ist Orturs Schritt nach oben gegenüber der Open-Frame-Reihe LM3: ein stärker integriertes Chassis mit bis zu 20 W Diodenleistung und höheren angegebenen Verfahrgeschwindigkeiten. Die Grenzen beim Schneiden bleiben die einer Diode, aber eine solide Wahl, wenn Sie das Ortur-Ökosystem mit einem ausgereifteren Rahmen wollen.",
+  "mainObjective": "Integrierter Ortur-Diodenlaser für schnelleres Gravieren und einen sauberer gelösten Aufbau als beim LM3",
+  "primaryUse": "Integrierter Ortur-Diodenlaser mit offenem Rahmen für schnelleres Gravieren und mäßiges Schneiden dünnen Holzes.",
+  "beginnerNotes": "Wählen Sie den H10 statt des LM3, wenn Sie eine etwas modernere Ortur-Plattform möchten und etwas mehr ausgeben können. Für die meisten Community-Tutorials liegt weiterhin der LM3 vorn.",
+  "proTips": "Beginnen Sie mit 20 W, sofern Sie nicht nur gravieren: Ortur verkauft den H10 nur mit Modulen mit 10 W oder 20 W, und das 20W wird mit einer kostenlosen Luftpumpe geliefert. Kombinieren Sie ihn früh mit dem Ortur-Air-Assist für sauberere Kanten.",
+  "bestFor": [
+    "Ortur-Umsteiger",
+    "Hobby-Anwender mit Fokus auf Geschwindigkeit",
+    "Gravieren von Holz und Leder",
+    "Fans integrierter Rahmen"
+  ],
+  "pros": [
+    "Stärker integrierter Rahmen als der LM3",
+    "Höheres Geschwindigkeitspotenzial bei optimierten Aufträgen",
+    "Große Ortur-Community und Firmware-Unterstützung",
+    "LightBurn-fähiger Workflow",
+    "Wettbewerbsfähiger Preis gegenüber dem xTool D1 Pro"
+  ],
+  "cons": [
+    "Weiterhin offener Rahmen: Augenschutz erforderlich",
+    "Keine offizielle 40-W-Option: Ortur führt sein Modul LU3-40A für den LM3 und den F10 auf, nicht für den H10",
+    "Langfristig weniger erprobt als der LM3 mit seiner großen Community",
+    "Air Assist oft extra",
+    "Kein Ersatz für einen CO₂-Laser in Acrylwerkstätten"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz 3–8 mm",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Acrylproduktion auf CO₂-Niveau",
+      "Blankes Metall ohne Spray",
+      "Sicherheit eines vollständigen Gehäuses (offener Rahmen)"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–12 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Ortur verkauft den H10 nur mit Modulen mit 10 W oder 20 W"
+  },
+  "images": [
+    {
+      "alt": "Ortur Laser Master H10 Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master H10 Lasergravierer: Ortur"
+    }
+  ]
+}

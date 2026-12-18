@@ -1,0 +1,103 @@
+{
+  "tagline": "Kompakter Faserlaser aus einem Stück mit Autofokus: GM Pro 30W und 50W, dazu ein GM 20W mit manuellem Fokus",
+  "tldr": "Der GM Pro ist Monports integrierter Faserlaser zum Markieren (aus einem Stück): Quelle, Galvo und Säule teilen sich einen Sockel von 40 × 33 cm, mit Ein-Tasten-Autofokus und elektrischer Z-Höhenverstellung. Monport verkauft ihn mit einer 30-W-MAX-Quelle (1.999,99 $) oder 50-W-MAX-Quelle (2.498 $) bei einem Feld von 150 × 150 mm und führt auf derselben Seite einen GM 20W mit manuellem Fokus und einem Feld von 110 × 110 mm (1.410 $). Öffnen Sie eine Variante für genaue Daten.",
+  "mainObjective": "Günstiges Markieren von Metall und leichte Gravur mit einem kompakten Faserlaser aus einem Stück",
+  "primaryUse": "Integrierter Faserlaser zum Markieren von Metall und für leichte Gravur.",
+  "beginnerNotes": "Diese Übersicht deckt die GM-Pro-Reihe ab. Wählen Sie den GM 20W für kleine Anhänger mit knappem Budget, den 30W für alltägliches Markieren mit Autofokus und den 50W, wenn tiefere Gravur zählt. Für Farbmarkierung sehen Sie sich stattdessen den GM Pro MOPA an.",
+  "proTips": "Fixieren Sie die Teile vor dem Markieren mit den Positionierleisten und fahren Sie Testraster auf Reststücken derselben Legierung. Planen Sie ein Gehäuse und eine Rauchabsaugung ein, bevor die Maschine ankommt.",
+  "bestFor": [
+    "Metallmarkierung",
+    "Anhänger & Schmuck",
+    "Trinkbecher & Werkzeuge",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "Bauweise aus einem Stück mit Autofokus und elektrischer Höhenverstellung bei den Pro-Varianten, schneller eingerichtet als ein getrennt aufgebauter Faserlaser",
+    "Bei jeder vergleichbaren Leistung deutlich günstiger als Monports getrennt aufgebaute GT-Serie",
+    "Unterstützung für LightBurn und BslAppSimple unter Windows und macOS"
+  ],
+  "cons": [
+    "Offener Galvo mit Strahl der Laserklasse 4: Ein Gehäuse oder strenger Augenschutz ist erforderlich",
+    "Gütegeschaltete Quellen mit festem Puls: keine kontrollierte Farbmarkierung (siehe GM Pro MOPA)",
+    "Felder von höchstens 150 × 150 mm und eine maximale Z-Höhe von 400 mm"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium (blank und eloxiert)",
+      "Messing & Kupfer",
+      "Titan",
+      "Gold & Silber",
+      "Harte Kunststoffe",
+      "Stein"
+    ],
+    "cut": [
+      "Dünnes Metallblech (viele Durchgänge)"
+    ],
+    "cannot": [
+      "Serienfertigung mit Holz und Acryl",
+      "Markieren von transparentem Glas oder Acryl (braucht UV oder CO₂)",
+      "Teile, die größer sind als das Feld von 150 × 150 mm, ohne Umsetzen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was ist der Unterschied zwischen dem GM Pro und dem GM Pro MOPA?",
+      "answer": "Beide teilen sich dasselbe Gehäuse aus einem Stück, denselben Autofokus und dieselbe elektrische Höhenverstellung. Der GM Pro nutzt gütegeschaltete MAX-Quellen mit festem Puls bei einem Feld von 150 × 150 mm; der GM Pro MOPA nutzt JPT-MOPA-Quellen mit einem einstellbaren Puls von 2–500 ns und ein Feld von 175 × 175 mm, was kontrollierte Farbmarkierung auf Edelstahl und Titan erlaubt. Die MOPA-Versionen kosten bei 30 W etwa 1.000 $ mehr."
+    },
+    {
+      "question": "Ist der GM 20W ein GM Pro?",
+      "answer": "Nicht ganz. Monport führt ihn auf der GM-Pro-Seite, aber als Modell mit manuellem Fokus und einem kleineren Feld von 110 × 110 mm, und seine Daten fehlen in der Vergleichstabelle des GM Pro. Mit 1.410 $ (Oktober 2026) ist er der günstigste Einstieg in die Reihe."
+    },
+    {
+      "question": "GM Pro oder GT: integrierter oder getrennt aufgebauter Faserlaser?",
+      "answer": "Der GM Pro hält alles auf einem Sockel, braucht weniger Platz auf der Werkbank und kostet mehrere hundert Dollar weniger. Monports getrennt aufgebaute GT-Serie trennt den Galvo-Kopf vom Quellengehäuse, erreicht 550 mm Z-Höhe statt 400 mm und bietet bei den höheren Varianten größere Felder."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~3–14 min"
+      },
+      "cutExample": {
+        "description": "Kein Blechschneider: nur dünnes Metall, in vielen Durchgängen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: GM 20W mit manuellem Fokus 1.410 $, GM Pro 30W 1.999,99 $, GM Pro 50W 2.498 $; das LightBurn-Pro-Bundle kostet 200 $ extra, das Drehachsen-Bundle 150 $"
+  },
+  "images": [
+    {
+      "alt": "Monport GM Pro, integrierter Faserlaser: Monport"
+    },
+    {
+      "alt": "Monport GM Pro, Seitenansicht von Säule und Sockel: Monport"
+    },
+    {
+      "alt": "Komponenten des Monport GM Pro: Galvo, F-Theta-Linse, Z-Achse und Bedienfeld: Monport"
+    },
+    {
+      "alt": "Rückseitige Anschlüsse des Monport GM Pro: USB, Drehachse, Fußschalter und Gehäusesignal: Monport"
+    },
+    {
+      "alt": "Monport GM Pro auf einem Schreibtisch mit Laptop und den wichtigsten Daten: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der GM Pro packt Autofokus und eine elektrische Höhenverstellung in einen kompakten Faserlaser aus einem Stück zu Preisen unter Monports getrennt aufgebauten Maschinen, was ihn zu einem vernünftigen ersten Faserlaser für Anhänger, Werkzeuge und Trinkbecher macht.",
+    "limitations": "Keine kontrollierte Farbmarkierung, ein auf 150 × 150 mm begrenztes Feld und ein offener Galvo, der ein Gehäuse oder strengen Augenschutz braucht. Es gibt noch keinen unabhängigen Test der Reihe: Die Daten stammen von Monport."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Ein Sockel, Autofokus inklusive",
+      "body": "Quelle, Galvo und Höhensäule sitzen auf einem Sockel von 40 × 33 cm, und die Pro-Varianten fokussieren per Tastendruck am Bedienfeld: kein Fokuslineal, das zwischen Teilen unterschiedlicher Höhe eingestellt werden muss."
+    },
+    {
+      "title": "Einstiegspreis für einen Monport-Faserlaser",
+      "body": "Ab 1.410 $ für den manuellen GM 20W und 1.999,99 $ für den GM Pro 30W im Oktober 2026 ist die GM-Pro-Reihe der günstigste Einstieg in Monports Faserlaser-Programm."
+    }
+  ]
+}

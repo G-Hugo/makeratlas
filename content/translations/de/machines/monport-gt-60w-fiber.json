@@ -1,0 +1,91 @@
+{
+  "tagline": "60-W-Faserlasergravierer mit getrenntem Aufbau und Autofokus von Monport",
+  "tldr": "Der Monport GT 60W MOPA Fiber ist die 60-W-Ausführung der Monport-GT-Reihe. Der Monport GT 30W bringt Markieren mit Faserlaser im getrennten Aufbau mit Autofokus: nützlich bei wechselnden Teilehöhen. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von zusammengerechneten Watt-Angaben aus der Werbung aus.",
+  "mainObjective": "Höchste Markiergeschwindigkeit und Tiefe der Faserlaser-Reihe",
+  "primaryUse": "Leistungsstarker Faserlaser für Metallbetriebe, die den Spitzendurchsatz der Reihe brauchen",
+  "beginnerNotes": "Wählen Sie den GT 60W für Farbe: In der MOPA-Version markiert er Edelstahl farbig, was der GT 50W nicht kann. Für schwarze Markierung oder Gravur allein kostet der GT 50W bei gleicher angegebener Tiefe weniger. Die Preise reichen je nach Version von 3.600 $ bis 4.950 $, Faserlaser mit manuellem Fokus oder MOPA mit Autofokus: Prüfen Sie, welche Sie bestellen. Farben erfordern vor Ihrem ersten Auftrag Testraster auf jedem Material. Wie jeder Faserlaser bearbeitet er kein Holz und schneidet nichts.",
+  "proTips": "Erhöhen Sie die Geschwindigkeit erst nach Tiefentests auf Ihrer Metalllegierung. Kühlung und saubere Linse zählen bei dieser Leistung noch mehr.",
+  "bestFor": [
+    "Tiefe Metallgravur",
+    "Hoher Durchsatz",
+    "Angebote für die Fertigung",
+    "Große Markieraufträge"
+  ],
+  "pros": [
+    "MOPA-Pulskontrolle (2–500 ns, 1–3.000 kHz): Farbmarkierung auf Edelstahl und sauberere Markierungen auf Kunststoffen",
+    "Günstigstes farbfähiges Modell der GT-Reihe mit 4.699,99 $ (Monport, Okt. 2026)",
+    "Kurze Pulse helfen bei weißen oder schwarzen Markierungen auf eloxiertem Aluminium und begrenzen die Wärme bei dünnen Teilen"
+  ],
+  "cons": [
+    "Etwa 1.100 $ mehr als der GT 50W für dieselbe angegebene Markiertiefe von 0,10 mm",
+    "Feld von 175 × 175 mm, kleiner als die 200 × 200 mm des GT 50W",
+    "Farbmarkierung kostet Zeit für Testraster: Die Einstellungen sind nicht Plug-and-play"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Kunststoffe"
+    ],
+    "cut": [],
+    "cannot": [
+      "Arbeiten einer Holzwerkstatt",
+      "Schneiden von Acryl"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kann der GT 60W MOPA Farbmarkierung auf Edelstahl?",
+      "answer": "Ja. Er ist der Einstieg in die Farbe bei der GT-Serie: Die MOPA-Quelle stellt die Pulsbreite von 2 bis 500 ns und die Frequenz von 1 bis 3.000 kHz ein, und genau das verlangen kontrollierte Oxidfarben auf Edelstahl und Titan. Rechnen Sie damit, eigene Farbtestraster anzulegen, da das Ergebnis von Legierung, Oberfläche und Geschwindigkeit abhängt."
+    },
+    {
+      "question": "Wie tief und wie schnell graviert der GT 60W?",
+      "answer": "Monport nennt dieselbe maximale Markiertiefe von 0,10 mm wie beim GT 50W, mit 1,5 mJ Pulsenergie und einer Höchstgeschwindigkeit von 10.000 mm/s. In unserem Benchmark dauert ein gefülltes Logo von 10 × 10 cm auf Edelstahl etwa 3–7 Minuten. Tieferes Relief braucht wiederholte Durchgänge."
+    },
+    {
+      "question": "GT 60W MOPA oder GT 100W MOPA?",
+      "answer": "Mit 4.699,99 $ (Monport, Oktober 2026) kostet der 60W etwa 1.900 $ weniger als der GT 100W (6.600 $ Vorbestellung). Beide teilen sich Pulsbereich, Farbfähigkeit und das Feld von 175 × 175 mm. Wählen Sie den 100W, wenn tiefe Gravur (0,15 mm angegeben gegenüber 0,10 mm) oder der Schneiddurchsatz Ihr Geld verdient; für Farbe, Kunststoffe und schwarze Markierung genügt der 60W."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~3–7 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 3.600 $ bis 4.950 $ je nach Faserlaser mit manuellem Fokus oder MOPA mit Autofokus"
+  },
+  "images": [
+    {
+      "alt": "Monport GT 60W MOPA Fiber, Faserlasergravierer: Monport"
+    },
+    {
+      "alt": "Monport GT 60W MOPA Fiber, Faserlasergravierer: Monport"
+    },
+    {
+      "alt": "Monport GT 60W MOPA Fiber, Faserlasergravierer: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Monport GT MOPA Fiber 60W passt zu Betrieben, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne eine CO₂-Station zu haben. Eine solide Tischlösung für Schmuck, Anhänger und Kleinserien.",
+    "limitations": "Lassen Sie ihn aus, wenn Holz, Leder oder gegossenes Acryl Ihr Geld verdienen. Tiefes Schneiden von Metall und große Industrieplatten brauchen oft mehr Faserlaser-Reserve (100W) oder eine andere Maschinenklasse."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Einstieg in die Farbmarkierung",
+      "body": "Der GT 60W ist der günstigste GT mit MOPA-Quelle. Einstellbare Pulse von 2–500 ns eröffnen Farbe auf Edelstahl, weiße oder schwarze Markierungen auf eloxiertem Aluminium und schonenderes Markieren von Kunststoffen."
+    },
+    {
+      "title": "Breiter Frequenzbereich",
+      "body": "1–3.000 kHz, gegenüber 20–80 kHz beim GT 50W. Hohe Frequenzen mit kurzen Pulsen ergeben glatte Oberflächen; niedrigere Frequenzen mit längeren Pulsen begünstigen die Tiefe."
+    }
+  ]
+}

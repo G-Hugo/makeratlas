@@ -1,0 +1,74 @@
+{
+  "tagline": "Acmer S1 im Taschenformat: ultratragbarer Diodenlaser für winzige Projekte",
+  "tldr": "Der Acmer S1 ist ein tragbarer Mini-Gravierer (Varianten mit 2,5–6 W) für Stempel, kleine Geschenke und unterwegs. Keine Werkstattmaschine: Er ergänzt einen größeren Laser, statt ihn zu ersetzen.",
+  "mainObjective": "Tragbares Mikrogravieren für kleine Objekte und zum Lernen",
+  "primaryUse": "Tragbarer Mikrogravierer für kleine Personalisierungen.",
+  "beginnerNotes": "Der S1 ist ein Mini-Gravierer für kleine Objekte: Stempel, Anhänger, kleine Geschenke aus Holz oder Leder, und er passt in eine Tasche. Mit einer Arbeitsfläche von 130 × 130 mm und einem Schneiden, das auf Papier und dünnes Holz beschränkt ist, ergänzt er einen größeren Laser, statt ihn zu ersetzen. Wenn Sie schneiden oder Schilder anfertigen möchten, planen Sie stattdessen einen Diodenlaser in Normalgröße ein. Auch bei dieser Größe ist der Strahl offen: Tragen Sie eine Laserschutzbrille und arbeiten Sie in einem belüfteten Raum.",
+  "proTips": "Fahren Sie zuerst Tests an Reststücken. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Tragbar",
+    "Kleine Geschenke",
+    "Stempel",
+    "Reisen",
+    "Projekte mit Kindern (unter Aufsicht)"
+  ],
+  "pros": [
+    "6 W beim Acmer S1: Schwerpunkt Gravur: Fotofüllungen und Leder bei mittleren Geschwindigkeiten",
+    "Offener Rahmen: Planen Sie von Anfang an Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz ein",
+    "Software im Profil: Testen Sie Ihren Workflow an Reststücken, bevor Sie in Produktion gehen"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dicke Produktionsschnitte sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Leistung in der Auflistung, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier",
+      "Kunststoff"
+    ],
+    "cut": [
+      "Papier",
+      "Dünnes Holz"
+    ],
+    "cannot": [
+      "Große Schilder",
+      "Dicke Schnitte",
+      "Produktionsarbeit"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Acmer-Shop, Okt. 2026: 169 $ für das 6W (Listenpreis 249 $); das 2,5W kostet 109 $ und das 3,5W 129 $"
+  },
+  "images": [
+    {
+      "alt": "Acmer S1 6W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer S1 6W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer S1 6W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer S1 6W Lasergravierer: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Acmer S1 6W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Verzichten Sie darauf, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

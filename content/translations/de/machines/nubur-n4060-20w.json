@@ -1,0 +1,64 @@
+{
+  "tagline": "20 W Großformat-Diodenlaser mit offenem Rahmen: große Fläche zum kleinen Preis",
+  "tldr": "Der Nubur N4060 20 W ist die 20-W-Variante der NuBur-N4060-Reihe. Der NuBur N4060 setzt auf eine große Arbeitsfläche zu einem günstigen Preis. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von zusammengerechneten Wattangaben aus.",
+  "mainObjective": "Vielseitiges Hobby-Gravieren mit solidem Schneiden von typischem Lindenholz mit 3–6 mm",
+  "primaryUse": "Großformat-Diodenlaser mit offenem Rahmen für übergroße Holzgravuren und leichtes Schneiden.",
+  "beginnerNotes": "Wählen Sie 20 W, wenn das zu Ihren typischen Aufträgen passt. Vergleichen Sie vor der Bestellung Schnitttiefe und Preis mit den anderen Leistungsvarianten dieser Produktreihe.",
+  "proTips": "Richten Sie den Rahmen rechtwinklig aus und versteifen Sie ihn vor großen Aufträgen. Machen Sie einen Kreuzschraffur-Test auf der gesamten Arbeitsfläche.",
+  "bestFor": [
+    "Große Gravuren",
+    "Schilderplatten",
+    "Große Fläche zum kleinen Preis",
+    "Holzkunst"
+  ],
+  "pros": [
+    "Sehr große Arbeitsfläche für den Preis",
+    "Gut für übergroße Gravuren",
+    "LightBurn-Unterstützung",
+    "Starke Preis-Leistung für Schilder-Hobbyisten"
+  ],
+  "cons": [
+    "Große Rahmen müssen sorgfältig rechtwinklig ausgerichtet werden",
+    "Offener Rahmen: Sicherheit beachten",
+    "Kleinere Community",
+    "Die Angabe 40 W kann die optische Leistung übersteigen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Präzision auf der ganzen Fläche ohne Feinabstimmung",
+      "Schnitttiefe eines CO₂-Lasers"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "20-W-Lasermodul: Variante vor dem Kauf prüfen"
+  },
+  "images": [
+    {
+      "alt": "NuBur N4060 Lasergravierer von NuBur"
+    }
+  ]
+}

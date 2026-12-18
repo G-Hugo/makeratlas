@@ -1,0 +1,106 @@
+{
+  "tagline": "20-W-Premium-Diodenlaser mit offenem Rahmen, ausgelegt auf Geschwindigkeit und feine Gravurdetails",
+  "tldr": "Der Algolaser Alpha MK2 20W ist die 20-W-Variante der Algolaser-Alpha-MK2-Reihe. Algolaser richtet sich an Maker, die schnelleres Gravieren und eine engere Spotkontrolle als bei typischen Budget-Dioden wünschen. Prüfen Sie die optische Leistung in der Auflistung: Gehen Sie nicht von zusammengerechneten Watt-Angaben im Marketing aus.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · Algolaser Alpha MK2",
+  "beginnerNotes": "Dieses Profil ist die 20-W-Variante des Algolaser Alpha MK2. Lesen Sie oben den Kurz-gesagt-Abschnitt und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Nutzen Sie Air Assist zum Schneiden und eine niedrigere Scangeschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mittlerer Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Spitzenvariante, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gravieren & Schneiden gemischt",
+    "Nebengewerbe als Hobby",
+    "Schilder & Boxen",
+    "Geschenke in kleinen Serien"
+  ],
+  "pros": [
+    "Die Einstellungen von Algolaser schneiden 8 mm Lindenholz-Sperrholz mit 200 mm/min und 12 mm mit 100 mm/min, jeweils in einem Durchgang",
+    "Schwarzes Acryl bis 8 mm in einem Durchgang (100 mm/min)",
+    "Günstigster Alpha MK2: 579 $ nur als Maschine, 729 $ im Basic-Set (Oktober 2026)"
+  ],
+  "cons": [
+    "Der Spot weitet sich bei voller Leistung auf 0,16 × 0,14 mm (0,06 × 0,05 mm bei 3 %): Schneiden und feines Gravieren erfordern unterschiedliche Fokus-Gewohnheiten",
+    "13–15 mm Sperrholz braucht 2 Durchgänge, wo der 40W bei einem bleibt: Vergleichen Sie beide, wenn dickes Material geplant ist",
+    "Offener Rahmen: Dämpfe und Augenschutz liegen bei Ihnen, es sei denn, Sie ergänzen das Smart-Gehäuse von Algolaser (Bundle für 929 $)"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Schilderproduktion mit CO₂",
+      "Dicke Acrylplatten"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Alpha MK2 20W in einem Durchgang schneiden?",
+      "answer": "Die Materialeinstellungen von Algolaser nennen Lindenholz-Sperrholz mit 700 mm/min (3 mm), 300 mm/min (5–6 mm), 200 mm/min (8 mm) und 100 mm/min (10–12 mm), jeweils in einem Durchgang bei 100 % Leistung; 13–15 mm brauchen 2 Durchgänge. Schwarzes Acryl: 5–8 mm in einem Durchgang mit 100 mm/min, 10 mm in 2 Durchgängen."
+    },
+    {
+      "question": "Wie viel kostet der Alpha MK2 20W im Vergleich zum 40W?",
+      "answer": "Im Shop von Algolaser im Oktober 2026: 579 $ nur als Maschine, 729 $ Basic-Set, 809 $ Pro-Set und 919 $ Safe-Set für den 20W, gegenüber 999 $ nur als Maschine und 1.149 $ Basic-Set für den 40W. Das ist ein Abstand von rund 420 $ bei der reinen Maschine. Das Bundle des 20W mit Smart-Gehäuse kostete 929 $."
+    },
+    {
+      "question": "20W oder 40W: was passt zu einem Nebengewerbe?",
+      "answer": "Der 20W deckt die meisten Nebengewerbe ab, die Sperrholz bis 8–12 mm schneiden und täglich gravieren. Der 40W verdient seine zusätzlichen 420 $ vor allem beim Durchsatz: 3 mm Sperrholz mit 750 gegenüber 700 mm/min liegt nah beieinander, aber 8 mm läuft mit 350 gegenüber 200 mm/min, und 15 mm bleibt ein einziger Durchgang. Wählen Sie den 40W, wenn lange Schneidaufträge Ihre Woche füllen."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~9–14 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–9 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "20-W-Optikmodul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "Algolaser Alpha MK2 20W Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 20W Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 20W Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 20W Lasergravierer: Algolaser"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Algolaser Alpha MK2 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Upgrade-Weg zum 40W, wenn das Schneiden überhandnimmt. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder bei schwerer Produktion in dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "12 mm Sperrholz in einem Durchgang",
+      "body": "Die eigenen Einstellungen von Algolaser schneiden mit dem 20-W-Modul 10–12 mm Lindenholz-Sperrholz in einem einzigen Durchgang mit 100 mm/min."
+    },
+    {
+      "title": "Fein bei niedriger Leistung",
+      "body": "Algolaser gibt bei 3 % Leistung einen Spot von 0,06 × 0,05 mm an, der leichte Fotogravuren detailreich hält, während die volle Leistung das Schneiden übernimmt."
+    },
+    {
+      "title": "Ausgewogener Preis",
+      "body": "579 $ nur als Maschine im Oktober 2026, rund 420 $ weniger als der 40W bei gleicher Software und gleichem Zubehör-Ökosystem."
+    }
+  ]
+}

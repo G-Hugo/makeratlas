@@ -1,0 +1,107 @@
+{
+  "tagline": "Der Schneid-Ray7: ein 40-W-Diodenlaser für dickes Holz und dunkles Acryl auf einem schnellen offenen Rahmen",
+  "tldr": "Der Ray7 40W ist die Spitze der neuen Serie mit offenem Rahmen von Longer: 669,99 $ im Shop von Longer im Oktober 2026, 10 $ weniger als das Basic-Set des Ray5 40W. Nach unserer Schätzung schneidet er ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in etwa 4–7 min und bewältigt 10–15 mm Lindenholz in einem Durchgang mit Air Assist, mit 600 mm/s auf einem Arbeitstisch von 405 × 400 mm. Der Preis dafür ist der breiteste Spot der Serie mit 0,10 × 0,15 mm und eine separat verkaufte Luftpumpe.",
+  "mainObjective": "Schnelles Schneiden von dickem Sperrholz, Schildern und dunklem Acryl auf einem offenen Rahmen für ein Nebengewerbe",
+  "primaryUse": "40-W-Modul · Longer Ray7",
+  "beginnerNotes": "Dieses Profil ist die 40-W-Version des Longer Ray7. Wählen Sie sie, wenn das Schneiden von Sperrholz, Schildern und dunklem Acryl die Hauptaufgabe ist. Vergleichen Sie die anderen Ray7-Versionen über die Schaltflächen oben, wenn Sie meistens gravieren: Die kleineren Module haben feinere Spots und kosten viel weniger. Planen Sie bei dieser Version Budget für die Luftpumpe und einen Rauchabsauger ein.",
+  "proTips": "Schneiden Sie mit 40 W nie ohne Air Assist: Er hält die Linse sauber und die Kanten hell. Nutzen Sie bei Material ab 10 mm mehrere schnelle Durchgänge statt eines langsamen, um Verkohlung zu begrenzen. Senken Sie die Leistung für Fotos und kleine Schrift deutlich unter 50 %, denn der breite Spot verwischt sonst Details.",
+  "bestFor": [
+    "Schnitte in dickem Holz",
+    "Serien im Nebengewerbe",
+    "Große Schilder",
+    "Dunkles Acryl"
+  ],
+  "pros": [
+    "Schneidet nach unserer Schätzung 10–15 mm Lindenholz in einem Durchgang mit Air Assist, die tiefsten Schnitte der Ray7-Serie",
+    "Der Schnellste der Serie: nach unserer Schätzung etwa 4–7 min für ein Quadrat aus 3 mm Lindenholz und 8–12 min für ein Foto von 10 × 10 cm",
+    "669,99 $ im Oktober 2026, knapp unter dem Basic-Set des Ray5 40W, für einen schnelleren, steiferen Rahmen"
+  ],
+  "cons": [
+    "Breitester Spot der Serie mit 0,10 × 0,15 mm laut Longer: nicht die beste Wahl für feine Fotos",
+    "Die Luftpumpe ist selbst bei dieser auf das Schneiden ausgelegten Version optional",
+    "Das Rauchaufkommen bei 40 W macht Absaugung oder ein Gehäuse in Innenräumen nahezu zur Pflicht"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Glas & Fliese (mit Vorsicht)",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "Lindenholz 10–15 mm in einem Durchgang mit Luft (unsere Schätzung)",
+      "Sperrholz 6–8 mm",
+      "Dunkles Acryl ~5–8 mm",
+      "MDF ~5 mm",
+      "Leder & Filz"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Markieren von blankem Metall",
+      "Feine Fotodetails bei voller Leistung",
+      "Produktion mit CO₂-Geschwindigkeit"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Ray7 40W schneiden?",
+      "answer": "Longer veröffentlicht keine Werte für einen Durchgang beim Ray7 mit offenem Rahmen; für den geschlossenen Ray7S, der dieselben Leistungsstufen nutzt, zeigt es Schnitte von 30 mm Lindenholz und 35 mm schwarzem Acryl, ohne die Zahl der Durchgänge zu nennen. Nach unserer Schätzung schneidet der Ray7 40W 10–15 mm Lindenholz in einem Durchgang mit Air Assist."
+    },
+    {
+      "question": "Ray7 40W oder Ray5 40W?",
+      "answer": "Im Shop von Longer kostet der Ray7 40W im Oktober 2026 669,99 $ gegenüber 679,99 $ für das Basic-Set des Ray5 40W. Der Ray7 ist schneller (600 mm/s) mit etwas größerem Arbeitstisch und WLAN; der Ray5 40W hat einen Touchscreen, 8-Strahl-Kompression und unabhängige Tests im Rücken."
+    },
+    {
+      "question": "Ray7 40W oder Ray7S 40W?",
+      "answer": "Der geschlossene Ray7S 40W kostet 849,99 $, also 180 $ mehr, enthält die Luftpumpe und ergänzt ein Gehäuse der Laserklasse 1 und die Klipper-Firmware, doch sein Arbeitstisch schrumpft auf 305 × 300 mm. Nehmen Sie den offenen Ray7 40W für größere Platten, den Ray7S, wenn Sicherheit und Rauchbegrenzung an erster Stelle stehen."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–12 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 669,99 $ (Listenpreis 899,99 $)"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray7 40W Lasergravierer mit offenem Rahmen, gezeigt mit der optionalen Drehachse: Longer"
+    },
+    {
+      "alt": "Longer Ray7 Rahmen mit Lasermodul und Steuerbox: Longer"
+    },
+    {
+      "alt": "Arbeitsfläche des Longer Ray7 von 405 × 410 mm: Longer"
+    },
+    {
+      "alt": "Steuerbox des Longer Ray7 mit Not-Aus, USB- und TF-Karten-Anschlüssen: Longer"
+    },
+    {
+      "alt": "Funktionsübersicht des Longer Ray7: 36.000 mm/min, Sicherheitsfunktionen und die vier Lasermodule: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray7 40W bringt ernstzunehmende Diodenschneidleistung auf den neuen Rahmen von Longer: dickes Sperrholz und dunkles Acryl in weniger Durchgängen, Gravur mit 600 mm/s und ein Arbeitstisch von 405 × 400 mm, für weniger Geld als der Ray5 40W, dessen Nachfolger er ist.",
+    "limitations": "Der breite Spot von 0,10 × 0,15 mm ist ein Kompromiss für feines Gravieren, und der offene Rahmen verlangt bei dieser Leistung Laserschutzbrille, starke Absaugung und eine feuersichere Umgebung. Transparentes Acryl und blankes Metall bleiben außer Reichweite. Der Ray7 ist neu, es gibt noch keine unabhängigen Schneidtests."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Tiefste Schnitte des Ray7",
+      "body": "Nach unserer Schätzung 10–15 mm Lindenholz in einem Durchgang mit Air Assist und ein Quadrat aus 3 mm Lindenholz in etwa 4–7 min."
+    },
+    {
+      "title": "Unter dem Preis des Ray5 40W",
+      "body": "669,99 $ im Oktober 2026, gegenüber 679,99 $ für das Basic-Set des Ray5 40W, mit schnellerer Bewegung von 600 mm/s."
+    }
+  ]
+}

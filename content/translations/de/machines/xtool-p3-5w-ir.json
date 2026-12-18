@@ -1,0 +1,104 @@
+{
+  "tagline": "5-W-IR-Kopf mit 1064 nm auf dem P3-Chassis: Metallmarkierung ohne separate Faserlaser-Box",
+  "tldr": "Das optionale IR-Modul des P3 ergänzt Markierungen mit 5 W und 1064 nm auf Edelstahl, Aluminium und vielen Kunststoffen und behält dabei dasselbe 80-W-CO₂-Gehäuse, dieselbe Automatisierung und denselben Software-Stack. Kaufen Sie es, wenn Metallaufträge regelmäßigen Umsatz bringen: kein Ersatz für die CO₂-Röhre.",
+  "mainObjective": "Markieren von blankem Metall und Kunststoff auf der P3-Plattform ohne zweite Maschine",
+  "primaryUse": "Optionales Markiermodul mit 1064 nm für P3-Besitzer, die auf dem CO₂-Flaggschiff-Chassis wiederholbare Metallarbeiten brauchen.",
+  "beginnerNotes": "Dieses Profil beschreibt die 5-W-Variante des xTool P3 IR. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Module über die Schaltflächen.",
+  "proTips": "Fahren Sie Parameterbibliotheken für Edelstahl zuerst an Resten. Halten Sie CO₂- und IR-Aufträge als getrennte Materialvoreinstellungen: Der Wechsel der Köpfe kostet Stillstandszeit.",
+  "bestFor": [
+    "Feine Gravuren",
+    "Foto- und Logoarbeiten",
+    "Geschenke und Untersetzer",
+    "Erste Maschine"
+  ],
+  "pros": [
+    "Markieren von blankem Metall auf dem P3-Arbeitstisch, ohne eine zweite Maschine zu kaufen",
+    "Feiner Spot (etwa 0,03 mm) für kleine Schrift und Seriennummern auf Edelstahl",
+    "Nutzt dieselben Kameras, dieselbe Software und dasselbe Gehäuse wie die CO₂-Aufträge"
+  ],
+  "cons": [
+    "Erfordert die CO₂-Basis des P3: allein nicht nutzbar",
+    "Nur Markieren: kein Schneiden, und tiefes Gravieren ist im Vergleich zu einem Faser-Galvo langsam",
+    "Kostet je nach Bundle etwa 1.299 $ bis 1.899 $ mehr"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Titan (leicht)",
+      "Schwarze Kunststoffe",
+      "Einige beschichtete Metalle"
+    ],
+    "cut": [],
+    "cannot": [
+      "Acrylproduktion in dicken Stärken (CO₂-Modul nutzen)",
+      "Schneiden von Holz",
+      "Tiefe Gravur in Edelstahl auf Faserlaser-Niveau bei Galvo-Geschwindigkeit",
+      "Einsatz ohne die P3-Basismaschine"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was markiert das IR-Modul des P3?",
+      "answer": "Blanken Edelstahl, Aluminium, Messing und viele technische Kunststoffe, mit einer Quelle von 1064 nm und einem Spot von etwa 0,03 mm in unseren Daten. Es markiert; es schneidet weder Holz noch Acryl, das bleibt Aufgabe der CO₂-Röhre."
+    },
+    {
+      "question": "Lohnen sich 1.299 $ bis 1.899 $ zusätzlich zu einem P3 für das IR-Modul?",
+      "answer": "Es zahlt sich aus, wenn Sie regelmäßig Metallartikel verkaufen: Becher, Anhänger, Werkzeuge, Visitenkarten. Ein Logo auf einer Edelstahlkarte dauert in unserem Benchmark etwa 4–8 min. Für gelegentliche Metallaufträge kann Markierspray mit der CO₂-Röhre oder ein kleiner eigener Fasermarkierer weniger kosten."
+    },
+    {
+      "question": "IR-Modul oder ein separater Faserlaser?",
+      "answer": "Ein eigener Faser-Galvo markiert deutlich schneller und tiefer. Der Vorteil des IR-Moduls ist der große Arbeitstisch des P3, die Kameras und der einheitliche Software-Workflow: gut für große flache Teile und gemischte Aufträge, weniger für tiefe Metallgravur in hohen Stückzahlen."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Optionales Infrarotmodul mit 5 W (1064 nm)",
+    "description": "Die Basismaschine ist ein 80-W-CO₂-Laser. Ergänzen Sie das IR-Modul zum Markieren von blankem Metall und Kunststoff ohne separaten Faser-Gravierer.",
+    "options": [
+      {
+        "label": "80-W-CO₂"
+      },
+      {
+        "label": "5 W IR"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Logo auf einer Edelstahlkarte",
+        "time": "~4–8 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "IR-Modul einzeln erhältlich; erfordert die CO₂-Basis des P3"
+  },
+  "images": [
+    {
+      "alt": "xTool P3 mit IR-Modul: xTool"
+    },
+    {
+      "alt": "xTool P3 mit IR-Modul: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 5-W-IR-Modul des xTool P3 IR ist richtig, wenn Sie überwiegend Holz, Leder und Schiefer gravieren und nicht für Schneidleistung zahlen sollten, die Sie nicht wöchentlich nutzen. Gleiches Chassis, später Upgrade möglich.",
+    "limitations": "Verzichten Sie auf dieses Modul, wenn Sie täglich Material ab 4 mm schneiden: Öffnen Sie das Profil mit 80 W. Gegossenes Acryl und blankes Metall ohne Spray bleiben mit Dioden frustrierend."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Blankes Metall auf einer CO₂-Maschine",
+      "body": "Das Modul mit 1064 nm markiert Edelstahl, Aluminium und Messing, die die CO₂-Röhre ohne Spray nicht anrühren kann, auf demselben Arbeitstisch von 915 × 458 mm."
+    },
+    {
+      "title": "Eine Maschine, ein Workflow",
+      "body": "Metall- und Nichtmetall-Aufträge teilen sich Kameras, Gehäuse und Software des P3, was gemischte Aufträge vereinfacht."
+    }
+  ]
+}

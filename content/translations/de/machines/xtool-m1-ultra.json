@@ -1,0 +1,77 @@
+{
+  "tagline": "Laser + Klingenplotter in einem: einzigartiger Hybrid für Bastler und Aufkleber-Hersteller",
+  "tldr": "Der M1 Ultra kombiniert einen Diodenlaser mit einem digitalen Klingenplotter (wie ein Cricut auf Steroiden). Schneiden Sie Vinyl, Papier und Stoff mit der Klinge; gravieren Sie Holz und Leder mit dem Laser. Eine Nische, aber stark, wenn Ihr Workflow beides mischt: die falsche Wahl, wenn Sie nur Laserschneiden wollen.",
+  "mainObjective": "Schneiden von Vinyl und Papier plus leichtes Lasergravieren in einer Maschine",
+  "primaryUse": "Hybride Bastelmaschine für Vinyl-Aufkleber, Papierwaren und leichte Laser-Personalisierung in einem Workflow.",
+  "beginnerNotes": "Der M1 Ultra wird nicht mehr neu verkauft. Er verbindet einen Laser mit einem Klingenplotter: Die Klinge schneidet Vinyl, Papier und Stoff, der Laser graviert Holz und Leder und schneidet dünnes Lindenholz. Diese Mischung ist sein ganzer Sinn: Wenn Sie nur Laserarbeit wollen, erledigt ein einfacher Diodenlaser sie besser und günstiger. Prüfen Sie gebraucht, ob Klinge und Lasermodule vollständig dabei sind und funktionieren, und zahlen Sie deutlich weniger als den letzten Neupreis.",
+  "proTips": "Nutzen Sie die Klinge für alles aus Vinyl und Papier: Mit dem Laser verkohlte Kanten an Papier wirken amateurhaft. Nutzen Sie den Laser für die Personalisierung von Holz und Leder. Der Rotationsaufsatz als Zubehör erweitert die Arbeit an Bechern mit dem Lasermodul.",
+  "bestFor": [
+    "Aufkleber-Hersteller",
+    "Bastler",
+    "Vinyl und Papier",
+    "Mixed Media"
+  ],
+  "pros": [
+    "10 W beim xTool M1 Ultra: Gravurschwerpunkt: Fotofüllungen und Leder bei mäßiger Geschwindigkeit",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Resten"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Eloxiertes Aluminium",
+      "Schiefer"
+    ],
+    "cut": [
+      "Vinyl",
+      "Papier",
+      "Karton",
+      "Stoff (Klinge)",
+      "Dünnes Lindenholz (Laser)"
+    ],
+    "cannot": [
+      "Laserschneiden von dickem Acryl",
+      "Blankes Metall",
+      "Produktion auf CO₂-Niveau",
+      "Tiefe Laserschnitte"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ist der M1 Ultra ein Laserschneider?",
+      "answer": "Teilweise. Das Lasermodul ist eine 10-W-Diode: gut zum Gravieren und für dünne Schnitte, nicht für die Produktion von Acrylschildern. Der Klingenplotter ist das Unterscheidungsmerkmal für Vinyl und Papier."
+    },
+    {
+      "question": "M1 Ultra oder Cricut + separater Laser?",
+      "answer": "Der M1 Ultra spart Platz und einen Software-Stack. Getrennte Maschinen geben Ihnen einen stärkeren Laser (D1 Pro) plus einen eigenen Cricut. Entscheiden Sie zwischen integriertem Komfort und dem besten Laser seiner Klasse."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~10–14 min"
+      },
+      "cutExample": {
+        "description": "Vinylschnitt (Klinge, nicht Laser)",
+        "time": "Nur Klinge (~2 min Vinyl)"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "xTool M1 Ultra Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der xTool M1 Ultra 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen offenen Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie bereits Schnitte ab 4 mm in der Produktion anbieten. Nicht geeignet für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

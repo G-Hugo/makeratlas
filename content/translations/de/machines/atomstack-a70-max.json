@@ -1,0 +1,99 @@
+{
+  "tagline": "70–77-W-Diodenlaser mit CoS-Gehäuse: das Atomstack-Flaggschiff zum Schneiden mit 850 × 800 mm",
+  "tldr": "Der AtomStack A70 Max bringt 70–77 W komprimierte Diodenleistung auf einen Rahmen von 850 × 800 mm mit Autofokus, Touchscreen und der Angabe, 25 mm Holz in einem Durchgang zu schneiden. Ein beliebter Upgrade-Weg 2024–2025 für Maker, die dem A40 Pro entwachsen: weiterhin offener Rahmen, nicht geschlossen.",
+  "mainObjective": "Maximale Atomstack-Diodenleistung für große Platten und tiefe Holzschnitte",
+  "primaryUse": "Großformatiger Hochleistungs-Diodenlaser für produktionsnahes Schneiden von Holz und Acryl sowie detailreiches Gravieren.",
+  "beginnerNotes": "Der Rahmen beansprucht etwa 1056 × 1168 mm Stellfläche, mehr, als die Arbeitsfläche vermuten lässt: Messen Sie zuerst Ihren Arbeitsplatz aus. Offener Rahmen: Tragen Sie die mitgelieferte Brille, ergänzen Sie eine Abluft und führen Sie Ihre ersten Gravurtests im 35-W-Modus durch.",
+  "proTips": "Schneiden Sie im 70-W-Modus; gravieren Sie Fotos im 35-W-Modus, der den kleineren Spot hat (0,08 × 0,12 mm gegenüber 0,12 × 0,18 mm). Die dicksten Ein-Durchgang-Schnitte von Atomstack sind Bestwerte: Nennen Sie Kunden Zeiten und Preise aus Ihren eigenen Tests an Restmaterial.",
+  "bestFor": [
+    "Große Schilder",
+    "Tiefe Holzschnitte",
+    "Atomstack-Ökosystem",
+    "CO₂-Alternative"
+  ],
+  "pros": [
+    "Größte Schneidreserve der Baureihe: in den Benchmarks etwa 28 mm Lindenholz-Material",
+    "Ein Knopf schaltet denselben Kopf zwischen 70 W zum Schneiden und 35 W für feineres Gravieren um: kein Modul zu wechseln",
+    "Großer Arbeitstisch von 850 × 800 mm mit Autofokus per Tastendruck, Touchscreen-Steuerung und integriertem Air Assist"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "304-Edelstahl (Spiegel, abhängig von den Einstellungen)",
+      "Glas",
+      "Keramik",
+      "Acryl (dunkel)"
+    ],
+    "cut": [
+      "25–28 mm Holz (laut Hersteller)",
+      "26 mm Acryl (laut Hersteller)",
+      "Dünnes Stahlblech",
+      "Lindenholz"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Kompakte Wohnungen ohne Belüftung",
+      "Echte Tiefe eines Faserlasers in Metall"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie groß ist der AtomStack A70 Max?",
+      "answer": "850 × 800 mm Arbeitsfläche in einem Rahmen von etwa 1056 × 1168 × 230 mm, laut Datenblatt von Atomstack. Atomstack verkauft ihn auch mit Gehäuse (Bundle für 2.329 $ im November 2026)."
+    },
+    {
+      "question": "Ist der A70 Max ein 70-W- oder ein 35-W-Gerät?",
+      "answer": "Beides, mit einem Kopf, der per Knopfdruck umgeschaltet wird: 70 W (Nennwert 70–77 W) zum Schneiden, 35 W (35–39 W) mit kleinerem Spot für detailreiches Gravieren."
+    },
+    {
+      "question": "Wie dick kann der A70 Max schneiden?",
+      "answer": "Atomstack gibt etwa 25 mm Holz in einem Durchgang und 26 mm dunkles Acryl an. Betrachten Sie das als Bestwerte; unser Benchmark schneidet 3–6 mm Holz bei 10–20 mm/s. Transparentes Acryl bleibt außer Reichweite, wie bei jeder blauen Diode."
+    },
+    {
+      "question": "Was kostet der A70 Max?",
+      "answer": "Im US-Shop von Atomstack im November 2026: 1.519 $ nur die Maschine während des Feiertagsangebots (sonst 1.639 $ mit dem Basic Bundle), 1.839 $ für das Pro Bundle und 2.329 $ für das Enclosure Bundle."
+    },
+    {
+      "question": "A70 Max oder Sculpfun S70 Max?",
+      "answer": "Dieselbe 70-W-Diodenklasse und ein ähnlicher Arbeitstisch (830 × 800 mm beim Sculpfun). Der A70 Max bringt den 35-W-Gravurmodus, Autofokus und einen Touchscreen mit; vergleichen Sie die aktuellen Preise, da beide Marken häufig Aktionen haben."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~5–8 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~2–4 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Atomstack-Shop, Okt. 2026: 1.639 $ bis 3.029 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "AtomStack A70 Max Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A70 Max Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A70 Max Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A70 Max Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der AtomStack A70 Max 70W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als schwächere Varianten derselben Baureihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Sehr feine Fotoarbeiten können mit einer auf Gravur ausgelegten Variante besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen in Ihrer Verantwortung."
+  }
+}

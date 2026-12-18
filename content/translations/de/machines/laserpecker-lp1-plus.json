@@ -1,0 +1,59 @@
+{
+  "tagline": "LaserPecker LP1 Plus: Taschengravierer eine Stufe über dem LP1 Pro",
+  "tldr": "Der LaserPecker LP1 Plus liegt in der Taschenserie zwischen LP1 Pro und LP2: weiterhin ultrakompakt und App-orientiert, für Gravuren im Schmuckformat und auf Reisen statt für Plattenware.",
+  "mainObjective": "Kompakter LaserPecker für maximale Mobilität",
+  "primaryUse": "Gravieren im Taschenformat und Lernen mit LaserPecker.",
+  "beginnerNotes": "Der LP1 Plus ist ein Taschengravierer: ein kleines Modul auf einem Ständer, gesteuert per Bluetooth über eine Smartphone-App. Mit 0,6 W markiert er Holz, Leder und Papier an der Oberfläche und schneidet nicht. Er eignet sich zum Personalisieren kleiner Gegenstände, zu Hause oder am Marktstand. Wenn Sie schneiden oder Teile größer als 100 × 100 mm gravieren wollen, kostet ein 10-W-Diodenlaser mit offenem Rahmen etwa dasselbe. Tragen Sie eine Laserschutzbrille: Der Strahl ist nicht eingehaust.",
+  "proTips": "Machen Sie zuerst Tests an Abfallmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeaussagen.",
+  "bestFor": [
+    "Reisen",
+    "Schmuckformat",
+    "Geschenke für Einsteiger"
+  ],
+  "pros": [
+    "0,6 W (405 nm) beim LaserPecker LP1 Plus: Oberflächengravur auf Holz, Leder und Papier, kein Schneiden",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Arbeitsfläche 100 × 100 mm: Prüfen Sie, ob Ihre üblichen Auftragsgrößen passen"
+  ],
+  "cons": [
+    "Transparentes Gussacryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Wattzahl im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Kunststoff",
+      "Einige Metalle (beschichtet)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Große Arbeiten",
+      "Schneiden in der Produktion"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Schneiden",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller LaserPecker-US-Shop, Okt. 2026: 219 $ bis 379 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "LaserPecker LP1 Plus Lasergravierer: LaserPecker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der LaserPecker LP1 Plus (0,6 W) eignet sich für Maker, die unterwegs kleine Geschenke, Anhänger und Fotos personalisieren. Taschenformat und Betrieb mit Powerbank sind der Kern.",
+    "limitations": "Er schneidet nicht: 0,6 W reichen nur für Oberflächenmarkierungen. Nicht für Acryl, blankes Metall ohne Spray oder die Produktion."
+  }
+}

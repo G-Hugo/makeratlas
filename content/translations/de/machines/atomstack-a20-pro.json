@@ -1,0 +1,76 @@
+{
+  "tagline": "Atomstack der mittleren Klasse mit verdichtetem Strahl: der Sweet Spot zwischen A5 und A40",
+  "tldr": "Der A20 Pro liegt im Sortiment von Atomstack zwischen dem günstigen A5 und dem Flaggschiff A40. Starke Gravurdetails mit einem steiferen Rahmen als bei den Einstiegsmodellen. Ein vernünftiger Upgrade-Weg, wenn sich der A5 langsam anfühlt, der A40 aber das Budget sprengt.",
+  "mainObjective": "Atomstack der mittleren Klasse für detailreiches Gravieren und zuverlässiges Schneiden von dünnem Holz",
+  "primaryUse": "Atomstack der mittleren Klasse mit offenem Rahmen für detailreiches Gravieren und mäßiges Schneiden von dünnem Holz.",
+  "beginnerNotes": "Der A20 Pro wird nicht mehr neu verkauft: Atomstack hat ihn durch den A20 Pro V2 ersetzt. Kaufen Sie ihn gebraucht nur mit deutlichem Preisnachlass gegenüber dem V2, fragen Sie nach der bisherigen Nutzung und prüfen Sie die Schutzlinse. Er graviert gut und schneidet 3 bis 6 mm Lindenholz in mehreren Durchgängen; ein Air-Assist-Set wie das F60 von Atomstack macht beim Schneiden einen sichtbaren Unterschied. Der Rahmen ist offen: Laserschutzbrille und Abluft von Anfang an.",
+  "proTips": "Das Air-Assist-Set F60 von Atomstack lohnt sich, bevor Sie die Schneidtiefe ausreizen: Die Verkohlung sinkt bei 5–6 mm Lindenholz deutlich.",
+  "bestFor": [
+    "Gravieren & Schneiden gemischt",
+    "Nebengewerbe als Hobby",
+    "Schilder & Boxen",
+    "Geschenke in kleinen Serien"
+  ],
+  "pros": [
+    "Alltägliche Mischung aus Gravieren und leichtem Schneiden: typisch 6 mm Lindenholz in mehreren Durchgängen",
+    "Offener Rahmen: Planen Sie von Anfang an Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz ein",
+    "Software im Profil: Testen Sie Ihren Workflow an Reststücken, bevor Sie in Produktion gehen"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dicke Produktionsschnitte sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Leistung in der Auflistung, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz 3–6 mm",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Dickes Hartholz zuverlässig",
+      "Blankes Metall",
+      "Schilderproduktion mit CO₂"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~10–14 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–8 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Wird nicht mehr neu verkauft (Okt. 2026); letzter bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "Atomstack A20 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A20 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A20 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A20 Pro Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Atomstack A20 Pro 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder bei schwerer Produktion in dickem Material."
+  }
+}

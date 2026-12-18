@@ -1,0 +1,85 @@
+{
+  "tagline": "Extrem tragbarer Laser zum Gravieren unterwegs und für kleine Geschenke",
+  "tldr": "Ein kompakter, faltbarer Diodenlaser, ausgelegt auf Mobilität: Märkte, Events und Schreibtischgeschenke. Im Pro-Modell mit zwei Laserquellen. Keine Produktionsmaschine für die Werkstatt, aber unschlagbar, wenn man ihn in die Tasche wirft und vor Ort graviert.",
+  "mainObjective": "Mobiles Gravieren vor Ort für Events und kleine Gegenstände",
+  "primaryUse": "Mobiles Gravieren kleiner Gegenstände vor Ort auf Events, für Geschenke und persönliche Reiseprojekte.",
+  "beginnerNotes": "Dieses Profil behandelt den LaserPecker 4. Lesen Sie vor dem Kauf das „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Nutzen Sie die Schlittenverlängerung für längere Gegenstände. Ein Akkupack (falls für Ihr Modell erhältlich) ist für Märkte unverzichtbar. Testen Sie Designs vorab an Beispielmaterialien: Fehler vor Ort sind peinlich.",
+  "bestFor": [
+    "Mobiles Gravieren",
+    "Events & Märkte",
+    "Kleine Geschenke",
+    "Reisen"
+  ],
+  "pros": [
+    "2 W beim LaserPecker 4: Gravur an erster Stelle: Fotofüllungen und Leder bei mäßiger Geschwindigkeit",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow vor der Produktion an Abfallmaterial"
+  ],
+  "cons": [
+    "Transparentes Gussacryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Wattzahl im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Eloxiertes Aluminium",
+      "Einige Kunststoffe",
+      "Edelstahl (Pro, mit Einschränkungen)"
+    ],
+    "cut": [
+      "Dünnes Papier",
+      "Dünner Stoff (eingeschränkt)"
+    ],
+    "cannot": [
+      "Dickes Schneiden",
+      "Große Schilder",
+      "Serienfertigung",
+      "Transparentes Acryl zuverlässig"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kann der LaserPecker 4 mein erster Laser sein?",
+      "answer": "Nur, wenn Mobilität Ihr wichtigster Bedarf ist. Zum Erlernen des Laserhandwerks zu Hause bietet eine größere Tischmaschine wie der Ortur LM3 oder xTool D1 Pro bei ähnlichen oder niedrigeren Kosten weit mehr Möglichkeiten."
+    },
+    {
+      "question": "Funktioniert er auf Metall?",
+      "answer": "Das Pro-Modell kann einige Metalle mit Einschränkungen markieren. Er ist kein Faserlaser: Erwarten Sie hellere Markierungen als bei speziellen Metallmaschinen wie dem xTool F1 Ultra."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–25 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller LaserPecker-Shop, Okt. 2026: 1.199 $ bis 1.699 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "LaserPecker 4 Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker 4 Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker 4 Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker 4 Lasergravierer: LaserPecker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der LaserPecker 4 2W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten. Nicht für Gussacryl oder blankes Metall ohne Spray."
+  }
+}

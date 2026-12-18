@@ -1,0 +1,105 @@
+{
+  "tagline": "Der günstigste Ray7S: ein Gravierer mit Gehäuse der Laserklasse 1 und feiner 7,5-W-Diode für unter 300 $",
+  "tldr": "Der Ray7S 7.5W ist die Einstiegsversion des neuen geschlossenen Lasers von Longer: 279,99 $ für das Basic-Set im Shop von Longer im Oktober 2026. Er setzt eine Diode mit 0,06 × 0,06 mm in ein Gehäuse der Laserklasse 1 mit Klipper-Firmware, Bewegung mit 600 mm/s, WLAN und einem Arbeitstisch von 305 × 310 mm. Das ist doppelt so viel Arbeitstisch wie bei den kleinen geschlossenen Lasern zu diesem Preis, aber das Schneiden bleibt auf dünnes Holz und Karton beschränkt.",
+  "mainObjective": "Sicheres, detailreiches Gravieren zu Hause oder in einem gemeinsam genutzten Raum, mit kleinem Budget",
+  "primaryUse": "7,5-W-Modul · Longer Ray7S",
+  "beginnerNotes": "Dieses Profil ist die 7,5-W-Version des Longer Ray7S. Wählen Sie sie, wenn Sie einen geschlossenen Laser der Laserklasse 1 zum Gravieren von Geschenken, Anhängern und Fotos zu Hause wollen und selten schneiden. Vergleichen Sie die anderen Ray7S-Versionen über die Schaltflächen oben, wenn das Schneiden wichtig ist: Gehäuse, Arbeitstisch und Klipper-Firmware sind gleich, nur das Modul ändert sich. Es gibt noch keinen unabhängigen Test.",
+  "proTips": "Führen Sie auch bei einem Gehäuse der Laserklasse 1 die Abluft nach draußen oder nutzen Sie einen Filter: Der Rauch muss trotzdem irgendwohin. Beschränken Sie Schnitte auf Papier, Karton, Filz und 2–3 mm Lindenholz in zwei Durchgängen. Die Schwingungskompensation von Klipper hilft am meisten bei schnellen Fotofüllungen, testen Sie also höhere Geschwindigkeiten als bei einem älteren Diodenlaser.",
+  "bestFor": [
+    "Gravieren mit Gehäuse zu Hause",
+    "Gemeinsam genutzte Räume & Familien",
+    "Foto- & Textgravur",
+    "Knappes Budget"
+  ],
+  "pros": [
+    "Gehäuse der Laserklasse 1 für 279,99 $ (Oktober 2026), mit einem Arbeitstisch von 305 × 310 mm, weit größer als bei den geschlossenen Mini-Lasern",
+    "Feinster Spot der Serie mit 0,06 × 0,06 mm laut Longer, für scharfe Details unterstützt durch die Schwingungskompensation von Klipper",
+    "Die niedrige Leistung erleichtert das Gravieren von Papier, Karton und dünnem Leder, ohne durchzubrennen"
+  ],
+  "cons": [
+    "Das Schneiden endet nach unserer Schätzung bei etwa 2–3 mm Lindenholz pro Durchgang",
+    "Langsam bei großen Fotofüllungen: nach unserer Schätzung etwa 24–36 min für 10 × 10 cm",
+    "Zu diesem Preis ist keine Luftpumpe enthalten; sie ist eine Option"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Glas & Fliese (mit Vorsicht)",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "Lindenholz ~2–3 mm pro Durchgang (unsere Schätzung)",
+      "Papier & Karton",
+      "Filz & dünnes Leder"
+    ],
+    "cannot": [
+      "Sperrholz dicker als ~3 mm in der Praxis",
+      "Transparentes Acryl",
+      "Markieren von blankem Metall",
+      "Platten größer als 305 × 310 mm"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Brauche ich beim Ray7S 7.5W eine Laserschutzbrille?",
+      "answer": "Longer verkauft den Ray7S als Laser der Laserklasse 1: Bei geschlossenem Deckel blockiert das Gehäuse den Strahl, sodass Sie den Auftrag ohne Brille beobachten können. Behalten Sie die Brille für jede Arbeit bei geöffnetem Deckel bereit, etwa beim Ausrichten."
+    },
+    {
+      "question": "Ray7S 7.5W oder Ray7S 15W?",
+      "answer": "Der 15W kostet 369,99 $ gegenüber 279,99 $ für das Basic-Set des 7.5W (Longer-Shop, Oktober 2026). Die 90 $ Aufpreis verdoppeln die Schneidleistung etwa; bleiben Sie beim 7.5W, wenn Sie fast ausschließlich gravieren."
+    },
+    {
+      "question": "Was kann der Ray7S 7.5W schneiden?",
+      "answer": "Longer veröffentlicht keine Schneidwerte pro Version. Nach unserer Schätzung schneidet er Papier, Karton, Filz, dünnes Leder und etwa 2–3 mm Lindenholz pro Durchgang; 3 mm Sperrholz braucht zwei Durchgänge oder mehr."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~24–36 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~18–30 min (2 Durchgänge)"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 279,99 $ Basic-Set (Listenpreis 399,99 $)"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray7S 7.5W Lasergravierer mit Gehäuse der Laserklasse 1: Longer"
+    },
+    {
+      "alt": "Longer Ray7S von oben, mit dem Laserportal über einer gravierten Sperrholzplatte: Longer"
+    },
+    {
+      "alt": "Sicherheitsfunktionen der Laserklasse 1 beim Longer Ray7S: Deckel mit Blaulichtschutz, Not-Aus, Endschalter und Laserschutzbrille: Longer"
+    },
+    {
+      "alt": "Klipper-Firmware des Longer Ray7S und ein Gravurvergleich mit Schwingungskompensation: Longer"
+    },
+    {
+      "alt": "Longer Ray7S Lasergravierer mit Gehäuse und seinem orangefarbenen Deckel: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray7S 7.5W ist eine der günstigsten Möglichkeiten, einen Diodenlaser mit Gehäuse der Laserklasse 1 mit nutzbarem Arbeitstisch von 305 × 310 mm, WLAN und Klipper-Firmware zu bekommen. Sein feiner Spot eignet sich für Porträts, kleine Schrift und detailreiche Geschenke.",
+    "limitations": "Er ist ein Gravierer: Schnitte jenseits von dünnem Lindenholz und Karton brauchen viele Durchgänge. Der Arbeitstisch ist kleiner als die 405 × 410 mm des Ray7 mit offenem Rahmen. Der Ray7S ist neu, es gibt noch keine unabhängigen Tests zu Abdichtung des Gehäuses, Absaugung oder Langzeitzuverlässigkeit."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Laserklasse 1 unter 300 $",
+      "body": "Ein geschlossenes Gehäuse der Laserklasse 1 mit Arbeitstisch von 305 × 310 mm für 279,99 $ im Oktober 2026."
+    },
+    {
+      "title": "Spot von 0,06 × 0,06 mm",
+      "body": "Der feinste Laserspot, den Longer für den Ray7S angibt, für schärfere Porträts und kleine Schrift."
+    }
+  ]
+}

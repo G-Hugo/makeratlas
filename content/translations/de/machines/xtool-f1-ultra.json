@@ -1,0 +1,88 @@
+{
+  "tagline": "Tragbarer Doppellaser (Faser + Diode) zum Markieren von Metall und für schnelles Gravieren",
+  "tldr": "Eine kompakte Desktop-Maschine, die einen 20-W-Faserlaser und eine 20-W-Diode kombiniert. Das Fasermodul markiert blankes Metall: Edelstahl, Aluminium, Messing: ohne Spray. Ideal für Schmuck, Messer und Metallgeschenke. Premium-Preis für eine kleine Arbeitsfläche.",
+  "mainObjective": "Direktes Markieren von blankem Metall für Schmuck, Werkzeuge und Personalisierung",
+  "primaryUse": "Professionelles Markieren von Metall und Gravieren kleiner Gegenstände für Schmuck, Personalisierungsgeschäfte und die Kennzeichnung von Werkzeugen.",
+  "beginnerNotes": "Dieses Profil behandelt den xTool F1 Ultra. Lesen Sie „Kurz gesagt“ und die Benchmarks, bevor Sie kaufen, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Nutzen Sie das Fasermodul für alle Metallarbeiten. Die Diode ist ein Bonus für Holz und Leder am selben Arbeitsplatz. Der Rotationsaufsatz ist für Ringe und zylindrisches Metall unverzichtbar. Stimmen Sie Leistung und Geschwindigkeit an Resten ab: Ein Faserlaser verzeiht bei dünnem Metall nichts.",
+  "bestFor": [
+    "Metallmarkierung",
+    "Schmuck",
+    "Messer und Werkzeuge",
+    "Mobiler Aufbau",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "Alltagsmix aus Gravieren und leichtem Schneiden: typisch 6 mm Lindenholz in mehreren Durchgängen",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Resten"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Vergoldete Gegenstände",
+      "Holz",
+      "Leder",
+      "Kunststoff (ausgewählte Sorten)"
+    ],
+    "cut": [
+      "Dünnes Holz und Leder (nur Diode, eingeschränkt)"
+    ],
+    "cannot": [
+      "Schneiden von dickem Material",
+      "Große Schilder (Arbeitsfläche zu klein)",
+      "Transparentes Acryl (Diode)",
+      "Tiefe Schnitte im CO₂-Stil"
+    ]
+  },
+  "moduleSystem": {
+    "headline": "Faser + Diode in einem Desktop-Gerät",
+    "description": "Der F1 Ultra schaltet innerhalb eines Chassis zwischen einer Faserquelle (Metall) und einer Diodenquelle (Holz/Acryl) um. Sie tauschen nicht eine 10-W-Diode gegen eine 40-W-Diode: Das ist das Modell xTool S1.",
+    "options": [
+      {
+        "label": "20-W-Faserlaser"
+      },
+      {
+        "label": "20-W-Diode"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~3–6 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller xTool-Shop, Okt. 2026: 2.999 $ bis 4.659 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "xTool F1 Ultra Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F1 Ultra Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F1 Ultra Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F1 Ultra Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der xTool F1 Ultra 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  }
+}

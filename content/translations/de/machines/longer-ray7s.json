@@ -1,0 +1,92 @@
+{
+  "tagline": "Geschlossener Diodenlaser der Laserklasse 1 mit Klipper-Firmware, erhältlich in den Varianten 7,5 W, 15 W, 20 W und 40 W",
+  "tldr": "Der Longer Ray7S, im Oktober 2026 erschienen, ist ein geschlossener Diodenlaser der Laserklasse 1 mit Klipper-Firmware, Schwingungskompensation, 600 mm/s Verfahrgeschwindigkeit, WLAN und einem Arbeitstisch von etwa 305 × 305 mm. Longer verkauft vier Laserleistungen: 7,5 W ab 279,99 $, 15 W für 429,99 $, 20 W für 529,99 $ und 40 W für 849,99 $, die einzige Variante mit mitgelieferter Luftpumpe (Basic Sets, Longer-Shop, Oktober 2026). Öffnen Sie eine Variante für genaue Daten und Benchmarks.",
+  "mainObjective": "Gravieren und Schneiden zu Hause im geschlossenen Gerät, mit einer Leistungsstufe für jedes Budget",
+  "primaryUse": "Geschlossene Diodenlaser-Baureihe der Laserklasse 1 mit Klipper-Firmware zum Gravieren und Schneiden zu Hause",
+  "beginnerNotes": "Diese Übersicht deckt die gesamte Longer-Ray7S-Baureihe ab. Nehmen Sie die 7,5 W oder 15 W, wenn Sie überwiegend gravieren, die 20 W für gemischtes Gravieren und Schneiden und die 40 W, wenn dicke Schnitte die Hauptaufgabe sind. Alle vier teilen sich dasselbe Gehäuse der Laserklasse 1, dieselbe Klipper-Firmware und dieselbe Software.",
+  "proTips": "Leiten Sie die Abluft auch beim Gehäuse der Laserklasse 1 nach draußen. Rüsten Sie bei jeder Variante unter 40 W die Luftpumpe nach, wenn Sie schneiden wollen. Fahren Sie vor Serienläufen ein Materialtestraster.",
+  "bestFor": [
+    "Geschlossene Heimwerkstatt",
+    "Gemeinsam genutzte Räume & Familien",
+    "Gravieren & leichtes Schneiden",
+    "Laserklasse 1 mit kleinem Budget"
+  ],
+  "pros": [
+    "Gehäuse der Laserklasse 1 ab 279,99 $, mit größerem Arbeitstisch als die geschlossenen Mini-Laser zu diesem Preis",
+    "Klipper-Firmware mit Schwingungskompensation und 600 mm/s Verfahrgeschwindigkeit bei jeder Variante",
+    "Vier Leistungsstufen im selben Gehäuse, vom feinen Gravierer bis zum 40-W-Schneidlaser mit mitgelieferter Luftpumpe"
+  ],
+  "cons": [
+    "Arbeitstisch von etwa 305 × 305 mm, klein im Vergleich zum xTool S1 oder Acmer P3",
+    "Luftpumpe nur bei der 40-W-Variante im Lieferumfang",
+    "Neu im Oktober 2026: noch keine unabhängigen Tests"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Glas & Keramik (mit Vorsicht)",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "Lindenholz bis 30 mm in mehreren Durchgängen (40 W, Longer)",
+      "Schwarzes Acryl bis 35 mm in mehreren Durchgängen (40 W, Longer)",
+      "Sperrholz",
+      "Leder, Filz & Karton"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Markieren von blankem Metall",
+      "Produktion im CO₂-Tempo",
+      "Platten, die größer sind als etwa 305 × 305 mm"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welchen Longer Ray7S sollte ich kaufen?",
+      "answer": "Die 7,5 W (279,99 $) oder 15 W (429,99 $), wenn Sie überwiegend gravieren; die 20 W (529,99 $) für regelmäßige Schnitte in 3–6 mm Sperrholz; die 40 W (849,99 $), wenn dicke Schnitte die Hauptaufgabe sind. Nur sie hat die Luftpumpe im Lieferumfang. Die Preise gelten für die Basic Sets im Longer-Shop im Oktober 2026."
+    },
+    {
+      "question": "Ist der Ray7S wirklich Laserklasse 1?",
+      "answer": "Longer verkauft ihn als Laser der Laserklasse 1: Bei geschlossenem Deckel schließt das Gehäuse den Strahl ein, sodass Sie keine Schutzbrille brauchen, um einem Auftrag zuzusehen. Diese Einstufung gilt nur bei geschlossenem Deckel."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–36 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~4–30 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Basic Sets: 7,5 W 279,99 $, 15 W 429,99 $ (Dezember 2026, im Oktober 369,99 $), 20 W 529,99 $, 40 W 849,99 $"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray7S, geschlossener Lasergravierer der Laserklasse 1: Longer"
+    },
+    {
+      "alt": "Longer Ray7S von oben, mit dem Laserportal über einer gravierten Sperrholzplatte: Longer"
+    },
+    {
+      "alt": "Sicherheitsmerkmale des Longer Ray7S (Laserklasse 1): Deckel mit Blaulichtschutz, Not-Aus, Endschalter und Schutzbrille: Longer"
+    },
+    {
+      "alt": "Klipper-Firmware des Longer Ray7S und ein Gravurvergleich mit Schwingungskompensation: Longer"
+    },
+    {
+      "alt": "Longer Ray7S, geschlossener Lasergravierer mit orangefarbenem Deckel: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray7S ist Longers günstige Antwort auf geschlossene Laser wie den xTool S1: ein Gehäuse der Laserklasse 1, Klipper-Firmware und 600 mm/s Verfahrgeschwindigkeit zu einem Bruchteil des Preises. Die eigentliche Wahl betrifft das Lasermodul: ein feiner Gravierer mit 7,5 W oder 15 W, ein Allrounder mit 20 W oder ein 40-W-Schneidlaser mit mitgelieferter Luftpumpe.",
+    "limitations": "Jede Variante ist ein Diodenlaser mit einem Arbeitstisch von etwa 305 × 305 mm: kein transparentes Acryl, keine großen Platten. Die Luftpumpe kostet unterhalb von 40 W extra. Der Ray7S erschien im Oktober 2026 und hat noch keine unabhängigen Tests zu Gehäuse, Abluft oder Zuverlässigkeit."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "tagline": "Diodenlaser mit offenem Rahmen und 600 mm/s und einem Arbeitstisch von 405 × 410 mm, in den Versionen 7,5 W, 15 W, 20 W und 40 W",
+  "tldr": "Der Longer Ray7, vorgestellt im Oktober 2026, ist ein Diodenlaser mit offenem Rahmen, verbesserter Steuerung, Bewegung mit 600 mm/s, einer X-Achse mit Doppelwelle und Metallrollen, WLAN und einem Arbeitstisch von etwa 405 × 405 mm. Longer verkauft vier Laserleistungen: 7,5 W für 249,99 $, 15 W für 299,99 $, 20 W für 429,99 $ und 40 W für 669,99 $ (Longer-Shop, Oktober 2026). Luftpumpe, Autofokus und Kamera sind optional. Öffnen Sie eine Version für genaue Daten und Benchmarks.",
+  "mainObjective": "Schnelles Gravieren und Schneiden auf offenem Rahmen mit einem Arbeitstisch in voller Größe, mit einer Leistungsstufe für jedes Budget",
+  "primaryUse": "Serie von Diodenlasern mit offenem Rahmen für Hobby-Gravur und -Schnitte auf einem Arbeitstisch der 405-mm-Klasse",
+  "beginnerNotes": "Diese Übersicht behandelt die gesamte Longer-Ray7-Serie. Nehmen Sie den 7.5W oder 15W, wenn Sie meistens gravieren, den 20W für gemischtes Gravieren und Schneiden und den 40W, wenn dicke Schnitte die Hauptaufgabe sind. Alle vier haben denselben Rahmen, dieselbe Steuerung und dieselbe Software.",
+  "proTips": "Planen Sie die Luftpumpe ein, wenn Sie schneiden, und einen Wabentisch für sauberere Unterseiten. Tragen Sie die richtige Laserschutzbrille und saugen Sie den Rauch ab. Führen Sie vor Produktionsläufen ein Materialtestraster durch.",
+  "bestFor": [
+    "Hobby-Gravur",
+    "Gravieren & Schneiden gemischt",
+    "Großer Arbeitstisch mit kleinem Budget",
+    "Nebengewerbe"
+  ],
+  "pros": [
+    "Bewegung mit 600 mm/s und eine steifere X-Achse mit Doppelwelle als beim Ray5",
+    "Arbeitstisch der vollen 405 × 410 mm-Klasse ab 249,99 $",
+    "Vier Leistungsstufen auf demselben Rahmen, vom feinen Gravierer bis zum 40-W-Schneidlaser"
+  ],
+  "cons": [
+    "Offener Rahmen: Laserschutzbrille, Absaugung und eine feuerfeste Unterlage sind erforderlich",
+    "Luftpumpe, Autofokus und Kamera sind alle Extras",
+    "Neu im Oktober 2026: noch keine unabhängigen Tests"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Glas & Fliese (mit Vorsicht)",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "Lindenholz 2–15 mm pro Durchgang je nach Leistung (unsere Schätzung)",
+      "Sperrholz",
+      "Dunkles Acryl",
+      "Leder, Filz & Karton"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Markieren von blankem Metall",
+      "Produktion mit CO₂-Geschwindigkeit",
+      "Einsatz ohne Laserschutzbrille"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welchen Longer Ray7 sollte ich kaufen?",
+      "answer": "Den 7.5W (249,99 $) oder 15W (299,99 $), wenn Sie meistens gravieren; den 20W (429,99 $) für regelmäßige Schnitte in 3–6 mm Sperrholz; den 40W (669,99 $), wenn dicke Schnitte die Hauptaufgabe sind. Die Preise gelten für den Shop von Longer im Oktober 2026."
+    },
+    {
+      "question": "Ray7 oder Ray5?",
+      "answer": "Der Ray7 bewegt sich schneller (600 mm/s gegenüber 200 mm/s beim Ray5 20W), hat eine steifere X-Achse mit Doppelwelle und WLAN, zu ähnlichen Preisen. Der Ray5 behält einen Touchscreen und jahrelange Rückmeldungen von Besitzern."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–36 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~4–30 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop: 7,5 W 249,99 $ (Dezember 2026, 229,99 $ im Oktober), 15 W 299,99 $, 20 W 429,99 $, 40 W 669,99 $"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray7 Lasergravierer mit offenem Rahmen, gezeigt mit der optionalen Drehachse: Longer"
+    },
+    {
+      "alt": "Longer Ray7 Rahmen mit Lasermodul und Steuerbox: Longer"
+    },
+    {
+      "alt": "Arbeitsfläche des Longer Ray7 von 405 × 410 mm: Longer"
+    },
+    {
+      "alt": "Steuerbox des Longer Ray7 mit Not-Aus, USB- und TF-Karten-Anschlüssen: Longer"
+    },
+    {
+      "alt": "Funktionsübersicht des Longer Ray7: 36.000 mm/min, Sicherheitsfunktionen und die vier Lasermodule: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray7 löst den Ray5 als wichtigsten Laser mit offenem Rahmen von Longer ab: dreimal die Höchstgeschwindigkeit des Ray5 20W, eine steifere X-Achse und WLAN zu ähnlichen Preisen. Die Wahl des Moduls entscheidet, was er kann: feines Gravieren mit 7,5 W oder 15 W, gemischte Arbeit mit 20 W, dicke Schnitte mit 40 W.",
+    "limitations": "Offener Rahmen bei jeder Leistung: Laserschutzbrille, Absaugung und Brandschutz liegen bei Ihnen. Luftpumpe, Autofokus und Kamera kosten extra. Der im Oktober 2026 vorgestellte Ray7 hat noch keine unabhängigen Tests."
+  }
+}

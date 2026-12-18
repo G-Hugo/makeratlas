@@ -1,0 +1,102 @@
+{
+  "tagline": "40-W-Hochleistungsdiode mit eingebautem Air Assist und Farbgravur als Gimmick",
+  "tldr": "Die 40-W-Variante von Crealitys Falcon2 Pro mit Gehäuse, mit einem 1,6-W-Infrarotmodul zum Markieren von Metall: ein Gehäuse der Laserklasse 1, das dickes Sperrholz in weniger Durchgängen schneidet als der 22 W. Die zusätzlichen 450 $ lohnen sich, wenn Sie mehr schneiden als gravieren.",
+  "mainObjective": "Höchste Schneidgeschwindigkeit und -tiefe der Reihe: Die Gravur bleibt bei abgestimmten Geschwindigkeiten stark",
+  "primaryUse": "40-W-Modul · Creality Falcon2 Pro",
+  "beginnerNotes": "Dieses Profil beschreibt die 40-W-Variante des Creality Falcon2 Pro. Lesen Sie oben „Kurz gesagt“ und die Benchmarks, und vergleichen Sie vor dem Kauf über die Schaltflächen weitere Leistungsvarianten.",
+  "proTips": "Behandeln Sie Gravieren und Schneiden als getrennte Profile. Erhöhen Sie die Schneidgeschwindigkeit erst nach Testquadraten auf Ihrem Material. Vergleichen Sie CO₂ erst, wenn transparentes Acryl oder ganztägige Produktion ins Spiel kommen.",
+  "bestFor": [
+    "Maximale Schnittleistung",
+    "Geschwindigkeitsorientiertes Hobby",
+    "Dicke Weichhölzer",
+    "Wochen mit viel Schneiden"
+  ],
+  "pros": [
+    "15 mm Lindenholz in einem Durchgang laut Einstellungsanleitung von Creality für den 40 W",
+    "Wird mit einem 1,6-W-Modul für feine Gravuren geliefert",
+    "Schnellste Schnitte und Flächenfüllungen der von uns gelisteten Falcon2-Pro-Stufen in unserem Benchmark"
+  ],
+  "cons": [
+    "1.349 $ als Einzelgerät im Creality-Shop (Oktober 2026), deutlich über der Einstiegsstufe",
+    "Schwarzes Acryl über etwa 5 mm braucht zwei Durchgänge",
+    "Mehr Rauch pro Auftrag: Planen Sie einen Abluftschlauch oder Luftreiniger ein"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Edelstahl (Farbe und dunkle Markierung)",
+      "Eloxiertes Aluminium",
+      "Schiefer"
+    ],
+    "cut": [
+      "Lindenholz (bis 10 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Acryl-Serienfertigung auf CO₂-Niveau",
+      "Tiefe Metallgravur",
+      "Großer gewerblicher Durchsatz ohne Upgrades"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Falcon2 Pro 40W schneiden?",
+      "answer": "Die Falcon2-Einstellungsanleitung von Creality für das 40-W-Modul schneidet 15 mm Lindenholz in einem Durchgang bei voller Leistung und 150 mm/min sowie schwarzes Acryl mit 4,6 mm in einem Durchgang oder 7,6 mm in zwei. Unsere Materialliste bleibt bei etwa 10 mm Lindenholz für saubere, wiederholbare Schnitte."
+    },
+    {
+      "question": "Lohnt sich der 40W für 450 $ mehr als der 22W?",
+      "answer": "Wenn Sie schneiden, ja: Unser Benchmark dauerte etwa 6–10 min für ein Quadrat von 10 × 10 cm in 3 mm Lindenholz gegenüber 9–14 min beim 22 W, und die Fotofüllung sank von 17–26 auf 12–18 min. Das 40-W-Angebot enthält außerdem ein 1,6-W-Modul für feine Details. Preise: 1.349 $ gegenüber 899 $ für das Einzelgerät im Creality-Shop, Oktober 2026."
+    },
+    {
+      "question": "Wer sollte auf den 40W verzichten?",
+      "answer": "Käufer, die hauptsächlich Fotos und Geschenke gravieren: Der 22 W bietet dasselbe Gehäuse für weniger, und 40-W-Schneidaufträge erzeugen mehr Rauch, den die Absaugung bewältigen muss."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Creality-Shop, Okt. 2026: 1.349 $ bis 1.999 $ je nach Set und 2-W-IR-Option"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon2 Pro 40W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 Pro 40W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 Pro 40W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 Pro 40W Lasergravierer: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Creality Falcon2 Pro 40W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Ultrafeine Fotoarbeiten können auf einer Variante mit Gravurfokus besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "15 mm Lindenholz in einem Durchgang",
+      "body": "Crealitys eigene Einstellungen für das 40-W-Modul schneiden 15 mm Lindenholz in einem einzigen Durchgang bei 150 mm/min, tief genug für dicke Schilder und stabile Boxen."
+    },
+    {
+      "title": "Zweites Modul für Details",
+      "body": "Das 40-W-Angebot enthält ein 1,6-W-Modul, sodass feine Foto- und Liniengravuren nicht unter dem breiten Hochleistungsstrahl leiden."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "tagline": "Mittlerer S30-Ultra-Kopf: starkes Schneiden mit einer Diode, eine Stufe unter dem 33W",
+  "tldr": "Das 22W ist die Mitte von Sculpfuns drei S30-Ultra-Köpfen (11 W, 22 W, 33 W) und wird oft im Bundle mit LightBurn verkauft. Der 33-W-Kopf geht bei dicken Schnitten weiter. Angebote mit der Bezeichnung S30 Ultra 10W oder 20W sind Bezeichnungen von Wiederverkäufern.",
+  "mainObjective": "Schnelleres Schneiden und tiefere Schnitte im Hobbybereich, bei weiterhin solider Gravurfähigkeit",
+  "primaryUse": "Auf das Schneiden ausgerichtete Diodenstufe für Maker, die aus den Auftragszeiten mit 10–20 W herausgewachsen sind, aber beim selben Rahmen bleiben",
+  "beginnerNotes": "Der 22-W-Kopf ist die ausgewogene Wahl der S30-Ultra-Reihe: Er graviert Fotos gut und schneidet 3 bis 6 mm Sperrholz ohne Umstände, mit der Luftpumpe im Karton. Wenn Sie hauptsächlich dickes Material schneiden, geht der 33-W-Kopf weiter; wenn Sie nur gravieren, kostet der 11W weniger. Der Rahmen ist offen und groß: Planen Sie vor dem ersten Auftrag den Platz, eine Abluft nach draußen und Laserschutzbrillen ein.",
+  "proTips": "Stimmen Sie die Schneiddurchgänge mit Air Assist und Fokusprüfungen ab. Gehen Sie beim Fotogravieren langsamer als bei Ihren Schneid-Presets: Dieser Kopf ist auf Durchsatz bei Holz optimiert, nicht nur auf Feinheit.",
+  "bestFor": [
+    "Schnelleres Schneiden",
+    "Dickeres Lindenholz",
+    "Plattenarbeiten",
+    "Upgrade vom 11W"
+  ],
+  "pros": [
+    "Das Set enthält eine automatische 24-V-Luftpumpe: Schneiden ist sofort einsatzbereit",
+    "Schnellste Schneidgeschwindigkeiten der von uns gelisteten S30-Ultra-Profile: bis ~14 mm/s bei 3–6 mm Holz",
+    "Füllungen mit ~80–160 mm/s für schnelle Serien von Schildern und Anhängern"
+  ],
+  "cons": [
+    "690 $ mit LightBurn sind für Käufer, die nur gravieren, ein großer Sprung gegenüber dem Einstiegskopf",
+    "Die Brandgefahr steigt bei langen Schneiddurchläufen: Lassen Sie einen Auftrag nie unbeaufsichtigt",
+    "Breiterer Spot von ~0,08 mm als beim Einstiegskopf, bei winziger Schrift etwas weicher"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Dicke Acrylplatten",
+      "Blankes Metall",
+      "Glasgravur (zuverlässig)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was bekomme ich für 690 $?",
+      "answer": "689,99 $ ist der Preis von Sculpfun für den S30 Ultra 22W im Bundle mit einem LightBurn-Core-Lizenzschlüssel; die Maschine allein kostete im Oktober 2026 im Shop von Sculpfun 539,99–569,99 $. Das Set enthält eine automatische 24-V-Luftpumpe, einen Laserschutz und ein Laser-Reparaturset und ist damit sofort zum Schneiden bereit."
+    },
+    {
+      "question": "Wie dick kann der S30 Ultra 22W schneiden?",
+      "answer": "In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz etwa 4–7 min, mit Schneidgeschwindigkeiten bis ~14 mm/s bei 3–6 mm Holz. Rund 8 mm Lindenholz und 5 mm dunkles Acryl sind mit Air Assist realistisch. Bei dickerem Material beginnt der 33-W-Kopf sinnvoll zu werden."
+    },
+    {
+      "question": "22W oder der S30 Ultra 33W?",
+      "answer": "Sculpfun verkauft das 33W allein für 769,99 $ (859,99 $ mit LightBurn), etwa 230 $ mehr als die Maschine mit 22 W. Das 22W eignet sich für gemischtes Gravieren und Schneiden bis etwa 8 mm; das 33W ist für tägliches Schneiden von dickerem Material. Unser Profil S30 Ultra 33W enthält die Schneidwerte."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~7–11 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "22-W-Modul: häufiges Bundle mit LightBurn"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S30 Ultra 22W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Ultra 22W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Ultra 22W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Ultra 22W Lasergravierer: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Sculpfun S30 Ultra 22W richtet sich an Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Besonders feine Fotoarbeiten können mit einer Variante, die auf Gravur ausgelegt ist, besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Luftpumpe im Karton",
+      "body": "Das Set von Sculpfun enthält eine automatische 24-V-Luftpumpe mit der Hochdruck-Metalldüse, sodass Schnitte ohne zusätzliche Käufe sauber bleiben."
+    },
+    {
+      "title": "Starkes Schneiden mit einer Diode",
+      "body": "Quadrate aus 3 mm Lindenholz in etwa 4–7 min in unseren Benchmarks, mit rund 8 mm in mehreren Durchgängen erreichbar."
+    },
+    {
+      "title": "Spielraum nach oben",
+      "body": "Der 33-W-Kopf (im Oktober 2026 ein Upgrade-Set für 549,99 $) passt an denselben Rahmen, dasselbe Netzteil und dasselbe Kabel, falls Sie dem 22W entwachsen."
+    }
+  ]
+}

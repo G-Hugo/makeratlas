@@ -1,0 +1,65 @@
+{
+  "tagline": "Budget-Diodenlaser von Comgrow: oft in Angeboten mit 3D-Druckern gebündelt",
+  "tldr": "Der Z1 von Comgrow richtet sich an Einsteiger und wird oft zusammen mit Ender-3D-Druckern verkauft. Ausreichend zum Lernen. Leistung ähnlich der A5-Klasse von Atomstack: keine Maschine für die langfristige Produktion.",
+  "mainObjective": "Günstigster Comgrow-Einstieg für leichte Graviertests",
+  "primaryUse": "Ultra-günstiger Diodenlaser, um auszuprobieren, ob Ihnen Laserarbeit liegt.",
+  "beginnerNotes": "Gut als Beigabe zum Kauf eines 3D-Druckers. Als eigenständigen Laser sollten Sie nach Möglichkeit auf einen Ortur LM3 sparen.",
+  "proTips": "Betrachten Sie ihn als Stützräder: Planen Sie innerhalb eines Jahres ein Upgrade ein, wenn Sie Produkte verkaufen.",
+  "bestFor": [
+    "Comgrow-Bundles",
+    "Erste Experimente",
+    "Leichtes Gravieren",
+    "Knappes Budget"
+  ],
+  "pros": [
+    "Sehr niedriger Preis",
+    "Oft rabattiert in Bundles",
+    "LightBurn-fähig",
+    "Genug, um die Grundlagen zu lernen"
+  ],
+  "cons": [
+    "Einfacher Rahmen",
+    "Kleine Community im Vergleich zu Ortur",
+    "Schwankende Qualitätssicherung",
+    "Schnell zu klein, wenn das Hobby bleibt"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer"
+    ],
+    "cut": [
+      "Dünnes Lindenholz 2–4 mm",
+      "Papier"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Blankes Metall",
+      "Gewerbliche Produktion"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~11–16 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–9 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Comgrow Z1 Lasergravierer: Comgrow"
+    },
+    {
+      "alt": "Comgrow Z1 Lasergravierer: Comgrow"
+    },
+    {
+      "alt": "Comgrow Z1 Lasergravierer: Comgrow"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "tagline": "Das stärkste K1: ein geschlossener 2,4-kg-Mini-Diodenlaser, der auch dünnes Sperrholz schneiden kann",
+  "tldr": "Das K1 12W ist die Spitzenversion des geschlossenen Mini-Gravierers von Acmer: eine Arbeitsfläche von 150 × 150 mm in einem 2,4 kg schweren Gehäuse mit Deckel- und Neigungssensoren und einem Abluftventilator, für 269,99 $. Die Tabelle von Acmer nennt bis zu 12 mm Sperrholz, ohne die Zahl der Durchgänge anzugeben; ab einigen Millimetern müssen Sie mit mehreren Durchgängen rechnen. Kleine Arbeitsfläche, reiner USB-Anschluss und keine Kamera sind die Kompromisse für den Preis.",
+  "mainObjective": "Gravieren kleiner Objekte im geschlossenen Gehäuse mit echtem Schneiden von dünnem Holz, bei knappem Budget",
+  "primaryUse": "12-W-Modul · Acmer K1",
+  "beginnerNotes": "Dieses Profil ist die 12-W-Variante des Acmer K1. Vergleichen Sie sie mit der 7-W-Variante: Wählen Sie die 12-W-Variante, wenn Sie Sperrholzformen, Ornamente oder Anhänger schneiden möchten; Gehäuse, Arbeitsfläche und Software sind identisch. Für 40 $ mehr als die 7-W-Variante gewinnen Sie vor allem Schneidgeschwindigkeit.",
+  "proTips": "Schneiden Sie lieber mit niedriger Geschwindigkeit in mehreren Durchgängen als mit voller Geschwindigkeit, und halten Sie den Deckel geschlossen, damit der Ventilator den Rauch aus dem Strahlengang abführen kann. Prüfen Sie den Fokus vor jedem Auftrag und testen Sie Hartholz an Reststücken: Es lässt sich weit langsamer schneiden, als die Werte für Paulownia vermuten lassen.",
+  "bestFor": [
+    "Erster Laser zu Hause",
+    "Ornamente & Anhänger",
+    "Kleine Schreibtische",
+    "Schneiden von dünnem Holz"
+  ],
+  "pros": [
+    "Das einzige K1, das 3 mm Lindenholz in wenigen Minuten schneidet, etwa 5–9 min für ein Quadrat von 10 × 10 cm in unserem Benchmark-Profil",
+    "Geschlossenes Gehäuse mit Deckel- und Neigungssensoren für 269,99 $",
+    "Schnellste Gravur auf Holz unter den K1, bei gleichem Spot von 0,08 × 0,08 mm"
+  ],
+  "cons": [
+    "Gravurgeschwindigkeit auf 10.000 mm/min begrenzt, langsamer als geschlossene Konkurrenten in diesem Preisbereich",
+    "Mehr Rauch beim Schneiden: Der Schlauch muss ins Freie geführt werden",
+    "Arbeitsfläche von 150 × 150 mm und reiner USB-Anschluss"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Papier & Karton",
+      "Leder",
+      "Dunkles Acryl",
+      "Kork & Bambus",
+      "Beschichtetes Metall"
+    ],
+    "cut": [
+      "Sperrholz bis 12 mm und Paulownia bis 15 mm (Tabelle von Acmer, Durchgänge nicht angegeben)",
+      "Dunkles Acryl (dünn)",
+      "Papier, Karton & Filz"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Alles, was breiter als 150 mm ist",
+      "Schneiden in dicken Stärken im Serienbetrieb"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann das K1 12W schneiden?",
+      "answer": "Die Tabelle von Acmer nennt 12 mm Sperrholz, 8 mm schwarzes Acryl und 15 mm Paulownia, ohne Geschwindigkeit oder Durchgänge anzugeben. Betrachten Sie 3 mm als komfortabel: Unser Benchmark-Profil schneidet ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in etwa 5–9 min. Dickeres Material erfordert mehrere langsame Durchgänge."
+    },
+    {
+      "question": "K1 12W oder Creality Falcon A1C 10W?",
+      "answer": "Der Falcon A1C 10W (369 $ im Shop von Creality, Oktober 2026) bietet bei gleicher Arbeitsfläche von 150 × 150 mm zusätzlich einen motorisierten Hubtisch, Autofokus und WLAN. Das K1 12W kostet 269,99 $, ist leichter und kompakter, wird aber nur per USB angeschlossen. Wählen Sie das K1, um 100 $ zu sparen, den A1C für höhere Objekte und kabellosen Betrieb."
+    },
+    {
+      "question": "Lohnt sich das K1 12W für 40 $ mehr als das 7W?",
+      "answer": "Wenn Sie Holz schneiden werden, ja: Die 12-W-Variante halbiert die Schneidzeit für 3 mm Lindenholz in unserem Benchmark-Profil ungefähr. Zum reinen Gravieren reicht die 7-W-Variante für 229,99 $ (Acmer-Shop, Oktober 2026)."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~14–20 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–9 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Acmer-Shop, Okt. 2026: 269,99 $ (Listenpreis 459 $)"
+  },
+  "images": [
+    {
+      "alt": "Acmer K1 12W, geschlossener Mini-Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Maße und Gravurfläche von 150 × 150 mm des Acmer K1: Acmer"
+    },
+    {
+      "alt": "Deckelsensor und Neigungssensor des Acmer K1: Acmer"
+    },
+    {
+      "alt": "Acmer K1 auf einer Werkbank mit gravierten Holzteilen: Acmer"
+    },
+    {
+      "alt": "Schneidtiefen-Tabelle des Acmer K1 nach Leistung: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Die 12-W-Variante ist das K1, das Sie kaufen sollten, wenn Sie ein geschlossenes Gerät zu einem sehr niedrigen Preis möchten und dennoch Ornamente, Anhänger oder kleine Sperrholzformen schneiden wollen. Gleiches 2,4-kg-Gehäuse, gleiche Arbeitsfläche und gleiche Software wie die anderen Varianten, mit der meisten Leistung zum Schneiden und schnellerer Gravur auf Holz.",
+    "limitations": "Die Arbeitsfläche von 150 × 150 mm beschränkt es auf kleine Objekte, die Geschwindigkeitsgrenze von 10.000 mm/min bremst große Füllungen, und es gibt weder Kamera noch WLAN noch Autofokus. Die Schneidwerte von Acmer nennen die Zahl der Durchgänge nicht, und im Oktober 2026 lag kein ausführlicher unabhängiger Test vor."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Schneiden im geschlossenen Gehäuse unter 300 $",
+      "body": "Die 12-W-Diode schneidet in unserem Benchmark-Profil 3 mm Lindenholz in wenigen Minuten, in einem geschlossenen Gehäuse für 269,99 $."
+    },
+    {
+      "title": "2,4 kg und passt ins Regal",
+      "body": "Mit 286 × 273 × 190 mm lässt sich das K1 im Schrank verstauen und mühelos zwischen Räumen oder zu einem Marktstand transportieren."
+    }
+  ]
+}

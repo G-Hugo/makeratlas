@@ -1,0 +1,75 @@
+{
+  "tagline": "Diodenlaser mit offenem Rahmen mit der besten Preis-Leistung für Einsteiger mit kleinem Budget",
+  "tldr": "Einer der beliebtesten Diodenlaser der Einstiegsklasse. Erhältlich bis 20 W, große Arbeitsfläche und riesige Unterstützung durch die Community. Die Verarbeitung ist für den Preis in Ordnung: nicht auf xTool-Niveau, aber Sie bekommen viel Maschine für unter 600 $.",
+  "mainObjective": "Erster Laser mit der besten Preis-Leistung zum Gravieren von Holz und zum Erlernen des Handwerks",
+  "primaryUse": "Erschwinglicher Einstieg in das Gravieren und leichte Schneiden mit Diodenlasern für Hobby-Anwender.",
+  "beginnerNotes": "Ein solider erster Laser, wenn Sie sich bei dem Hobby noch unsicher sind. Beginnen Sie mit LightBurn (kostenpflichtig, aber lohnenswert). Erwarten Sie nicht, dass er allein ein Geschäft trägt: Einschaltdauer und Gleichmäßigkeit können Verkäufer mit hohem Volumen frustrieren.",
+  "proTips": "Treten Sie vor dem Kauf den Ortur-Gruppen auf Facebook/Reddit bei: Firmware-Tipps sparen Stunden. Ergänzen Sie früh Air Assist. Wenn Sie innerhalb von 6 Monaten Produkte verkaufen wollen, erwägen Sie stattdessen den Sprung zum xTool D1 Pro oder zu CO₂.",
+  "bestFor": [
+    "Einsteiger",
+    "Käufer mit kleinem Budget",
+    "Holzgravur",
+    "Erster Laser"
+  ],
+  "pros": [
+    "Hervorragendes Verhältnis von Preis zu Arbeitsfläche",
+    "Riesige Community: Lösungen und Anleitungen überall",
+    "LightBurn-Unterstützung für anspruchsvolle Workflows",
+    "WLAN und Festfokus-Optionen erleichtern die Einrichtung",
+    "Gut genug, um herauszufinden, ob Sie später eine größere Maschine brauchen"
+  ],
+  "cons": [
+    "Offener Rahmen: Schutzbrille ist Pflicht, nicht kinder- oder haustierfreundlich",
+    "Verarbeitung und Qualitätssicherung weniger gleichmäßig als bei Premium-Marken",
+    "Der Kundendienst kann langsam sein",
+    "Die Angabe 20 W ist optische/kombinierte Leistung: Das echte Schneiden bleibt begrenzt",
+    "Kein Gehäuse enthalten: Rauch und Lärm in Ihrer Werkstatt"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz 3–6 mm",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Dickes Hartholz zuverlässig",
+      "Blankes Metall ohne Spray",
+      "Große Produktionsserien (Grenzen der Einschaltdauer)"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Set mit 20 W typischerweise 500–700 $"
+  },
+  "images": [
+    {
+      "alt": "Ortur Laser Master 3 Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master 3 Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master 3 Lasergravierer: Ortur"
+    }
+  ]
+}

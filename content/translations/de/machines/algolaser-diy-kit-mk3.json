@@ -1,0 +1,119 @@
+{
+  "tagline": "Diodenlaser mit offenem Rahmen von 400 × 400 mm und eigenständigem Touchscreen, verkauft mit 8-W-, 15-W- oder 20-W-Modulen",
+  "tldr": "Das DIY Kit MK3 ist das Set mit offenem Rahmen der dritten Generation von AlgoLaser, im Juli 2026 vorgestellt: ein Rahmen von 400 × 400 mm, der zu 95 % vormontiert ankommt, ein kapazitiver Touchscreen mit AlgoOS für Offline-Aufträge, ein klappbarer Fokusstab und Gravur mit 15.000 mm/min. Es wird mit einem 8-W-, 15-W- oder 20-W-Diodenmodul verkauft, ab 259 $. Öffnen Sie eine Leistungsvariante für genaue Preise und Benchmarks.",
+  "mainObjective": "Günstiges Gravieren und Schneiden mit offenem Rahmen auf einem mittelgroßen Arbeitstisch, bei einfachen Aufträgen ohne Computer",
+  "primaryUse": "Günstiges Gravieren und Schneiden mit Diode und offenem Rahmen, mit eigenständiger Touchscreen-Steuerung",
+  "beginnerNotes": "Wählen Sie zuerst die Leistung: Das 8W graviert feine Details, schneidet aber langsam, das 15W ist die ausgewogene Wahl, und das 20W ist das für regelmäßiges Schneiden. Das Basic-Set ergänzt für 200 $ einen Wabentisch, eine Rotationsrolle und Erhöhungen; prüfen Sie, ob Sie sie brauchen, bevor Sie dafür bezahlen.",
+  "proTips": "Nutzen Sie den klappbaren Fokusstab vor jedem Auftrag und prüfen Sie nach dem Versand, ob der Rahmen rechtwinklig ist. Der Touchscreen ist praktisch für Text und gespeicherte Projekte; für Fotos und komplexe Vektorarbeiten bietet LightBurn die feinere Kontrolle. Planen Sie für jedes Modul, mit dem Sie schneiden, Air Assist ein, außerdem eine Abluft nach draußen.",
+  "bestFor": [
+    "Erster Laser mit kleinem Budget",
+    "Serien von Untersetzern & Schildern",
+    "Arbeiten ohne Computer",
+    "Garage oder Werkstatt"
+  ],
+  "pros": [
+    "Arbeitstisch von 400 × 400 mm ab 259 $, zu 95 % vormontiert, mit Einrichtung in fünf Schritten",
+    "Kapazitiver Touchscreen mit AlgoOS: Text, Skizzen und gespeicherte Projekte laufen ohne Computer",
+    "Derselbe Rahmen für alle drei Module, dazu Unterstützung für LightBurn und LaserGRBL"
+  ],
+  "cons": [
+    "Offener Rahmen: kein Gehäuse, und das Gehäuse der Laserklasse 1 kostet 299 $ extra",
+    "AlgoLaser veröffentlicht weder Spotgröße noch Test der optischen Leistung noch einen Schneidwert, außer 12 mm für das 20W",
+    "Im Juli 2026 vorgestellt, noch ohne unabhängigen Test"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Dunkles Acryl",
+      "Papier & Karton",
+      "Beschichtetes und eloxiertes Metall"
+    ],
+    "cut": [
+      "Lindenholz & Sperrholz (3 mm bei jedem Modul; beim 20W bis zu 12 mm angegeben)",
+      "Dunkles Acryl (dünn)",
+      "Papier, Karton & Filz"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall (für das MK3 ist kein Infrarotmodul gelistet)",
+      "Betrieb im geschlossenen Raum ohne das optionale Gehäuse"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was hat sich gegenüber dem DIY Kit MK2 geändert?",
+      "answer": "Das MK3 ergänzt einen kapazitiven Touchscreen mit AlgoOS für Offline-Aufträge, einen klappbaren Fokusstab und einen zu 95 % vormontierten Rahmen. AlgoLaser gibt bis zu 60 % mehr Leistung als beim vorherigen Set und Gravur mit 15.000 mm/min an. Die Arbeitsfläche von 400 × 400 mm bleibt unverändert."
+    },
+    {
+      "question": "Welches Modul sollte ich wählen?",
+      "answer": "Das 8W (259 $, Oktober 2026) ist für detailreiches Gravieren und leichtes Schneiden, das 15W (309 $) ist der Allrounder, und das 20W (459 $ mit kostenloser Luftpumpe) ist für regelmäßiges Schneiden von Holz, wo AlgoLaser 12 mm in einem Durchgang angibt. Öffnen Sie jede Variante für ihren Benchmark."
+    },
+    {
+      "question": "Lässt sich das DIY Kit MK3 mit einem Gehäuse versehen?",
+      "answer": "Ja, mit dem Smart Enclosure 2.0 mit Kamera von AlgoLaser, das im Oktober 2026 im offiziellen Shop für 299 $ verkauft wurde, plus einem optionalen Rauchreiniger für 299 $. Ohne es ist das MK3 ein Laser mit offenem Rahmen: Tragen Sie die mitgelieferte Brille, halten Sie ihn von Kindern fern und führen Sie den Rauch nach draußen."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Drei Diodenmodule auf demselben MK3-Rahmen",
+    "description": "Das DIY Kit MK3 wird mit einem 8-W-, 15-W- oder 20-W-Diodenmodul auf demselben Rahmen von 400 × 400 mm und demselben Touchscreen verkauft. Die Leistung wählen Sie beim Kauf; die Module passen auf dieselbe Kopfhalterung, jeweils eines.",
+    "options": [
+      {
+        "label": "8-W-Diode"
+      },
+      {
+        "label": "15-W-Diode"
+      },
+      {
+        "label": "20-W-Diode"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~9–24 min (20W–8W)"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–14 min (20W–8W)"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller AlgoLaser-Shop, Okt. 2026: 259 $ (8-W-Maschine) bis 659 $ (20-W-Basic-Set); das Basic-Set ergänzt Wabentisch, RR2-Rotationsrolle und Erhöhungsset"
+  },
+  "images": [
+    {
+      "alt": "AlgoLaser DIY Kit MK3 Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "Funktionsüberblick des AlgoLaser DIY Kit MK3: AlgoOS, Touchscreen und Rahmen: AlgoLaser"
+    },
+    {
+      "alt": "Vergleich der Diodenmodule 8 W, 15 W und 20 W des AlgoLaser DIY Kit MK3: AlgoLaser"
+    },
+    {
+      "alt": "Eingebauter klappbarer Fokusstab des AlgoLaser DIY Kit MK3: AlgoLaser"
+    },
+    {
+      "alt": "AlgoOS-Touchscreen des AlgoLaser DIY Kit MK3: AlgoLaser"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das MK3 behält den niedrigen Preis und den Arbeitstisch von 400 × 400 mm der Sets von AlgoLaser und ergänzt, was Einsteiger meist vermissen: einen fast fertig montierten Rahmen, einen Touchscreen, der Aufträge ohne Computer ausführt, und einen im Kopf eingebauten Fokusstab. Drei Module decken alles ab, vom detailreichen Gravieren bis zum regelmäßigen Schneiden.",
+    "limitations": "Es bleibt ein Diodenlaser mit offenem Rahmen: Sicherheit, Rauch und Gehäuse sind Zusatzkosten. AlgoLaser nennt wenige überprüfbare Werte, und kein unabhängiger Test hat bisher Rahmen, Module oder Touchscreen geprüft."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Touchscreen, der offline funktioniert",
+      "body": "AlgoOS führt Text, Skizzen und mehr als 400 gespeicherte Projekte direkt vom kapazitiven Bildschirm aus, ohne Computer oder App."
+    },
+    {
+      "title": "Zu 95 % vormontierter Rahmen",
+      "body": "Der Rahmen kommt fast fertig montiert an und ist in fünf Schritten eingerichtet, was AlgoLaser mit unter 10 Minuten angibt."
+    }
+  ]
+}

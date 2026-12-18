@@ -1,0 +1,70 @@
+{
+  "tagline": "Sculpfuns Pro Max 20W: bewährter Open-Frame vor dem Ultra-Update",
+  "tldr": "Der S30 Pro Max 20W ist Sculpfuns früherer Open-Frame mit hoher Leistung. Weiterhin gut geeignet für Holz und Leder; der Ultra 22W/33W hat ihn für Neukäufer abgelöst, aber gebrauchte Geräte bleiben beliebt.",
+  "mainObjective": "20-W-Sculpfun mit offenem Rahmen zum Gravieren und Schneiden",
+  "primaryUse": "20-W-Arbeitstier von Sculpfun zum Gravieren und Schneiden als Hobby.",
+  "beginnerNotes": "Der S30 Pro Max ist Sculpfuns älteres 20-W-Gerät, das weiterhin verkauft wird und auf dem Gebrauchtmarkt verbreitet ist. Neu sollten Sie seinen Preis mit dem S30 Ultra 22W vergleichen, der einen viel größeren Arbeitstisch hat (590 × 595 mm gegenüber 400 × 400 mm). Gebraucht bleibt er eine solide Maschine zum Gravieren und zum Schneiden von 3 bis 5 mm Lindenholz: Prüfen Sie den Zustand der Schutzlinse. Der Rahmen ist offen: Laserschutzbrille und Abluft von Anfang an.",
+  "proTips": "Führen Sie zuerst Tests an Restmaterial durch. Nutzen Sie für Angebote die Referenzzeiten dieses Profils, nicht die Marketingangaben.",
+  "bestFor": [
+    "Sculpfun-Community",
+    "Schneiden mit 20 W",
+    "Gebrauchtmarkt mit gutem Preis-Leistungs-Verhältnis"
+  ],
+  "pros": [
+    "Alltägliche Mischung aus Gravieren und leichtem Schneiden: typisch 5 mm Lindenholz in mehreren Durchgängen",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow an Restmaterial, bevor Sie in die Produktion gehen"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl (dunkel)"
+    ],
+    "cut": [
+      "5 mm Lindenholz",
+      "Dünnes Acryl"
+    ],
+    "cannot": [
+      "Neueste Funktionen des Ultra",
+      "Rauchkontrolle im Gehäuse"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Okt. 2026: 480 bis 979 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S30 Pro Max 20W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Pro Max 20W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Pro Max 20W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Pro Max 20W Lasergravierer: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Sculpfun S30 Pro Max 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravuren und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Schutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder bei schwerer Produktion mit dickem Material."
+  }
+}

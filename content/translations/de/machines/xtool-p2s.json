@@ -1,0 +1,92 @@
+{
+  "tagline": "Überarbeiteter P2 mit schnellerer Bearbeitung und verbessertem Autofokus",
+  "tldr": "Der P2S verfeinert den ursprünglichen P2 mit besserer Software und besserem Autofokus. Dieselbe 55-W-CO₂-Klasse für die Produktion mit Acryl und Holz. Weiterhin der wichtigste CO₂-Laser mit Gehäuse von xTool unterhalb des Flaggschiffs P3: Wählen Sie den P3, wenn Sie 80 W und Automatisierung brauchen; den P2S, wenn 55 W und das Budget passen.",
+  "mainObjective": "CO₂-Laser der nächsten Generation mit Gehäuse für kleine Unternehmen, die Acryl und Holz schneiden",
+  "primaryUse": "Hochwertiger CO₂-Laser mit Gehäuse für das Schneiden von Acryl und Holz in der Produktion kleiner Unternehmen.",
+  "beginnerNotes": "Planen Sie zuerst den Platz: Der P2S misst 1000 × 639 × 268 mm und wiegt etwa 45 kg, daher braucht er einen stabilen Tisch und einen Abluftweg zum Fenster. Beginnen Sie in xTool Creative Space mit den Voreinstellungen für 3 mm Sperrholz und Acryl, bevor Sie zu dickem Material wechseln.",
+  "proTips": "Für lange Schilder nehmen die Durchlassschlitze Bretter bis 3.000 mm Länge auf; mit dem Erhöhungssockel passen Teile bis 215 mm Höhe ins Innere. Das Förderband (es braucht den Erhöhungssockel) bewältigt Serien, und LightBurn ergänzt Nesting für Schilderwerkstätten.",
+  "bestFor": [
+    "Kleines Unternehmen",
+    "Acrylproduktion",
+    "Etsy-Shops",
+    "Upgrade vom P2"
+  ],
+  "pros": [
+    "Stark bei Acryl und Holz im Vergleich zu Diodenlasern in derselben Preisklasse",
+    "Das integrierte Gehäuse hilft, den Strahl und den alltäglichen Rauch einzugrenzen, im Vergleich zu Diodenlasern mit offenem Rahmen",
+    "AutoPassthrough führt Bretter bis 3.000 mm (118 in) Länge ein, und eine 16-MP-Doppelkamera zeigt vor dem Start den gesamten Arbeitstisch in der Vorschau"
+  ],
+  "cons": [
+    "Belüftung nach außen ist für regelmäßiges Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer der Röhre und Ersatzkosten gehören zum tatsächlichen Budget für den Besitz"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Acryl bis ~15 mm",
+      "Holz bis ~18 mm",
+      "Leder",
+      "Stoff"
+    ],
+    "cannot": [
+      "Markieren von blankem Metall",
+      "Betrieb ganz ohne Belüftung",
+      "Hobbyeinsatz mit kleinem Budget"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welche Wattzahl hat der xTool P2S?",
+      "answer": "55 W, aus einer CO₂-Glasröhre. xTool nennt Schnitte in einem Durchgang von 20 mm Acryl und 18 mm Holz; für saubere Kanten im Alltag rechnet unser Profil mit etwa 15 mm Acryl und 18 mm Holz."
+    },
+    {
+      "question": "Wie groß ist die Arbeitsfläche des xTool P2S?",
+      "answer": "600 × 308 mm (23,6 × 12 in) Laserweg, auf einem Arbeitstisch von 680 × 360 mm zum Auflegen des Materials. AutoPassthrough bearbeitet Bretter bis 3.000 mm (118 in) Länge. Materialhöhe: 64 mm mit der Schale, 71 mm ohne sie, 215 mm mit dem Erhöhungssockel."
+    },
+    {
+      "question": "Wie groß und schwer ist der xTool P2S?",
+      "answer": "1000 × 639 × 268 mm (39,4 × 25,1 × 10,6 in) und etwa 45 kg laut Datenblättern von Händlern; der Karton misst 1122 × 727 × 346 mm. Planen Sie zwei Personen zum Heben ein und Platz hinter dem Gerät für den Abluftschlauch."
+    },
+    {
+      "question": "Was kostet der xTool P2S?",
+      "answer": "Im US-Shop von xTool im November 2026: 2.999 $ einzeln, 4.169 $ für das Versatile Bundle und 5.069 $ für das All-in-one Bundle. Generalüberholte Geräte tauchen bei etwa 2.200 $ auf, sind aber oft nicht vorrätig."
+    },
+    {
+      "question": "xTool P2S, P3 oder X1?",
+      "answer": "Der P2S ist die 55-W-Referenz von xTool für 2.999 $. Der P3 wechselt auf 80 W mit mehr Automatisierung, zu mehr als dem doppelten Preis. Der X1 (ab 3.499 $) behält einen 55-W-CO₂-Laser und ergänzt austauschbare Galvo-Quellen (Diode, UV, MOPA, Faser): siehe unseren Vergleich P2S vs. X1."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~3–5 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~1–2 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller xTool-Shop, Okt. 2026: 2.999 $ bis 5.069 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "xTool P2S Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool P2S Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der xTool P2S ist für Acrylschilder, dickes Holz und die Produktion in der Werkstatt gebaut, sobald die Abluft geklärt ist. 55 W bringen Reserven bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Verzichten Sie ohne Abluftleitung, nur für gelegentliche Geschenke oder wenn Ihr Budget Röhrenwechsel, Strom und Stellfläche ausblendet. Blankes Metall ohne IR-Zubehör bleibt außerhalb seines Einsatzbereichs."
+  }
+}

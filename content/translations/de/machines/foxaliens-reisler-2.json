@@ -1,0 +1,74 @@
+{
+  "tagline": "FoxAliens 20 W mit offenem Rahmen: CNC-Marke wagt sich an Laser",
+  "tldr": "FoxAlien bringt CNC-nahe Verarbeitungsqualität auf eine 20-W-Diodenplattform. Eine solide Alternative zu Ortur/Sculpfun für Maker, die dem FoxAlien-Ökosystem von CNC-Fräsen schon vertrauen.",
+  "mainObjective": "20-W-Diodengravur und leichtes Schneiden für Nutzer des FoxAlien-Ökosystems",
+  "primaryUse": "20-W-Diode mit offenem Rahmen für Hobbygravur und mäßiges Schneiden von dünnem Holz.",
+  "beginnerNotes": "Dieses Profil behandelt den FoxAlien Reisler 2. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Wenn Sie eine FoxAlien-CNC besitzen, kann der gemeinsame Herstellersupport Ihre Werkstatt vereinfachen.",
+  "bestFor": [
+    "Besitzer von FoxAlien-CNC",
+    "20-W-Hobby",
+    "Holzgravur",
+    "Schneiden mit kleinem Budget"
+  ],
+  "pros": [
+    "Alltagsmix aus Gravieren und leichtem Schneiden: typisch 6 mm Lindenholz in mehreren Durchgängen",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil angegeben: Testen Sie Ihren Workflow an Restmaterial, bevor Sie produzieren"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Serienfertigung sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz 3–6 mm",
+      "Schwarzes Acryl (dünn)",
+      "Papier"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Acryl-Serienfertigung auf CO₂-Niveau"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~9–13 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~5–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026): im offiziellen FoxAlien-Shop nicht gelistet; zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "FoxAlien Reisler 2 Lasergravierer: FoxAlien"
+    },
+    {
+      "alt": "FoxAlien Reisler 2 Lasergravierer: FoxAlien"
+    },
+    {
+      "alt": "FoxAlien Reisler 2 Lasergravierer: FoxAlien"
+    },
+    {
+      "alt": "FoxAlien Reisler 2 Lasergravierer: FoxAlien"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der FoxAlien Reisler 2 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder der Serienfertigung in dickem Material."
+  }
+}

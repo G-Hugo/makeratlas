@@ -1,0 +1,120 @@
+{
+  "tagline": "Geschlossener 60-W-MOPA-Faserlaser + 40-W-Diodenlaser mit Autofokus und 48-MP-Kamera, vorbestellbar für 4.709,99 $",
+  "tldr": "Der Solis Duo 60W MOPA ist die neue Spitzenversion der Dual-Laser-Reihe mit Gehäuse von OMTech, im Oktober 2026 gelistet und weiter nur vorbestellbar; der Versand ist jetzt für den 22. Dezember 2026 angekündigt (zuerst für den 16. November). Er kombiniert einen 60-W-MOPA-Faserlaser (Pulsbreite 2–500 ns, über 100 Farben auf geeigneten Metallen, bis zu 0,5 mm tief auf Aluminium) mit einem 40-W-Diodenlaser, der Lindenholz bis 22 mm schneidet, in einem Gehäuse der Laserklasse 1 mit Autofokus, einer 48-MP-Kamera und einem Touchscreen. OMTech gibt Bearbeitungsflächen von 250 × 250 mm und 150 × 150 mm, 10.000 mm/s und eine Genauigkeit von 0,002 mm an. Vorbestellpreis: 4.709,99 $ oder 4.959,99 $ mit einem Förderband von 250 × 900 mm (OMTech-Shop, Dezember 2026). Es wurde noch keine Maschine ausgeliefert, und es gibt noch keinen unabhängigen Test.",
+  "mainObjective": "Farbiges Metallmarkieren und Arbeiten an Holz oder Leder mit einer einzigen Tischmaschine mit Gehäuse",
+  "primaryUse": "Dual-Laser-Tischmaschine mit Gehäuse für farbiges Metallmarkieren sowie Arbeiten an Holz, Leder und Papier",
+  "beginnerNotes": "Die Version 60W MOPA wird noch nicht ausgeliefert: OMTech kündigt jetzt den 22. Dezember 2026 an. Wenn Sie jetzt einen Dual-Laser brauchen, kombiniert der xTool F2 Ultra denselben 60-W-MOPA und denselben 40-W-Diodenlaser und ist bereits lieferbar. Nehmen Sie den Solis Duo 60W MOPA, wenn Farbmarkierung auf Metall zu Ihren Produkten gehört; für einfache schwarze Markierungen kostet ein Q-Switch-Faserlaser deutlich weniger.",
+  "proTips": "Führen Sie getrennte Einstellungsbibliotheken für den MOPA und den Diodenlaser und notieren Sie die Pulsbreite zu jedem Farbrezept: Die Ergebnisse ändern sich mit Metall, Oberfläche und Fokus. Nutzen Sie OMTech Mark, wenn Sie die Kameraplatzierung brauchen, und LightBurn für den Rest Ihres Workflows, wenn Sie bereits eine Lizenz besitzen.",
+  "bestFor": [
+    "Produkte aus Metall & Nichtmetall",
+    "Farbige Metallkarten & Anhänger",
+    "Etsy- und Geschenkeshops",
+    "Personalisierung in Kleinserien"
+  ],
+  "pros": [
+    "60-W-MOPA mit Pulsbreite 2–500 ns: laut OMTech über 100 Farben auf geeigneten Metallen und bis zu 0,5 mm tief auf Aluminium",
+    "Der 40-W-Diodenlaser im selben Gehäuse schneidet bis zu 22 mm Lindenholz, und beide Laser bleiben ausgerichtet: kein Neufokussieren beim Wechsel",
+    "Gehäuse der Laserklasse 1, Autofokus, 48-MP-Kamera und eine Fläche von 250 × 250 mm, größer als die 220 × 220 mm des xTool F2 Ultra"
+  ],
+  "cons": [
+    "Nur vorbestellbar: Der Versand wurde vom 16. November auf den 22. Dezember 2026 verschoben, es gibt weder Auslieferungen noch unabhängige Tests",
+    "Die Kameraplatzierung funktioniert nur in der Software von OMTech, nicht in LightBurn",
+    "Auf die Faserquelle gibt es ein Jahr Garantie, auf den Rest der Maschine zwei Jahre"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl (Farbmarkierung mit MOPA)",
+      "Aluminium (bis 0,5 mm tief, laut OMTech)",
+      "Messing",
+      "Holz & Leder (Diodenlaser)",
+      "Opakes Acryl, Papier & Gummi (Diodenlaser)"
+    ],
+    "cut": [
+      "Lindenholz bis 22 mm (Diodenlaser, Angabe von OMTech)",
+      "Leder & Papier (Diodenlaser)",
+      "Filz & Gummiplatte (Diodenlaser)"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Objekte, die größer sind als die Fläche von 250 mm, ohne das Förderband",
+      "Plattenschneiden mit CO₂-Geschwindigkeit",
+      "PVC und Vinyl (Chlordämpfe)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wann wird der Solis Duo 60W MOPA ausgeliefert?",
+      "answer": "Im Dezember 2026 zeigt der OMTech-Shop beide Pakete als Vorbestellung: 4.709,99 $ für die Maschine („Ships Dec. 22“) und 4.959,99 $ mit dem Förderband von 250 × 900 mm („Ships Feb. 10“). Im Oktober lagen die Vorbestellpreise bei 4.999,99 $ und 5.249,99 $ mit Versand am 16. November. Solange keine Maschinen bei den Käufern angekommen sind, können sich Termine und Daten noch ändern."
+    },
+    {
+      "question": "Solis Duo 60W MOPA oder xTool F2 Ultra?",
+      "answer": "Beide kombinieren einen 60-W-MOPA-Faserlaser mit einem 40-W-Diodenlaser in einem Gehäuse. Der Solis Duo gibt eine größere Fläche von 250 × 250 mm an und kostet in der Vorbestellung 4.709,99 $ (Dezember 2026), gegenüber 5.299 $ für den Dual-Laser F2 Ultra im xTool-Shop im Oktober 2026. Der F2 Ultra hat zwei 48-MP-Kameras statt einer und wird bereits ausgeliefert, mit Rückmeldungen von Besitzern; der Solis Duo nicht."
+    },
+    {
+      "question": "Welche Arbeitsfläche nutzt der Solis Duo?",
+      "answer": "OMTech gibt zwei Bearbeitungsflächen an, 250 × 250 mm und 150 × 150 mm, und sagt, dass die Standard-Feldlinse 250 × 250 mm liefert. Es nennt nicht, für welchen Laser oder welche Linse die Angabe 150 × 150 mm gilt; fragen Sie also bei OMTech nach, wenn Ihre Teile davon abhängen. Der physische Arbeitstisch misst 350 × 280 mm, und das optionale Förderband nimmt Teile bis 250 × 900 mm auf."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Dual-Laser in einem Gehäuse (MOPA-Faserlaser + Diodenlaser)",
+    "description": "Der Solis Duo 60W MOPA trägt eine 60-W-MOPA-Faserquelle für Metallmarkierung und Farbe sowie einen 40-W-Diodenlaser für Holz, Leder und andere organische Materialien. Beide sind eingebaut und bleiben ausgerichtet; Sie wählen pro Auftrag eine Quelle, es sind keine austauschbaren Module.",
+    "options": [
+      {
+        "label": "60-W-MOPA-Faserlaser"
+      },
+      {
+        "label": "40-W-Diodenlaser"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Dez. 2026: Vorbestellung 4.709,99 $ Maschine (Versand für den 22. Dezember 2026 angekündigt), 4.959,99 $ mit Förderband 250 × 900 mm (10. Februar 2027); die Vorbestellpreise im Oktober lagen bei 4.999,99 $ und 5.249,99 $"
+  },
+  "images": [
+    {
+      "alt": "OMTech Solis Duo 60W MOPA Dual-Lasergravierer mit Gehäuse: OMTech"
+    },
+    {
+      "alt": "Im Inneren des OMTech Solis Duo: 60-W-MOPA-Faserlaser- und 40-W-Diodenlaser-Köpfe: OMTech"
+    },
+    {
+      "alt": "Mit dem OMTech Solis Duo 60W MOPA gefertigte Muster zur Farbmarkierung: OMTech"
+    },
+    {
+      "alt": "OMTech Solis Duo Gehäuse der Laserklasse 1 mit Touchscreen und Belüftung: OMTech"
+    },
+    {
+      "alt": "OMTech Solis Duo mit dem optionalen Förderband 250 × 900 mm: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Auf dem Papier entspricht der Solis Duo 60W MOPA dem xTool F2 Ultra Quelle für Quelle, mit größerer Fläche von 250 × 250 mm und einem etwas niedrigeren Vorbestellpreis. Für einen Betrieb, der farbige Metallkarten und Anhänger neben Lederpatches und Holzgeschenken verkauft, ersetzt eine einzige Maschine mit Gehäuse, Autofokus und Kamera zwei Geräte.",
+    "limitations": "Es ist eine Vorbestellung: Es wurde nichts ausgeliefert, und die Dual-Laser-Reihe von OMTech hat weniger Erfahrung vorzuweisen als die von xTool. Die Kameraplatzierung ist an die Software von OMTech gebunden, die Garantie auf die Faserquelle beträgt ein Jahr, und bei etwa 5.000 $ lohnt er sich nur, wenn die Farbmarkierung auf Metall Geld einbringt."
+  },
+  "standoutFeatures": [
+    {
+      "title": "MOPA-Farbmarkierung",
+      "body": "Die 60-W-MOPA-Quelle stellt die Pulsbreite von 2 bis 500 ns ein, was laut OMTech über 100 Farbeffekte auf geeigneten Metallen und bis zu 0,5 mm tiefe Gravur auf Aluminium ergibt."
+    },
+    {
+      "title": "Zwei Laser, ein Fokus",
+      "body": "Der Autofokus stellt die Höhe einmal ein, und MOPA und Diodenlaser bleiben ausgerichtet, sodass Sie einen Stahlanhänger markieren und danach einen Lederpatch gravieren können, ohne neu zu fokussieren."
+    },
+    {
+      "title": "Förderband bis 900 mm",
+      "body": "Ein optionales Förderband von 250 × 900 mm, im Bundle für 4.959,99 $ oder einzeln erhältlich, erweitert die Maschine mit Gehäuse auf lange Paneele und Serien von Anhängern."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "tagline": "Integrierter Faserlaser mit manuellem Fokus für kleine Anhänger: das Einstiegsmodell neben dem GM Pro",
+  "tldr": "Der GM 20W ist das günstige Modell auf Monports GM-Pro-Seite: ein integrierter 20-W-Faserlaser mit manuellem Fokus und einem Feld von 110 × 110 mm, im Oktober 2026 für 1.410 $ in Monports Shop. Er eignet sich für Anhänger, Schmuck und kleine Werkzeuge. Monport nennt dafür wenige Daten: Auf der Produktseite stehen weder Quellenmarke noch Tiefe oder Gewicht, betrachten Sie ihn also als günstigen Markierer und nicht als Gravurmaschine.",
+  "mainObjective": "Günstiges Markieren kleiner Metallteile",
+  "primaryUse": "20-W-Faserlaser · Monport GM, manueller Fokus",
+  "beginnerNotes": "Dieses Profil beschreibt den GM 20W mit manuellem Fokus von der GM-Pro-Seite. Vergleichen Sie über die Schaltflächen die Pro-Varianten, wenn Sie Autofokus oder ein größeres Feld wünschen.",
+  "proTips": "Stellen Sie die Höhe mit der Rotpunkt-Vorschau und einer Fokuslehre für jede Teileart genau ein und notieren Sie den Wert für Wiederholungsaufträge.",
+  "bestFor": [
+    "Tieranhänger",
+    "Schmuck",
+    "Kleine Werkzeuge",
+    "Erster Faserlaser"
+  ],
+  "pros": [
+    "Niedrigster Preis in Monports Faserlaser-Reihe: 1.410 $ (Monport-Shop, Okt. 2026)",
+    "Integrierte Bauweise aus einem Stück: Quelle, Galvo und Säule auf einem Sockel",
+    "Bundles mit Drehachse und LightBurn zu denselben kleinen Preisaufschlägen wie bei den Pro-Varianten"
+  ],
+  "cons": [
+    "Manueller Fokus: Die Höhe wird bei jedem neuen Teil von Hand eingestellt",
+    "Kleines Feld von 110 × 110 mm, einschränkend für Trinkbecher und größere Platten",
+    "Die Produktseite lässt viele Daten aus: Quelle, Markiertiefe und Gewicht sind nicht angegeben"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium (blank und eloxiert)",
+      "Messing & Kupfer",
+      "Gold & Silber",
+      "Harte Kunststoffe"
+    ],
+    "cut": [],
+    "cannot": [
+      "Tiefe Gravur oder Ausschnitte in Metall",
+      "Markieren von transparentem Glas oder Acryl (braucht UV oder CO₂)",
+      "Teile, die größer sind als das Feld von 110 × 110 mm, ohne Umsetzen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was fehlt dem GM 20W im Vergleich zu den GM-Pro-Varianten?",
+      "answer": "Autofokus und die elektrische Höhenverstellung: Der Fokus wird manuell eingestellt. Auch das Feld ist kleiner (110 × 110 mm statt 150 × 150 mm), und Monport veröffentlicht Quelle, Tiefe und Pulswerte in der Vergleichstabelle der Pro-Varianten nicht."
+    },
+    {
+      "question": "Kann der GM 20W tief gravieren oder Metall schneiden?",
+      "answer": "Dafür ist er nicht gedacht. Ein gütegeschalteter 20-W-Faserlaser markiert Metall und graviert es leicht; tiefes Relief und Ausschnitte in dünnem Blech brauchen viele Durchgänge und überlässt man besser den stärkeren Varianten."
+    },
+    {
+      "question": "Lohnt sich der GM 20W gegenüber einem integrierten 20-W-Faserlaser einer anderen Marke?",
+      "answer": "Er liegt preislich im selben Bereich wie der Gweike G2 20W (1.299 $) und nahe am ComMarker B4 20W (1.399 $). Für den GM 20W sprechen Monports US-Support und die Bundles; die veröffentlichten Daten sind dünner als bei den Mitbewerbern, vergleichen Sie also vor dem Kauf Feldgröße und Fokusart."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~6–14 min"
+      },
+      "cutExample": {
+        "description": "Kein Blechschneider: nur dünnes Metall, in vielen Durchgängen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 1.410 $ nur Maschine, 1.560 $ mit Drehachse, 1.610 $ mit LightBurn Pro"
+  },
+  "images": [
+    {
+      "alt": "Monport GM 20W, integrierter Faserlaser mit manuellem Fokus: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der GM 20W ist sinnvoll für ein kleines Nebengewerbe zum Markieren mit knappem Budget: Anhänger, Schmuck und Werkzeuge passen in sein Feld, und der Preis lässt Raum für ein Gehäuse und Schutzausrüstung.",
+    "limitations": "Der manuelle Fokus bremst Arbeiten mit wechselnden Höhen, das Feld ist klein, und Monport veröffentlicht für dieses Modell wenige Daten. Wer tief gravieren will, sollte sich eine stärkere Variante ansehen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Monports günstigster Faserlaser",
+      "body": "Mit 1.410 $ im Oktober 2026 ist der GM 20W der günstigste Einstieg in Monports Faserlaser-Reihe, mit denselben Bundle-Optionen für Drehachse und LightBurn wie die Pro-Varianten."
+    },
+    {
+      "title": "Passend für kleine Teile",
+      "body": "Das Feld von 110 × 110 mm deckt Anhänger, Ringe, Kettenanhänger, Schlüssel und kleine Werkzeuge ab, das tägliche Brot eines Markierbetriebs zu Hause oder am Marktstand."
+    }
+  ]
+}

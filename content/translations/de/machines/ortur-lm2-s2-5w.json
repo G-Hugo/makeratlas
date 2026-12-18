@@ -1,0 +1,94 @@
+{
+  "tagline": "5 W Ortur LM2 S2: der günstigste Ortur, den man trotzdem kennen sollte",
+  "tldr": "Der Ortur LM2 S2 5W ist die Einstiegsvariante: Gravieren steht im Vordergrund, geschnitten wird kaum. Gut zum Lernen, wenn der Preis stimmt; die meisten Nutzer wachsen schnell aus ihm heraus.",
+  "mainObjective": "Detailreiches Gravieren auf organischen Materialien und beschichtetem Metall: nur gelegentlich dünne Schnitte",
+  "primaryUse": "Desktop-Diodenlaser, der aufs Gravieren ausgelegt ist, für Maker, denen Markierungsqualität wichtiger ist als Schneidgeschwindigkeit",
+  "beginnerNotes": "Dieses Profil beschreibt die 5-W-Variante des Ortur LM2 S2. Lesen Sie oben die Kurzfassung und die Benchmarks und vergleichen Sie vor dem Kauf über die Schaltflächen die anderen Leistungsvarianten.",
+  "proTips": "Optimieren Sie aufs Gravieren: niedrigere DPI bei Fotos, höhere Scangeschwindigkeit bei Strichgrafiken nach Testgravuren. Air Assist verbessert weiterhin die Schärfe. Vergleichen Sie die Benchmark-Zeiten der nächsten Stufe, bevor Sie annehmen, dass Sie mehr Leistung brauchen.",
+  "bestFor": [
+    "Feines Gravieren",
+    "Foto- und Logoarbeiten",
+    "Geschenke und Untersetzer",
+    "Erste Maschine"
+  ],
+  "pros": [
+    "Günstigster Einstieg in Orturs Rahmen mit 400 × 400 mm",
+    "Feiner Spot von ~0,07 mm für Text, Logos und Ledermarkierungen",
+    "Wenig Rauch bei Gravuraufträgen, mit einer einfachen Fensterabluft gut zu beherrschen"
+  ],
+  "cons": [
+    "3 mm Lindenholz ist die realistische Schneidgrenze, bei ~2–3 mm/s",
+    "Ältere Plattform: Orturs eigenes Angebot nennt 5.000 mm/min, langsam im Vergleich zu neueren Rahmen",
+    "Eine Fotofüllung von 10 × 10 cm dauert in unseren Tests ~18–28 min"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier"
+    ],
+    "cut": [
+      "Dünner Karton",
+      "Lindenholz (bis 3 mm)"
+    ],
+    "cannot": [
+      "Zuverlässige Schnitte bei 3 mm",
+      "Metall",
+      "Geschwindigkeit"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welches Lasermodul steckt im LM2 S2 5W?",
+      "answer": "Er nutzt Orturs Modul LU2-4 mit 5,5 W optischer Leistung, verkauft in den Versionen SF (kurzer Fokus) und LF (langer Fokus). Im Oktober 2026 führte der Shop von Ortur beide für 199,99 $, wobei die LF-Version nicht vorrätig war. Prüfen Sie bei einer gebrauchten Maschine, welche Version sie hat, bevor Sie Ersatzlinsen kaufen."
+    },
+    {
+      "question": "Kann der LM2 S2 5W 3 mm Sperrholz schneiden?",
+      "answer": "Gerade so. In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz etwa 9–15 min bei 2–3 mm/s. Sperrholz mit seinen Leimschichten braucht meist zwei oder drei Durchgänge; alles Dickere ist mit diesem Modul nicht zuverlässig."
+    },
+    {
+      "question": "LM2 S2 5W oder 10W: Welchen sollte ich kaufen?",
+      "answer": "Der Unterschied ist gering: etwa 70 $ bei unseren erfassten Angeboten (179–279 $ gegenüber 249–349 $). Das 10W schneidet unser 3-mm-Quadrat in etwa 6–10 min und füllt deutlich schneller. Behalten Sie das 5W nur für den reinen Gravureinsatz mit knappem Budget, wo sein feiner Spot ein Vorteil ist."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Ortur LM2 S2 5W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur LM2 S2 5W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur LM2 S2 5W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur LM2 S2 5W Lasergravierer: Ortur"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ortur LM2 S2 5W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Vernünftiger Einstiegspreis für einen Open-Frame-Laser.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 3 mm anbieten: Sehen Sie sich das 10W der Reihe an. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Günstigster Ortur-Rahmen",
+      "body": "Ortur führte die Version mit LU2-4 im Oktober 2026 für 199,99 $, ein risikoarmer Weg, das Lasergravieren zu lernen."
+    },
+    {
+      "title": "Feiner Spot fürs Gravieren",
+      "body": "Etwa 0,07 mm in unserem Profil: Kleine Schrift und Strichgrafiken bleiben auf Holz und Leder scharf."
+    }
+  ]
+}

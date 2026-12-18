@@ -1,0 +1,69 @@
+{
+  "tagline": "Gweike Cloud 55W: cloudfähiger CO₂-Schneider für den Schreibtisch",
+  "tldr": "Der Gweike Cloud 55W ist ein CO₂-Gerät für den Schreibtisch aus der Gweike-Cloud-Reihe mit App-/Cloud-Funktionen und Drehachsen-Optionen. Eine Alternative zu den Angeboten des Cloud Pro II: Prüfen Sie die genaue Röhrenleistung und die Größe des Arbeitstischs bei Ihrer Variante.",
+  "mainObjective": "Vernetzter CO₂-Laser für den Schreibtisch für die Produktion in Acryl und Holz",
+  "primaryUse": "CO₂-Schneiden auf dem Schreibtisch für Schilder und Acrylprodukte.",
+  "beginnerNotes": "Dieses Profil behandelt den Gweike Cloud 55W CO₂. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Restmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Marketingversprechen.",
+  "bestFor": [
+    "CO₂-Schneiden",
+    "Gweike-Ökosystem",
+    "Geschenke aus Acryl",
+    "Drehachsen-Erweiterungen"
+  ],
+  "pros": [
+    "Stark bei Acryl und Holz im Vergleich zu Dioden in derselben Preisklasse",
+    "Das integrierte Gehäuse hält Strahl und alltäglichen Rauch besser zurück als offene Dioden",
+    "Software im Profil angegeben: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial"
+  ],
+  "cons": [
+    "Eine Entlüftung nach draußen ist bei regelmäßigem Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer und Austauschkosten der Röhre gehören zum echten Budget für den Besitz"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas"
+    ],
+    "cut": [
+      "Acryl",
+      "Holz"
+    ],
+    "cannot": [
+      "Metall",
+      "Mobiler Einsatz"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–10 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Acryl ausschneiden",
+        "time": "~3–5 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Gweike-Shop, Okt. 2026: 1.749 $ bis 2.539 $ je nach Bundle (Cloud Pro II 55W; Rotary-Bundle nicht vorrätig)"
+  },
+  "images": [
+    {
+      "alt": "Gweike Cloud 55W CO₂-Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike Cloud 55W CO₂-Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike Cloud 55W CO₂-Lasergravierer: Gweike"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Gweike Cloud CO₂ ist für Acryl-Beschilderung, dickes Holz und die Produktion in der Werkstatt gebaut, sobald die Abluft geklärt ist. 55 W bringen Reserven bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Meiden Sie ihn ohne Abluftleitung, für nur gelegentliche Geschenke oder wenn das Budget Röhrenwechsel, Strom und Stellfläche ignoriert. Blankes Metall ohne IR-Zubehör bleibt außerhalb seiner Möglichkeiten."
+  }
+}

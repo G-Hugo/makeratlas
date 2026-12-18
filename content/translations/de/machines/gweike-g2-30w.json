@@ -1,0 +1,96 @@
+{
+  "tagline": "30-W-Faser-Markierer für den Schreibtisch für Metall und ausgewählte Kunststoffe",
+  "tldr": "Der Gweike G2 Pro 30W Fiber ist die 30-W-Variante der Gweike-G2-Reihe. Der Gweike G2 packt einen 20-W-Faser-Galvo in eine Bauform für den Schreibtisch. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von zusammengerechneten Watt-Werten im Marketing aus.",
+  "mainObjective": "Einstieg in die Fasermarkierung kleiner Metallteile",
+  "primaryUse": "Fasermarkierung auf dem Schreibtisch für Arbeiten im Schmuckformat und für Tests",
+  "beginnerNotes": "Wählen Sie den 30 W statt des 20 W, wenn Sie tiefe Gravuren oder kleine Ausschnitte in dünnem Metall planen: In Gweikes Messingtest ging er in derselben Zeit etwa 75 % tiefer. Für reine Oberflächenmarkierung erledigt der 20 W dieselbe Aufgabe für weniger Geld. Wie der 20 W nutzt er eine Q-Switch-Quelle: Für Farben auf Edelstahl passt eine MOPA-Maschine besser. Wenn Sie das Feld von 150 mm wollen, vergleichen Sie auch den G2 Max: In dieser Version beträgt der Preisabstand nur 700 $.",
+  "proTips": "Fixieren Sie Teile fest; beginnen Sie mit Testquadraten bei niedriger Leistung auf Restmetall. Die Drehachse erhöht die Komplexität: Planen Sie Zeit ein, um das Indexieren zu lernen.",
+  "bestFor": [
+    "Schmuckanhänger",
+    "Kleine Metallteile",
+    "Faserlaser lernen",
+    "Markieren am Arbeitsplatz"
+  ],
+  "pros": [
+    "Zwei Konfigurationen: 110-mm-Linse mit manueller Höhenverstellung für 1.599 $ oder 150-mm-Linse mit elektrischer Höhenverstellung für 1.799 $ (Gweike, Okt. 2026)",
+    "Etwa 75 % tiefer als der 20 W in Gweikes zweistündigem Messingtest (3,7 mm gegenüber 2,1 mm)",
+    "Schneidet 0,5 mm Messing in etwa 7 Durchgängen mit 10 mm/s, brauchbar für kleine Schmuckrohlinge"
+  ],
+  "cons": [
+    "Weiterhin eine Q-Switch-Quelle: keine MOPA-Pulssteuerung für gleichmäßige Farben auf Edelstahl",
+    "Bei der Version mit 150 mm und elektrischer Höhenverstellung beträgt der Preisabstand zum G2 Max nur 700 $",
+    "Millimetertiefe Gravur dauert weiterhin Stunden, nicht Minuten"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "ABS",
+      "Einige beschichtete Metalle"
+    ],
+    "cut": [],
+    "cannot": [
+      "Holz",
+      "Acryl",
+      "Große Platten"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was bringt der G2 Pro 30W in der Praxis gegenüber dem 20W?",
+      "answer": "Vor allem Tiefe und weniger Durchgänge. In Gweikes Vergleich erreichte der 30 W nach zwei Stunden mit 1.000 mm/s etwa 3,7 mm in Messing (20 W: 2,1 mm) und nach einer Stunde 2,3 mm in Schiefer (20 W: 1,7 mm). Er schnitt 0,5 mm Messing in 7 Durchgängen mit 10 mm/s, gegenüber 11 beim 20 W. Oberflächenmarkierungen sehen weitgehend gleich aus."
+    },
+    {
+      "question": "Wie viel kostet der G2 Pro 30W im Vergleich zu den anderen G2-Modellen?",
+      "answer": "Im US-Shop von Gweike (Oktober 2026) kostet der G2 Pro 1.599 $ mit der 110-mm-Linse und manueller Höhenverstellung oder 1.799 $ mit der 150-mm-Linse und elektrischer Höhenverstellung. Das sind 300 bis 450 $ mehr als der 20 W in derselben Konfiguration und 700 $ weniger als der G2 Max, den es nur mit der 150-mm-Linse und elektrischer Höhenverstellung für 2.499 $ gibt."
+    },
+    {
+      "question": "G2 Pro oder G2 Max: welcher für ein kleines Gravurunternehmen?",
+      "answer": "Der Pro passt zu einem Unternehmen, das überwiegend markiert: Trinkbecher, Tiermarken, Messer, Visitenkarten, dazu hin und wieder tiefere Gravuren. Wählen Sie den Max, wenn Münzen, tiefe Reliefs oder das Schneiden dünner Rohlinge aus Messing und Silber wöchentliche Aufgaben sind: In Gweikes Demo schneidet er 0,5 mm Messing in 4 statt 7 Durchgängen."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~3–7 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Gweike-Shop, Okt. 2026: 1.599 $ bis 1.799 $ je nach manueller oder elektrischer Höhenverstellung"
+  },
+  "images": [
+    {
+      "alt": "Gweike G2 Pro 30W Faser-Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike G2 Pro 30W Faser-Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike G2 Pro 30W Faser-Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike G2 Pro 30W Faser-Lasergravierer: Gweike"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Gweike G2 Pro Fiber 30W passt zu Werkstätten, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne eine CO₂-Maschine. Eine solide Option für den Arbeitsplatz bei Schmuck, Anhängern und kleinen Serien.",
+    "limitations": "Verzichten Sie darauf, wenn Holz, Leder oder gegossenes Acryl Ihr Einkommen sichern. Tiefes Schneiden von Metall und große Industrieplatten erfordern oft mehr Faserleistung (50 W) oder eine andere Maschinenklasse."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Ein klarer Tiefensprung gegenüber dem 20 W",
+      "body": "Gweikes Vergleich zeigt 3,7 mm in Messing nach zwei Stunden mit 1.000 mm/s, gegenüber 2,1 mm beim 20 W. Münzen, Hundemarken mit tiefem Text und Schiefer erreichen dasselbe Ergebnis in merklich weniger Durchgängen."
+    },
+    {
+      "title": "Wahl zwischen 110-mm- und 150-mm-Feld",
+      "body": "Der Pro wird mit beiden Linsen verkauft. Die 110-mm-Linse liefert einen kleineren Spot für feinen Text; die 150-mm-Linse fasst mehr Teile pro Charge. Der G2 Max wird nur mit der 150-mm-Linse geliefert."
+    }
+  ]
+}

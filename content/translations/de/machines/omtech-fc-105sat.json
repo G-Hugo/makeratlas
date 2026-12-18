@@ -1,0 +1,68 @@
+{
+  "tagline": "OMTech FC-105SAT: SAT-Variante der Faserlaser-Schneider-Reihe FC-105",
+  "tldr": "Der OMTech FC-105SAT ist eine Variante der Faserlaser-Familie FC-105 mit SAT-Konfiguration: dieselbe Klasse wie der FC-105SA für das Faserlaser-Schneiden von Blech; vergleichen Sie die Daten bei OMTech, bevor Sie zwischen SA, SAT und T wählen.",
+  "mainObjective": "FC-105-Faserlaser-Schneiden mit SAT-Konfiguration",
+  "primaryUse": "Faserlaser-Blechschneiden in der Familie FC-105.",
+  "beginnerNotes": "Dieses Profil behandelt den OMTech FC-105SAT. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Abfallmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Metallschneidbetriebe",
+    "OMTech-Faserlaser-Käufer, die Varianten vergleichen"
+  ],
+  "pros": [
+    "Der Faserlaser schneidet Blech: Er schneidet kein Holz und kein Acryl",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Abfallmaterial",
+    "Arbeitsfläche 3000 × 1500 mm (5 × 10 ft): Klären Sie Stellfläche, 3-Phasen-Strom und Beladung vor der Bestellung"
+  ],
+  "cons": [
+    "Schneidet kein Holz, Leder oder Acryl: nur Blechschneiden",
+    "Rauchabsaugung bleibt wichtig bei beschichteten Metallen und Markiersprays"
+  ],
+  "materials": {
+    "engrave": [
+      "Metall (Markiermodi)"
+    ],
+    "cut": [
+      "Edelstahl",
+      "Baustahl",
+      "Aluminium (Grenzen)"
+    ],
+    "cannot": [
+      "Organische Materialien",
+      "CO₂-Acrylarbeiten"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Okt. 2026: ab 169.999 $ (auf Anfrage; Blech- und Rohrschneiden, 1,5 bis 6 kW IPG-Quelle)"
+  },
+  "images": [
+    {
+      "alt": "OMTech FC-105SAT Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech FC-105SAT Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech FC-105SAT Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech FC-105SAT Lasergravierer: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der OMTech FC-105SAT ist ein industrieller Faserlaser-Schneider (IPG-Quelle mit 1,5–6 kW, Arbeitsfläche 3000 × 1500 mm) für Teile aus Stahl, Edelstahl und Aluminium. Er eignet sich für Metallbaubetriebe, die das Blechschneiden selbst übernehmen statt auslagern wollen.",
+    "limitations": "Nicht geeignet zum Gravieren, für Holz, Leder oder Acryl, und auch nicht ohne 3-Phasen-Strom mit 380 V, Schneidgas und Stellfläche für eine Maschine von mehreren Tonnen. Die Preise gelten auf Anfrage, und die Installation ist ein eigenes Projekt."
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "tagline": "21-W-CoreXY-Diodenlaser mit Gehäuse, Kamera und Luftpumpe im Lieferumfang, IR-Modul optional",
+  "tldr": "Der Sculpfun E1 Pro setzt eine 21-W-Diode auf ein CoreXY-Portal in einem Gehäuse der Laserklasse 1, mit einer Arbeitsfläche von 400 × 320 mm, integrierter Kamera, Luftpumpe und Wabentisch. Sculpfun gibt Gravieren mit 600 mm/s und 12 mm Holz in einem Durchgang an. Ein Dual-Bundle ergänzt ein austauschbares 3-W-IR-Modul mit 1064 nm für Metall. Im Juni 2026 erschienen; noch kein ausführlicher unabhängiger Test.",
+  "mainObjective": "Gravieren und Holzschneiden mit einer Diode im Gehäuse auf einem mittelgroßen Arbeitstisch, zum Preis eines Open-Frame-Lasers",
+  "primaryUse": "21-W-Modul · Sculpfun E1 Pro",
+  "beginnerNotes": "Dieses Profil beschreibt den E1 Pro (21 W) in der Sculpfun-E1-Reihe. Vergleichen Sie ihn mit dem E1 mit 12 W: Wählen Sie den E1 Pro, wenn Sie regelmäßig Holz schneiden wollen. Das Dual-Bundle lohnt sich nur, wenn Sie blankes Metall markieren wollen: Das IR-Modul lässt sich auch später nachkaufen.",
+  "proTips": "Lassen Sie bei jedem Schnitt die Luftpumpe an und prüfen Sie den Fokus vor jedem Auftrag mit der Lehre, da es keinen Autofokus gibt. Nehmen Sie bei hohen Objekten die Wabe heraus oder ergänzen Sie die Metall-Erhöhungsfüße, die Sculpfun für die E1-Serie verkauft. Leiten Sie die Abluft nach draußen oder ergänzen Sie den Luftreiniger SP1.",
+  "bestFor": [
+    "Gehäuse mit kleinem Budget",
+    "Holzschneiden",
+    "Kleines Unternehmen",
+    "Heimwerkstatt"
+  ],
+  "pros": [
+    "Sculpfun gibt 12 mm Holz in einem einzigen Durchgang an",
+    "Schneidet Quadrate aus 3 mm Lindenholz in unseren Benchmarks in ~3–5 min bei 8–15 mm/s",
+    "Kompakter Spot von ~0,06 × 0,08 mm trotz der höheren Leistung"
+  ],
+  "cons": [
+    "849 $ für die Version mit einem Laser, 350 $ mehr als der Basis-E1",
+    "Mehr Rauch pro Auftrag: Der Abluftschlauch muss nach draußen geführt werden, nicht nur aus dem Gehäuse",
+    "Hartholz und dichtes Sperrholz lassen sich viel langsamer schneiden, als die Werte für Lindenholz vermuten lassen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Dunkles Acryl",
+      "Stein und Keramik",
+      "Beschichtetes Metall",
+      "Blankes Metall und Kunststoffe (mit IR-Modul)"
+    ],
+    "cut": [
+      "Lindenholz und Sperrholz bis 12 mm (angegeben, ein Durchgang)",
+      "Dunkles Acryl (dünn)",
+      "Leder",
+      "Papier und Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Objekte höher als 42 mm (30 mm mit Wabe)",
+      "Acrylproduktion auf CO₂-Niveau"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie viel schneller schneidet der E1 Pro als der Basis-E1?",
+      "answer": "Sculpfun gibt für den Pro 12 mm Holz in einem Durchgang an, gegenüber 8 mm beim E1 mit 12 W. In unseren Benchmarks schneidet der Pro ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz in etwa 3–5 min bei 8–15 mm/s, gegenüber 5–8 min beim 12W. Für 350 $ Aufpreis (849 $ gegenüber 499 $) halbieren Sie die Schneidzeiten ungefähr."
+    },
+    {
+      "question": "Was ergänzt die Dual-Version, und kann ich Infrarot später nachrüsten?",
+      "answer": "Das Dual ergänzt ein 3-W-Infrarotmodul zum Markieren von Metall und einigen Kunststoffen: 1.149 $ gegenüber 849 $ für das einzelne 21W (Sculpfun-Shop, Oktober 2026). Das Modul IR3 allein kostet 499 $. Das Dual spart also etwa 200 $, wenn Sie sicher Metall markieren wollen. Ein späteres Nachrüsten bleibt möglich."
+    },
+    {
+      "question": "Kann der E1 Pro transparentes Acryl oder Metall schneiden?",
+      "answer": "Nein. Die blaue Diode mit 455 nm geht durch transparentes Acryl hindurch, und weder die Diode noch das 3-W-Infrarotmodul schneidet Metall. Das Infrarotmodul markiert Edelstahl und andere Metalle; zum Schneiden von transparentem Acryl brauchen Sie einen CO₂-Laser."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~7–11 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~3–5 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "849 $ für das einzelne 21W, 1.149 $ für das Dual mit 3-W-IR-Modul (Sculpfun-Shop, Okt. 2026)"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun E1 Pro 21W Lasergravierer mit Gehäuse: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 Pro Vorderansicht: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 Pro in einem Heimarbeitsplatz: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 Pro beim Wechsel zwischen dem 21-W-Diodenmodul und dem 3-W-IR-Modul: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 Pro Lieferumfang: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der E1 Pro bringt 21 W Schneidleistung in eine geschlossene Box der Laserklasse 1 für deutlich unter 1.000 $, mit Kamera und Luftpumpe im Lieferumfang. Das CoreXY-Portal ist auf Geschwindigkeit ausgelegt, und die Fläche von 400 × 320 mm deckt die meisten Schilder, Boxen und Serien von Untersetzern ab.",
+    "limitations": "Die Durchlasshöhe ist gering (30 mm mit der Wabe), der Fokus manuell, und der Wert von 12 mm beim Schneiden ist eine Herstellerangabe. Transparentes Acryl bleibt wie bei jeder Diode außer Reichweite."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Dicke Schnitte in einem Durchgang",
+      "body": "Sculpfun gibt das 21-W-Modul für 12 mm Holz in einem einzigen Durchgang an, ein Niveau, das sonst meist Open-Frame-Maschinen mit 20 W und mehr vorbehalten ist."
+    },
+    {
+      "title": "Feiner Spot bei hoher Leistung",
+      "body": "Etwa 0,06 × 0,08 mm in unserem Profil, sodass der Gravurdetailgrad trotz der Schneidleistung erhalten bleibt."
+    },
+    {
+      "title": "Option mit zwei Lasern",
+      "body": "Das Dual-Set für 1.149 $ ergänzt ein 3-W-Infrarotmodul zum Markieren von Metallen, 200 $ günstiger als der Einzelkauf des Moduls."
+    }
+  ],
+  "accessories": [
+    {
+      "note": "Gehäuse der Laserklasse 1 mit Deckelstopp per Hall-Sensor"
+    },
+    {},
+    {
+      "note": "Luftpumpe im Karton"
+    },
+    {
+      "note": "Vorinstalliert"
+    },
+    {
+      "note": "Sculpfun-Luftreiniger SP1"
+    },
+    {}
+  ]
+}

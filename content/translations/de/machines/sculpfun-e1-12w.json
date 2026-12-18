@@ -1,0 +1,125 @@
+{
+  "tagline": "12-W-CoreXY-Diodenlaser mit Gehäuse, Kamera und Luftpumpe für 499 $",
+  "tldr": "Der Sculpfun E1 ist die Einstiegsversion der E1-Reihe: dasselbe Gehäuse der Laserklasse 1, dasselbe CoreXY-Portal, dieselbe Arbeitsfläche von 400 × 320 mm, Kamera, Luftpumpe und Wabentisch wie beim E1 Pro, mit einer 12-W-Diode. Sculpfun gibt 8 mm Holz in einem Durchgang und Gravieren mit 600 mm/s an. Ein Dual-Bundle ergänzt ein austauschbares 3-W-IR-Modul. Im Juni 2026 erschienen.",
+  "mainObjective": "Erschwingliches Gravieren im Gehäuse mit leichtem Holzschneiden auf einem mittelgroßen Arbeitstisch",
+  "primaryUse": "12-W-Modul · Sculpfun E1",
+  "beginnerNotes": "Dieses Profil beschreibt den E1 mit 12 W in der Sculpfun-E1-Reihe. Er eignet sich für Nutzer, die vor allem gravieren und ein Gehäuse und einen ordentlichen Arbeitstisch wollen, ohne mehr als 800 $ auszugeben. Vergleichen Sie ihn mit dem E1 Pro mit 21 W, wenn Sie wissen, dass Sie jede Woche Holz schneiden werden: Die 350 $ Aufpreis lohnen sich.",
+  "proTips": "Nutzen Sie bei Holz ab 5 mm mehrere mäßige Durchgänge statt eines langsamen. Lassen Sie beim Schneiden die Luftpumpe an. Prüfen Sie den Fokus vor jedem Auftrag manuell und nehmen Sie für dickere Objekte die Wabe heraus.",
+  "bestFor": [
+    "Gehäuse mit kleinem Budget",
+    "Fokus aufs Gravieren",
+    "Heimwerkstatt",
+    "Geschenke und kleine Serien"
+  ],
+  "pros": [
+    "Optionales 3-W-Infrarotmodul passt an dieselbe Maschine, zum Markieren von Metall",
+    "Sculpfun gibt 8 mm Holz in einem einzigen Durchgang an",
+    "Füllungen mit ~70–180 mm/s in unseren Benchmarks, bis zu 600 mm/s Höchstgeschwindigkeit"
+  ],
+  "cons": [
+    "Das Schneiden ist langsamer als beim E1 Pro: Ein Quadrat aus 3 mm Lindenholz dauert ~5–8 min",
+    "Das spätere Nachrüsten des IR-Moduls kostet 499 $, mehr als der Preisunterschied zum Dual-Set",
+    "Dickes Sperrholz bedeutet weiterhin mehrere Durchgänge und längere Aufträge, als das Datenblatt vermuten lässt"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Dunkles Acryl",
+      "Stein und Keramik",
+      "Beschichtetes Metall",
+      "Blankes Metall und Kunststoffe (mit IR-Modul)"
+    ],
+    "cut": [
+      "Lindenholz und Sperrholz bis 8 mm (angegeben, ein Durchgang)",
+      "Dunkles Acryl (dünn)",
+      "Leder",
+      "Papier und Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Objekte höher als 42 mm (30 mm mit Wabe)",
+      "Dickes Schneiden in der Produktion"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was schneidet der Sculpfun E1 12W in einem Durchgang?",
+      "answer": "Sculpfun gibt 8 mm Holz in einem einzigen Durchgang an. In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz etwa 5–8 min bei 4–9 mm/s. Dünnes dunkles Acryl funktioniert; transparentes Acryl nicht, weil der blaue Strahl hindurchgeht."
+    },
+    {
+      "question": "Lohnt sich die Dual-Version für 450 $ mehr?",
+      "answer": "Das Dual ergänzt das 3-W-Infrarotmodul zum Markieren von Metall und einigen Kunststoffen: 949 $ gegenüber 499 $ für das einzelne 12W im Shop von Sculpfun (Oktober 2026). Das Modul IR3 allein kostet 499 $. Wenn Sie also schon wissen, dass Sie Metall markieren wollen, spart das Dual etwa 50 $ gegenüber dem späteren Nachrüsten."
+    },
+    {
+      "question": "E1 12W oder E1 Pro 21W: Welchen sollte ich wählen?",
+      "answer": "Das 12W eignet sich für Geschenke und kleine Serien mit Schwerpunkt Gravur und kostet 350 $ weniger (499 $ gegenüber 849 $). Der Pro gibt 12 mm statt 8 mm in einem Durchgang an und schneidet unser 3-mm-Quadrat in etwa 3–5 min statt 5–8 min. Wenn Sie jede Woche Sperrholz schneiden, zahlt sich der Pro aus; wenn Sie überwiegend gravieren, behalten Sie die Differenz."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~10–15 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~5–8 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "499 $ für das einzelne 12W, 949 $ für das Dual mit 3-W-IR-Modul (Sculpfun-Shop, Okt. 2026)"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun E1 12W Lasergravierer mit Gehäuse: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 Vorderansicht: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 beim Wechsel zwischen dem 12-W-Diodenmodul und dem 3-W-IR-Modul: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 integrierte Kamera zur Positionierung: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 12W Modul beim Gravieren mit 600 mm/s: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der E1 mit 12 W ist der günstige Einstieg in das E1-Gehäuse: Für 499 $ erhalten Sie Kamera, Luftpumpe, CoreXY-Portal und einen Arbeitstisch von 400 × 320 mm, was für eine Maschine mit Gehäuse zu diesem Preis groß ist. Die Gravurqualität auf Holz, Leder und Stein hängt kaum von den zusätzlichen Watt ab.",
+    "limitations": "Beim Schneiden zeigt das 12W seine Grenzen gegenüber dem E1 Pro: mehr Durchgänge, langsamere Aufträge. Die Durchlasshöhe ist gering, der Fokus manuell, und wie jede Diode kann er kein transparentes Acryl schneiden."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Gehäuse mit Kamera für 499 $",
+      "body": "Gehäuse, Kamera und Luftpumpe zum Einstiegspreis, während viele Diodenlaser mit Gehäuse deutlich darüber beginnen."
+    },
+    {
+      "title": "Infrarot-Erweiterung",
+      "body": "Das 3-W-Infrarotmodul IR3 (499 $) passt an den E1 zum Markieren von Metall und Kunststoff oder kommt im Dual-Set für 949 $."
+    },
+    {
+      "title": "Schnelle CoreXY-Bewegung",
+      "body": "Mit 36.000 mm/min (600 mm/s) angegeben: Füllungen mit grob 70–180 mm/s in unseren Tests halten Gravuraufträge kurz."
+    }
+  ],
+  "accessories": [
+    {
+      "note": "Gehäuse der Laserklasse 1 mit Deckelstopp per Hall-Sensor"
+    },
+    {},
+    {
+      "note": "Luftpumpe im Karton"
+    },
+    {
+      "note": "Vorinstalliert"
+    },
+    {
+      "note": "Sculpfun-Luftreiniger SP1"
+    },
+    {}
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "tagline": "Der Einstiegs-C2: ein 1,6 kg schwerer Open-Frame-Gravierer mit 0,04-mm-Spot und 300 × 300 mm Arbeitstisch, für 179 $",
+  "tldr": "Der C2 7W ist die günstigste Version von Sculpfuns neuem kompaktem Gravierer, im Oktober 2026 im Shop von Sculpfun für 179 $ gelistet. Er wiegt 1,6 kg, arbeitet auf einer Fläche von 300 × 300 mm und fährt mit bis zu 20.000 mm/min. Sculpfun nennt einen Spot von 0,04 × 0,04 mm, feiner als bei der 14-W-Version, und Schnitte in einem Durchgang in 5 mm Lindenholz und 3 mm schwarzem Acryl. Der Fokus wird mit einem integrierten Hebel eingestellt, und der Rahmen hat Endschalter für X und Y. Er ist in erster Linie ein Gravierer, mit offenem Rahmen ohne Gehäuse, und einen unabhängigen Test gibt es noch nicht.",
+  "mainObjective": "Detailreiches Gravieren von Holz, Leder und Karton auf einem kleinen Schreibtisch, mit dem kleinstmöglichen Budget",
+  "primaryUse": "7-W-Modul · Sculpfun C2",
+  "beginnerNotes": "Dieses Profil beschreibt die 7-W-Version des Sculpfun C2. Wählen Sie sie, wenn Sie vor allem Geschenke, Schilder und Fotos gravieren und nur gelegentlich dünnes Holz schneiden. Wenn das Schneiden wichtig ist, kostet das 14W 60 $ mehr und ist für 8 mm Lindenholz angegeben. Rahmen, Fläche und Software sind bei beiden Versionen gleich. Sculpfun Space, die kostenlose Software, läuft unter Windows; die Mac-Version ist angekündigt, aber noch nicht erschienen, daher sollten Mac-Nutzer mit LightBurn planen.",
+  "proTips": "Bei Fotos sollten Sie die Füllung verlangsamen und die Leistung leicht senken, um den schmalen Spot voll auszunutzen. Legen Sie ein Opferbrett oder ein Wabenpanel unter das Werkstück, da der Rahmen keinen Arbeitstisch hat. Beim Schneiden hinterlassen zwei schnellere Durchgänge oft sauberere Kanten als ein einziger sehr langsamer Durchgang.",
+  "bestFor": [
+    "Erster Laser mit kleinem Budget",
+    "Detailreiches Gravieren",
+    "Kleine Schreibtische",
+    "Geschenke aus Leder und Holz"
+  ],
+  "pros": [
+    "Laut Sculpfun Spot von 0,04 × 0,04 mm, der feinste der beiden C2-Versionen, für kleine Schrift und Fotos",
+    "179 $ für eine Fläche von 300 × 300 mm, in einem 1,6 kg schweren Rahmen, der sich leicht verstauen lässt",
+    "Hebelfokus und Endschalter für X/Y: schnell eingerichtet und schnell referenziert"
+  ],
+  "cons": [
+    "Das Schneiden ist begrenzt: Sculpfun gibt 5 mm Lindenholz und 3 mm schwarzes Acryl an, für dickeres Holz braucht es das 14W",
+    "Offener Rahmen: kein Gehäuse, daher liegen Laserschutzbrille und Rauchabsaugung bei Ihnen",
+    "Sehr neue Maschine: Die Angaben stammen von Sculpfun selbst, einen unabhängigen Test gibt es noch nicht"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz und Sperrholz",
+      "Leder",
+      "Karton und Filz",
+      "Dunkles Acryl und schwarzer Kunststoff",
+      "Eloxiertes Aluminium und beschichtetes Metall",
+      "Keramik und dunkler Stein"
+    ],
+    "cut": [
+      "Lindenholz bis 5 mm in einem Durchgang (Angabe von Sculpfun)",
+      "Schwarzes Acryl bis 3 mm in einem Durchgang (Angabe von Sculpfun)",
+      "Pappe, Filz und Vlies"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Schneiden von blankem Metall",
+      "Alles, was größer als 300 × 300 mm ist",
+      "Regelmäßiges Schneiden dicker Materialien"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kann der Sculpfun C2 7W Holz schneiden?",
+      "answer": "Dünnes Holz, ja. Sculpfun gibt das 7-W-Modul für 5 mm Lindenholz und 3 mm schwarzes Acryl in einem einzigen Durchgang an, ohne die verwendete Geschwindigkeit zu nennen, und noch kein unabhängiger Test bestätigt diese Angaben. Für regelmäßiges Schneiden ist die 14-W-Version die bessere Wahl."
+    },
+    {
+      "question": "C2 7W oder C2 14W?",
+      "answer": "Das 7W kostet 179 $ gegenüber 239 $ für das 14W (Sculpfun-Shop, November 2026). Das 7W hat den feineren Spot, 0,04 mm gegenüber 0,06 mm, und eignet sich fürs Gravieren. Das 14W ist für 8 mm Lindenholz und 5 mm schwarzes Acryl angegeben, gegenüber 5 mm und 3 mm beim 7W."
+    },
+    {
+      "question": "Welche Software funktioniert mit dem C2 7W?",
+      "answer": "Sculpfun Space, die kostenlose Software der Marke für Windows, sowie LightBurn und LaserGRBL. Sculpfun sagt, die Mac-Version von Sculpfun Space komme noch; bis dahin brauchen Mac-Nutzer LightBurn, das kostenpflichtig ist."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~24–36 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~18–30 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Nov. 2026: 179 $ für den C2 7W, gleicher Preis mit Stecker für US, EU, UK oder AU; der C2 14W kostet 239 $"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun C2 7W Lasergravierer mit offenem Rahmen: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun C2 Arbeitsfläche von 300 × 300 mm: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun C2 7W Modul beim Schneiden von 5 mm Lindenholz und 3 mm schwarzem Acryl: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun C2 7W Laserspot von 0,04 mm: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun C2 an einer Lochwand hängend, 1,6 kg: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der C2 7W ist einer der günstigsten Wege zu einer Arbeitsfläche von 300 × 300 mm: 179 $ für einen 1,6 kg schweren Rahmen mit 0,04-mm-Spot, Hebelfokus und Endschaltern. Beim Gravieren von Untersetzern, Lederanhängern, Schildern und Fotos zählt der feine Spot mehr als rohe Leistung.",
+    "limitations": "Sieben Watt beschränken das Schneiden auf dünnes Holz und dünnes dunkles Acryl. Es ist ein offener Rahmen ohne Gehäuse, ohne Luftpumpe und ohne Arbeitstisch im Karton. Die Angaben sind Einstufungen von Sculpfun, und die Maschine ist zu neu für unabhängige Tests."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Spot von 0,04 mm",
+      "body": "Sculpfun gibt dem 7-W-Modul einen Spot von 0,04 × 0,04 mm, feiner als die 0,06 mm des 14W, für kleine Schrift und detailreiche Muster."
+    },
+    {
+      "title": "300 × 300 mm bei 1,6 kg",
+      "body": "Der Rahmen misst 456 × 442 × 143 mm und wiegt 1,6 kg, mit viermal so großer Arbeitsfläche wie der frühere Sculpfun C1."
+    },
+    {
+      "title": "Hebelfokus",
+      "body": "Senken Sie den integrierten Hebel ab, schieben Sie das Modul, bis es das Material berührt, und der Fokus ist eingestellt."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "tagline": "12-W-355-nm-UV-Galvo mit zwei Feldlinsen: kaltes Markieren auf fast jedem Material, auch im Inneren von Kristall",
+  "tldr": "Der Sculpfun V12 ist ein 12-W-UV-Galvo, der im August 2026 erschienen ist, der große Bruder des 5-W-V5. Er wird mit einer 70-×-70-mm-Linse für feine Arbeiten und 3D-Gravuren im Inneren von Kristall sowie einer 200-×-200-mm-Linse für das tägliche Markieren geliefert, auf einer motorisierten Z-Säule mit doppelter Rotpunkt-Fokussierung. UV markiert Kunststoffe, Glas, Metalle, Holz und Papier mit wenig Hitze. Mit 5.499 $ und 26,7 kg ist er eine Maschine für Unternehmen; noch kein unabhängiger Test.",
+  "mainObjective": "Kaltes UV-Markieren von Kunststoffen, Glas, Kristall und Metallen für ein Personalisierungsgeschäft",
+  "primaryUse": "12-W-UV-Galvo zum kalten Markieren von Kunststoffen, Glas, Kristall und Metallen, mit 3D-Gravur unter der Oberfläche",
+  "beginnerNotes": "UV ist der vielseitigste Markierlaser, aber er markiert statt zu schneiden und kostet ein Mehrfaches eines Diodenlasers. Wählen Sie den V12, wenn Ihr Geschäft personalisiertes Glas, Kristall, Kunststoffteile oder sehr feine Details auf Metall umfasst. Für Gravuren im Inneren von Kristall brauchen Sie die 70-mm-Linse und die PC-Software von Sculpfun, nicht die App.",
+  "proTips": "Wechseln Sie die Linsen nur bei ausgeschalteter Maschine und nutzen Sie danach die passende Fokustaste. Starten Sie Kristallaufträge mit den Beispielparametern von Sculpfun und den mitgelieferten Kristallsäulen, bevor Sie Rohlinge in großen Mengen kaufen. Saugen Sie beim Markieren von PVC oder anderen Kunststoffen den Rauch ab und führen Sie für jede Linse eine eigene Parameterbibliothek.",
+  "bestFor": [
+    "Geschenke aus Kristall und Glas",
+    "Kunststoffteile und Verpackungen",
+    "Feine Details auf Metall",
+    "Personalisierungsgeschäft"
+  ],
+  "pros": [
+    "Zwei Feldlinsen im Lieferumfang: 70 × 70 mm für feine Arbeiten und Kristall, 200 × 200 mm für das tägliche Markieren",
+    "Motorisierte Z-Säule mit doppelter Rotpunkt-Fokussierung und einer Voreinstellungstaste für jede Linse",
+    "Das kalte Markieren mit 355 nm bewältigt Kunststoffe, Glas und transparentes Acryl, mit denen sich Faser- und Diodenlaser schwertun"
+  ],
+  "cons": [
+    "5.499 $ und 26,7 kg: eine Anschaffung für Unternehmen, 2.300 $ mehr als der 5-W-V5",
+    "Die eigenen Angaben von Sculpfun widersprechen sich (10.000 mm/s in der Spezifikationsliste, 15.000 mm/s auf den Produktbildern), und der Spot von 0,0019 mm ist eine Marketingzahl",
+    "Offener Galvo ohne Gehäuse: UV-Licht erfordert einen geeigneten Augenschutz und bei Kunststoffen eine Rauchabsaugung"
+  ],
+  "materials": {
+    "engrave": [
+      "Kunststoffe (PE, PVC, PP, ABS, PC, POM, Nylon, PLA)",
+      "Glas und Kristall (Oberfläche und unter der Oberfläche)",
+      "Transparentes und farbiges Acryl",
+      "Edelstahl, Aluminium, Titan, Messing",
+      "Gold, Silber und Platin",
+      "Holz, Leder, Stoff, Papier und Karton"
+    ],
+    "cut": [],
+    "cannot": [
+      "Schneiden von Holz oder Acrylplatten",
+      "Tiefes Gravieren in Metall mit der Geschwindigkeit eines Faserlasers",
+      "Alles, was breiter als 200 mm ist, ohne das Schlitten-Erweiterungsset"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kann der Sculpfun V12 im Inneren von Kristall gravieren?",
+      "answer": "Ja, laut Sculpfun: Die 3D-Gravur unter der Oberfläche funktioniert mit der 70-×-70-mm-Feldlinse und der PC-Software von Sculpfun, und die motorisierte Z-Achse hebt den Kopf Schicht für Schicht an. Für erste Tests liegen zwei Kristallsäulen bei."
+    },
+    {
+      "question": "V12 oder V5: Lohnen sich die zusätzlichen 2.300 $?",
+      "answer": "Im Shop von Sculpfun kostet der V12 im Oktober 2026 5.499 $ gegenüber 3.199 $ für den 5-W-V5. Der V12 bietet 12 W statt 5 W, eine 200-×-200-mm-Linse statt 150 × 150 mm und Farbmarkierung auf Metall. Nehmen Sie ihn, wenn UV-Markieren Ihre tägliche bezahlte Arbeit ist; für gelegentliche Kristallgeschenke kostet der V5 deutlich weniger."
+    },
+    {
+      "question": "Kann ein UV-Laser Acryl oder Holz schneiden?",
+      "answer": "Praktisch nicht. Sculpfun nennt Schneiden unter den Fähigkeiten des V12, aber mit 12 W schneidet ein UV-Galvo nur dünne Folien, Papier und Etiketten. Für Teile aus Acryl oder Sperrholz brauchen Sie einen CO₂-Laser oder einen starken Diodenlaser."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~4–9 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Okt. 2026: 5.499 $ (Listenpreis 5.999 $), beide Feldlinsen inklusive"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun V12 12-W-UV-Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun V12 mit seinen Feldlinsen 70 × 70 mm und 200 × 200 mm: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun V12 motorisierte Z-Säule und doppelte Rotpunkt-Positionierung: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun V12 Farbmarkierung auf einer Metallkarte: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun V12 mit Schlitten-Erweiterung und Rotationswalze: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der V12 vereint 12 W 355-nm-UV, zwei Feldlinsen und motorisierte Fokussierung in einem Desktop-Gerät, sodass eine einzige Maschine Kristall, Glas, Kunststoffe, Verpackungen und feine Metalldetails abdeckt. Er gehört zu den leistungsstärksten UV-Galvos, die zu diesem Preis an kleine Unternehmen verkauft werden.",
+    "limitations": "Er ist schwer, kostet mehr als viele CO₂-Laser und schneidet nichts Brauchbares. Der Galvo ist offen, die Angaben von Sculpfun zu Geschwindigkeit und Spot sind widersprüchlich oder optimistisch, und es gibt noch keinen unabhängigen Test, der sie bestätigt."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Zwei Feldlinsen inklusive",
+      "body": "Eine 70-×-70-mm-Linse bündelt die Energie für feine Details und Kristall, eine 200-×-200-mm-Linse deckt größere Gegenstände ab; beide liegen im Lieferumfang bei."
+    },
+    {
+      "title": "3D-Gravur im Inneren von Kristall",
+      "body": "Mit der kurzen Linse und der PC-Software von Sculpfun graviert der V12 3D-Modelle ins Innere von Kristallblöcken und hebt dabei den Kopf an."
+    }
+  ]
+}

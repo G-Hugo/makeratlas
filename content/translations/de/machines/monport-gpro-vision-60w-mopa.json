@@ -1,0 +1,103 @@
+{
+  "tagline": "Getrennt aufgebauter MOPA-Faserlaser mit 16-MP-Kamera und Autofokus: der Einstieg der GPro-Vision-Reihe in die Farbmarkierung",
+  "tldr": "Der GPro Vision 60W MOPA ergänzt eine 60-W-MOPA-Quelle mit einem Feld von 175 × 175 mm um Monports 16-MP-Positionierkamera und Autofokus. Die MOPA-Pulskontrolle ermöglicht Farbmarkierung auf Edelstahl und Titan und sauberere Markierungen auf Kunststoffen; Monport gibt ihn für Messing bis 2,5 mm Stärke an. 5.299 $ in Monports Shop im Oktober 2026, mit Versand Mitte Oktober gelistet. Die Reihe erschien im Juni 2026; noch kein unabhängiger Test.",
+  "mainObjective": "Farbmarkierung und feine Metallgravur mit Platzierung per Kamera",
+  "primaryUse": "60-W-MOPA-Faserlaser · Monport GPro Vision",
+  "beginnerNotes": "Dieses Profil beschreibt die 60-W-MOPA-Variante des GPro Vision, die günstigste mit kontrollierter Farbmarkierung. Vergleichen Sie die anderen Varianten über die Schaltflächen, wenn Sie ein breiteres Feld oder mehr Tiefe brauchen.",
+  "proTips": "Legen Sie Farbtestraster auf Ihrer eigenen Legierung an, bevor Sie Farbaufträge anbieten: Das Ergebnis hängt von Oberfläche, Geschwindigkeit und Frequenz ab. Kalibrieren Sie die Kamera nach einem Linsenwechsel neu.",
+  "bestFor": [
+    "Farbmarkierung",
+    "Schmuck & Geschenke",
+    "Eloxiertes Aluminium",
+    "Serien-Gravur"
+  ],
+  "pros": [
+    "MOPA-Quelle: kontrollierte Farbe auf Edelstahl und Titan, sauberere Markierungen auf Kunststoffen und eloxiertem Aluminium",
+    "16-MP-Kamera und Autofokus, um Motive auf unregelmäßigen Teilen zu platzieren und Serien anzuordnen",
+    "Laut Monport für das Schneiden von Messing bis 2,5 mm Stärke ausgelegt, in vielen Durchgängen"
+  ],
+  "cons": [
+    "Etwa 600 $ mehr als Monports GT MOPA mit gleicher Leistung, der Autofokus, aber keine Kamera hat",
+    "Feld von 175 × 175 mm, kleiner als bei der Einstiegsvariante",
+    "Im Oktober 2026 mit Versand Mitte Oktober gelistet, und noch kein unabhängiger Test der Reihe"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium (blank und eloxiert)",
+      "Messing & Kupfer",
+      "Titan",
+      "Gold & Silber",
+      "Kunststoffe",
+      "Stein & Leder"
+    ],
+    "cut": [
+      "Messing bis 2,5 mm (Angabe von Monport, viele Durchgänge)"
+    ],
+    "cannot": [
+      "Serienfertigung mit Holz und Acryl",
+      "Markieren von transparentem Glas oder Acryl (braucht UV oder CO₂)",
+      "Teile, die größer sind als das Feld von 175 × 175 mm, ohne Umsetzen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie viel kostet die Kamera gegenüber einem GT 60W MOPA?",
+      "answer": "Etwa 600 $: Der GPro Vision 60W MOPA kostet im Oktober 2026 in Monports Shop 5.299 $, der GT 60W MOPA mit Autofokus 4.699,99 $. Beide nutzen eine 60-W-MOPA-Quelle und ein Feld von 175 × 175 mm; der GPro Vision ergänzt die 16-MP-Kamera für die visuelle Platzierung, Serienlayouts und Monports Förderband-Zubehör."
+    },
+    {
+      "question": "Ist der GPro Vision 60W MOPA lieferbar?",
+      "answer": "Im Oktober 2026 führte Monport den 60W MOPA mit einem Hinweis auf Versand Mitte Oktober, rechnen Sie also mit kurzer Wartezeit; die Varianten 50W und 100W wurden ohne Verzögerung angezeigt. Prüfen Sie vor der Bestellung den Hinweis neben der Leistungsoption."
+    },
+    {
+      "question": "60 W oder 100 W MOPA?",
+      "answer": "Die 60 W (5.299 $) decken Farbmarkierung, schwarze Markierung, Kunststoffe und leichte Gravur ab. Die 100 W (6.919,99 $) teilen sich Feld und Kamera, tragen aber Material schneller ab, was bei tiefem Relief, 3D-Prägung und dem Schneiden von dünnem Blech zählt. Wählen Sie nach Tiefe und Durchsatz, nicht nach Farbe: Beide können Farbe."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~3–6 min"
+      },
+      "cutExample": {
+        "description": "Kein Blechschneider: nur dünnes Metall, in vielen Durchgängen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 5.299 $ nur Maschine, 5.499 $ mit LightBurn Pro, mit Versand Mitte Oktober gelistet"
+  },
+  "images": [
+    {
+      "alt": "Monport GPro Vision 60W MOPA, getrennt aufgebauter Faserlaser: Monport"
+    },
+    {
+      "alt": "Quellengehäuse und Galvo-Kopf des Monport GPro Vision: Monport"
+    },
+    {
+      "alt": "Quellengehäuse des Monport GPro Vision, Vorderansicht: Monport"
+    },
+    {
+      "alt": "Monport GPro Vision auf einer Werkbank mit Laptop und markierten Teilen: Monport"
+    },
+    {
+      "alt": "Rückwand und Faserkabel des Monport GPro Vision: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der 60W MOPA ist die ausgewogene Variante des GPro Vision: Farbe und feine Markierung auf Metallen und Kunststoffen, eine Kamera, die die Platzierung auf Fertigwaren beschleunigt, und genug Leistung für leichte Gravur und kleine Ausschnitte in Messing.",
+    "limitations": "Er kostet spürbar mehr als das GT-Pendant ohne Kamera, das Feld misst 175 × 175 mm, und die offene Bauweise braucht ein Gehäuse oder strengen Augenschutz. Die Daten stammen von Monport, bis unabhängige Tests vorliegen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Farbmarkierung mit Platzierung per Kamera",
+      "body": "MOPA-Pulskontrolle für Oxidfarben auf Edelstahl und Titan, kombiniert mit einer 16-MP-Kamera, um Motive auf Fertigteilen zu positionieren."
+    },
+    {
+      "title": "Schneiden von dünnem Metall",
+      "body": "Monport gibt diese Variante für Messing bis 2,5 mm Stärke an. Rechnen Sie mit vielen Durchgängen: Er ist ein Markierlaser, der kleine Teile schneiden kann, kein Blechschneider."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "tagline": "UV-Galvo für 3D-Kristallgravur: 10 W, 15.000 mm/s und Wasserkühler im Lieferumfang",
+  "tldr": "Der UV Pro 10W ist die schnellere Variante von Monports UV-Galvo für 3D-Innengravur, im September 2026 gelistet: 355 nm, 15.000 mm/s, 30–200 kHz, dieselbe 3D-Linse von 70 × 70 mm (Monport nennt eine Bearbeitungsfläche von 150 × 150 mm), eine elektrische Z-Höhenverstellung und ein Wasserkühler im Paket. 4.990 $ in Monports Shop, seit November 2026 lieferbar. Manueller Fokus, keine Kamera; noch kein unabhängiger Test.",
+  "mainObjective": "3D-Kristallgravur in größeren Stückzahlen und feines UV-Markieren",
+  "primaryUse": "10-W-UV-Laser · Monport UV Pro",
+  "beginnerNotes": "Dieses Profil beschreibt die 10-W-Variante des UV Pro. Wählen Sie sie, wenn 3D-Kristalle oder UV-Markierung ein tägliches Fertigungsgeschäft sind; für gelegentliche Geschenke vergleichen Sie über die Schaltflächen die Einstiegsvariante.",
+  "proTips": "Bearbeiten Sie Kristalle in Chargen mit den Positionierleisten, damit die Platzierung wiederholbar bleibt. Halten Sie Kühler und Raumtemperatur bei langen 3D-Aufträgen stabil. Kaufen Sie K9-Blöcke bei einem zuverlässigen Lieferanten: Einschlüsse und Blasen zeigen sich in der Gravur.",
+  "bestFor": [
+    "3D-Kristallgeschenke",
+    "Serienfertigung",
+    "Glas & Acryl",
+    "Markieren von Elektronik"
+  ],
+  "pros": [
+    "Schnellster UV Pro: 15.000 mm/s und 30–200 kHz, für dichtere 3D-Kristalle und kürzere Chargen",
+    "Wasserkühler, 3D-Linse und K9-Testblock im Lieferumfang für 4.990 $ (Monport, Okt. 2026)",
+    "Kaltes Markieren mit 355 nm auf Glas, Kunststoffen und wärmeempfindlichen Teilen"
+  ],
+  "cons": [
+    "Erst seit November 2026 ausgeliefert: noch keine Langzeiterfahrungen",
+    "Manueller Fokus, keine Kamera und ein offener UV-Strahl der Laserklasse 4",
+    "Etwa 1.800 $ mehr als die Einstiegsvariante bei gleichem Feld und gleichen Funktionen"
+  ],
+  "materials": {
+    "engrave": [
+      "Kristall & Glas (innen und auf der Oberfläche)",
+      "Acryl",
+      "Kunststoffe & Silikon",
+      "Keramik",
+      "Holz & Leder",
+      "Metalle (Oberflächenmarkierung)"
+    ],
+    "cut": [
+      "Papier & Folie",
+      "Dünne Kunststoffe (PE, PP, PET)",
+      "Dünnes opakes Acryl"
+    ],
+    "cannot": [
+      "Schneiden von vollständig transparentem Acryl",
+      "Tiefe Metallgravur (Gebiet des Faserlasers)",
+      "Schneiden von dickem Holz oder Acryl"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ist der UV Pro 10W jetzt erhältlich?",
+      "answer": "Ja: Nach einer Vorbestellung im Oktober führt Monport ihn im November 2026 lieferbar für 4.990 $ (5.190 $ mit LightBurn), wobei der Wasserkühler separat versendet wird."
+    },
+    {
+      "question": "Was bietet der 10W mehr als der 6W?",
+      "answer": "Geschwindigkeit und Reserve: 15.000 mm/s gegenüber 10.000 mm/s, ein Frequenzbereich von 30–200 kHz gegenüber 10–150 kHz und mehr Leistung für dichte Punktwolken in 3D-Kristallen und schnelleres Markieren. Feld, Linse, Software und Zubehör sind gleich. Der 10W wiegt 21,5 kg gegenüber 16,5 kg."
+    },
+    {
+      "question": "Kann der UV Pro einen Faserlaser ersetzen?",
+      "answer": "Nein. UV markiert Glas, Kristall, Kunststoffe und viele Beschichtungen sauber und kann Metalloberflächen markieren, graviert Metall aber nicht tief. Für tiefe Metallarbeiten sehen Sie sich einen Faserlaser wie Monports GPro Vision an."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "3D-Foto, in einen K9-Kristallblock graviert",
+        "time": "~12–25 min"
+      },
+      "cutExample": {
+        "description": "Kein Schneidlaser: nur Papier, Folie und dünne Kunststoffe",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Nov. 2026: 4.990 $ mit dem kostenlosen Wasserkühler, 5.190 $ mit hinzugefügtem LightBurn, lieferbar"
+  },
+  "images": [
+    {
+      "alt": "Monport UV Pro 10W, UV-Galvo-Laser: Monport"
+    },
+    {
+      "alt": "Monport UV Pro, Seitenansicht mit Kabel: Monport"
+    },
+    {
+      "alt": "Monport UV Pro UV10 in einer Werkstatt: Monport"
+    },
+    {
+      "alt": "3D-Gravuren in Kristall und Glas, mit dem Monport UV Pro angefertigt: Monport"
+    },
+    {
+      "alt": "Galvo-Kopf und Säule des Monport UV Pro: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Die 10-W-Variante ist sinnvoll für Betriebe, deren Umsatz von 3D-Kristallen oder dem Volumen an UV-Markierung abhängt: schnelleres Scannen und ein vollständiges Paket mit Kühler und 3D-Linse.",
+    "limitations": "Sie wird erst seit November 2026 ausgeliefert, hat manuellen Fokus und keine Kamera und verlangt strengen Augenschutz rund um den offenen UV-Strahl. SapphireMark läuft nur unter Windows, und es gibt noch keinen unabhängigen Test."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Galvo mit 15.000 mm/s",
+      "body": "Die höchste Scangeschwindigkeit der UV-Pro-Reihe, die dichte 3D-Kristallaufträge und Serienmarkierung verkürzt."
+    },
+    {
+      "title": "Vollständiges 3D-Paket",
+      "body": "Kühler, 3D-Linse von 70 × 70 mm, elektrische Z-Höhenverstellung, Fußschalter und ein K9-Kristallblock liegen im Karton; nur LightBurn kostet extra."
+    }
+  ]
+}

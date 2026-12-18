@@ -1,0 +1,99 @@
+{
+  "tagline": "Kompakter JPT-MOPA-Faserlaser aus einem Stück mit Autofokus, in 30 W und 60 W",
+  "tldr": "Der GM Pro MOPA ist Monports integrierter Faserlaser mit JPT-MOPA-Quelle: Der Puls lässt sich von 2 bis 500 ns und die Frequenz von 1 bis 4.000 kHz einstellen, was Farbmarkierung auf Edelstahl und Titan und sauberere schwarze Markierungen auf Aluminium ermöglicht. Ein-Tasten-Autofokus, elektrische Höhenverstellung und ein Feld von 175 × 175 mm bei beiden Varianten: 30 W (2.978 $) und 60 W (3.598 $) im Oktober 2026. Öffnen Sie eine Variante für genaue Daten.",
+  "mainObjective": "Farbmarkierung und feine Metallgravur mit einem kompakten Faserlaser aus einem Stück",
+  "primaryUse": "Integrierter MOPA-Faserlaser für Farbmarkierung und Metallgravur.",
+  "beginnerNotes": "Diese Übersicht deckt die GM-Pro-MOPA-Reihe ab. Wählen Sie die 30 W für Farbe und feine Markierung mit kleinem Budget, die 60 W, wenn auch Tiefe und Geschwindigkeit zählen. Für einfaches Markieren ohne Farbe ist der Standard-GM-Pro günstiger.",
+  "proTips": "Legen Sie Farbtestraster auf Ihrer eigenen Legierung an, bevor Sie Farbaufträge anbieten, und notieren Sie Geschwindigkeit, Frequenz und Puls: Die Farben ändern sich mit der Oberfläche.",
+  "bestFor": [
+    "Farbmarkierung",
+    "Schmuck & Geschenke",
+    "Eloxiertes Aluminium",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "JPT-MOPA-Quellen mit Pulskontrolle von 2–500 ns: Farbe auf Edelstahl und Titan, schwarze Markierungen auf Aluminium",
+    "Autofokus, elektrische Höhenverstellung und ein Feld von 175 × 175 mm bei beiden Varianten",
+    "Hunderte Dollar unter Monports getrennt aufgebauten MOPA-Maschinen mit gleicher Leistung"
+  ],
+  "cons": [
+    "Offener Galvo mit Strahl der Laserklasse 4: Ein Gehäuse oder strenger Augenschutz ist erforderlich",
+    "Farbmarkierung braucht Testraster und Geduld: Das Ergebnis hängt von Legierung und Oberfläche ab",
+    "400 mm maximale Z-Höhe, weniger als bei Monports getrennt aufgebauter GT-Serie"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl (schwarz und Farbe)",
+      "Aluminium (blank und eloxiert)",
+      "Messing & Kupfer",
+      "Titan (Farbe)",
+      "Gold & Silber",
+      "Kunststoffe",
+      "Stein"
+    ],
+    "cut": [
+      "Dünnes Metallblech (viele Durchgänge)"
+    ],
+    "cannot": [
+      "Serienfertigung mit Holz und Acryl",
+      "Markieren von transparentem Glas oder Acryl (braucht UV oder CO₂)",
+      "Teile, die größer sind als das Feld von 175 × 175 mm, ohne Umsetzen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welche Variante des GM Pro MOPA sollte ich wählen?",
+      "answer": "Die 30 W (2.978 $) beherrschen Farbmarkierung, schwarze Markierung auf Aluminium und Kunststoffe gut. Die 60 W (3.598 $) verdoppeln die Pulsenergie (2 mJ gegenüber 1 mJ), was bei tiefer Gravur, Relief und dem Schneiden von dünnem Blech zählt. Beide teilen sich Feld, Gehäuse und Autofokus."
+    },
+    {
+      "question": "Wie schlägt sich der GM Pro MOPA gegen Monports GT 60W MOPA?",
+      "answer": "Der GT ist ein getrennt aufgebauter Faserlaser mit eigenem Quellengehäuse, 550 mm Z-Höhe und einer Version mit Autofokus für 4.270 $. Der GM Pro 60W MOPA behält Autofokus und dasselbe Feld von 175 × 175 mm in einem Gehäuse aus einem Stück für 3.598 $ (Oktober 2026)."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~3–10 min"
+      },
+      "cutExample": {
+        "description": "Kein Blechschneider: nur dünnes Metall, in vielen Durchgängen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 30 W MOPA 2.978 $, 60 W MOPA 3.598 $; das LightBurn-Pro-Bundle kostet 200 $ extra, das Drehachsen-Bundle 150 $. Ein GM 60W MOPA mit manuellem Fokus ist mit 3.500 $ gelistet"
+  },
+  "images": [
+    {
+      "alt": "Monport GM Pro MOPA, integrierter Faserlaser: Monport"
+    },
+    {
+      "alt": "Farbmarkierung des Monport GM Pro MOPA auf einer Metallplatte: Monport"
+    },
+    {
+      "alt": "Komponenten des Monport GM Pro MOPA: Galvo, F-Theta-Linse, Z-Achse und Bedienfeld: Monport"
+    },
+    {
+      "alt": "Rückseitige Anschlüsse des Monport GM Pro MOPA: USB, Drehachse, Fußschalter und Gehäusesignal: Monport"
+    },
+    {
+      "alt": "Monport GM Pro MOPA auf einem Schreibtisch mit Laptop und den wichtigsten Daten: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der GM Pro MOPA bringt MOPA-Farbmarkierung und Autofokus in einen Faserlaser aus einem Stück, der deutlich unter getrennt aufgebauten MOPA-Maschinen liegt, eine gute Wahl für Schmuck, Geschenke und Arbeiten auf eloxiertem Aluminium.",
+    "limitations": "Der offene Galvo braucht ein Gehäuse oder strengen Augenschutz, Farbarbeiten haben eine Lernkurve, und die Daten stammen von Monport, bis unabhängige Tests erscheinen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Farbmarkierung in einem kompakten Gehäuse",
+      "body": "Eine einstellbare Pulsbreite von 2 bis 500 ns und eine Frequenz bis 4.000 kHz liefern kontrollierte Oxidfarben auf Edelstahl und Titan, aus einer Maschine mit einer Grundfläche von 40 × 33 cm."
+    },
+    {
+      "title": "Größeres Feld als beim GM Pro",
+      "body": "Beide MOPA-Varianten nutzen ein Feld von 175 × 175 mm, gegenüber 150 × 150 mm beim Standard-GM-Pro, mit demselben Autofokus und derselben elektrischen Höhenverstellung."
+    }
+  ]
+}

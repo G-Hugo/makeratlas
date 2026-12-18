@@ -1,0 +1,77 @@
+{
+  "tagline": "Sculpfun im Großformat von 2025: Arbeitstisch von 830×800 mm und komprimierte 48-W-Diode",
+  "tldr": "Der S40 MAX (2025) richtet sich an Maker, die aus Rahmen von 400 mm herausgewachsen sind: Arbeitsfläche von 830×800 mm, 48 W optische Leistung, Autofokus und WLAN über den Bildschirm TS1. Gebaut für Schilderplatten und Serienschnitte: Prüfen Sie vor der Bestellung Versandgewicht und Platz in der Werkstatt.",
+  "mainObjective": "Extragroße Sculpfun-Diode für große Platten und Schneiden im Produktionsstil",
+  "primaryUse": "Sculpfun mit großer Fläche von 2025 zum Gravieren und Schneiden übergroßer Platten aus Holz, Leder und Acryl.",
+  "beginnerNotes": "Der S40 MAX ist für große Teile gedacht: Schilder, Platten und Serien auf einem Arbeitstisch von 830 × 800 mm. Messen Sie vor der Bestellung Ihren Tisch und Ihren Raum aus: Der Rahmen ist viel größer als bei einer Maschine mit 400 mm. Die Angabe von 20 mm Sperrholz ist eine Behauptung von Sculpfun: Testen Sie an Ihrem eigenen Material, bevor Sie einem Kunden dicke Schnitte anbieten. Ein offener Rahmen dieser Größe erzeugt viel Rauch, planen Sie also eine Abluft nach draußen und kräftiges Air Assist ein.",
+  "proTips": "Nutzen Sie in LightBurn den Z-Versatz pro Durchgang für ebenere dicke Schnitte. Planen Sie Air Assist mit 50 l/min und mehr für die angegebenen dicken Schnitte in einem Durchgang ein.",
+  "bestFor": [
+    "Große Schilder",
+    "Serienschnitte",
+    "Produktion im Atelier",
+    "Sculpfun-Power-User"
+  ],
+  "pros": [
+    "Größte Schneidreserve der Reihe: in Benchmarks etwa 20 mm Material der Klasse Lindenholz",
+    "48 W: der am stärksten aufs Schneiden ausgerichtete Kopf der Sculpfun-S40-MAX-Reihe",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Stein",
+      "Keramik",
+      "Glas (Oberfläche)",
+      "Papier"
+    ],
+    "cut": [
+      "20 mm Sperrholz (angegeben, bitte prüfen)",
+      "6 mm dunkles Acryl (angegeben)",
+      "Lindenholz",
+      "Stoff"
+    ],
+    "cannot": [
+      "Blankes Metall ohne Zusätze",
+      "Transparentes Acryl (Grenze der Diode)",
+      "Kleine Stellfläche auf dem Schreibtisch"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–9 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~3–5 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Okt. 2026: 1.149 bis 2.316 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S40 MAX 48W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S40 MAX 48W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S40 MAX 48W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S40 MAX 48W Lasergravierer: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Sculpfun S40 MAX 48W richtet sich an Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Besonders feine Fotoarbeiten können mit einer Variante, die auf Gravur ausgelegt ist, besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  }
+}

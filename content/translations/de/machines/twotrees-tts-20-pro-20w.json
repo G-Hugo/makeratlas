@@ -1,0 +1,70 @@
+{
+  "tagline": "TwoTrees TTS-20 Pro: 20 W mit drehachsenfähigem Rahmen",
+  "tldr": "Der TwoTrees TTS-20 Pro 20W ist ein 20-W-Gerät mit offenem Rahmen in der TTS-Reihe, mit Bundle-Optionen für Drehachse und Erhöhungsfüße. Günstige Alternative zum TTS-55 Pro: gut für 20 W, ohne für die 40-W-Klasse zu zahlen.",
+  "mainObjective": "Günstiger TwoTrees mit 20 W zum Gravieren und leichten Schneiden",
+  "primaryUse": "TwoTrees mit 20 W für Einsteiger bis Mittelklasse, für Hobbygravur und Schneiden.",
+  "beginnerNotes": "Dieses Profil behandelt den TwoTrees TTS-20 Pro 20W. Lesen Sie „Kurz gesagt“ und die Benchmarks, bevor Sie kaufen, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Das TR2-Drehachsen-Bundle ist der übliche Upgrade-Weg für Becher.",
+  "bestFor": [
+    "TwoTrees-Käufer",
+    "20-W-Stufe",
+    "Drehachsen-Bundles",
+    "Günstiger offener Rahmen"
+  ],
+  "pros": [
+    "Alltagsmix aus Gravieren und leichtem Schneiden: typisch 5 mm Lindenholz in mehreren Durchgängen",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow an Resten, bevor Sie produzieren"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl (dunkel)"
+    ],
+    "cut": [
+      "5 mm Lindenholz"
+    ],
+    "cannot": [
+      "Die 40-W-Leistung des TTS-55",
+      "Hochwertige Verarbeitung"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller TwoTrees-Shop, Okt. 2026: 399 $ bis 684 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "TwoTrees TTS-20 Pro 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-20 Pro 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-20 Pro 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-20 Pro 20W Lasergravierer: TwoTrees"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der TwoTrees TTS-20 Pro 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  }
+}

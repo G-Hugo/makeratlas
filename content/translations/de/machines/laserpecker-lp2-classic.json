@@ -1,0 +1,62 @@
+{
+  "tagline": "Klassischer Handheld-LaserPecker LP2: tragbarer Diodengravierer",
+  "tldr": "Der LaserPecker LP2 Classic ist die frühere tragbare LP-Serie vor dem LP2 Plus: App-gesteuert, kleine Arbeitsfläche, ideal für Anhänger und Aufträge im Handyhüllen-Format, nicht für die Produktion in der Werkstatt.",
+  "mainObjective": "Tragbares Gravieren mit LaserPecker abseits eines vollständigen Rahmens",
+  "primaryUse": "Mobiles Personalisieren und kleine Gravuren.",
+  "beginnerNotes": "Dieses Profil behandelt den LaserPecker LP2. Lesen Sie vor dem Kauf das „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Abfallmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeaussagen.",
+  "bestFor": [
+    "Mobilität",
+    "Kleine Gegenstände",
+    "Personalisierte Geschenke"
+  ],
+  "pros": [
+    "5 W beim LaserPecker LP2: Gravur an erster Stelle: Fotofüllungen und Leder bei mäßiger Geschwindigkeit",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Arbeitsfläche 100 × 100 mm (100 × 2000 mm mit der elektrischen Walze): Prüfen Sie, ob Ihre üblichen Auftragsgrößen passen"
+  ],
+  "cons": [
+    "Transparentes Gussacryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Wattzahl im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Große Schilder",
+      "Tiefes Schneiden",
+      "Hoher Durchsatz"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller LaserPecker-US-Shop, Okt. 2026: 599 $ bis 799 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "LaserPecker LP2 Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker LP2 Lasergravierer: LaserPecker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der LaserPecker LP2 5W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten. Nicht für Gussacryl oder blankes Metall ohne Spray."
+  }
+}

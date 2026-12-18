@@ -1,0 +1,73 @@
+{
+  "tagline": "Kompakter Sculpfun mit Gehäuse: kleine Stellfläche, voll geschlossene Sicherheitskabine",
+  "tldr": "Sculpfuns Desktop-Laser mit Gehäuse für Maker, die die Schneidleistung der Marke in einer sichereren Kabine wollen. Kleinerer Arbeitstisch als der S30 Ultra, passt aber auf enge Schreibtische. Ein guter Mittelweg zwischen dem offenen Sculpfun und dem hochwertigen xTool S1.",
+  "mainObjective": "Kompakter Sculpfun mit Gehäuse für das Gravieren am Schreibtisch, mit weniger entweichendem Rauch",
+  "primaryUse": "Kompakter Diodenlaser mit Gehäuse für Heimbüros auf kleinem Raum, zum Gravieren und für leichte Schnitte in Holz und Leder.",
+  "beginnerNotes": "Kaufen Sie den iCube Pro, wenn Schreibtischplatz und Gehäuse zählen. Kaufen Sie den S30 Ultra, wenn Arbeitsfläche und Schneiddicke wichtiger sind.",
+  "proTips": "Nutzen Sie die Community-Presets von Sculpfun als Ausgangspunkt: Reduzieren Sie die Geschwindigkeit im Gehäuse um 10–15 %, wenn die Verkohlung durch Wärmestau zunimmt.",
+  "bestFor": [
+    "Kleine Schreibtische",
+    "Sicherheit durch Gehäuse",
+    "Sculpfun-Ökosystem",
+    "Heimbüro"
+  ],
+  "pros": [
+    "Sculpfun-Leistung mit Gehäuse in einer kompakten Box",
+    "Weniger Rauch im Raum als beim offenen S30",
+    "Die Community-Einstellungen von Sculpfun lassen sich gut übertragen",
+    "LightBurn-Unterstützung",
+    "Passt auf Schreibtische, auf die keine Open-Frame-Maschinen mit 400 mm passen"
+  ],
+  "cons": [
+    "Kleine Arbeitsfläche im Vergleich zu offenen Sculpfun-Modellen",
+    "Bei vielen Konfigurationen nur USB",
+    "Das Gehäuse begrenzt die Materialhöhe",
+    "Nicht so viel günstiger als der offene S30, dass man den Verlust an Arbeitstisch ignorieren könnte",
+    "Zum Schneiden wird weiterhin Belüftung empfohlen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz 3–5 mm",
+      "Schwarzes Acryl (dünn)",
+      "Papier"
+    ],
+    "cannot": [
+      "Große Schilder (kleiner Arbeitstisch)",
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Dicke Schnitte in der Produktion"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~9–13 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~5–7 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Sculpfun iCube Pro Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun iCube Pro Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun iCube Pro Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun iCube Pro Lasergravierer: Sculpfun"
+    }
+  ]
+}

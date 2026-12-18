@@ -1,0 +1,63 @@
+{
+  "tagline": "FoxAlien LE-4040 Pro: Modul der 20-W-Klasse (5–5,5 W optisch) auf einem Rahmen der Klasse 4040",
+  "tldr": "Der FoxAlien LE-4040 Pro 20W kombiniert einen Rahmen im Stil von 4040 mit einer als 20 W verkauften Diode: Diese Zahl ist die elektrische Eingangsleistung, FoxAlien nennt 5–5,5 W optische Ausgangsleistung. Vertraute Bauform für CNC-Anwender, die Laserfunktionen ergänzen. Alternative zur Reizer-Reihe mit anderem Chassis-Design.",
+  "mainObjective": "20-W-Laser im Format 4040 für Nutzer des FoxAlien-Ökosystems",
+  "primaryUse": "FoxAlien 20 W der Klasse 4040 zum Gravieren und für mäßiges Schneiden.",
+  "beginnerNotes": "Dieses Profil behandelt den FoxAlien LE-4040 Pro 20W. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Restmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Marketingversprechen.",
+  "bestFor": [
+    "Fans des 4040-Rahmens",
+    "20-W-Gravur",
+    "FoxAlien-Bundles"
+  ],
+  "pros": [
+    "Alltagsmix aus Gravieren und leichtem Schneiden: typisch 5 mm Lindenholz in mehreren Durchgängen",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil angegeben: Testen Sie Ihren Workflow an Restmaterial, bevor Sie produzieren"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Serienfertigung sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl (dunkel)"
+    ],
+    "cut": [
+      "5 mm Lindenholz"
+    ],
+    "cannot": [
+      "Schneidtiefe eines 40 W",
+      "Premium-Verarbeitung wie bei xTool"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis im offiziellen FoxAlien-Shop: 359,99 $ oder 519,98 $ mit dem Bundle mit Rotationsrolle"
+  },
+  "images": [
+    {
+      "alt": "FoxAlien LE-4040 Pro 20W Lasergravierer: FoxAlien"
+    },
+    {
+      "alt": "FoxAlien LE-4040 Pro 20W Lasergravierer: FoxAlien"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der FoxAlien LE-4040 Pro 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder der Serienfertigung in dickem Material."
+  }
+}

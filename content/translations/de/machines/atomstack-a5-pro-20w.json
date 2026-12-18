@@ -1,0 +1,100 @@
+{
+  "tagline": "20-W-Diodenlaser der Ultra-Budget-Klasse: der minimal sinnvolle Einstieg",
+  "tldr": "Der Atomstack A5 Pro 20W ist die 20-W-Variante der Atomstack-A5-Pro-Reihe. Eine der günstigsten Möglichkeiten, das Lasergravieren auszuprobieren. Prüfen Sie die optische Leistung im Angebot: Verlassen Sie sich nicht auf Werbung mit kombinierten Watt.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · Atomstack A5 Pro",
+  "beginnerNotes": "Den A5 Pro 20W gibt es nicht mehr neu: Kaufen Sie ihn nur gebraucht und günstig. Prüfen Sie zuerst das Lasermodul: Es ist das teuerste Teil beim Austausch, falls es ausfällt, bitten Sie also um eine Testgravur. Mit 200 mm/s Höchstgeschwindigkeit und breitem Spot ist er eher eine Maschine zum Schneiden von Lindenholz bis 8 mm als für feine Fotos. Der Rahmen ist offen: Laserschutzbrille und Abluft von Anfang an.",
+  "proTips": "Nutzen Sie Air Assist zum Schneiden und eine niedrigere Scan-Geschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mäßiger Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Spitzenvariante, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gemischtes Gravieren & Schneiden",
+    "Hobby-Nebengewerbe",
+    "Schilder & Boxen",
+    "Geschenke in Kleinserie"
+  ],
+  "pros": [
+    "Schnellste der A5-Pro-Varianten in unserem Benchmark: ~12–18 min für ein Foto von 10 × 10 cm und ~6–10 min für ein Quadrat aus 3 mm Lindenholz",
+    "Lindenholz bis 8 mm in unserem Profil, gegenüber 5 mm beim 10W",
+    "Füllgeschwindigkeiten von 50–120 mm/s, ein Mehrfaches der unteren Varianten"
+  ],
+  "cons": [
+    "Eingestellt: Ein gebrauchtes 20-W-Modul ist bei einem Ausfall das teuerste Teil beim Austausch",
+    "200 mm/s Höchstgeschwindigkeit des A5-Rahmens begrenzen, wie viel von der Mehrleistung bei großen Gravuren sichtbar wird",
+    "Breitester Spot der Reihe (~0,10 mm): nicht die Wahl für sehr feine Fotoarbeiten"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Zuverlässige dicke Schnitte",
+      "Metall ohne Spray",
+      "Transparentes Acryl",
+      "Produktionsarbeit"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was bringt der A5 Pro 20W gegenüber dem 10W?",
+      "answer": "Vor allem Geschwindigkeit und Materialstärke. In unserem Benchmark sinken die Fotofüllungen von ~18–28 min auf ~12–18 min und das Quadrat aus 3 mm Lindenholz von ~9–15 min auf ~6–10 min. Unser Profil hebt die Lindenholz-Grenze von 5 mm auf 8 mm an, mit mehreren Durchgängen nahe der Obergrenze."
+    },
+    {
+      "question": "Ist der A5-Rahmen ein Engpass für den 20W?",
+      "answer": "Teilweise. Der Rahmen des A5 Pro erreicht in unserem Profil höchstens 200 mm/s, sodass der Gewinn gegenüber dem 10W bei großen Fotofüllungen kleiner ist, als der Leistungsunterschied vermuten lässt. Beim Schneiden, wo die Geschwindigkeit vom Laser und nicht von den Motoren begrenzt wird, macht der 20W einen deutlichen Unterschied."
+    },
+    {
+      "question": "Gebrauchter A5 Pro 20W oder eine aktuelle 20-W-Maschine?",
+      "answer": "Wenn der gebrauchte A5 Pro 20W deutlich unter seiner Spanne von 299–399 $ kostet und das Modul beim Test in Ordnung ist, ist er ein fairer Kauf zum Schneiden von dünnem Holz. Andernfalls ist ein aktueller 20W mit Garantie und schnellerem Rahmen sicherer, da der A5 Pro eingestellt ist und Ersatzmodule das Hauptrisiko sind."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "20-W-Optikmodul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "Atomstack A5 Pro 20W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A5 Pro 20W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A5 Pro 20W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A5 Pro 20W Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Atomstack A5 Pro 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravuren und leichte Schnitte in Holz oder Leder mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Schnellste A5-Pro-Variante",
+      "body": "~12–18 min für ein Foto von 10 × 10 cm und ~6–10 min für ein Quadrat aus 3 mm Lindenholz in unserem Benchmark, die kürzesten Zeiten der Reihe."
+    },
+    {
+      "title": "Lindenholz bis 8 mm",
+      "body": "Die einzige A5-Pro-Variante, die in unserem Profil 8 mm Lindenholz erreicht, mit Air Assist und mehreren Durchgängen."
+    }
+  ]
+}

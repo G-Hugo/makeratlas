@@ -1,0 +1,86 @@
+{
+  "tagline": "Die geschlossene Mini-Diodenlaser-Reihe von Acmer: 2,4 kg, 150 × 150 mm, von 2,5 W bis 12 W",
+  "tldr": "Der Acmer K1 ist ein kleiner, geschlossener Diodengravierer: eine Arbeitsfläche von 150 × 150 mm in einem 286 × 273 × 190 mm großen Gehäuse mit 2,4 kg Gewicht, mit Deckelsensor, Neigungssensor und eingebautem Abluftventilator. Acmer verkauft ihn in vier Diodenleistungen, 2,5 W, 3,5 W, 7 W und 12 W, von 179,99 $ bis 269,99 $ (die 2,5-W-Variante war im Oktober 2026 nicht lieferbar). Er wird per USB angeschlossen und arbeitet mit ACMER Studio, LightBurn und LaserGRBL. Öffnen Sie eine Leistungsvariante für die genauen Daten.",
+  "mainObjective": "Gravieren kleiner Objekte im geschlossenen Gehäuse zu Hause, zum Preis eines offenen Mini-Lasers",
+  "primaryUse": "Geschlossener Mini-Diodengravierer für kleine Objekte zu Hause",
+  "beginnerNotes": "Diese Übersicht deckt die gesamte Acmer-K1-Reihe ab. Gleiches Gehäuse, gleiche Arbeitsfläche und gleiche Software für jede Variante: Nur die Diodenleistung ändert sich. Wählen Sie die 3,5-W-Variante nur zum Gravieren, die 7-W-Variante zum Gravieren mit leichtem Schneiden und die 12-W-Variante, wenn Sie regelmäßig dünnes Sperrholz schneiden möchten.",
+  "proTips": "Führen Sie den Abluftschlauch zu einem Fenster: Der Ventilator drückt den Rauch aus dem Gehäuse, er filtert ihn nicht. Testen Sie Leistung und Geschwindigkeit an Reststücken und planen Sie mehrere Durchgänge für jeden Schnitt ein, der dicker als 2 bis 3 mm ist.",
+  "bestFor": [
+    "Erster Laser zu Hause",
+    "Kleine Geschenke",
+    "Kleine Schreibtische",
+    "Knappes Budget"
+  ],
+  "pros": [
+    "Geschlossenes Gehäuse mit Deckel- und Neigungssensoren ab 199,99 $",
+    "2,4 kg und 286 × 273 × 190 mm: leicht zu verstauen oder zu tragen",
+    "Funktioniert mit LightBurn und LaserGRBL ebenso wie mit ACMER Studio"
+  ],
+  "cons": [
+    "Arbeitsfläche von 150 × 150 mm: nur kleine Objekte",
+    "Nur USB: kein WLAN und keine Kamera",
+    "Die Schneidwerte sind Herstellerangaben, ohne Zahl der Durchgänge"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Papier & Karton",
+      "Leder",
+      "Dunkles Acryl",
+      "Kork & Bambus",
+      "Beschichtetes Metall"
+    ],
+    "cut": [
+      "Sperrholz und Paulownia (Tabelle von Acmer: 5 mm bei 2,5 W bis 12 mm bei 12 W, Durchgänge nicht angegeben)",
+      "Dunkles Acryl (dünn)",
+      "Papier & Karton"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Alles, was breiter als 150 mm ist"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welche K1-Leistung sollte ich wählen?",
+      "answer": "Gleiches Gehäuse, gleiche Arbeitsfläche und gleiche Software für jede Variante. Die 3,5-W-Variante (199,99 $) ist zum Gravieren gedacht, die 7-W-Variante (229,99 $) bietet zusätzlich leichtes Schneiden, und die 12-W-Variante (269,99 $) schneidet dünnes Sperrholz schneller. Die 2,5-W-Variante (179,99 $) war im Shop von Acmer im Oktober 2026 nicht lieferbar."
+    },
+    {
+      "question": "Ist das K1 in Innenräumen sicher?",
+      "answer": "Das Gehäuse ist geschlossen, der Laser stoppt, wenn sich der Deckel öffnet oder das Gerät um mehr als 13° kippt, und ein Ventilator drückt den Rauch durch einen Schlauch ab. Der Rauch muss trotzdem nach draußen: Führen Sie den Schlauch zu einem Fenster."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~14–35 min (12W–3.5W)"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–25 min (12W–3.5W)"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Acmer-Shop, Okt. 2026: 179,99 $ (2,5 W, nicht lieferbar), 199,99 $ (3,5 W), 229,99 $ (7 W), 269,99 $ (12 W)"
+  },
+  "images": [
+    {
+      "alt": "Acmer K1, geschlossener Mini-Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Maße und Gravurfläche von 150 × 150 mm des Acmer K1: Acmer"
+    },
+    {
+      "alt": "Deckelsensor und Neigungssensor des Acmer K1: Acmer"
+    },
+    {
+      "alt": "Acmer K1 auf einer Werkbank mit gravierten Holzteilen: Acmer"
+    },
+    {
+      "alt": "Schneidtiefen-Tabelle des Acmer K1 nach Leistung: Acmer"
+    }
+  ]
+}

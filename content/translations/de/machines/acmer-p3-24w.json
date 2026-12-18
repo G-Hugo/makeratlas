@@ -1,0 +1,124 @@
+{
+  "tagline": "Der günstigste Einstieg in den geschlossenen Acmer P3: 24-W-Diode, Kamera und CoreXY ab 999 $",
+  "tldr": "Der P3 24W setzt ein 24-W-Diodenmodul in das geschlossene Gehäuse des Acmer P3: Deckel der Laserklasse 1 mit Flammenerkennung, CoreXY-Portal mit 800 mm/s, eine Kamera über den gesamten Arbeitstisch von 400 × 400 mm und Air Assist mit 30 L/min. Acmer gibt ihn für 12 mm Sperrholz und 8 mm schwarzes Acryl in einem Durchgang an. Mit 999 $ für das Basic Pack im Dezember 2026 (765 $ im Oktober) eignet er sich für Maker, die vor allem gravieren und dünnes Material schneiden; das 48-W-Basic-Pack kostet nur noch 150 $ mehr.",
+  "mainObjective": "Gravieren im geschlossenen Gehäuse zu Hause mit kleinem Budget, mit leichtem bis mittlerem Schneiden",
+  "primaryUse": "24-W-Modul im geschlossenen Acmer P3: günstiges Gravieren und leichtes bis mittleres Schneiden zu Hause",
+  "beginnerNotes": "Dieses Profil ist die 24-W-Variante des Acmer P3. Sie ist die richtige Wahl, wenn Sie hauptsächlich Holz, Leder und Schiefer gravieren und gelegentlich dünnes Sperrholz schneiden; vergleichen Sie über die Schaltflächen oben die anderen P3-Varianten, wenn dicke Schnitte oder blankes Metall auf Ihrer Liste stehen. Die Maschine kommt montiert an, und die Kamera nimmt beim Platzieren eines Motivs das meiste Rätselraten ab.",
+  "proTips": "Lassen Sie Air Assist beim Schneiden eingeschaltet und drosseln Sie ihn bei Fotogravuren, damit keine Asche über die Oberfläche geblasen wird. Bei Sperrholz über 6 mm ergeben zwei mittlere Durchgänge sauberere Kanten als ein einziger sehr langsamer Durchgang. Führen Sie die Abluft nach draußen, wenn Sie mehr als gelegentlich schneiden: Besitzer berichten, dass der Serienventilator Rauch entweichen lässt.",
+  "bestFor": [
+    "Erster geschlossener Laser",
+    "Werkstätten mit Schwerpunkt Gravur",
+    "Geschenke & Untersetzer",
+    "Einsatz in der Wohnung"
+  ],
+  "pros": [
+    "Basic Pack für 999 $ im Dezember 2026, mit Gehäuse, Kamera und Air Assist inklusive",
+    "Schmaler Spot von 0,06 × 0,08 mm hält Fotos und kleine Schrift scharf",
+    "Voller Arbeitstisch von 400 × 400 mm, etwas größer als mit dem 48-W-Modul"
+  ],
+  "cons": [
+    "Schnitte in einem Durchgang enden bei 12 mm Sperrholz und 8 mm schwarzem Acryl, dickeres Material braucht mehrere Durchgänge",
+    "Das Schneiden von 3 mm Lindenholz dauert etwa doppelt so lange wie mit dem stärksten P3-Modul",
+    "Ein späteres Upgrade kostet mehr als der direkte Kauf des 48-W-Packs"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Dunkles Glas & Keramik",
+      "Edelstahl (Oberflächenmarkierung)"
+    ],
+    "cut": [
+      "Sperrholz bis 12 mm in einem Durchgang (Angabe von Acmer)",
+      "Schwarzes Acryl bis 8 mm in einem Durchgang",
+      "MDF bis ~6 mm",
+      "Leder, Filz & Papier"
+    ],
+    "cannot": [
+      "Transparentes oder helles Acryl",
+      "Markieren von blankem Metall ohne das IR-Modul",
+      "Schnelles Schneiden von dickem Hartholz",
+      "Produktionsschneiden mit CO₂-Geschwindigkeit"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann der Acmer P3 24W schneiden?",
+      "answer": "Acmer gibt ihn für 12 mm Sperrholz und 8 mm schwarzes Acryl in einem Durchgang an, und für bis zu 25 mm Sperrholz, 20 mm schwarzes Acryl und 6 mm MDF in mehreren Durchgängen. Für alltägliche Aufträge wie Ornamente aus 3 mm Lindenholz oder Boxen aus 6 mm ist er komfortabel; dicke Schilder sind langsam."
+    },
+    {
+      "question": "Lohnt sich der P3 24W gegenüber einem Diodenlaser mit offenem Rahmen?",
+      "answer": "Wenn Rauch, Licht und Sicherheit zu Hause eine Rolle spielen, ja: Gehäuse, Flammenerkennung, Not-Aus-Schalter und Kamera sind für 999 $ enthalten (Shop von Acmer, Dezember 2026). Eine Maschine mit offenem Rahmen und 20 W kostet weniger, aber Sie müssten Gehäuse und Kamera nachrüsten, um gleichzuziehen."
+    },
+    {
+      "question": "Kann ich den P3 24W später aufrüsten?",
+      "answer": "Ja. Das P3-Gehäuse nimmt die anderen Module von Acmer auf, darunter das 48-W-Modul und den Kopf mit 10-W-Diode + 2-W-IR. Einzeln gekauft kosten sie mehr als der Abstand zwischen dem 24-W- und dem 48-W-Basic-Pack, der im Dezember 2026 auf 150 $ gesunken ist (999 $ gegenüber 1.149 $, oder 1.099 $ im Angebot): Wenn Sie schon wissen, dass Sie dickes Holz schneiden werden, nehmen Sie das 48W."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Lasermodule im selben P3-Gehäuse",
+    "description": "Der Acmer P3 wird mit einem 24-W-Diodenmodul, einem 48-W-Modul, das auch mit 24 W läuft, oder einem Dual-Laser-Kopf verkauft, der eine 10-W-Diode und eine 2-W-Infrarotquelle (1064 nm) vereint. Ein 2-W-Infrarotmodul wird auch einzeln verkauft. Die Module lassen sich im selben Gehäuse tauschen; nur der Dual-Laser-Kopf trägt zwei Quellen gleichzeitig.",
+    "options": [
+      {
+        "label": "24-W-Diode"
+      },
+      {
+        "label": "48-W-Diode (auf 24 W umschaltbar)"
+      },
+      {
+        "label": "10-W-Diode + 2-W-IR"
+      },
+      {
+        "label": "2-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–12 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Acmer-Shop, Dez. 2026: 999 $ Basic Pack, 1.171 $ Rotary Pack, 1.500 $ Rotary & Conveyor Pack, 1.919 $ All In One Pack (765 $ bis 1.658 $ im Oktober)"
+  },
+  "images": [
+    {
+      "alt": "Acmer P3 24W, geschlossener Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Serienfertigung mit dem Acmer P3 auf dem Arbeitstisch von 400 mm: Acmer"
+    },
+    {
+      "alt": "Lieferumfang des Acmer P3 24W: Maschine, Air Assist, 24-W-Modul und Zubehör: Acmer"
+    },
+    {
+      "alt": "Geschlossener Acmer-P3-Laser im Einsatz zu Hause: Acmer"
+    },
+    {
+      "alt": "Materialien, die die Dioden- und Infrarotmodule des Acmer P3 bearbeiten können: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der P3 24W ist der preiswerte Einstieg in die geschlossene Reihe von Acmer: Sie erhalten dasselbe Gehäuse, dasselbe CoreXY-Portal, dieselbe Kamera und dieselben Sicherheitsfunktionen wie bei den teureren Varianten, für einige hundert Dollar weniger. Sein schmalerer Spot macht ihn zu einem besseren reinen Gravierer als das 48-W-Modul, und der volle Arbeitstisch von 400 × 400 mm ist großzügig für Untersetzer, Schneidbretter und Serien kleiner Geschenke.",
+    "limitations": "Beim Schneiden zeigt sich die Ersparnis: Dickes Sperrholz und dunkles Acryl brauchen mehrere Durchgänge, und das Schneiden in Serie ist spürbar langsamer. Wie jede Diode kann er transparentes Acryl nicht schneiden. Besitzer erwähnen einen schwachen Serienventilator und eine einfache Software, und der spätere Kauf des stärkeren Moduls kostet mehr als der Preisabstand zwischen den Paketen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Geschlossen mit Kamera ab 999 $",
+      "body": "Das Basic Pack enthält das Gehäuse der Laserklasse 1, die Kamera über den gesamten Arbeitstisch und Air Assist mit 30 L/min für 999 $ im Shop von Acmer im Dezember 2026."
+    },
+    {
+      "title": "Der schärfere Diodenspot",
+      "body": "Acmer nennt für das 24-W-Modul einen Spot von 0,06 × 0,08 mm, schmaler als beim 48W, was bei Fotos und kleiner Schrift hilft."
+    }
+  ]
+}

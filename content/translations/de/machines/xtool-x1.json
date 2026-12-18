@@ -1,0 +1,129 @@
+{
+  "tagline": "Hybridplattform: 55-W-CO₂-Portal plus 20-W-Dioden-Galvo, erweiterbar um UV-, MOPA- und Faserquellen",
+  "tldr": "Der X1 ist die Hybridplattform von xTool, im August 2026 vorgestellt und seit dem 28. Oktober 2026 im Verkauf. Jeder X1 hat einen 55-W-CO₂-Kopf auf einem Portal (600 mm/s, schneidet bis zu 18 mm Lindenholz und 20 mm Acryl). Die Version CO₂ + Diode Galvo ergänzt ein 20-W-Dioden-Galvo-Modul, das mit dem Portal mitfährt, mit bis zu 6.000 mm/s graviert und für die optionalen Quellen 5 W UV, 60 W MOPA und 30 W Faser erforderlich ist. Die Arbeitsfläche beträgt 615 × 320 mm, und ein optionales Förderband nimmt Material bis 3 m Länge auf. Seit dem Ende der Einführungsangebote am 6. Dezember 2026 beginnen die Preise bei 3.499 $ (Single CO₂) und 4.099 $ (CO₂ + Diode Galvo), bis zu 8.779 $ für das MOPA-Bundle. Einen unabhängigen Test gibt es noch nicht.",
+  "mainObjective": "Eine Maschine mit Gehäuse für CO₂-Schneiden und Galvo-Gravur, später erweiterbar für Glas und Metall",
+  "primaryUse": "CO₂- und Galvo-Plattform mit Gehäuse zum Schneiden, schnellen Gravieren und für optionale Glas- oder Metallarbeiten",
+  "beginnerNotes": "Der X1 ist erst seit dem 28. Oktober 2026 im Verkauf, und einen unabhängigen Test gibt es noch nicht. Wenn Sie nur CO₂-Schneiden brauchen, ist der xTool P2S (ab 2.999 $) für weniger Geld eine bekannte Größe. Der X1 ist sinnvoll, wenn Sie später Glas- oder Metallarbeiten ergänzen wollen und dafür eine einzige Maschine möchten.",
+  "proTips": "Wählen Sie die Version CO₂ + Diode Galvo (4.099 $ im Dezember 2026), wenn Sie später UV, MOPA oder Faser ergänzen könnten: Das Galvo-Modul ist dafür erforderlich und kostet einzeln 809 $, wenn Sie mit dem Single CO₂ beginnen. Vergleichen Sie den X1 mit einer Zusatzquelle mit einem P2S plus einem eigenen F2 Ultra oder F2 Ultra UV.",
+  "bestFor": [
+    "Kleines Unternehmen",
+    "Werkstätten mit mehreren Materialien",
+    "Umstieg von der Diode",
+    "Glas und Metall später"
+  ],
+  "pros": [
+    "55-W-CO₂ schneidet bis zu 18 mm Lindenholz und 20 mm Acryl, und der 20-W-Dioden-Galvo graviert im selben Gehäuse mit bis zu 6.000 mm/s",
+    "Optionale Quellen mit 5 W UV, 60 W MOPA und 30 W Faser an derselben Maschine, statt separate Galvo-Laser zu kaufen",
+    "Arbeitsfläche von 615 × 320 mm, drei Kameras mit LiDAR-Entfernungsmessung, AutoLift-Sockel und Laserklasse-1-Sicherheit"
+  ],
+  "cons": [
+    "Sehr neu: seit dem 28. Oktober 2026 im Verkauf, noch ohne unabhängigen Test",
+    "UV, MOPA und Faser brauchen das Dioden-Galvo-Modul plus jede Quelle: 5.899 $ bis 6.779 $ für CO₂ + Galvo + eine Zusatzquelle, gegenüber 3.499 $ für den Single CO₂",
+    "Groß und schwer (1.000 × 580 × 420 mm, 60 kg); die Fläche schrumpft bei einigen Verfahren (415 × 225 mm für Metallprägung), und die Durchführung über 3 m braucht das optionale Förderband"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz, Leder und Karton",
+      "Acryl",
+      "Lackiertes und beschichtetes Metall (Diode)",
+      "Glas und Kristall, Oberfläche und Inneres (optionales UV)",
+      "Blankes Metall, Farbe und Prägung (optional MOPA oder Faser)"
+    ],
+    "cut": [
+      "Holz, bis 18 mm Lindenholz",
+      "Transparentes Acryl, bis 20 mm",
+      "Leder, Papier und Stoff",
+      "Dünnes Metall (optional Faser oder MOPA, keine Dicke angegeben)"
+    ],
+    "cannot": [
+      "Blankes Metall ohne optionale Faser- oder MOPA-Quelle",
+      "Innengravur in Glas ohne die optionale UV-Quelle",
+      "PVC und Vinyl (Chlordämpfe)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wann wird der xTool X1 ausgeliefert, und was kostet er?",
+      "answer": "xTool hat die Bestellungen am 28. Oktober 2026 geöffnet, mit einer ersten Charge, die laut Ankündigung innerhalb von 7 Werktagen versendet wird; spätere Bestellungen werden mit dem Eintreffen des Bestands versendet. Seit dem Ende der Einführungsangebote am 6. Dezember 2026: 3.499 $ für den Single CO₂, 4.099 $ für CO₂ + Diode Galvo, 5.899 $ mit 30-W-Faser, 6.599 $ mit 5-W-UV und 6.779 $ mit 60-W-MOPA, vor den Zubehör-Bundles (bis zu 8.779 $). Einzeln gekauft kosteten die Quellen zum Marktstart 809 $ (20-W-Dioden-Galvo), 1.799 $ (Faser), 2.699 $ (UV) und 2.879 $ (MOPA)."
+    },
+    {
+      "question": "Welche Laserquellen kann der X1 nutzen?",
+      "answer": "Jeder X1 hat einen 55-W-CO₂-Kopf. Die Version X1 CO₂ + Diode Galvo ergänzt ein 20-W-Dioden-Galvo-Modul, das auch für die optionalen Quellen 5 W UV, 60 W MOPA und 30 W Faser erforderlich ist. Die Version Single CO₂ kann das Galvo-Modul später aufnehmen."
+    },
+    {
+      "question": "X1 oder ein F2 Ultra?",
+      "answer": "xTool positioniert den X1 für Vielseitigkeit und größere Projekte, mit Galvo-Gravur bis 6.000 mm/s über eine Fläche von 615 × 320 mm und CO₂-Schneiden. Die Serie F2 Ultra ist schneller (bis 15.000 mm/s), kompakter und tragbar, schneidet aber kein dickes Holz und kein dickes Acryl. Entscheiden Sie nach der Größe Ihrer Arbeiten und danach, ob Sie CO₂-Schneiden brauchen."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "CO₂-Portal plus Galvo-Kopf mit austauschbaren Quellen",
+    "description": "Der X1 kombiniert einen 55-W-CO₂-Kopf zum Schneiden mit einem Galvo-Kopf, der mit dem Portal mitfährt. Der Galvo-Kopf trägt eine 20-W-Diode (in der Version CO₂ + Diode Galvo enthalten, als Zusatz 809 $) und nimmt optionale Quellen mit 5 W UV, 60 W MOPA oder 30 W Faser auf.",
+    "options": [
+      {
+        "label": "55-W-CO₂"
+      },
+      {
+        "label": "20-W-Dioden-Galvo"
+      },
+      {
+        "label": "5 W UV (optional)"
+      },
+      {
+        "label": "60 W MOPA (optional)"
+      },
+      {
+        "label": "30 W Faser (optional)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller xTool-Shop, Dez. 2026 (Einführungsangebote am 6. Dezember beendet): 3.499 $ Single CO₂, 4.099 $ CO₂ + Diode Galvo, 5.899 $ mit 30-W-Faser, 6.599 $ mit 5-W-UV, 6.779 $ mit 60-W-MOPA; Bundles bis 8.779 $. Die Einführungspreise lagen 100 $ niedriger."
+  },
+  "images": [
+    {
+      "alt": "xTool X1 Hybrid-Laserplattform: xTool"
+    },
+    {
+      "alt": "xTool X1 Funktionsübersicht: fünf Laserquellen, Arbeitsfläche von 24,2 × 12,6 in und drei Kameras: xTool"
+    },
+    {
+      "alt": "xTool X1 Bereich für Innengravur in Glas im Vergleich zu einem typischen UV-Laser: xTool"
+    },
+    {
+      "alt": "xTool X1 Bereiche für Farbgravur und Prägung auf Metall: xTool"
+    },
+    {
+      "alt": "Projekte aus Holz, Acryl und Papier, hergestellt mit dem 55-W-CO₂-Laser des xTool X1: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der X1 versucht, zwei oder drei Maschinen durch eine zu ersetzen: einen 55-W-CO₂-Laser, der bis zu 18 mm Lindenholz schneidet, einen Dioden-Galvo, der weit schneller graviert als ein Portalkopf, und optionale UV-, MOPA- und Faserquellen für Glas und Metall. Die Arbeitsfläche ist für Galvo-Arbeit groß, und die drei Kameras, der AutoLift-Sockel und das optionale Förderband von xTool deuten auf eine produktionsfreundliche Konstruktion für kleine Unternehmen hin.",
+    "limitations": "Einen unabhängigen Test gibt es noch nicht, und die Maschine ist erst seit dem 28. Oktober 2026 im Verkauf. Jede Zusatzquelle kostet 1.800 $ bis 2.680 $ mehr als die Version CO₂ + Diode Galvo, und die nutzbare Fläche schrumpft bei einigen Verfahren (415 × 225 mm für Metallprägung). Mit 60 kg und 1 m Breite braucht der X1 eine stabile Werkbank oder den Arbeitsständer von xTool. xTool veröffentlicht inzwischen Schneidkapazität, Spotgrößen und Maße, aber reale Geschwindigkeiten müssen noch gemessen werden."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Galvo-Kopf auf einem Portal",
+      "body": "Die Hybrid Motion von xTool bewegt die Galvo-Spiegel mit dem Portal, für Gravuren mit bis zu 6.000 mm/s über eine Fläche von 615 × 320 mm."
+    },
+    {
+      "title": "Fünf Laserquellen",
+      "body": "55 W CO₂ und 20 W Diode, mit optionalen Quellen mit 5 W UV, 60 W MOPA und 30 W Faser, die in den Galvo-Kopf eingesetzt werden."
+    },
+    {
+      "title": "Projekte bis 3 m",
+      "body": "Mit dem optionalen Intelligent Conveyor Feeder und zwei Schienen verarbeitet der X1 laut xTool Material bis 118 in (3 m) Länge."
+    }
+  ]
+}

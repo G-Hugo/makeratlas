@@ -1,0 +1,82 @@
+{
+  "tagline": "CO₂-Laser mit Gehäuse für kleine Unternehmen und ambitionierte Hobby-Anwender",
+  "tldr": "Der xTool P2 ist ein 55-W-CO₂-Laser mit Gehäuse, großer Arbeitsfläche und Kamera-Ausrichtung. Er schneidet Acryl und Holz weit besser als jeder Diodenlaser. Teuer, aber das, was einer Desktop-Maschine zum Aufstellen und Losarbeiten einer kleinen Werkstatt am nächsten kommt.",
+  "mainObjective": "Professionelles Schneiden von Acryl, Holz und Leder für kleine Unternehmen",
+  "primaryUse": "Schneiden und Gravieren organischer Materialien (Holz, Acryl, Leder) in Produktionsqualität in einer Werkstatt zu Hause oder in einem kleinen Unternehmen.",
+  "beginnerNotes": "Dieses Profil behandelt den xTool P2. Lesen Sie „Kurz gesagt“ und die Benchmarks, bevor Sie kaufen, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Kombinieren Sie ihn mit einem Kompressor und gutem Air Assist für sauberere Schnitte in Acryl. LightBurn eröffnet fortgeschrittene Workflows, wenn Sie xTool Creative Space entwachsen. Planen Sie die Führung der Abluft vor dem Auspacken: Belüftung ist bei CO₂ nicht optional.",
+  "bestFor": [
+    "Kleines Unternehmen",
+    "Schneiden von Acryl und Holz",
+    "Serienfertigung",
+    "Etsy-Verkäufer"
+  ],
+  "pros": [
+    "Stark bei Acryl und Holz im Vergleich zu Diodenlasern in derselben Preisklasse",
+    "Das integrierte Gehäuse hilft, den Strahl und den alltäglichen Rauch einzugrenzen, im Vergleich zu Diodenlasern mit offenem Rahmen",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Resten"
+  ],
+  "cons": [
+    "Belüftung nach außen ist für regelmäßiges Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer der Röhre und Ersatzkosten gehören zum tatsächlichen Budget für den Besitz"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Stein",
+      "Eloxiertes Aluminium",
+      "Gummi"
+    ],
+    "cut": [
+      "Acryl (bis ~15 mm)",
+      "Holz (bis ~18 mm)",
+      "Leder",
+      "Stoff",
+      "Papier"
+    ],
+    "cannot": [
+      "Blankes Metall (Markieren nur bei beschichtetem/eloxiertem)",
+      "Dicker Stahl",
+      "Gravur in klarem Glas (ohne Zusätze eingeschränkt)"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~4–6 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~1–2 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "xTool P2 Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool P2 Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der xTool P2 ist für Acrylschilder, dickes Holz und die Produktion in der Werkstatt gebaut, sobald die Abluft geklärt ist. 55 W bringen Reserven bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Verzichten Sie ohne Abluftleitung, nur für gelegentliche Geschenke oder wenn Ihr Budget Röhrenwechsel, Strom und Stellfläche ausblendet. Blankes Metall ohne IR-Zubehör bleibt außerhalb seines Einsatzbereichs."
+  },
+  "accessories": [
+    {},
+    {},
+    {
+      "note": "Kompressor + Air Assist für Acryl dringend empfohlen"
+    },
+    {},
+    {}
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "tagline": "Ultra-günstiger Diodenlaser mit überraschender Verarbeitungsqualität für den Preis",
+  "tldr": "TwoTrees unterbietet Atomstack und Ortur beim Preis und bietet dabei eine brauchbare Diodenplattform mit 5,5 W, die die 10-W- und 20-W-Module von TwoTrees aufnimmt. Gut, um das Hobby auszuprobieren. Erwarten Sie weniger Feinschliff, eine kleinere Community und mehr Streuung von Gerät zu Gerät als bei etablierten Marken.",
+  "mainObjective": "Günstigster Tischlaser für einfache Gravurversuche auf Holz und Leder",
+  "primaryUse": "Absolut minimaler Budget-Diodenlaser für leichte Gravurversuche und um herauszufinden, ob Ihnen das Hobby gefällt.",
+  "beginnerNotes": "Wählen Sie den TTS-55 nur, wenn jeder Dollar zählt. Wenn Sie 400–500 $ erreichen können, ist der Ortur LM3 auf lange Sicht die sicherere Wahl.",
+  "proTips": "Richten Sie den Rahmen vor dem ersten Brennen rechtwinklig aus. Betrachten Sie die angegebene Höchstgeschwindigkeit als Wunschwert: Beginnen Sie bei Gravuren mit 50 %, bis Sie die Einstellungen gefunden haben.",
+  "bestFor": [
+    "Extrem knappes Budget",
+    "Erste Versuche",
+    "Leichte Gravuren",
+    "Besitzer von 3D-Druckern"
+  ],
+  "pros": [
+    "Unter den niedrigsten verfügbaren Preisen",
+    "Für die Kosten ein ordentlicher Rahmen",
+    "LightBurn-Unterstützung",
+    "Modulare Leistungs-Upgrades",
+    "Gute Ergänzung, wenn Sie bereits 3D-Drucker von TwoTrees besitzen"
+  ],
+  "cons": [
+    "Uneinheitliche Qualitätskontrolle zwischen den Chargen",
+    "Kleine englischsprachige Support-Community",
+    "Keine offizielle 40-W-Option: TwoTrees verkauft für den TTS-55 Module mit 10 W und 20 W",
+    "Offener Rahmen: Die gesamte Sicherheit liegt bei Ihnen",
+    "Kann nach dem Auspacken Justierungen brauchen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Dünnes Lindenholz 2–3 mm",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Blankes Metall",
+      "Transparentes Acryl",
+      "Verlässliche Produktion im Gewerbe"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~16–24 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–14 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "TwoTrees TTS-55 Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Lasergravierer: TwoTrees"
+    }
+  ]
+}

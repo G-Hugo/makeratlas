@@ -1,0 +1,101 @@
+{
+  "tagline": "50-W-Q-Switch-Faserlaser für schnellere tiefe Gravur, auf der Werkbank, im Split- oder Handbetrieb, für 2.699,99 $",
+  "tldr": "Der Q3 50W ist die schnellere Version des 3-in-1-Faserlaser-Markierers von OMTech, Ende Oktober 2026 im OMTech-Shop gelistet. Er behält dieselben Tisch-, Split- und Handmodi, das Feld von 150 × 150 mm und die Bearbeitungshöhe von 170 mm, mit einer 50-W-Q-Switch-Quelle. OMTech gibt 3 mm tiefe Gravur, eine minimale Linienbreite von 0,06 mm und 10.000 mm/s an, und das eigene Beispiel für tiefe Gravur dauerte etwa 60 Minuten, rund 45 % weniger als bei der Einstiegsversion. Mit 2.699,99 $ (OMTech-Shop, Oktober 2026, regulärer Preis 4.899,99 $) eignet er sich für Betriebe, in denen Gravurzeit Geld ist; der Fokus ist manuell und der Laser gehört zur Laserklasse 4.",
+  "mainObjective": "Schnellere tiefe Metallgravur für wiederkehrende Aufträge, auch an großen oder fest montierten Teilen",
+  "primaryUse": "50-W-Version des OMTech Q3: schnellere tiefe Metallgravur auf der Werkbank, im Split- oder im Handbetrieb",
+  "beginnerNotes": "Dieses Profil ist die 50-W-Version des OMTech Q3. Sie ist sinnvoll, wenn Sie tiefe Logos, Seriennummernschilder oder Formen gravieren oder wiederkehrende Aufträge fahren, bei denen es auf die Zeit ankommt. Vergleichen Sie den Einsteiger-Q3 mit den Schaltflächen oben, wenn Ihre Markierungen meist flach sind.",
+  "proTips": "Nutzen Sie die zusätzliche Leistung für Tiefe mit mehreren Durchgängen und einem Reinigungsdurchgang am Ende, statt einen einzelnen Durchgang extrem langsam zu fahren. Legen Sie bei langen Handaufträgen die Fokussierhaube flach auf das Teil und planen Sie Pausen ein: Der Kopf wiegt 3,2 kg.",
+  "bestFor": [
+    "Tiefe Logos & Seriennummernschilder",
+    "Wiederkehrende Metallaufträge",
+    "Große oder fest montierte Werkstücke",
+    "Metallwerkstätten"
+  ],
+  "pros": [
+    "Etwa 45 % weniger Zeit als die Einstiegsversion im Beispiel für tiefe Gravur von OMTech (60 Minuten statt 110)",
+    "Dieselben Tisch-, Split- und Handmodi, mit dem Feld von 150 × 150 mm am Handkopf",
+    "2.699,99 $ im Oktober 2026, nah an einem fest montierten Gweike G2 50W (2.499 $), mit größerem Feld und dem Handkopf"
+  ],
+  "cons": [
+    "900 $ mehr als die Einstiegsversion bei gleichem Feld, gleichem Fokus und gleichen Funktionen: Sie zahlen nur für die gesparte Zeit",
+    "Q-Switch-Quelle: keine Farbmarkierung auf Edelstahl, anders als bei einem MOPA",
+    "Laser der Laserklasse 4 mit manuellem Fokus und ohne Kamera: Schutzbrille, ein kontrollierter Bereich und sorgfältige Einrichtung bei jedem Auftrag"
+  ],
+  "materials": {
+    "engrave": [
+      "Stahl & Edelstahl (tiefe Gravur)",
+      "Aluminium",
+      "Messing",
+      "Titan",
+      "Gold & Silber",
+      "Einige harte Kunststoffe und Stein (nach Test)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Holz und Papier (Warnung von OMTech)",
+      "PVC und PTFE",
+      "Farbmarkierung auf Edelstahl (braucht einen MOPA)",
+      "Felder größer als 150 × 150 mm in einem Zug"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie viel schneller ist der OMTech Q3 50W?",
+      "answer": "Im bebilderten Beispiel von OMTech für tiefe Gravur brauchte die 50-W-Version etwa 60 Minuten gegenüber etwa 110 bei der 30-W-Version, rund 45 % weniger Zeit. OMTech weist darauf hin, dass die Einsparungen von Material, Motiv und Einstellungen abhängen. Bei flachen Markierungen auf Anhängern ist der Abstand deutlich kleiner."
+    },
+    {
+      "question": "Kann ich den Q3 50W im Handbetrieb an großen Teilen verwenden?",
+      "answer": "Ja, wenn die Oberfläche es erlaubt, dass die Fokussierhaube flach aufliegt. Der Schnellwechselkopf bleibt mit der Haupteinheit und dem Computer verbunden, wiegt 3,2 kg und behält ein Feld von 150 × 150 mm. Er eignet sich für Werkzeugschränke, Paneele, Formen und Maschinen, die sich nicht bewegen lassen."
+    },
+    {
+      "question": "Q3 50W oder ein MOPA-Faserlaser?",
+      "answer": "Nehmen Sie den Q3 50W für schwarze, weiße und tiefe Markierungen auf Metall zu einem niedrigeren Preis. Ein MOPA bietet zusätzlich einstellbare Pulsbreite für Farben auf Edelstahl und feinere Kontrolle bei Kunststoffen: Der Commarker B6 MOPA 30W startete im Oktober 2026 bei 3.099 $ und der OMTech Solis Duo 60W MOPA bei 4.999,99 $."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~3–6 min"
+      },
+      "cutExample": {
+        "description": "Kein Schneiden mit dieser Maschine",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Okt. 2026: 2.699,99 $ (regulärer Preis 4.899,99 $)"
+  },
+  "images": [
+    {
+      "alt": "OMTech Q3 50W Faserlaser-Markierer im Tischmodus: OMTech"
+    },
+    {
+      "alt": "OMTech Q3 tiefe Gravur, Linien von 0,06 mm und Markieren mit 10.000 mm/s: OMTech"
+    },
+    {
+      "alt": "OMTech Q3 wichtigste Daten: 170 mm Höhe, Feld von 150 × 150 mm und 0–30° Neigung: OMTech"
+    },
+    {
+      "alt": "OMTech Q3 Handkopf neben der Bearbeitungseinheit: OMTech"
+    },
+    {
+      "alt": "OMTech Q3 Leistungsvergleich: etwa 110 Minuten bei 30 W gegenüber 60 Minuten bei 50 W: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Q3 50W ist für Betriebe gedacht, in denen die Gravurzeit zählt: Das eigene Beispiel von OMTech halbiert bei tiefer Arbeit fast die Zeit der Einstiegsversion. Der Handmodus macht ihn zu einem einzigen Werkzeug für Werkbankteile und für Anlagen, die sich nicht bewegen lassen, und der Preis bleibt nah an fest montierten 50-W-Tisch-Faserlasern.",
+    "limitations": "Die Geschwindigkeit ist der einzige Vorteil gegenüber der günstigeren Version: gleiches Feld, gleicher manueller Fokus, gleiche Einschränkungen der Laserklasse 4. Er kann auf Edelstahl keine Farben erzeugen, und wie die gesamte Reihe gibt es noch keine Rückmeldungen von Besitzern."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Tiefe Gravur in der halben Zeit",
+      "body": "Das Beispiel von OMTech für tiefe Gravur dauerte mit 50 W etwa 60 Minuten gegenüber 110 bei der Einstiegsversion, ein echter Gewinn für Seriennummernschilder und wiederkehrende Logos."
+    },
+    {
+      "title": "50 W im Handkopf",
+      "body": "Der Schnellwechselkopf bringt die 50-W-Quelle zu Teilen, die sich nicht bewegen lassen, und behält das Feld von 150 × 150 mm, genau wie auf der Werkbank."
+    }
+  ]
+}

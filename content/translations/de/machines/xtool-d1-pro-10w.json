@@ -1,0 +1,113 @@
+{
+  "tagline": "10-W-Modul mit Gravurschwerpunkt auf der offenen D1-Pro-Schiene",
+  "tldr": "Das 10-W-Modul des D1 Pro vereint Detailgravur und leichtes Schneiden auf der offenen Schiene von xTool. Gut für Geschenke und Leder; vergleichen Sie die 20-W- oder 40-W-Module, wenn Sperrholzschnitte Ihre Woche bestimmen.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und kleines Unternehmen, mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · xTool D1 Pro",
+  "beginnerNotes": "Dieses Profil beschreibt die 10-W-Variante des xTool D1 Pro. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Module über die Schaltflächen.",
+  "proTips": "Führen Sie zuerst Materialtest-Raster mit Gravurgeschwindigkeiten durch. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie das Profil mit mehr Watt auf dieser Seite und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Gravurschwerpunkt",
+    "Geschenke aus Leder und Holz",
+    "Die Reihe kennenlernen",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Schneidet 5 mm Lindenholz in einem Durchgang bei voller Leistung (xTool-Test: 2 min 20 s für ein Quadrat)",
+    "Feiner Spot (etwa 0,07 mm) für detailreiche Fotogravuren",
+    "Günstiger als die Köpfe mit mehr Leistung, neu oder gebraucht"
+  ],
+  "cons": [
+    "Etwa 2,3-mal langsamer als der nächststärkere Kopf bei 5 mm Lindenholz (xTool-Test)",
+    "Füllungen dauern in unserem Benchmark etwa 17–24 min für ein Foto von 10 × 10 cm",
+    "Eingestellt: Gebrauchtkauf, prüfen Sie die Verfügbarkeit von Ersatzteilen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Beschichtungsspray)",
+      "Keramik"
+    ],
+    "cut": [
+      "Lindenholz (bis 5 mm)",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff",
+      "Filz"
+    ],
+    "cannot": [
+      "Schneiden von transparentem Acryl (das Diodenlicht geht hindurch)",
+      "Dickes Hartholz in einem Durchgang",
+      "Blankes Metall ohne Markierspray",
+      "Glas (Gravur nur mit speziellen Verfahren)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der D1 Pro 10W schneiden?",
+      "answer": "Etwa 5 mm Lindenholz. Im eigenen Test von xTool schnitt der 10W ein Quadrat in 5 mm Lindenholz bei voller Leistung in 2 min 20 s, gegenüber 1 min 1 s beim 20W. Dünnes schwarzes Acryl funktioniert; Hartholz über 5 mm braucht mehrere Durchgänge."
+    },
+    {
+      "question": "D1 Pro 10W oder 20W?",
+      "answer": "Wählen Sie den 10W, wenn Sie überwiegend gravieren und nur gelegentlich dünnes Material schneiden: Er ist der sanftere Kopf für Details. Wählen Sie den 20W, wenn das Schneiden von Sperrholz wöchentliche Arbeit ist: xTool gibt ihn für 10 mm Lindenholz-Sperrholz in einem Durchgang an und hat etwa die 2,3-fache Schneidgeschwindigkeit des 10W gemessen. Die Neupreise lagen typischerweise etwa 100 $ auseinander (599–799 $ gegenüber 699–899 $)."
+    },
+    {
+      "question": "Sollte ich einen D1 Pro 10W gebraucht kaufen, jetzt, da er eingestellt ist?",
+      "answer": "Das kann ein gutes Geschäft sein. Prüfen Sie, ob das Modul bei einem Testschnitt die volle Leistung erreicht, ob die Linse sauber und die Riemen gespannt sind und ob die Air-Assist-Düse dabei ist. xTool verkauft den D1 Pro nicht mehr neu, daher werden Ersatzteile womöglich schwerer zu finden."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Diodenmodule auf dem D1-Pro-Rahmen",
+    "description": "Der xTool D1 Pro nutzt steckbare Diodenmodule (5 W bis 40 W je nach Baujahr und Angebot). Kaufen Sie die Modulleistung, die Sie brauchen: gleiche Schiene und gleiche Software wie bei den anderen D1-Pro-Köpfen.",
+    "options": [
+      {
+        "label": "5-W-Diode"
+      },
+      {
+        "label": "10-W-Diode"
+      },
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "40-W-Modul"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~17–24 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–14 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Optisches 10-W-Modul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "xTool D1 Pro 10W Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 10-W-Diodenmodul des xTool D1 Pro ist richtig, wenn Sie überwiegend Holz, Leder und Schiefer gravieren und nicht für Schneidleistung zahlen sollten, die Sie nicht wöchentlich nutzen. Gleiches Chassis, später Upgrade möglich.",
+    "limitations": "Verzichten Sie auf dieses Modul, wenn Sie täglich Material ab 5 mm schneiden: Öffnen Sie das Profil 20W oder 40W. Gegossenes Acryl und blankes Metall ohne Spray bleiben mit Dioden frustrierend."
+  },
+  "standoutFeatures": [
+    {
+      "title": "5 mm Lindenholz in einem Durchgang",
+      "body": "Der eigene Vergleich von xTool zeigt, dass der 10W 5 mm Lindenholz bei voller Leistung in einem einzigen Durchgang durchschneidet, genug für Anhänger, Etiketten und kleine Boxen."
+    },
+    {
+      "title": "Erst Gravur, dann leichtes Schneiden",
+      "body": "Der 10W behält einen feinen Spot für Fotos und Strichzeichnungen und bewältigt dennoch dünnes Sperrholz, die Balance, die die meisten Geschenke-Macher brauchen."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "tagline": "15-W-Diodenlaser in der kompakten Laserklasse-1-Box von Longer: 10 mm Lindenholz in einem Durchgang für 319,99 $",
+  "tldr": "Der Ray2 15W setzt eine 15-W-Diode in die geschlossene Ray2-Box, die Longer am 21. Oktober 2026 vorgestellt hat: vormontiertes Gehäuse der Laserklasse 1, Flammen- und Neigungsalarm, Not-Aus und eine Arbeitsfläche von 130 × 110 mm. Longer gibt ihn für 10 mm Lindenholz in einem Durchgang an, mit einem Spot von 0,06 × 0,06 mm und einer Höchstgeschwindigkeit von 12.000 mm/min. Mit 319,99 $ für das Basic-Set (Longer-US-Shop, Oktober 2026) ist er die richtige Version, wenn Sie nicht nur gravieren, sondern auch schneiden wollen; die kleine Arbeitsfläche und das Fehlen von Berichten von Besitzern sind die wichtigsten Vorbehalte.",
+  "mainObjective": "Gravieren mit Gehäuse plus echtes Schneiden von dünnem Holz für kleine Projekte zu Hause",
+  "primaryUse": "15-W-Version des geschlossenen Longer Ray2: Gravieren und Schneiden von dünnem Holz für kleine Projekte zu Hause",
+  "beginnerNotes": "Dieses Profil ist die 15-W-Version des Longer Ray2. Wählen Sie sie statt der Einstiegsversion, wenn Sie dünnes Holz für Anhänger, Puzzles oder kleine Boxen schneiden und nicht nur gravieren wollen. Vergleichen Sie beide Ray2-Versionen über die Schaltflächen oben: Box, Arbeitstisch und Software sind identisch.",
+  "proTips": "Longer wirbt mit Air Assist für sauberere Schnitte: Nutzen Sie ihn bei Lindenholz, um Verkohlung an den Kanten zu begrenzen. Prüfen Sie bei Material ab 6 mm vor dem Start, ob das Teil samt Rest in den Arbeitstisch von 130 × 110 mm passt, und lassen Sie den Deckel geschlossen, bis sich der Rauch verzogen hat.",
+  "bestFor": [
+    "Kleine Gravur- & Schneidprojekte",
+    "Anhänger & Schlüsselanhänger",
+    "Familien mit Kindern in der Nähe",
+    "Einsatz in der Wohnung"
+  ],
+  "pros": [
+    "10 mm Lindenholz in einem Durchgang (Angabe von Longer), genug für Anhänger, Puzzles und kleine Boxen",
+    "Feinerer Spot von 0,06 × 0,06 mm hält kleine Schrift und Fotos scharf",
+    "Gehäuse der Laserklasse 1, Alarme und Not-Aus für 319,99 $, vormontiert"
+  ],
+  "cons": [
+    "Der Arbeitstisch bleibt bei 130 × 110 mm: mehr Leistung bedeutet keine größeren Projekte",
+    "Keine Kamera zur Positionierung und kein Rauchfilter aufgeführt: Positionierung und Belüftung liegen bei Ihnen",
+    "Brandneu: noch keine Berichte von Besitzern oder unabhängige Schneidtests"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Papier & Karton",
+      "Stoff",
+      "Edelstahl (Oberflächenmarkierung, laut Longer)"
+    ],
+    "cut": [
+      "Lindenholz bis 10 mm in einem Durchgang (Angabe von Longer)",
+      "Sperrholz bis ~6 mm",
+      "Leder, Filz & Papier"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Alles, was größer als 130 × 110 mm ist",
+      "Schnelles Schneiden von dickem Hartholz",
+      "Tiefes Gravieren von blankem Metall"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann der Longer Ray2 15W schneiden?",
+      "answer": "Longer gibt ihn für 10 mm Lindenholz in einem Durchgang an. Das deckt Anhänger, Puzzles, kleine Boxen und Sperrholz von 3 bis 6 mm ab; dichtes Hartholz braucht mehrere Durchgänge, und transparentes Acryl ist wie bei jedem Diodenlaser außer Reichweite. Die Teile müssen in den Arbeitstisch von 130 × 110 mm passen."
+    },
+    {
+      "question": "Sind die 15 W 80 $ mehr gegenüber dem Einstiegs-Ray2 wert?",
+      "answer": "Wenn Sie schneiden wollen, ja: Er geht von 6 mm auf 10 mm Lindenholz in einem Durchgang und schneidet dünnes Material spürbar schneller. Wenn Sie nur kleine Gegenstände gravieren, erledigt die günstigere Version dieselbe Arbeit auf demselben Arbeitstisch. Preise im US-Shop von Longer im Oktober 2026: 319,99 $ und 239,99 $."
+    },
+    {
+      "question": "Hat der Ray2 15W eine Kamera?",
+      "answer": "Es ist keine Kamera aufgeführt. Sie platzieren Designs mit der Softwarevorschau und einem Rahmendurchlauf. Die App LaserBurn von Longer, LightBurn und LaserGRBL funktionieren alle damit."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~9–13 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~3–5 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 319,99 $ Basic-Set"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray2 15W Lasergravierer mit Gehäuse: Longer"
+    },
+    {
+      "alt": "Funktionsübersicht des Longer Ray2 mit den Optionen 7,5 W und 15 W: Longer"
+    },
+    {
+      "alt": "Gravurgeschwindigkeit des Longer Ray2 von 12.000 mm/min: Longer"
+    },
+    {
+      "alt": "Mit dem Longer Ray2 gravierte Projekte auf Messing, Leder, Denim und Schiefer: Longer"
+    },
+    {
+      "alt": "Longer Ray2 für Geschenke, Haustiermarken und Produkte für Handwerksmärkte: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray2 15W macht aus der kleinen geschlossenen Box von Longer eine echte Maschine zum Gravieren und Schneiden: 10 mm Lindenholz in einem Durchgang sind mehr, als die meisten kompakten Diodenlaser mit Gehäuse zu diesem Preis angeben. Der feinere Spot macht ihn zudem zum besseren Gravierer der beiden Versionen.",
+    "limitations": "Jedes Projekt muss weiterhin in 130 × 110 mm passen, was Schilder und Schneidebretter ausschließt. Wie jeder Diodenlaser kann er kein transparentes Acryl schneiden, und das Produkt ist zu neu für eine Zuverlässigkeitsbilanz."
+  },
+  "standoutFeatures": [
+    {
+      "title": "10 mm Lindenholz in einem Durchgang",
+      "body": "Longer gibt den Ray2 15W für 10 mm Lindenholz in einem einzigen Durchgang an, eine Schnitttiefe, die bei kompakten Diodenlasern mit Gehäuse um 300 $ ungewöhnlich ist."
+    },
+    {
+      "title": "Feinerer Spot von 0,06 mm",
+      "body": "Das 15-W-Modul hat laut Longer einen Spot von 0,06 × 0,06 mm, schmaler als bei der Einstiegsversion, was bei kleiner Schrift und Fotos hilft."
+    }
+  ]
+}

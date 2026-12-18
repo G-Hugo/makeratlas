@@ -1,0 +1,98 @@
+{
+  "tagline": "10W: Verbesserter TTS-Rahmen mit besserer Steifigkeit und festem Fokus",
+  "tldr": "Der TwoTrees TTS-55 Pro 10W ist die 10-W-Variante der TwoTrees-TTS-55-Pro-Reihe. Der TTS-55 Pro verbessert den Basis-TTS-55 mit steiferem Rahmen und einfacherem Fokus-Ablauf. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von kombinierten Watt-Angaben aus.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und kleines Unternehmen, mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · TwoTrees TTS-55 Pro",
+  "beginnerNotes": "Dieses Profil beschreibt die 10-W-Variante des TwoTrees TTS-55 Pro. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Führen Sie zuerst Materialtest-Raster mit Gravurgeschwindigkeiten durch. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie das Profil mit mehr Watt auf dieser Seite und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Gravurschwerpunkt",
+    "Geschenke aus Leder und Holz",
+    "Die Reihe kennenlernen",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Fast doppelt so viel wie die 5,5 W des ursprünglichen TTS-55 Pro, bei gleichbleibend kompaktem Rahmen von 300 × 300 mm",
+    "Füllgeschwindigkeiten von 15–34 mm/s in unseren Tests: ~18–28 min für ein Foto von 10 × 10 cm",
+    "~0,09 mm Spot, feiner als bei der 20-W-Stufe auf demselben Rahmen"
+  ],
+  "cons": [
+    "Der kleine Arbeitstisch von 300 × 300 mm begrenzt die Größe von Schildern und Platten, es sei denn, Sie ergänzen das Erweiterungsset von TwoTrees mit 600 × 600 mm (89 $)",
+    "Das Schneiden bleibt langsam: ~9–15 min für ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in unserem Benchmark",
+    "In unserem Profil nur dünnes Lindenholz, mit mehreren Durchgängen über 3 mm"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer"
+    ],
+    "cut": [
+      "Lindenholz (dünn, mehrere Durchgänge)",
+      "Papier und Karton",
+      "Stoff"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Blankes Metall",
+      "Serienfertigung"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was genau ist der TTS-55 Pro 10W?",
+      "answer": "Der TTS-55 Pro kam mit einem 5,5-W-Laser auf den Markt. Die 10-W-Version nutzt denselben Rahmen von 300 × 300 mm mit einem stärkeren Modul; TwoTrees verkauft in dieser Familie außerdem den TTS-10 Pro als aktuelle 10-W-Maschine. Prüfen Sie vor dem Kauf, mit welchem Modul das Angebot tatsächlich geliefert wird."
+    },
+    {
+      "question": "Wie dick kann er mit dem 10-W-Modul schneiden?",
+      "answer": "TwoTrees veröffentlicht für diese Stufe keine Tabelle pro Durchgang. Unser Profil nennt dünnes Lindenholz in mehreren Durchgängen sowie Karton und Stoff, und unser Testquadrat aus 3 mm Lindenholz dauert ~9–15 min bei 2–3 mm/s."
+    },
+    {
+      "question": "10W oder 20W beim TTS-55 Pro?",
+      "answer": "Bleiben Sie beim 10W (249–379 $) für Gravurgeschenke und gelegentliche dünne Schnitte. Der 20W schneidet unser Testquadrat von 3 mm in ~6–10 min und erreicht 8 mm Lindenholz; TwoTrees verkauft dieses 20-W-Modul separat für 359 $ (Oktober 2026), daher ist der Kauf mit eingebautem Modul meist günstiger als ein späteres Upgrade."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Optisches 10-W-Modul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "TwoTrees TTS-55 Pro 10W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Pro 10W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Pro 10W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Pro 10W Lasergravierer: TwoTrees"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der TwoTrees TTS-55 Pro 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen offenen Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie bereits Schnitte ab 4 mm in der Produktion anbieten: Siehe den 20W in der Reihe. Nicht geeignet für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Kompakter Rahmen von 300 × 300 mm",
+      "body": "Passt auf einen kleinen Schreibtisch und lässt sich leichter einhausen als Maschinen der 400-mm-Klasse; ein Erweiterungsset auf 600 × 600 mm ist erhältlich (89 $)."
+    },
+    {
+      "title": "Feinerer Spot als beim 20W",
+      "body": "~0,09 mm in unserem Profil gegenüber ~0,10 mm bei der 20-W-Stufe, was bei Fotos und kleiner Schrift hilft."
+    }
+  ]
+}

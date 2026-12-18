@@ -1,0 +1,76 @@
+{
+  "tagline": "Geschlossener Atomstack der Laserklasse 1: sicheres Gravieren am Schreibtisch für Zuhause und Schulen",
+  "tldr": "Der AtomStack P1 ist ein vollständig geschlossener Diodengravierer der Laserklasse 1 (5 W) mit optionalen Dual-Laser-Bundles (Diode + Infrarot). Ideal, wenn Sicherheit und leiser Betrieb wichtiger sind als reine Schneidleistung.",
+  "mainObjective": "Sicheres Gravieren im Gehäuse für Einsteiger, Familien und Klassenzimmer",
+  "primaryUse": "Sicherer geschlossener Einsteigerlaser für Bastler zu Hause und für die Ausbildung.",
+  "beginnerNotes": "Der P1 ist ein kleiner geschlossener Gravierer für alle, die zu Hause sicher anfangen wollen: Das Gehäuse hält den Strahl und einen Teil des Rauchs zurück. Mit 5 W und einer Fläche von 110 × 110 mm ist er für kleine Gegenstände gemacht: Untersetzer, Anhänger, Leder, Karten. Nehmen Sie das Dual-Bundle nur, wenn Sie Metall mit dem Infrarotlaser markieren wollen; sonst reicht der 5-W-Diodenlaser zum Lernen. Wenn Sie regelmäßig Holz schneiden wollen, passt eine größere offene Maschine ab 10 W besser.",
+  "proTips": "Wählen Sie das Dual-Bundle nur, wenn Sie Metall markieren müssen: Sonst reicht der 5-W-Diodenlaser zum Lernen.",
+  "bestFor": [
+    "Einsteiger",
+    "Familien",
+    "Schulen",
+    "Ruhige Heimbüros",
+    "Kleine Markierungen auf Metall/Kunststoff (Dual-Variante)"
+  ],
+  "pros": [
+    "5 W beim AtomStack P1: Schwerpunkt Gravur: Fotofüllungen und Leder bei mäßigen Geschwindigkeiten",
+    "Das integrierte Gehäuse hilft, Strahl und alltäglichen Rauch einzudämmen, anders als bei offenen Diodenlasern",
+    "Software im Profil: Testen Sie Ihren Workflow vor der Produktion an Restmaterial"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Kunststoff",
+      "Eloxiertes Aluminium (Dual-Variante)",
+      "Papier"
+    ],
+    "cut": [
+      "Dünnes Holz",
+      "Papier",
+      "Dünnes Leder"
+    ],
+    "cannot": [
+      "Dickes Schneiden",
+      "Große Platten",
+      "Produktion in großen Stückzahlen"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Atomstack-Shop, Okt. 2026: 219 $ bis 559 $ je nach Bundle (P1 Dual mit 1,2-W-IR: 399 $ bis 699 $)"
+  },
+  "images": [
+    {
+      "alt": "AtomStack P1 5W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack P1 5W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack P1 5W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack P1 5W Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der AtomStack P1 5W passt zu Makern, die Markierungen, Fotos und Geschenke verkaufen und weniger täglich Platten schneiden. Das geschlossene Format ist zu Hause angenehmer im Alltag.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

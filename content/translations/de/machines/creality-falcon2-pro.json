@@ -1,0 +1,75 @@
+{
+  "tagline": "Hochleistungsdiode mit eingebautem Air Assist und Farbgravur als Gimmick",
+  "tldr": "Crealitys stärkste Diode mit offenem Rahmen mit 60 W kombiniert (Klasse 22 W optisch). Eingebaute Luftpumpe und optionale Farbgravur auf Edelstahl durch Hitzeoxidation. Ein interessanter Mittelweg, prüfen Sie aber die reale Schneidtiefe auf Ihren Materialien.",
+  "mainObjective": "Hochleistungsdiode mit eingebautem Air Assist und Farbeffekten auf Metall",
+  "primaryUse": "Hochleistungs-Hobbydiode zum Gravieren und für mäßiges Schneiden, mit optionalen Farbeffekten auf Edelstahl.",
+  "beginnerNotes": "Kaufen Sie ihn nicht allein wegen der „60 W“: Vergleichen Sie die optische Leistung und Schneidtests. Eine gute Wahl, wenn Sie einen Air Assist inklusive wollen und eventuell Farbeffekte auf Edelstahl für Schmuck oder Messer nutzen.",
+  "proTips": "Farbmarkierung erfordert eine präzise Steuerung von Geschwindigkeit und Leistung: Üben Sie an Restmaterial aus Edelstahl. Nutzen Sie LightBurn für ernsthafte Arbeiten. Kombinieren Sie ihn mit einer geeigneten Absaugung: Der eingebaute Air Assist hilft beim Schneiden, ersetzt aber keine Belüftung.",
+  "bestFor": [
+    "Farbeffekte auf Metall",
+    "Integrierter Air Assist",
+    "Fans des Creality-Ökosystems",
+    "Starkes Diodenschneiden"
+  ],
+  "pros": [
+    "Eingebauter Air Assist: ein Zubehörteil weniger zu kaufen",
+    "Farbgravur auf Edelstahl ist ein Alleinstellungsmerkmal",
+    "Starke Leistung im Segment der Hochleistungsdioden",
+    "LightBurn-Unterstützung",
+    "Vertraute Marke Creality für Besitzer von 3D-Druckern"
+  ],
+  "cons": [
+    "Die Marketingzahl von 60 W verwirrt Einsteiger: Die optische Leistung ist niedriger",
+    "Offener Rahmen bei hoher Leistung: Nehmen Sie die Sicherheit ernst",
+    "Crealitys Lasersoftware ist weniger ausgereift als die von xTool",
+    "Der Farbeffekt auf Metall ist eine Nische und allein keine Geschäftsgrundlage",
+    "Schwereres Gerät: weniger tragbar, als es aussieht"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Edelstahl (Farbe und dunkle Markierung)",
+      "Eloxiertes Aluminium",
+      "Schiefer"
+    ],
+    "cut": [
+      "Lindenholz bis ~10 mm (laut Hersteller, mehrere Durchgänge)",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Acryl-Serienfertigung auf CO₂-Niveau",
+      "Tiefe Metallgravur",
+      "Großer gewerblicher Durchsatz ohne Upgrades"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–12 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~5–8 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon2 Pro Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 Pro Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 Pro Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 Pro Lasergravierer: Creality"
+    }
+  ]
+}

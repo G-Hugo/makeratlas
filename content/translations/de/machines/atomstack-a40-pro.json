@@ -1,0 +1,68 @@
+{
+  "tagline": "Atomstack der Mittelklasse mit besserem Rahmen und Schneidversprechen der 40-W-Klasse",
+  "tldr": "Ein Schritt über dem A5 Pro mit steiferem Rahmen und stärkerer Schneid-Werbung (40 W kombiniert). Die Leistung in der Praxis ist besser als beim A5, liegt bei der Gleichmäßigkeit aber weiter unter Sculpfun/xTool. Eine verbreitete Wahl für Maker, die mit dem A5 angefangen haben und mehr Leistung wollen, ohne die Marke zu wechseln.",
+  "mainObjective": "Aufgerüsteter Atomstack für stärkere Schnitte und zuverlässigeres Gravieren als der A5",
+  "primaryUse": "Offener Diodenlaser der mittleren Preisklasse zwischen den Einsteigermodellen von Atomstack und der Premium-Klasse von Sculpfun/xTool.",
+  "beginnerNotes": "Wenn Sie neu ab 500 $ kaufen, vergleichen Sie den Sculpfun S30 Ultra oder den Ortur LM3, bevor Sie aus Markentreue bei Atomstack bleiben.",
+  "proTips": "Prüfen Sie die optische Leistung mit einem Messgerät, wenn die Schneidtiefe für Ihre Produkte wichtig ist. Versteifen Sie die Rahmenecken, wenn Sie Erweiterungssets hinzufügen.",
+  "bestFor": [
+    "Atomstack-Upgrades",
+    "Günstiges Schneiden",
+    "Holzgravur",
+    "Hobbyprojekte nebenbei"
+  ],
+  "pros": [
+    "Besserer Rahmen als der A5 Pro",
+    "Große Arbeitsfläche für den Preis",
+    "Riesige Atomstack-Nutzergemeinde",
+    "LightBurn-Unterstützung",
+    "Günstiger Upgrade-Weg vom A5"
+  ],
+  "cons": [
+    "Die Angabe 40 W übersteigt die optische Ausgangsleistung",
+    "Qualitätssicherung weiterhin unter den Premium-Marken",
+    "Sicherheitsaufwand durch offenen Rahmen",
+    "Kundensupport kann langsam sein",
+    "Kann bei wachsendem Geschäft schnell zu klein werden"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz bis ~6 mm",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Gleichmäßigkeit auf Produktionsniveau",
+      "Dickes Hartholz zuverlässig"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~10–14 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~5–8 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Atomstack A40 Pro 40W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A40 Pro 40W Lasergravierer: Atomstack"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "tagline": "60-W-MOPA-Faser-Galvo auf offenem Ständer: Farbmarkierung, tiefes Relief und Rostentfernung für 3.599 $",
+  "tldr": "Der Sculpfun G60 ist ein 60-W-MOPA-Faser-Galvo mit 1064 nm auf einem offenen Ständer, am 24. November 2026 im Shop von Sculpfun für 3.599 $ gelistet. Sculpfun nennt 15.000 mm/s, einen Spot von 0,01 mm, Gravuren bis 3 mm Tiefe, mehr als 100 Farben auf Edelstahl und Titan sowie Laser-Rostentfernung. Er führt Arbeitsflächen von 110 × 110 mm und 200 × 200 mm auf, eine motorisierte Z-Säule mit Fokussierung per Doppellicht, WLAN und LightBurn-Unterstützung. Noch kein unabhängiger Test; durch den offenen Rahmen kümmern Sie sich selbst um die Sicherheit bei 1064 nm.",
+  "mainObjective": "Farbmarkierung, tiefe Gravur und Relief auf Metall für Kleinserien und Atelierarbeit",
+  "primaryUse": "60-W-MOPA-Faser-Galvo für Farbmarkierung, tiefe Gravur, Relief und Rostentfernung auf Metall",
+  "beginnerNotes": "Ein MOPA-Faserlaser markiert, graviert und färbt Metall: Er schneidet weder Holz noch Acryl, und bei 3.599 $ ist er ein Werkzeug für Leute, die bereits Metallwaren verkaufen. Wenn Sie nur schwarze Markierungen auf Anhängern und Werkzeugen brauchen, kostet der G20 mit 20 W weniger als die Hälfte. Der G60 ergibt Sinn, wenn Farbe auf Edelstahl oder Titan, tiefes Relief oder Durchsatz das ist, wofür Ihre Kunden zahlen.",
+  "proTips": "Die Farbe auf Edelstahl hängt von Frequenz, Pulsbreite, Geschwindigkeit und Linienabstand zusammen ab: Erstellen Sie ein Testraster auf genau dem Stahl, den Sie verkaufen, und bewahren Sie die Einstellungen bei der Charge auf. Nutzen Sie für Relief viele schnelle Durchgänge und reinigen Sie die Oberfläche zwischen den Stufen. Die Rostentfernung erzeugt Staub und Dämpfe, planen Sie also das Gehäuse der G-Serie und einen Luftreiniger ein und kaufen Sie eine Laserschutzbrille für 1064 nm.",
+  "bestFor": [
+    "Farbmarkierung auf Stahl und Titan",
+    "Tiefe Gravur und Relief",
+    "Messer, Münzen und Schmuck",
+    "Kleinserien-Aufträge in Metall"
+  ],
+  "pros": [
+    "60-W-MOPA-Quelle: Pulsbreite und Frequenz lassen sich unabhängig einstellen, was Farbmarkierung und saubere schwarze Markierungen brauchen",
+    "Bis zu 200 × 200 mm Arbeitsfläche und 15.000 mm/s, mit motorisierter Z-Säule und Fokussierung per Doppellicht",
+    "Nimmt wie der G20 die Schiebeverlängerung G9 SE und die Drehachse RA Pro Max auf"
+  ],
+  "cons": [
+    "Offener Ständer: kein Gehäuse im Karton, und Licht bei 1064 nm erfordert passende Laserschutzbrillen mit OD-Einstufung",
+    "Die Packliste nennt nur eine Linse mit 110 × 110 mm: Klären Sie vor der Bestellung, was das Feld von 200 × 200 mm erfordert",
+    "Im November 2026 gelistet: Die Angaben zu Geschwindigkeit, Tiefe und Farbe sind noch nicht durch einen unabhängigen Test bestätigt"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl (schwarze, weiße und farbige Markierung)",
+      "Aluminium (blank und eloxiert)",
+      "Messing",
+      "Titan",
+      "Kunststoffe",
+      "Leder, dunkles Glas, schwarzes Acryl, farbige Fliesen, Stein (laut Sculpfun)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Schneiden von Holz oder transparentem Acryl",
+      "Stark reflektierende Oberflächen (von Sculpfun ausgeschlossen)",
+      "Klares Glas"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was ändert MOPA gegenüber dem Sculpfun G20?",
+      "answer": "Der G20 ist ein Faserlaser mit 20 W, dessen Farbmarkierung auf einem Frequenzbereich von 30–60 kHz beruht. Der G60 ist eine 60-W-MOPA-Quelle: Pulsbreite und Frequenz werden unabhängig eingestellt, und Sculpfun gibt ihn für mehr als 100 Farben auf Edelstahl und Titan, Gravuren bis 3 mm Tiefe und 15.000 mm/s statt 10.000 mm/s an. Er kostet außerdem 3.599 $ gegenüber 1.499 $."
+    },
+    {
+      "question": "Wie groß ist die Arbeitsfläche des Sculpfun G60?",
+      "answer": "Sculpfun führt zwei Arbeitsflächen auf, 110 × 110 mm und 200 × 200 mm. Die Packliste nennt eine Galvo-Linse mit 110 × 110 mm; klären Sie daher mit Sculpfun, wie das Feld von 200 × 200 mm erreicht wird. Die optionale Schiebeverlängerung G9 SE fährt lange Teile für größere Aufträge unter den Kopf."
+    },
+    {
+      "question": "Braucht der G60 ein Gehäuse?",
+      "answer": "Er wird als offener Ständer mit einer Schutzbrille und einem USB-Sicherheitsschlüssel geliefert. Sculpfun verkauft ein optionales Gehäuse mit Rauch- und Staubabsaugung für die G-Serie. Ohne es sollten Sie die Maschine in einem geschlossenen Raum betreiben und eine Laserschutzbrille für 1064 nm tragen: Das Licht des Faserlasers ist unsichtbar und wird von Metall reflektiert."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~1–3 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Nov. 2026: 3.599 $, gleicher Preis mit Stecker für US, EU, UK oder AU"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun G60 60W MOPA-Faserlaser-Gravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun G60 60W MOPA-Faserquelle und Metallgravurproben: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun G60 tiefe Reliefgravur auf einer Messingmünze: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun G60 Farbmarkierungsproben auf Edelstahl und Titan: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun G60 Laser-Rostentfernung an einer Messerklinge: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der G60 setzt eine 60-W-MOPA-Quelle auf dieselbe kompakte Ständer-Idee wie der G20, für 3.599 $: der Preis der günstigsten 60-W-MOPA-Markierer, mit WLAN, motorisierter Z-Säule und Sculpfuns Schiebe- und Dreh-Zubehör. Er passt zu Verkäufern von Messern, Münzen, Schmuck und Trinkbechern, die Farbe, Relief und kurze Zykluszeiten wollen.",
+    "limitations": "Er ist ein Markierer, kein Schneidlaser, und wird als offener Ständer geliefert: Gehäuse, Absaugung und Laserschutzbrille liegen bei Ihnen. Die Angaben zu Farbe, Tiefe und Geschwindigkeit stammen von Sculpfun, bis unabhängige Tests erscheinen, und die für das größere Feld mitgelieferte Linse sollten Sie vor dem Kauf bestätigen lassen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "60-W-MOPA-Quelle",
+      "body": "Unabhängige Steuerung von Pulsbreite und Frequenz: Sculpfun gibt sie für mehr als 100 Farben auf Edelstahl und Titan an, dazu weiße und tiefschwarze Markierungen auf eloxiertem Aluminium."
+    },
+    {
+      "title": "Gravur bis 3 mm Tiefe",
+      "body": "Sculpfun nennt Relief und tiefe Gravur auf Edelstahl, Aluminium, Messing, Titan und Stein, bis zu 3 mm."
+    },
+    {
+      "title": "Laser-Rostentfernung",
+      "body": "Derselbe Kopf entfernt Rost, Oxid und Rückstände von Metallteilen ohne Chemie oder Schleifen."
+    }
+  ]
+}

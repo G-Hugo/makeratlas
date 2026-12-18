@@ -1,0 +1,70 @@
+{
+  "tagline": "Sculpfun S10: Rahmen im Industriestil, Arbeitstisch von 385 mm",
+  "tldr": "Der Sculpfun S10 10W (2022) ist ein mittelgroßer Gravierer mit offenem Rahmen, mit stabilerem Industrierahmen als der S9, einer Arbeitsfläche von ~385 mm und abnehmbarer Laserabdeckung. Er ist zwischen den günstigen Familien S9 und S30 positioniert, für Maker, die mehr Steifigkeit ohne Ultra-Preis wollen.",
+  "mainObjective": "Gravieren der mittleren Sculpfun-Klasse mit steiferem Rahmen als beim S9",
+  "primaryUse": "Mittelgroßer Sculpfun-Gravierer von 2025 für Detailarbeit und leichtes Schneiden auf verstärktem Rahmen.",
+  "beginnerNotes": "Ein günstiger Einstieg auf einem richtigen Rahmen: Der S10 graviert Holz, Leder und eloxiertes Aluminium gut und schneidet 3 mm Lindenholz langsam. Ergänzen Sie eine Luftpumpe, wenn Sie schneiden wollen: Sculpfun empfiehlt 30 l/min. Der Rahmen ist offen: Tragen Sie eine Laserschutzbrille, halten Sie Kinder und Haustiere fern und leiten Sie den Rauch nach draußen ab. Wenn Sie sicher viel schneiden werden, spart eine 20-W-Maschine bei jedem Teil viel Zeit.",
+  "proTips": "Kombinieren Sie ihn laut Sculpfun-Angabe mit Air Assist mit 30 l/min für sauberere Schnitte.",
+  "bestFor": [
+    "Gravieren am Schreibtisch",
+    "Personalisierte Geschenke",
+    "Aufstiegsweg vom S9",
+    "Leichtes Schneiden"
+  ],
+  "pros": [
+    "10 W am Sculpfun S10: Gravur im Vordergrund: Fotofüllungen und Leder mit mäßigen Geschwindigkeiten",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow an Restmaterial, bevor Sie in die Produktion gehen"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "MDF",
+      "Eloxiertes Aluminium",
+      "Keramik",
+      "Leiterplatte"
+    ],
+    "cut": [
+      "3 mm Lindenholz",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dickes Schneiden in der Produktion",
+      "Blankes Metall",
+      "Große Schilderplatten"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~7–11 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Okt. 2026: 269,99 $ (nur die Maschine)"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S10 10W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S10 10W Lasergravierer: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Sculpfun S10 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Vernünftiger Einstiegspreis für einen Open-Frame-Laser.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 3 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

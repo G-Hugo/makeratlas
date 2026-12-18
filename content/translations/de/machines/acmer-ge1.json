@@ -1,0 +1,119 @@
+{
+  "tagline": "Geschlossener, tragbarer Galvo mit 10-W-Diode und 2-W-Infrarotquelle, Autofokus und 105 × 105 mm Arbeitsfeld",
+  "tldr": "Der Acmer GE1 (August 2026) ist ein kleiner, geschlossener Galvo-Gravierer, der eine blaue 10-W-Diode für Holz, Leder und Papier mit einer 2-W-Infrarotquelle (1064 nm) für Metall und einige Kunststoffe kombiniert. Acmer gibt eine Galvo-Geschwindigkeit von 5.000 mm/s an, eine motorisierte Z-Achse mit Autofokus für Objekte bis 110 mm Höhe und ein Arbeitsfeld von 105 × 105 mm, erweiterbar auf 105 × 370 mm mit dem optionalen Schlitten. Mit 899 $ (Dezember 2026) kostet er deutlich weniger als die tragbaren Galvos von xTool, ist aber brandneu: Es gibt noch keine Maße, kein Gewicht und keinen unabhängigen Test.",
+  "mainObjective": "Schnelles Markieren kleiner Objekte aus Holz, Leder und Metall in einem einzigen geschlossenen, tragbaren Gerät",
+  "primaryUse": "Tragbarer Galvo, 10-W-Diode + 2-W-Infrarot, für kleine personalisierte Objekte",
+  "beginnerNotes": "Der GE1 kommt fertig montiert und lässt sich über zwei Tasten am Gerät bedienen: erst Vorschau, dann gravieren. Wählen Sie die Diode für Holz, Leder und Papier und die Infrarotquelle für blankes Metall und einige Kunststoffe; es läuft immer nur eine Quelle. Kaufen Sie ihn nicht zum Schneiden: Er ist eine Markiermaschine.",
+  "proTips": "Nutzen Sie die Umrissvorschau, um jedes Teil vor dem Gravieren zu platzieren, und speichern Sie wiederkehrende Aufträge: Der GE1 startet die letzten Einstellungen mit einem Tastendruck erneut. Auf Edelstahl arbeiten Sie mit der Infrarotquelle besser in mehreren Durchgängen, statt die Geschwindigkeit zu stark zu senken. Schließen Sie für Leder und Kunststoffe einen Rauchabsauger oder den Acmer-Luftreiniger an.",
+  "bestFor": [
+    "Personalisierte kleine Geschenke",
+    "Tiermarken & Schmuck",
+    "Marktstände",
+    "Erster Galvo"
+  ],
+  "pros": [
+    "Diode und Infrarot in einem geschlossenen Galvo für 899 $, gegenüber 1.299 $ für den F2 von xTool",
+    "Motorisierte Z-Achse mit Autofokus für Objekte bis 110 mm Höhe",
+    "Der optionale Schlitten erweitert das Arbeitsfeld auf 105 × 370 mm für Reihen von Anhängern oder lange Teile"
+  ],
+  "cons": [
+    "Arbeitsfeld von 105 × 105 mm: kleiner als die 220 × 220 mm des xTool F2",
+    "Die 2-W-Infrarotquelle markiert Metall langsam und nur an der Oberfläche",
+    "Neue Maschine: keine Maße, kein Gewicht, keine Spotgröße und kein unabhängiger Test veröffentlicht"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Papier & Karton",
+      "Dunkles Acryl",
+      "Edelstahl & Aluminium (IR)",
+      "Einige Kunststoffe (IR)"
+    ],
+    "cut": [
+      "Papier & dünner Karton (Acmer gibt keine Schneidstärke an)"
+    ],
+    "cannot": [
+      "Holz oder Acryl in nutzbaren Stärken schneiden",
+      "Transparentes Acryl",
+      "Tiefe Metallgravur",
+      "Objekte, die ohne Schlitten breiter als 105 mm sind"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Acmer GE1 oder xTool F2: welcher?",
+      "answer": "Der xTool F2 hat mehr Leistung (15-W-Diode und 5-W-Infrarot), ein Arbeitsfeld von 220 × 220 mm und eine 50-MP-Kamera, für 1.299 $ im Shop von xTool (Oktober 2026). Der GE1 kostet 899 $ (Dezember 2026) bei einem Arbeitsfeld von 105 × 105 mm und ohne Kamera, ist aber vollständig geschlossen und bietet zusätzlich Autofokus. Wählen Sie den GE1 für kleine Objekte mit knappem Budget, den F2 für größere Teile und Metallarbeiten."
+    },
+    {
+      "question": "Kann der GE1 Holz oder Acryl schneiden?",
+      "answer": "Nicht in praxistauglichen Stärken. Acmer gibt für den GE1 keinen Schneidwert an, und ein Galvo mit 10-W-Diode ist dafür gebaut, schnell zu markieren, nicht zu schneiden. Zum Schneiden von Sperrholz- oder Acrylformen ist ein Portal-Diodenlaser oder ein CO₂-Laser das richtige Werkzeug."
+    },
+    {
+      "question": "Welches Pack sollte ich kaufen?",
+      "answer": "Das Basic Pack für 899 $ reicht für Anhänger, Schlüsselanhänger und flache Geschenke. Mit der Schlittenerweiterung (Pack für 1.078 $) gravieren Sie Reihen von Anhängern oder lange Teile bis 370 mm, mit dem Drehfutter (Pack für 1.088 $) Trinkbecher und Ringe. Das All In One Pack für 1.446 $ enthält beides plus einen Luftreiniger (Acmer-Shop, Dezember 2026)."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "10-W-Diode + 2-W-Infrarot (1064 nm)",
+    "description": "Galvo mit fest eingebauten zwei Quellen: Die Diode bearbeitet Holz, Leder und Papier, die Infrarotquelle markiert blankes Metall und einige Kunststoffe. Sie wählen die Quelle pro Auftrag, ohne Module zu wechseln.",
+    "options": [
+      {
+        "label": "10-W-Diode"
+      },
+      {
+        "label": "2 W IR"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~4–8 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Acmer-Shop, Dez. 2026: 899 $ Basic Pack, 1.078 $ Extension Pack (Schlitten), 1.088 $ Rotary Pack, 1.446 $ All In One Pack, 100 $ mehr als im Oktober (799 $ bis 1.346 $)"
+  },
+  "images": [
+    {
+      "alt": "Acmer GE1, tragbarer Galvo-Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer GE1 mit Luftreiniger, Drehfutter und Schlittenerweiterung: Acmer"
+    },
+    {
+      "alt": "Umrissvorschau des Acmer GE1 auf einem Holzuntersetzer: Acmer"
+    },
+    {
+      "alt": "Schlittenerweiterung und Drehfutter des Acmer GE1 im Einsatz: Acmer"
+    },
+    {
+      "alt": "Gravurmuster des Acmer GE1 mit der 10-W-Diode und der 2-W-Infrarotquelle: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der GE1 bringt die Formel des tragbaren Galvos, Diode plus Infrarot in einem geschlossenen Gehäuse, unter die Marke von 900 $. Autofokus, die motorisierte Z-Achse und die Vorschau per Tastendruck machen ihn leicht bedienbar für Namensschilder, Schlüsselanhänger, Schmuck und kleine Holzgeschenke, und der optionale Schlitten und das Drehfutter erweitern, was er aufnehmen kann.",
+    "limitations": "Das Arbeitsfeld von 105 × 105 mm und die 2-W-Infrarotquelle beschränken ihn auf kleine Objekte und Oberflächenmarkierungen auf Metall. Acmer veröffentlicht weder Maße noch Gewicht oder Spotgröße, und es gibt noch keinen unabhängigen Test: Betrachten Sie Angaben zu Geschwindigkeit und Genauigkeit als Herstellerangaben."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Zwei Quellen unter 900 $",
+      "body": "Eine 10-W-Diode für organische Materialien und eine 2-W-Infrarotquelle (1064 nm) für Metall, in einem geschlossenen Galvo, der im Basic Pack für 899 $ verkauft wird."
+    },
+    {
+      "title": "Autofokus auf motorisierter Z-Achse",
+      "body": "Der Kopf fährt selbstständig auf die richtige Fokushöhe und nimmt Objekte bis 110 mm Höhe auf."
+    },
+    {
+      "title": "Schlitten für längere Teile",
+      "body": "Der optionale Schlitten erweitert das Arbeitsfeld von 105 × 105 mm auf 105 × 370 mm für Reihen von Anhängern oder lange Teile."
+    }
+  ]
+}

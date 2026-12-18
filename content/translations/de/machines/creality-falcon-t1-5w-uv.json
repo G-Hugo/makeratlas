@@ -1,0 +1,107 @@
+{
+  "tagline": "5-W-UV-Galvo-Modul: Glas, Folie und empfindliche Kunststoffe auf dem T1-Chassis",
+  "tldr": "Das 5-W-UV-WaveSync-Modul zielt auf Materialien, mit denen Dioden- und Faserlaser Mühe haben: Glas, einige Folien und hitzeempfindliche Kunststoffe. Installieren Sie es im selben Falcon-T1-Gehäuse, wenn Ihre Werkstatt nach den Holz- oder Metallmodulen UV-Aufträge hinzunimmt.",
+  "mainObjective": "UV-Galvo-Markierung für Glas und Spezialkunststoffe auf der T1-Plattform",
+  "primaryUse": "5-W-UV-Galvo-Modul für Glas und Spezialmarkierungen auf dem Creality-Falcon-T1-Chassis.",
+  "beginnerNotes": "Dieses Profil beschreibt die 5-W-Variante des Creality Falcon T1 UV. Lesen Sie oben „Kurz gesagt“ und die Benchmarks, und vergleichen Sie vor dem Kauf über die Schaltflächen weitere Module.",
+  "proTips": "Fahren Sie Testplättchen auf Glas mit niedriger Leistung: UV auf Glas verzeiht nichts. Halten Sie sich für UV-Dämpfe an die Belüftungshinweise von Creality.",
+  "bestFor": [
+    "Feine Gravur",
+    "Foto- & Logoarbeiten",
+    "Geschenke & Untersetzer",
+    "Erste Maschine"
+  ],
+  "pros": [
+    "Markiert Glas, Kristall und transparentes Acryl, mit denen Dioden- und Faserlaser schlecht zurechtkommen",
+    "Kleinster Spot aller T1-Module (0,014 mm laut Spezifikationstabelle von CNX Software)",
+    "Laut Creality sind Linse und Halterung für Innengravur im Lieferumfang"
+  ],
+  "cons": [
+    "Teuer: 3.999 $ als Bundle oder 2.599 $ einzeln (Oktober 2026)",
+    "Nur Markieren: Es schneidet nicht",
+    "In Modi mit offener Abdeckung (Förderband, Drehachse) nicht Laserklasse 1: Dann ist ein Augenschutz nötig"
+  ],
+  "materials": {
+    "engrave": [
+      "Glas",
+      "Einige Kunststoffe",
+      "Keramik (hell)",
+      "Folienmaterialien"
+    ],
+    "cut": [],
+    "cannot": [
+      "Schneiden von Holz",
+      "Serienfertigung in Metall (nutzen Sie das Fasermodul)",
+      "Dicke Acryl-Aufträge, wie sie ein CO₂-Laser erledigt"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wofür ist das T1-UV-Modul gedacht?",
+      "answer": "Kaltes Markieren von Materialien, die bei anderen Lasern verbrennen, schmelzen oder reflektieren: Glas, Kristall, transparentes Acryl, viele Kunststoffe und einige Folien. Die Spezifikationstabelle von CNX Software nennt einen Spot von 0,014 mm. Eine feine Markierung auf einer Glasplatte von 10 × 10 cm dauerte in unserem Benchmark etwa 5–10 min."
+    },
+    {
+      "question": "Kann das T1 UV im Inneren von Glas oder Kristall gravieren?",
+      "answer": "Creality liefert die UV-Version mit einer F-Theta-Linse für Innengravur und einer Halterung für Marken unter der Oberfläche von Kristall. Rechnen Sie damit, die Einstellungen sorgfältig zu testen: Die Ergebnisse hängen von der Qualität des Rohlings ab."
+    },
+    {
+      "question": "Wie teuer ist das UV-Modul im Vergleich zu anderen T1-Optionen?",
+      "answer": "3.999 $ für das T1-UV-Bundle oder 2.599 $ für das Modul allein, im US-Shop von Creality im Oktober 2026. Das sind 1.500 $ mehr als das Einsteiger-Dioden-Bundle; es lohnt sich also nur, wenn das Markieren von Glas, Kristall oder Kunststoff ein regelmäßiges Produkt ist."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Wechselbare WaveSync-Galvo-Module",
+    "description": "Ein geschlossenes T1-Chassis nimmt Creality-Module als Diode (20 W/40 W), Faser (20 W), MOPA (60 W) und UV (5 W) auf: Es wird immer nur ein Kopf installiert.",
+    "options": [
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "40-W-Diode"
+      },
+      {
+        "label": "20-W-Faser"
+      },
+      {
+        "label": "60-W-MOPA"
+      },
+      {
+        "label": "5-W-UV"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Feine Markierung auf einer Glasplatte",
+        "time": "~5–10 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Creality-Shop, Okt. 2026: 3.999 $, komplette Maschine"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon T1 5-W-UV-Modul"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 5-W-UV-Modul deckt Glas und hitzeempfindliche Kunststoffe auf dem T1-Chassis ab: Nischenarbeiten, die Dioden- und Fasermodule auf derselben Plattform nicht leisten können.",
+    "limitations": "Spezialmodul mit schmaler Materialliste. Erfordert Chassis und Disziplin beim Modulwechsel. Für die meisten Werkstätten kein Erstkauf: Vergleichen Sie das Profil des Basis-Diodenmoduls, solange keine UV-Aufträge verkauft werden."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Kaltmarkierung",
+      "body": "Die UV-Wellenlänge markiert mit wenig Hitze, sodass Glas, transparentes Acryl und hitzeempfindliche Kunststoffe ohne Schmelzen oder Rissbildung markiert werden."
+    },
+    {
+      "title": "Set für Gravur im Kristall",
+      "body": "Creality legt der UV-Version eine F-Theta-Linse für Innengravur und eine Halterung bei, für Marken unter der Oberfläche in Kristallblöcken."
+    }
+  ]
+}

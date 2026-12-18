@@ -1,0 +1,124 @@
+{
+  "tagline": "RF-CO₂-Tischlaser: Gravur mit 2.000 mm/s, Luftkühlung und eine Metallröhre für 30.000 Stunden",
+  "tldr": "Der Polar 2 50W RF nutzt statt einer Glasröhre eine RF-CO₂-Metallquelle: schnelleres Gravieren (bis 2.000 mm/s mit 2G-Beschleunigung), ein Spot von 0,07 mm, Luftkühlung und eine Nennlebensdauer von bis zu 30.000 Stunden. Dieselbe Arbeitsfläche von 710 × 360 mm, dieselbe 16-MP-Kamera, derselbe Autofokus und dieselbe Drehachse wie bei der 70-W-Glasversion, für 1.300 $ mehr. Die Daten stammen von OMTech; noch kein unabhängiger Langzeittest.",
+  "mainObjective": "Schnelles, feines CO₂-Gravieren auf einer Tischfläche mit geringem Wartungsaufwand",
+  "primaryUse": "50-W-RF-Röhre · OMTech Polar 2",
+  "beginnerNotes": "Dieses Profil ist die Variante 50 W RF des Polar 2. Vergleichen Sie sie mit der 70-W-Glasversion: Die geringere Wattzahl ist in der Praxis kein Rückschritt, denn RF-Quellen pulsen schneller und gravieren feiner. Wählen Sie sie, wenn Gravurvolumen und geringer Wartungsaufwand wichtiger sind als das Schneiden dicken Materials.",
+  "proTips": "Nutzen Sie die Geschwindigkeitsreserve für Rasteraufträge, nicht zum Schneiden: Dickes Acryl verlangt weiterhin langsame Durchgänge. Halten Sie Luftfilter und Abluftweg sauber, da die RF-Röhre auf Luftkühlung angewiesen ist. Prüfen Sie die Ausrichtung der Kamera vor Serienaufträgen mit einer Testmarkierung.",
+  "bestFor": [
+    "Foto- & Detailgravur",
+    "Serienfertigung",
+    "Geringer Wartungsaufwand",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "RF-Metallröhre: deutlich schnellere Rastergravur und ein feinerer Spot von 0,07 mm als bei Tischgeräten mit Glasröhre",
+    "Luftgekühlt: kein Wasserkreislauf zum Befüllen, Überwachen oder Schützen vor Frost",
+    "Röhre mit einer Nennlebensdauer von bis zu 30.000 Stunden und 24 Monaten Garantie auf die Röhre",
+    "Dasselbe Komplettpaket wie beim 70-W-Modell: 16-MP-Kamera, Autofokus, Air Assist, Abluftventilator, Drehachse, LightBurn-Schlüssel"
+  ],
+  "cons": [
+    "1.300 $ mehr als die 70-W-Glasversion, bei geringerer reiner Schneidleistung",
+    "Kein Durchschub, lange Platten müssen also zuerst zugeschnitten werden",
+    "Brandneues Modell: Die Angaben zu Geschwindigkeit und Präzision stammen von OMTech und wurden noch nicht unabhängig getestet"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Stein & Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Transparentes und farbiges Acryl bis ~8 mm (Schätzung)",
+      "Sperrholz & Hartholz bis ~8 mm (Schätzung)",
+      "Leder",
+      "Stoff & Filz"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Platten, die länger sind als die Arbeitsfläche (kein Durchschub)",
+      "Einsatz ohne Rauchabsaugung nach draußen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Warum ist der 50W RF teurer als der Polar 2 mit 70-W-Glasröhre?",
+      "answer": "RF-Metallröhren sind in der Herstellung teurer. Dafür pulsen sie beim Gravieren deutlich schneller, erzeugen einen feineren Spot, halten bis zu etwa 30.000 Stunden (gegenüber etwa 10.000 bei Glas) und sind luftgekühlt. Die 70-W-Glasröhre schneidet weiterhin dickeres Material."
+    },
+    {
+      "question": "Braucht der Polar 2 RF eine Wasserkühlung?",
+      "answer": "Nein. OMTech führt ihn als luftgekühlt ohne Wassertank auf, wodurch Kühler, Kühlmittel und Frostprobleme von Glasröhren entfallen."
+    },
+    {
+      "question": "Kann der Polar 2 Metall gravieren?",
+      "answer": "Kein blankes Metall: Die CO₂-Wellenlängen werden davon reflektiert. Eloxiertes Aluminium und beschichtete Metalle lassen sich gut markieren, und blanker Stahl braucht eine Markiermasse oder einen Faserlaser."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~2–4 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~1–2 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Preis im OMTech-Shop (Okt. 2026), Listenpreis 7.599,99 $; das Paket enthält Drehachse, LightBurn-Schlüssel und Abluft-Set"
+  },
+  "images": [
+    {
+      "alt": "OMTech Polar 2 50W RF mit offenem Deckel: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 CO₂-Tischlaser: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 mit offenem Deckel, Vorderansicht: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 50W RF, wichtigste technische Daten: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 50W RF beim Schneiden von Holz und Acryl: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der RF-Polar-2 ist auf Gravurvolumen ausgelegt: Fotofüllungen, Logos auf Serien von Untersetzern, detailreiches Acryl. Schnelles Pulsen, ein feiner Spot und Luftkühlung machen ihn zu einer unkomplizierten Maschine für ein kleines Unternehmen, das sie täglich einsetzt.",
+    "limitations": "Wenn Sie die meiste Zeit dickes Acryl oder Sperrholz schneiden, leistet die 70-W-Glasversion mehr für weniger Geld. Kein Durchschub, eine Stellfläche von etwa 1,2 m Breite und Angaben, die noch auf unabhängige Tests warten."
+  },
+  "standoutFeatures": [
+    {
+      "title": "RF-Quelle für schnelles, feines Gravieren",
+      "body": "Bis zu 2.000 mm/s mit 2G-Beschleunigung und ein Spot von etwa 0,07 mm (Angaben von OMTech). Fotofüllungen und kleine Schrift gelingen schneller und schärfer als beim Polar 2 mit Glasröhre."
+    },
+    {
+      "title": "Luftgekühlte Röhre mit langer Lebensdauer",
+      "body": "Kein Wasserkreislauf zum Befüllen, Überwachen oder Schützen vor Frost. OMTech gibt für die RF-Röhre bis zu 30.000 Stunden an und gewährt 24 Monate Garantie."
+    }
+  ],
+  "accessories": [
+    {},
+    {
+      "note": "16-MP-Kamera für die gesamte Arbeitsfläche, Positionierung ±1 mm (Angabe von OMTech)"
+    },
+    {
+      "note": "Integrierte Pumpe, 14–17 L/min"
+    },
+    {
+      "note": "Integrierter Abluftventilator und Rohr: nach draußen leiten"
+    },
+    {
+      "note": "Standard-Drehachse im Paket"
+    },
+    {
+      "note": "LightBurn-Schlüssel im OMTech-Paket"
+    }
+  ]
+}

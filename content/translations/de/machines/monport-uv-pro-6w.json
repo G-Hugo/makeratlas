@@ -1,0 +1,104 @@
+{
+  "tagline": "UV-Galvo für 3D-Kristallgravur: 6 W, 3D-Linse und Wasserkühler im Lieferumfang",
+  "tldr": "Der UV Pro 6W ist die Einstiegsvariante von Monports UV-Galvo für 3D-Innengravur, im September 2026 gelistet: 355 nm, 10.000 mm/s, 10–150 kHz, eine Linse von 70 × 70 mm für 3D-Arbeiten (Monport nennt eine Bearbeitungsfläche von 150 × 150 mm), eine elektrische Z-Höhenverstellung, ein Fußschalter und ein separater Wasserkühler im Paket. 3.190 $ in Monports Shop im Oktober 2026, sofort lieferbar. Manueller Fokus, keine Kamera, kein Gehäuse; noch kein unabhängiger Test.",
+  "mainObjective": "Einstieg in ein Geschäft mit 3D-Kristallen und feinem UV-Markieren",
+  "primaryUse": "6-W-UV-Laser · Monport UV Pro",
+  "beginnerNotes": "Dieses Profil beschreibt die 6-W-Variante des UV Pro. Sie eignet sich für Geschenkshops, die mit 3D-Fotokristallen und feiner Markierung auf Kunststoffen und Glas beginnen. Vergleichen Sie über die Schaltflächen die schnellere Variante, wenn Sie hohe Stückzahlen planen.",
+  "proTips": "Halten Sie den Kühler aufgefüllt und den Raum zwischen 5 und 35 °C, dem von Monport angegebenen Bereich. Tragen Sie die mitgelieferte Brille mit OD5: Der UV-Strahl ist unsichtbar, und der Galvo ist offen. Reinigen Sie Kristallblöcke vor dem Gravieren, da Fingerabdrücke den Strahl streuen.",
+  "bestFor": [
+    "3D-Kristallgeschenke",
+    "Personalisierte Glaswaren",
+    "Markieren von Kunststoffen",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "3D-Gravur im Inneren von Kristall und Glas, mit einem K9-Testblock von 5 × 5 × 8 cm und der Linse von 70 × 70 mm im Karton",
+    "Wasserkühler im Lieferumfang für 3.190 $ (Monport, Okt. 2026)",
+    "Kaltes Markieren mit 355 nm: saubere, nicht verbrannte Markierungen auf Kunststoffen, Glas und wärmeempfindlichen Teilen"
+  ],
+  "cons": [
+    "Manueller Fokus (elektrische Z-Höhenverstellung mit doppeltem roten Punkt): kein Autofokus und keine Kamera",
+    "Offener Galvo mit UV-Strahl der Laserklasse 4: Eine Schutzbrille liegt bei, ein Gehäuse nicht",
+    "Garantie unklar: Die Seite nennt 2 Jahre auf die Maschine und 1 Jahr auf die UV-Quelle, die Datentabelle 12 Monate"
+  ],
+  "materials": {
+    "engrave": [
+      "Kristall & Glas (innen und auf der Oberfläche)",
+      "Acryl",
+      "Kunststoffe & Silikon",
+      "Keramik",
+      "Holz & Leder",
+      "Metalle (Oberflächenmarkierung)"
+    ],
+    "cut": [
+      "Papier & Folie",
+      "Dünne Kunststoffe (PE, PP, PET)",
+      "Dünnes opakes Acryl"
+    ],
+    "cannot": [
+      "Schneiden von vollständig transparentem Acryl",
+      "Tiefe Metallgravur (Gebiet des Faserlasers)",
+      "Schneiden von dickem Holz oder Acryl"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was liegt dem UV Pro 6W im Karton bei?",
+      "answer": "Monports Paket vom Oktober 2026 enthält einen separaten Wasserkühler (in eigenem Karton versendet), die Feldlinse von 70 × 70 mm für die 3D-Innengravur, einen K9-Kristallblock, eine Hebebühne, Positionierleisten, einen Fußschalter und Brillen mit OD5. Eine Linse von 110 × 110 oder 220 × 220 mm für größere flache Arbeiten kostet 99,99 $; LightBurn ist eine Option für 200 $, SapphireMark ist enthalten."
+    },
+    {
+      "question": "Was ist der Unterschied zwischen dem UV Pro und Monports 2D-UV-Gravierer?",
+      "answer": "Der UV Pro trägt die Hardware für die 3D-Innengravur. Monport verkauft separat einen UV-Galvo nur für 2D (2.719,99 $ für 6 W im Oktober 2026). Wenn Sie nur Oberflächen oder flache Motive im Glas markieren, kostet das 2D-Modell weniger; für 3D-Fotokristalle brauchen Sie den UV Pro."
+    },
+    {
+      "question": "UV Pro mit 6 W oder 10 W?",
+      "answer": "Gleiches Gehäuse, gleiche Linse, gleiche Software. Der 10W (4.990 $, seit November 2026 lieferbar) nennt 15.000 mm/s statt 10.000 mm/s und einen höheren Frequenzbereich, sodass dichte 3D-Kristalle und Chargen schneller fertig sind. Für Geschenke und kleine Serien ist der 6W mit 3.190 $ die bessere Preis-Leistung. Unsere Zeitangabe für Kristall oben ist eine Schätzung: Sie hängt stark von der Zahl der Punkte in der 3D-Datei ab."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "3D-Foto, in einen K9-Kristallblock graviert",
+        "time": "~20–40 min"
+      },
+      "cutExample": {
+        "description": "Kein Schneidlaser: nur Papier, Folie und dünne Kunststoffe",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 3.190 $ mit dem kostenlosen Wasserkühler, 3.390 $ mit hinzugefügtem LightBurn"
+  },
+  "images": [
+    {
+      "alt": "Monport UV Pro 6W, UV-Galvo-Laser: Monport"
+    },
+    {
+      "alt": "Monport UV Pro, Seitenansicht mit Kabel: Monport"
+    },
+    {
+      "alt": "Monport UV Pro UV6 in einem Geschenkstudio mit einem 3D-Kristall: Monport"
+    },
+    {
+      "alt": "3D-Gravuren in Kristall und Glas, mit dem Monport UV Pro angefertigt: Monport"
+    },
+    {
+      "alt": "Galvo-Kopf und Säule des Monport UV Pro: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der UV Pro 6W ist ein gezieltes Werkzeug für 3D-Fotokristalle und saubere Markierung auf Glas, Kunststoffen und Elektronik. Mit Kühler und 3D-Linse im Lieferumfang schlägt sich sein Preis gut gegenüber geschlossenen UV-Maschinen, die für dieselbe Aufgabe Zubehör brauchen.",
+    "limitations": "Er ist ein offener Galvo der Laserklasse 4 mit manuellem Fokus und ohne Kamera. SapphireMark läuft nur unter Windows. Die Garantiebedingungen sind auf Monports Seite widersprüchlich, und es gibt noch keinen unabhängigen Test."
+  },
+  "standoutFeatures": [
+    {
+      "title": "3D-Innengravur ab Werk",
+      "body": "Die Linse von 70 × 70 mm, die elektrische Z-Höhenverstellung und ein K9-Kristallblock liegen im Paket, sodass sich 3D-Fotokristalle am ersten Tag mit SapphireMark herstellen lassen."
+    },
+    {
+      "title": "Kühler inklusive",
+      "body": "Monport legt der Maschine einen separaten Wasserkühler bei, der die UV-Quelle bei langen Aufträgen auf stabiler Temperatur hält."
+    }
+  ]
+}

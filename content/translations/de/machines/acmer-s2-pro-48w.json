@@ -1,0 +1,94 @@
+{
+  "tagline": "Spitzenmodell Acmer S2 Pro: 48-W-Kompressionsdiode mit Bundle-Optionen",
+  "tldr": "Der Acmer S2 Pro 48W ist die leistungsstarke Option von Acmer mit offenem Rahmen vor dem geschlossenen P3. Starke Schneidversprechen: Prüfen Sie die optische Leistung und vergleichen Sie mit dem geschlossenen P3 48W, wenn Sie Rauchkontrolle brauchen.",
+  "mainObjective": "Maximale Schneidgeschwindigkeit und -tiefe der Reihe: Die Gravur bleibt bei abgestimmten Geschwindigkeiten stark",
+  "primaryUse": "48-W-Modul · Acmer S2 Pro",
+  "beginnerNotes": "Das 48W ist der S2 Pro, den Sie nehmen, wenn Sie oft schneiden: Lindenholz bis etwa 10 mm und dunkles Acryl bis 5 mm, mit eingebauter Luftpumpe. Beim Gravieren bringt es gegenüber dem 36W keine zusätzlichen Details, nur mehr Geschwindigkeit und mehr Rauch. Der Rahmen ist offen: Wenn die Maschine in einem Raum steht, in dem Sie wohnen, sehen Sie sich zuerst den geschlossenen P3 48W von Acmer an. Andernfalls lüften Sie nach draußen und tragen eine Laserschutzbrille.",
+  "proTips": "Der 48-W-Kopf ist für Wochen mit viel Schneiden gedacht: Air Assist, Abluft und Testquadrate mit mehreren Durchgängen auf Ihrem Sperrholz, bevor Sie Kundenpreise erhöhen. Drosseln Sie die Gravurgeschwindigkeiten, wenn die Fotoqualität wichtiger ist als der Durchsatz.",
+  "bestFor": [
+    "Maximale Schnitte der Reihe",
+    "Hobby mit Fokus auf Geschwindigkeit",
+    "Dicke Weichhölzer",
+    "Wochen mit viel Schneiden"
+  ],
+  "pros": [
+    "Größter Schneidbereich der S2-Pro-Reihe in unserem Profil: Lindenholz bis 10 mm und dunkles Acryl bis 5 mm",
+    "Schnellste Füllungen der Reihe: ~12–18 min für unseren Fototest von 10 × 10 cm",
+    "Eingebaute Luftpumpe mit 30 L/min, sodass sich die zusätzliche Leistung ohne Zubehör in sauberere Schnitte umsetzt"
+  ],
+  "cons": [
+    "759,99 $ für das Basic Pack gegenüber 582 $ für das 36W und bis zu 1.404,99 $ für das All-in-One-Pack (Oktober 2026)",
+    "Gleiche Spot-Daten von 0,08 × 0,1 mm wie beim 36W: kein Gewinn an Details, und mehr Rauch bei voller Leistung",
+    "Offener Rahmen: Wenn Rauchkontrolle wichtig ist, vergleichen Sie vor dem Kauf den geschlossenen P3 von Acmer"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl",
+      "Eloxiertes Aluminium (mit IR-Pack)"
+    ],
+    "cut": [
+      "Lindenholz (bis 10 mm)",
+      "Dunkles Acryl (bis 5 mm)"
+    ],
+    "cannot": [
+      "Echtes Gehäuse ohne Zubehör",
+      "Metall auf Faserlaser-Niveau"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Lohnt sich der S2 Pro 48W für 178 $ mehr als das 36W?",
+      "answer": "Wenn das Schneiden eine wöchentliche Aufgabe ist, im Allgemeinen ja. In unseren Benchmarks schneidet er ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in ~6–10 min (gegenüber ~7–12 min) und füllt ein Foto in ~12–18 min (gegenüber ~14–22 min). Die Basic Packs von Acmer kosteten im Oktober 2026 759,99 $ und 582 $. Zum reinen Gravieren bietet das 36W dieselben Details für weniger Geld."
+    },
+    {
+      "question": "Welche Schnittstärke kann ich mit dem 48W erwarten?",
+      "answer": "Acmer gibt für den S2 Pro keine offizielle Schneidtabelle an. Unser Profil nennt Lindenholz bis 10 mm und undurchsichtiges dunkles Acryl bis 5 mm, am oberen Ende dieser Bereiche mit mehreren Durchgängen; transparentes Acryl ist mit einer blauen Diode nicht möglich."
+    },
+    {
+      "question": "Bedeutet mehr Leistung eine gröbere Gravur?",
+      "answer": "Auf dem Papier nicht: Acmer gibt für beide S2-Pro-Varianten denselben Spot von 0,08 × 0,1 mm an. In der Praxis fahren Sie beim 48W für Fotos niedrigere Leistungsprozente, und Rauch und Verkohlung steigen bei voller Leistung, sodass Air Assist (eingebaut) und eine Abluft wichtiger sind."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Acmer S2 Pro 48W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer S2 Pro 48W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer S2 Pro 48W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer S2 Pro 48W Lasergravierer: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Acmer S2 Pro 48W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Extrem feine Fotoarbeiten können auf einer Variante mit Gravur-Schwerpunkt besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Oberste Schneidvariante des S2 Pro",
+      "body": "Lindenholz bis 10 mm und dunkles Acryl bis 5 mm in unserem Profil, mit den kürzesten Schneidzeiten der Reihe (~6–10 min für unser 3-mm-Testquadrat)."
+    },
+    {
+      "title": "Integriertes Air Assist mit 30 L/min",
+      "body": "Die eingebaute Pumpe bläst den Rauch am Schnitt weg, was bei 48 W wichtiger ist, wo die Verkohlung schnell zunimmt."
+    }
+  ]
+}

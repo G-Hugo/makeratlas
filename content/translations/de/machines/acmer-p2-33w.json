@@ -1,0 +1,98 @@
+{
+  "tagline": "Starke Acmer-P2-Variante: 33-W-Kompressionsdiode für schnelleres Arbeiten",
+  "tldr": "Der Acmer P2 33W ist der leistungsstärkste Acmer mit offenem Rahmen vor dem geschlossenen P3. Prüfen Sie die tatsächliche optische Leistung gegenüber den Werbeangaben: ein leistungsfähiger Schneidlaser für den Preis, wenn er richtig eingestellt ist.",
+  "mainObjective": "Schnelleres Schneiden und tiefere Hobby-Schnitte bei weiterhin solider Gravurleistung",
+  "primaryUse": "Auf das Schneiden ausgelegte Diodenvariante für Maker, denen die Auftragszeiten von 10–20 W zu lang wurden, die aber beim selben Rahmen bleiben",
+  "beginnerNotes": "Dieses Profil ist die 33-W-Variante des Acmer P2. Lesen Sie oben den Kurz-gesagt-Abschnitt und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Stimmen Sie die Schneiddurchgänge mit Air Assist und Fokuskontrollen ab. Bei Fotogravuren gehen Sie gegenüber Ihren Schneid-Voreinstellungen langsamer vor: Dieser Kopf ist auf Durchsatz bei Holz optimiert, nicht nur auf Feinheit.",
+  "bestFor": [
+    "Schnelleres Schneiden",
+    "Dickeres Lindenholz",
+    "Plattenarbeiten",
+    "Upgrade vom 10W"
+  ],
+  "pros": [
+    "12 mm Sperrholz in einem Durchgang mit 100 mm/min (Fokus um 2 mm abgesenkt) laut P2-33W-Tabelle von Acmer",
+    "Schnelleres Schneiden gängiger Materialien: 4 mm Sperrholz mit 500 mm/min und 5 mm MDF in einem Durchgang",
+    "Voreinstellung für Lindenholzgravur mit 13.000 mm/min: ~12–18 min für unseren Fototest von 10 × 10 cm"
+  ],
+  "cons": [
+    "Nur 50 $ mehr als das Basic-Paket des 20W (589 $ gegenüber 539 $ im Dezember 2026), und das 33-W-Modul allein kostet 499 $",
+    "Mehr Rauch und Hitze bei voller Leistung: Der offene Rahmen braucht eine Abluft oder das Gehäuse-Paket",
+    "Die Schlagzeile „Holz bis 30 mm schneiden“ von Acmer steht nicht in der eigenen Tabelle, die bei 20 mm Paulownia endet: Alles Dickere erfordert mehrere Durchgänge"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)"
+    ],
+    "cannot": [
+      "Geschlossene Sicherheit ohne Bundle",
+      "Metall in der Produktion"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was schneidet der Acmer P2 33W in einem einzigen Durchgang?",
+      "answer": "Die P2-33W-Tabelle von Acmer nennt Sperrholz mit 500 mm/min (4 mm), 400 (6 mm), 300 (8 mm), 200 (10 mm) und 100 mm/min (12 mm, Fokus um 2 mm abgesenkt), jeweils in einem Durchgang. Dazu 20 mm Paulownia mit 150 mm/min und 5 mm MDF mit 200 mm/min. Schwarzes Acryl: 4 mm in einem Durchgang, 6 mm in 2, 10 mm in 4."
+    },
+    {
+      "question": "Ist die Angabe von 33 W die echte optische Leistung?",
+      "answer": "Acmer verkauft ihn als 33-W-Kompressionsdiodenmodul; wir haben die optische Leistung nicht selbst gemessen. Die eigenen Voreinstellungen des Herstellers passen zu einem echten Schritt nach oben gegenüber dem 20W: 4 mm Sperrholz mit 500 gegenüber 300 mm/min und 10 mm Sperrholz in einem Durchgang statt in zweien."
+    },
+    {
+      "question": "Sollte ich den 33W jetzt kaufen oder später einen P2 20W aufrüsten?",
+      "answer": "Kaufen Sie ihn jetzt, wenn Sie ihn eventuell brauchen werden. Im Shop von Acmer kosten die Basic-Pakete im Dezember 2026 539 $ (20W) und 589 $ (33W), ein Abstand von 50 $, während das Upgrade-Modul 33W allein im Oktober 499 $ kostete. Auch generalüberholte Geräte sind gelistet: 459 $ für den 20W und 527 $ für den 33W."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Acmer P2 33W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P2 33W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P2 33W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P2 33W Lasergravierer: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Acmer P2 33W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Extrem feine Fotoarbeiten können auf einer Variante mit Gravur-Schwerpunkt besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "12 mm Sperrholz in einem Durchgang",
+      "body": "Die P2-33W-Tabelle von Acmer nennt 10 mm Sperrholz mit 200 mm/min und 12 mm mit 100 mm/min in einem einzigen Durchgang, mit um 2 mm abgesenktem Fokus."
+    },
+    {
+      "title": "Kürzere Schneidzeiten",
+      "body": "4 mm Sperrholz mit 500 mm/min statt 300 beim 20W und ~6–10 min für unser Quadrat von 10 × 10 cm in 3 mm Lindenholz."
+    },
+    {
+      "title": "Weniger Durchgänge bei schwarzem Acryl",
+      "body": "6 mm undurchsichtiges Acryl in 2 Durchgängen und 10 mm in 4, gegenüber 3 und 5 Durchgängen beim 20W (Angaben von Acmer)."
+    }
+  ]
+}

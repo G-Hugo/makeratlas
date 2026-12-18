@@ -1,0 +1,62 @@
+{
+  "tagline": "Acmer P2 mit offenem Rahmen: Varianten mit 20 W und 33 W",
+  "tldr": "Übersichtsseite für den Acmer P2. Wählen Sie die Variante 20 W oder 33 W für Daten und Preise.",
+  "mainObjective": "Die Konfigurationen des Acmer P2 durchsuchen",
+  "primaryUse": "Übersicht über die Diodengravierer Acmer P2 20W und 33W.",
+  "beginnerNotes": "Vergleichen Sie vor dem Kauf die Seiten der Varianten 20 W und 33 W. Die Schneid-Benchmarks der Spitzenvariante finden Sie in den Leistungsprofilen, nicht hier.",
+  "proTips": "Verzichten Sie auf mitgelieferte Sets, wenn Sie bereits Air Assist und Abluft besitzen. Wenn Sie Gehäuse und Kamera brauchen, vergleichen Sie stattdessen den Acmer P3.",
+  "bestFor": [
+    "Acmer-Aufsteiger"
+  ],
+  "pros": [
+    "Die Acmer-P2-Reihe zielt auf stärkeres Schneiden mit offenem Rahmen als der P1",
+    "Die Varianten 20 W und 33 W teilen sich eine Modellreihe mit vergleichbaren Arbeitstischen",
+    "Gutes Preis-Leistungs-Verhältnis, wenn Ihnen 10 W zu wenig geworden sind, Sie aber noch kein Gehäuse brauchen"
+  ],
+  "cons": [
+    "Diese Seite ist eine Übersicht: Öffnen Sie 20 W oder 33 W für die vollständige Kaufberatung",
+    "Bei transparentem Acryl und dickem Hartholz weiterhin durch die Diode begrenzt",
+    "Abluft und Augenschutz sind bei offenem Rahmen nicht optional"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer (je nach Variante)"
+    ],
+    "cut": [
+      "Dünnes Lindenholz (je nach Variante)"
+    ],
+    "cannot": [
+      "Die Daten unterscheiden sich zwischen den Varianten 20 W und 33 W: Öffnen Sie unten eine Variantenseite",
+      "Produktion mit transparentem Acryl",
+      "Schneiden von dickem Acryl auf CO₂-Niveau"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Acmer P2 33W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P2 33W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P2 33W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P2 33W Lasergravierer: Acmer"
+    }
+  ]
+}

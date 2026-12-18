@@ -1,0 +1,71 @@
+{
+  "tagline": "OMTech FC-105SA: industrielle Faserlaser-Schneidplattform",
+  "tldr": "Der OMTech FC-105SA ist ein Faserlaser-Schneidsystem für die Blechbearbeitung: weit mehr als Galvo-Markierer für den Tisch. Eine ernsthafte Investition für Werkstätten, die Stahl und Aluminium schneiden, nicht für das Hobby-Gravieren von Holz.",
+  "mainObjective": "Faserlaser-Schneiden für Metallverarbeitungsbetriebe",
+  "primaryUse": "Blechschneiden für kleine Metallbaubetriebe.",
+  "beginnerNotes": "Dieses Profil behandelt den OMTech FC-105SA Fiber. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Abfallmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Metallschneiden",
+    "Metallbau",
+    "Industrie-Hobbyisten",
+    "Gewerbe"
+  ],
+  "pros": [
+    "Der Faserlaser schneidet Blech: Er schneidet kein Holz und kein Acryl",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Abfallmaterial",
+    "Arbeitsfläche 3000 × 1500 mm (5 × 10 ft): Klären Sie Stellfläche, 3-Phasen-Strom und Beladung vor der Bestellung"
+  ],
+  "cons": [
+    "Schneidet kein Holz, Leder oder Acryl: nur Blechschneiden",
+    "Rauchabsaugung bleibt wichtig bei beschichteten Metallen und Markiersprays"
+  ],
+  "materials": {
+    "engrave": [
+      "Metall (Produktion)"
+    ],
+    "cut": [
+      "Edelstahl",
+      "Kohlenstoffstahl",
+      "Aluminium (prüfen)"
+    ],
+    "cannot": [
+      "Holz",
+      "Acryl im Hobbybereich",
+      "Nur Tisch-Schmuckfertigung"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Okt. 2026: ab 109.999 $ (auf Anfrage; 1,5 bis 6 kW IPG-Quelle)"
+  },
+  "images": [
+    {
+      "alt": "OMTech FC-105SA Faserlaser-Gravierer: OMTech"
+    },
+    {
+      "alt": "OMTech FC-105SA Faserlaser-Gravierer: OMTech"
+    },
+    {
+      "alt": "OMTech FC-105SA Faserlaser-Gravierer: OMTech"
+    },
+    {
+      "alt": "OMTech FC-105SA Faserlaser-Gravierer: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der OMTech FC-105SA Fiber ist ein industrieller Faserlaser-Schneider (IPG-Quelle mit 1,5–6 kW, Arbeitsfläche 3000 × 1500 mm) für Teile aus Stahl, Edelstahl und Aluminium. Er eignet sich für Metallbaubetriebe, die das Blechschneiden selbst übernehmen statt auslagern wollen.",
+    "limitations": "Nicht geeignet zum Gravieren, für Holz, Leder oder Acryl, und auch nicht ohne 3-Phasen-Strom mit 380 V, Schneidgas und Stellfläche für eine Maschine von mehreren Tonnen. Die Preise gelten auf Anfrage, und die Installation ist ein eigenes Projekt."
+  }
+}

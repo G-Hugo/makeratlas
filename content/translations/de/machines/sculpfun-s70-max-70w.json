@@ -1,0 +1,76 @@
+{
+  "tagline": "Flaggschiff-Diode von Sculpfun 2025: 70-W-Klasse auf dem großen Rahmen von S40/S70",
+  "tldr": "Sculpfuns S70 MAX treibt den Rahmen der S-Serie in die optische 70-W-Klasse, für Werkstätten, die maximale Schneidtiefe mit einer Diode ohne CO₂ wollen. Dieselbe Philosophie des übergroßen Arbeitstisches wie beim S40 MAX: Es gelten Premiumpreise und Anforderungen an den Platz in der Werkstatt.",
+  "mainObjective": "Schneiden im Großformat auf Spitzenniveau mit Sculpfun, mit maximaler Diodenleistung",
+  "primaryUse": "Sculpfun mit maximaler Leistung von 2025 zum Schneiden im Großformat und für Gravur mit hohem Durchsatz.",
+  "beginnerNotes": "Dieses Profil behandelt den Sculpfun S70 MAX 70W. Lesen Sie vor dem Kauf die Kurzfassung und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Führen Sie zuerst Tests an Restmaterial durch. Nutzen Sie für Angebote die Referenzzeiten dieses Profils, nicht die Marketingangaben.",
+  "bestFor": [
+    "Schweres Schneiden",
+    "Große Platten",
+    "Sculpfun-Anhänger",
+    "Suchende nach einer CO₂-Alternative"
+  ],
+  "pros": [
+    "Größte Schneidreserve der Reihe: in Benchmarks etwa 8 mm Material der Klasse Lindenholz",
+    "70 W: der am stärksten aufs Schneiden ausgerichtete Kopf der Sculpfun-S70-MAX-Reihe",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Stein",
+      "Keramik",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Dickes Lindenholz",
+      "Dunkles Acryl",
+      "Sperrholz (mehrere Durchgänge)",
+      "Stoff"
+    ],
+    "cannot": [
+      "Echtes transparentes Acryl wie mit CO₂",
+      "Industrielles Schneiden von Metall",
+      "Kompakte Schreibtische zu Hause"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~5–8 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~2–4 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Okt. 2026: 1.699 bis 2.726 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S70 MAX 70W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S70 MAX 70W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S70 MAX 70W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S70 MAX 70W Lasergravierer: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Sculpfun S70 MAX 70W richtet sich an Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Besonders feine Fotoarbeiten können mit einer Variante, die auf Gravur ausgelegt ist, besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  }
+}

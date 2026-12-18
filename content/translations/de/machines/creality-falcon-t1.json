@@ -1,0 +1,117 @@
+{
+  "tagline": "Modulare Galvo-Werkstation 2026: Dioden-, Faser-, MOPA- oder UV-Köpfe wechseln",
+  "tldr": "Crealitys Falcon T1 (weltweiter Marktstart im Mai 2026) ist eine Galvo-Plattform der Laserklasse 1 mit Gehäuse und wechselbaren WaveSync-Modulen: 20-W-/40-W-Diode, 20-W-Faser, 60-W-MOPA und 5-W-UV. Kaufen Sie die Basis einmal und ergänzen Sie Lasertypen, wenn Ihre Werkstatt wächst: Er konkurriert mit dem xTool F1/F2 Ultra über Flexibilität statt über feste Dual-Laser-Geräte.",
+  "mainObjective": "Modularer Galvo mit Gehäuse für Maker, die ein Chassis und mehrere Lasertypen wollen",
+  "primaryUse": "Modulare Galvo-Produktionsplattform 2026 für Werkstätten, die ihre Lasertypen erweitern möchten, ohne die ganze Maschine zu ersetzen.",
+  "beginnerNotes": "Dieses Profil beschreibt die 20-W-Variante des Creality Falcon T1 Diode. Lesen Sie oben „Kurz gesagt“ und die Benchmarks, und vergleichen Sie vor dem Kauf über die Schaltflächen weitere Module.",
+  "proTips": "Kalkulieren Sie vor dem Kauf die gesamte Modul-Roadmap: T1 plus Faser und MOPA können mehr kosten als ein einzelnes F2-Ultra-Bundle.",
+  "bestFor": [
+    "Gemischtes Gravieren & Schneiden",
+    "Hobby-Nebengewerbe",
+    "Schilder & Boxen",
+    "Geschenke in Kleinserien"
+  ],
+  "pros": [
+    "Günstigster Einstieg in die T1-Plattform: 2.499 $ im Creality-Shop (Oktober 2026)",
+    "Galvo-Gravur: deutlich schnellere Flächenfüllungen als bei einer Portal-Diode ähnlicher Leistung",
+    "Werkzeugloser Modulwechsel in etwa 15 Sekunden, wenn Sie weitere Lasertypen ergänzen"
+  ],
+  "cons": [
+    "Schneidtiefe auf etwa 8 mm Lindenholz begrenzt (Creality-Angabe)",
+    "Galvo-Feld von etwa 220 × 220 mm: kleiner als bei Portalmaschinen in dieser Preisklasse",
+    "Später gekaufte Module müssen vor dem ersten Einsatz kalibriert werden"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz (Diode)",
+      "Edelstahl (Faser/MOPA)",
+      "Kunststoffe (UV)",
+      "Leder",
+      "Glas (UV-Modul)"
+    ],
+    "cut": [
+      "Dünnes Holz (Diodenmodule)",
+      "Papier"
+    ],
+    "cannot": [
+      "Alle Module gleichzeitig: Es ist immer ein Kopf installiert",
+      "Großformatige CO₂-Beschilderung",
+      "Preise wie bei günstigen Open-Frame-Lasern"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann die 20W-Diode des Falcon T1 schneiden?",
+      "answer": "Creality gibt für das 20-W-Diodenmodul bis zu 8 mm Lindenholz und 6 mm opakes Acryl an (Werte von Igor's Lab nach Creality-Angaben). Als Galvo graviert er schneller, als er schneidet: In unserem Benchmark dauerte ein Ausschnitt von 10 × 10 cm in 3 mm Lindenholz etwa 6–10 min."
+    },
+    {
+      "question": "Wie viel kosten der Falcon T1 und seine zusätzlichen Module?",
+      "answer": "Im US-Shop von Creality kostete das T1 mit der 20-W-Diode im Oktober 2026 2.499 $ (zum Marktstart 2.249 $). Einzeln verkaufte Module: 40-W-Diode 1.399 $, 20-W-Faser 1.099 $, 5-W-UV 2.599 $, 60-W-MOPA 2.699 $. Separat gekaufte Module müssen vor dem ersten Einsatz kalibriert werden."
+    },
+    {
+      "question": "Sollte ich beim T1 mit der 20W-Diode oder der 40W-Diode starten?",
+      "answer": "Starten Sie mit der 20-W-Variante, wenn das T1 hauptsächlich zum Gravieren von Holz, Leder und beschichteten Teilen dient und Sie als Nächstes ein Faser- oder UV-Modul ergänzen möchten. Starten Sie mit dem 40-W-Bundle (2.999 $, 500 $ mehr), wenn das Schneiden von Holz die Hauptaufgabe ist: Creality gibt dafür 12 mm Lindenholz und 10 mm opakes Acryl an."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Wechselbare WaveSync-Galvo-Module",
+    "description": "Ein geschlossenes T1-Chassis nimmt Creality-Module als Diode (20 W/40 W), Faser (20 W), MOPA (60 W) und UV (5 W) auf: Es wird immer nur ein Kopf installiert.",
+    "options": [
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "40-W-Diode"
+      },
+      {
+        "label": "20-W-Faser"
+      },
+      {
+        "label": "60-W-MOPA"
+      },
+      {
+        "label": "5-W-UV"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~3–6 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Creality-Shop, Okt. 2026: 2.499 $, komplette Maschine"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon T1 Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon T1 Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon T1 Lasergravierer: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 20-W-Diodenmodul ist der sinnvolle Einstieg in Crealitys WaveSync-Plattform: Galvo-Gehäuse der Laserklasse 1, Einnahmen mit Holz und Leder und ein Chassis, das später Faser-, MOPA- oder UV-Köpfe aufnimmt, ohne die ganze Maschine zu ersetzen.",
+    "limitations": "Das Galvo-Feld ist kleiner als der Arbeitstisch offener Diodenlaser. Modulwechsel bedeuten Stillstand zwischen den Materialarten. Kalkulieren Sie vor dem Kauf die gesamte Modul-Roadmap: Faser und MOPA summieren sich schnell."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Ein Gehäuse, fünf Lasertypen",
+      "body": "Das T1 nimmt WaveSync-Module für Diode, Faser, MOPA und UV auf, die laut Creality ohne Werkzeug in etwa 15 Sekunden gewechselt werden."
+    },
+    {
+      "title": "Eintrittskarte zur Plattform",
+      "body": "Das 20-W-Dioden-Bundle ist das günstigste T1 und lässt im Budget Spielraum für ein späteres Metall- oder UV-Modul."
+    }
+  ]
+}

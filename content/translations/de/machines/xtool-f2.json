@@ -1,0 +1,82 @@
+{
+  "tagline": "Tragbarer Galvo von 2025: 15-W-Diode + 5-W-IR mit 50-MP-Kamera",
+  "tldr": "Der xTool F2 (2025) verbessert die Formel des F1 mit mehr Leistung, einer 50-MP-Kamera zur Ausrichtung und einer Galvo-Geschwindigkeit von bis zu 6.000 mm/s. Zwei Quellen (Diode + Infrarot) zum Markieren von Metall und für organische Materialien in einer kompakten Box: nur xTool Studio, kein LightBurn.",
+  "mainObjective": "Schneller tragbarer Doppellaser für Personalisierung vor Ort und Kleinserien aus Metall und Holz",
+  "primaryUse": "Kompakter Galvo von 2025 zum schnellen Markieren von Metall plus leichtem Gravieren und Schneiden organischer Materialien.",
+  "beginnerNotes": "Dieses Profil behandelt den xTool F2. Lesen Sie „Kurz gesagt“ und die Benchmarks, bevor Sie kaufen, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Nutzen Sie das Förderband-Zubehör für Anhänger und flache Rohlinge. Halten Sie die Materialbibliotheken für IR und Diode getrennt: Die Leistungskurven sind nicht austauschbar.",
+  "bestFor": [
+    "Marktverkäufer",
+    "Schmuck und Werkzeuge",
+    "Metallmarkierung",
+    "Mobiler Profi-Aufbau"
+  ],
+  "pros": [
+    "15 W IR: Metallmarkierung auf demselben Chassis wie andere Module",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Resten"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Holz",
+      "Leder",
+      "Kunststoffe"
+    ],
+    "cut": [
+      "Dünnes Holz",
+      "Papier",
+      "Dünnes Leder"
+    ],
+    "cannot": [
+      "Große Schilder",
+      "Acrylproduktion wie mit CO₂",
+      "Gleichzeitiges Feuern beider Laser",
+      "LightBurn zum Marktstart"
+    ]
+  },
+  "moduleSystem": {
+    "headline": "15-W-Diode + 5-W-Infrarot (1064 nm)",
+    "description": "Fester Galvo mit zwei Quellen: Wechseln Sie in xTool Studio zwischen der Diode für organische Materialien und IR für das Markieren von blankem Metall.",
+    "options": [
+      {
+        "label": "15-W-Diode"
+      },
+      {
+        "label": "5 W IR"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~3–6 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~8–12 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller xTool-Shop, Okt. 2026: 1.299 $ bis 2.079 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "xTool F2 Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F2 Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der xTool F2 15W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  }
+}

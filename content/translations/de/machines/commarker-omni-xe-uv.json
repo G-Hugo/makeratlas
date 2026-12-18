@@ -1,0 +1,94 @@
+{
+  "tagline": "Erweiterte UV-Plattform für größere Arbeiten mit Glas und Kunststoff",
+  "tldr": "Der Omni XE liegt in der UV-Reihe von ComMarker zwischen Omni 1 und Omni X: Prüfen Sie die aktuellen Daten zu Arbeitsfläche und Leistung. UV bleibt spezialisiert: Glas, Kunststoffe, feine Details.",
+  "mainObjective": "Detaillierte Gravur auf organischen Materialien und beschichtetem Metall: nur gelegentlich dünne Schnitte",
+  "primaryUse": "Desktop-Diodenlaser mit Schwerpunkt Gravur für Maker, denen die Markierqualität wichtiger ist als die Schneidgeschwindigkeit",
+  "beginnerNotes": "Der Omni XE ist die offene Version des UV-Lasers von ComMarker, und das ändert für die Sicherheit alles: Er ist Laserklasse 4, ohne Türsensor und ohne Sicherheitsschlüssel. Sie brauchen eine Schutzbrille für 355 nm und einen Raum, den während eines Auftrags niemand betritt; planen Sie außerdem eine eigene Rauchabsaugung ein. Wenn Sie zu Hause arbeiten, ist der geschlossene Omni X die sicherere Wahl. UV markiert Glas und Kunststoffe mit wenig Hitze, schneidet aber nicht und ist nicht für tiefe Metallgravur gemacht.",
+  "proTips": "Der Omni-XE-UV richtet sich an hitzeempfindliche Kunststoffe und dünne Folien: Testen Sie die Parameterkarten des Herstellers an Restmaterial. Gehen Sie nicht davon aus, dass sich UV-Voreinstellungen des Omni X ohne erneute Tests übertragen lassen.",
+  "bestFor": [
+    "Feine Gravur",
+    "Foto- & Logoarbeiten",
+    "Geschenke & Untersetzer",
+    "Erste Maschine"
+  ],
+  "pros": [
+    "Dieselben UV-Quellen, derselbe Galvo mit 10.000 mm/s und derselbe LiDAR-Autofokus wie beim Omni X, für 300 $ weniger",
+    "20 kg und 320 × 511 × 576 mm: leichter zu bewegen und besser auf einem Arbeitsplatz unterzubringen als der geschlossene Omni X",
+    "Der offene Aufbau erleichtert den Zugang für große oder sperrige Objekte und Aufbauten mit Drehachse"
+  ],
+  "cons": [
+    "Laserklasse 4: Schutzbrillen für 355 nm und ein kontrollierter Raum sind Pflicht",
+    "Anders als beim Omni X kein Türsensor und kein Sicherheitsschlüssel",
+    "Die Angabe von ComMarker zu 99,72 % Staubisolierung gilt für den geschlossenen Omni X: Planen Sie Ihre eigene Rauchabsaugung ein"
+  ],
+  "materials": {
+    "engrave": [
+      "Glas",
+      "Kunststoffe",
+      "Leder (leicht)",
+      "Papier"
+    ],
+    "cut": [],
+    "cannot": [
+      "Tiefe Metallgravur (nehmen Sie einen Faserlaser)",
+      "Dickes Schneiden organischer Materialien"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Warum ist der Omni XE günstiger als der Omni X?",
+      "answer": "Er verzichtet auf das lichtdichte Gehäuse. ComMarker stuft den XE als Laser der Laserklasse 4 mit Schutzschild, aber ohne OD-Angabe, Türsensor und Sicherheitsschlüssel ein, was das Gewicht auf 20 kg (Omni X: 32 kg) und den Preis auf 3.299 $ für das 6-W-Basis-Bundle drückt, 300 $ unter dem Omni X. Laserquelle, Geschwindigkeit, Autofokus und Arbeitsflächen sind gleich."
+    },
+    {
+      "question": "Welche Schutzausrüstung braucht der Omni XE?",
+      "answer": "Als UV-Laser der Laserklasse 4 braucht er Schutzbrillen für 355 nm für alle im Raum, einen Platz, den während der Aufträge niemand ungeschützt betritt, und eine Rauchabsaugung. ComMarker legt den Bundles Schutzbrillen bei. Wenn Sie den Raum nicht kontrollieren können, ist der geschlossene Omni X der sicherere Kauf."
+    },
+    {
+      "question": "Omni XE mit 6 W oder 12 W?",
+      "answer": "Das 12-W-Basis-Bundle kostet 5.699 $ gegenüber 3.299 $ für den 6W (ComMarker-Shop, Oktober 2026). Es bringt ein Feld von 250 × 250 mm statt 150 × 150 mm und mehr Schneidvermögen mit mehreren Durchgängen: 12 mm Lindenholz, 10 mm Acryl und 1 mm Edelstahl, gegenüber 8 mm, 6 mm und 0,6 mm beim 6W. Für Glas, Kristall und feine Markierungen reicht meist der 6W."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–12 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller ComMarker-Shop, Okt. 2026: 3.299 $ bis 6.789 $ je nach 6 W oder 12 W und Bundle"
+  },
+  "images": [
+    {
+      "alt": "ComMarker Omni XE UV Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker Omni XE UV Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker Omni XE UV Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker Omni XE UV Lasergravierer: ComMarker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der ComMarker Omni XE UV zielt auf Glas, Folien und hitzeempfindliche Kunststoffe: rentabel, wenn Sie solche Aufträge bereits verkaufen, nicht für gelegentliche UV-Experimente.",
+    "limitations": "Als erster Laser eine schlechte Wahl. Kein Schneiden von Holz oder Metall. Prüfen Sie die Materialliste des Moduls, bevor Sie das Gerät kaufen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Leistung des Omni X für 300 $ weniger",
+      "body": "Dieselben 355-nm-Quellen, derselbe Galvo mit 10.000 mm/s, derselbe LiDAR-Autofokus und dieselbe Unterstützung für 3D-Innengravur wie beim Omni X, ab 3.299 $ für das 6-W-Basis-Bundle (Oktober 2026)."
+    },
+    {
+      "title": "Offener Rahmen für sperrige Objekte",
+      "body": "Ohne vollständiges Gehäuse lassen sich hohe Flaschen, Werkzeuge und Aufbauten mit Drehachse leichter positionieren. ComMarker nennt dieselbe maximale Bearbeitungshöhe von 235 mm wie beim Omni X, in einer 20 kg schweren Maschine."
+    }
+  ]
+}

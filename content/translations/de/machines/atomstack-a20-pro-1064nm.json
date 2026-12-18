@@ -1,0 +1,68 @@
+{
+  "tagline": "Faser-Markiermodul für den Schreibtisch: 1064-nm-Infrarot auf der Atomstack-Plattform",
+  "tldr": "Der AtomStack A20 Pro 1064nm ist eine Faser-Markiervariante zum Gravieren von Metall ohne separaten Galvo-Aufbau. Eine andere Maschinenklasse als der Dioden-A20-Pro-V2: Kaufen Sie ihn zum Markieren von Metall, nicht zum Schneiden von Holz.",
+  "mainObjective": "Faser-Markieren auf dem Schreibtisch für Metallgeschenke und Werkzeuge",
+  "primaryUse": "Faser-Markieren zum Personalisieren von Metall auf Schreibtischgröße.",
+  "beginnerNotes": "Dieses Profil behandelt den AtomStack A20 Pro 1064nm Fiber. Lesen Sie vor dem Kauf den Kurz-gesagt-Abschnitt und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Fahren Sie zuerst Tests an Reststücken. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Markieren von Metall",
+    "Schmuck-Arbeitsplatz",
+    "Atomstack mit Metall-Fokus"
+  ],
+  "pros": [
+    "Der Faserlaser markiert Metall: Er schneidet weder Holz noch Acryl",
+    "Im Profil gelistete Software: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Reststücken"
+  ],
+  "cons": [
+    "Schneidet weder Holz noch Leder noch Acryl: nur Workflows zum Markieren von Metall",
+    "Rauchabsaugung bleibt bei beschichteten Metallen und Markiersprays wichtig"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Einige Kunststoffe"
+    ],
+    "cut": [],
+    "cannot": [
+      "Schneiden von Holz",
+      "Große Acrylteile",
+      "Arbeit an organischen Materialien mit Diode (andere Variante)"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Atomstack-Shop, Okt. 2026: 889 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "AtomStack A20 Pro 1064nm Fiber Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A20 Pro 1064nm Fiber Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A20 Pro 1064nm Fiber Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A20 Pro 1064nm Fiber Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der AtomStack A20 Pro 1064nm Fiber 20W passt zu Werkstätten, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne einen CO₂-Bereich zu haben. Eine solide Option für den Arbeitstisch bei Schmuck, Anhängern und kleinen Serien.",
+    "limitations": "Verzichten Sie darauf, wenn Holz, Leder oder gegossenes Acryl Ihr Einkommen sichern. Tiefes Schneiden von Metall und große industrielle Platten erfordern oft mehr Faserreserve oder eine andere Maschinenklasse."
+  }
+}

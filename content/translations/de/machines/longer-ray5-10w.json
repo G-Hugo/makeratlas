@@ -1,0 +1,100 @@
+{
+  "tagline": "10 W kompakter Diodenlaser mit festem Fokus: einfacher Desktop-Gravierer für kleine Projekte",
+  "tldr": "Der Longer Ray5 10W ist die 10-W-Variante der Longer-Ray5-Reihe. Der kompakte Diodengravierer Ray5 20W von Longer: Prüfen Sie, dass Sie die 20-W-Variante kaufen und nicht die Angebote des Ray5 mit 5 W, 10 W oder 40 W. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von addierten Watt-Angaben der Werbung aus.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und kleines Gewerbe mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · Longer Ray5",
+  "beginnerNotes": "Der Ray5 10W ist ein günstiger Einstieg auf einem Arbeitstisch von 375 × 375 mm, mit Unterstützung für LightBurn. Er ist langsam: eine halbe Stunde oder mehr für ein Foto von 10 × 10 cm. Rechnen Sie nicht mit dem Schnitt von 8 mm in einem Durchgang, den Longer ankündigt: In unserem Benchmark dauert ein Quadrat von 10 × 10 cm in 3 mm Lindenholz bereits 14 bis 24 Minuten. Die Preise reichen je nach Bundle von 240 $ bis 720 $, vergleichen Sie also, was jedes davon ergänzt. Der Rahmen ist offen: Laserschutzbrille und Abluft von Anfang an.",
+  "proTips": "Führen Sie Materialtestraster zuerst mit Gravurgeschwindigkeiten durch. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie das Profil mit mehr Watt auf dieser Seite und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Gravur-Schwerpunkt",
+    "Geschenke aus Leder & Holz",
+    "Einstieg in die Serie",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Feinster Spot der Ray5-Serie: 0,06 × 0,06 mm laut Longer",
+    "Basic-Set für 239,99 $ im Shop von Longer (Oktober 2026)",
+    "Volle Arbeitsfläche von 400 × 400 mm laut Longer, mit Sets, die Air Assist oder Drehachse ergänzen"
+  ],
+  "cons": [
+    "Langsame Füllungen von ~5–10 mm/s in unseren Benchmarks: ein Foto von 10 × 10 cm dauert ~28–43 min",
+    "Ein Quadrat aus 3 mm Lindenholz zu schneiden dauert ~14–24 min",
+    "Die Angabe von Longer für 8 mm in einem Durchgang liegt weit über dem, was unser Schnitt-Benchmark nahelegt"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 5 mm)",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Große Produktion",
+      "Metall ohne Spray",
+      "Transparentes Acryl"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Warum hat der 10W den feinsten Spot der Ray5-Serie?",
+      "answer": "Longer nennt für das 10-W-Modul einen Spot von 0,06 × 0,06 mm, gegenüber 0,08 × 0,08 mm beim 5W und 0,08 × 0,10 mm beim 20W. Damit ist er der Ray5 der Wahl für kleine Schrift und Foto-Details, auch wenn seine Füllungen langsam sind: etwa 5–10 mm/s in unseren Benchmarks."
+    },
+    {
+      "question": "Wie dick kann der Ray5 10W schneiden?",
+      "answer": "Longer gibt ihn für 8 mm Lindenholz in einem Durchgang an. In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 14–24 min bei 2–3 mm/s, rechnen Sie daher mit 5 mm als realistischer Grenze in mehreren Durchgängen. Air Assist (im Schneid-Set von Longer) hilft sehr."
+    },
+    {
+      "question": "Ray5 10W oder 20W?",
+      "answer": "Im Shop von Longer kosteten die Basic-Sets im Oktober 2026 239,99 $ (10W) und 399,99 $ (20W). Der 20W ist für 15 mm Lindenholz in einem Durchgang ausgelegt und schneidet unser Quadrat von 3 mm in etwa 9–15 min, aber sein Spot ist breiter, und Longer nennt eine etwas kleinere Fläche von 400 × 365 mm. Wer Detail will, bleibt beim 10W; wer schneidet, zahlt die 160 $."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~28–43 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~14–24 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 240 $ bis 720 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray5 10W Lasergravierer: Longer"
+    },
+    {
+      "alt": "Longer Ray5 10W Lasergravierer: Longer"
+    },
+    {
+      "alt": "Longer Ray5 10W Lasergravierer: Longer"
+    },
+    {
+      "alt": "Longer Ray5 10W Lasergravierer: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Longer Ray5 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie in der Produktion bereits Schnitte ab 5 mm anbieten: siehe 20 W oder 40 W in der Serie. Nicht für Gussacryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Spot von 0,06 mm",
+      "body": "Der feinste Ray5-Spot von Longer, gut für kleine Schrift, Porträts und detaillierte Linienarbeit."
+    },
+    {
+      "title": "Option Schneid-Set",
+      "body": "Das Schneid-Set von Longer für 299,99 $ ergänzt Air Assist und einen Wabentisch, die beiden wichtigsten Upgrades fürs Schneiden."
+    }
+  ]
+}

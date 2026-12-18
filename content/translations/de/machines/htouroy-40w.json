@@ -1,0 +1,62 @@
+{
+  "tagline": "Günstiger Diodenlaser der 40-W-Klasse: aggressiver Preis, vor dem Kauf prüfen",
+  "tldr": "Htouroy verkauft Dioden-Sets mit hoher Wattzahl zu sehr niedrigen Preisen. Die optische Leistung liegt weit unter der 40-W-Angabe. Für Experimente akzeptabel, wenn die Rückgabe sicher ist: als Hauptwerkzeug für ein Unternehmen nicht empfohlen, ohne Ihr genaues Gerät zu testen.",
+  "mainObjective": "Extrem günstiger Diodenlaser mit hoher Watt-Angabe für gelegentliche Experimente",
+  "primaryUse": "Günstigste Diodenlaser-Experimentierplattform: Leistung nach Erhalt prüfen.",
+  "beginnerNotes": "Verlassen Sie sich für die Geschäftsplanung nicht auf „40W“. Kaufen Sie Ortur oder Sculpfun, wenn Sie 100–200 $ mehr ausgeben können.",
+  "proTips": "Messen Sie die optische Leistung oder führen Sie nach der Lieferung unseren 10×10-cm-Benchmark durch, um zu entscheiden, ob Sie das Gerät behalten oder zurückgeben.",
+  "bestFor": [
+    "Experimente",
+    "Extrem günstig",
+    "Leichtes Gravieren",
+    "Risikobereite Käufer"
+  ],
+  "pros": [
+    "Sehr niedriger Preis",
+    "Große beworbene Arbeitsfläche",
+    "LightBurn funktioniert",
+    "Modulare Community vorhanden"
+  ],
+  "cons": [
+    "Irreführende Watt-Werbung",
+    "Verarbeitungsqualität schwankt",
+    "Kleiner Support",
+    "Sicherheit bei offenem Rahmen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer"
+    ],
+    "cut": [
+      "Dünnes Lindenholz 2–4 mm",
+      "Papier"
+    ],
+    "cannot": [
+      "Echte 40-W-Leistung",
+      "Verlässlicher gewerblicher Einsatz",
+      "Blankes Metall"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~14–20 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~7–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "Htouroy 40W Lasergravierer von Htouroy"
+    }
+  ]
+}

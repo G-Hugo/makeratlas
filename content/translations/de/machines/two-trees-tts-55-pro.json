@@ -1,0 +1,68 @@
+{
+  "tagline": "Verbesserter TTS-Rahmen mit besserer Steifigkeit und festem Fokus",
+  "tldr": "Der TTS-55 Pro verbessert den Basis-TTS-55 mit steiferem Rahmen und einfacherem Fokus-Ablauf. Weiterhin Budget-Klasse, aber für die tägliche Hobbyarbeit besser nutzbar. Bei der Beständigkeit kein Konkurrent für Sculpfun/xTool.",
+  "mainObjective": "Verbesserter Budget-Diodenlaser mit einfacherer Einrichtung als der Basis-TTS-55",
+  "primaryUse": "Budget-Diodenlaser fürs Hobby mit besserer Bedienbarkeit als der Basis-TwoTrees-TTS-55.",
+  "beginnerNotes": "Steigen Sie auf den Ortur LM3 um, wenn das Budget 150 $ mehr zulässt: besserer langfristiger Support.",
+  "proTips": "Führen Sie einen Benchmark-Auftrag mit 10 × 10 cm aus, bevor Sie den Geschwindigkeitsangaben des Marketings vertrauen.",
+  "bestFor": [
+    "Günstiges Upgrade",
+    "Fester Fokus",
+    "Hobbygravur",
+    "TwoTrees-Besitzer"
+  ],
+  "pros": [
+    "Besser als der Basis-TTS-55",
+    "Fester Fokus erleichtert den Start",
+    "Niedriger Preis",
+    "LightBurn-fähig"
+  ],
+  "cons": [
+    "Weiterhin Qualität der Einstiegsklasse",
+    "Kleine Community",
+    "Offener Rahmen",
+    "Kann schnell zu klein werden"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer"
+    ],
+    "cut": [
+      "Dünnes Lindenholz 2–4 mm",
+      "Papier"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Blankes Metall",
+      "Serienfertigung"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–17 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–9 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "TwoTrees TTS-55 Pro Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Pro Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Pro Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Pro Lasergravierer: TwoTrees"
+    }
+  ]
+}

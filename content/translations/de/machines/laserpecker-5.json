@@ -1,0 +1,85 @@
+{
+  "tagline": "Neuester tragbarer LaserPecker mit verbesserter Leistung und App-Workflow",
+  "tldr": "Der LaserPecker LP5 kombiniert Faser- und Diodenquelle zum Markieren von Metall und zum Gravieren organischer Materialien in einem tragbaren Gehäuse. Spezialmaschine für Reise und Events: kein vollwertiger Ersatz für die Werkstatt.",
+  "mainObjective": "Tragbarer Faser- und Diodenlaser zum Gravieren von Metall und Holz vor Ort",
+  "primaryUse": "Hochwertiger tragbarer Gravierer zum Personalisieren kleiner Gegenstände vor Ort.",
+  "beginnerNotes": "Dieses Profil behandelt den LaserPecker 5. Lesen Sie vor dem Kauf das „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Abfallmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeaussagen.",
+  "bestFor": [
+    "Tragbar",
+    "Events",
+    "Reisen",
+    "Kleine Geschenke aus Metall/Holz"
+  ],
+  "pros": [
+    "Alltagsmix aus Gravieren und leichtem Schneiden: typisch 6 mm Lindenholz in mehreren Durchgängen",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Abfallmaterial"
+  ],
+  "cons": [
+    "Transparentes Gussacryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Wattzahl im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Eloxiertes Aluminium",
+      "Einige Metalle",
+      "Kunststoff"
+    ],
+    "cut": [
+      "Papier",
+      "Dünner Stoff (eingeschränkt)"
+    ],
+    "cannot": [
+      "Produktion in der Werkstatt",
+      "Große Schilder",
+      "Dickes Schneiden"
+    ]
+  },
+  "moduleSystem": {
+    "headline": "Tragbarer Faser- und Diodenlaser",
+    "description": "Der LP5 vereint Faser- und Diodenlaser zum Gravieren unterwegs. Hybrid mit zwei Quellen: nicht dasselbe wie der Kopftausch beim S1.",
+    "options": [
+      {
+        "label": "20-W-Faserlaser"
+      },
+      {
+        "label": "20-W-Diodenlaser"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~3–6 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~15–22 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller LaserPecker-Shop, Okt. 2026: 2.699 $ bis 3.899 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "LaserPecker 5 Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker 5 Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker 5 Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker 5 Lasergravierer: LaserPecker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der LaserPecker 5 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravuren und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind erforderlich. Kein CO₂-Ersatz für transparentes Acryl oder die Produktion von dickem Material."
+  }
+}

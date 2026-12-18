@@ -1,0 +1,84 @@
+{
+  "tagline": "CO₂-Laser der Mittelklasse mit besserer Verarbeitung als der K40: weniger Bastelei nötig",
+  "tldr": "Monport liegt zwischen günstigen K40-Maschinen und hochwertigen geschlossenen CO₂-Lasern wie dem xTool P2. Die 55-W-Desktop-Modelle bieten echte Schneidleistung bei besserer Verarbeitung und optionalem Autofokus. Eine Belüftung ist weiterhin nötig, aber die Maschine ist näher an „gewerbetauglich“ als ein serienmäßiger K40.",
+  "mainObjective": "CO₂-Fertigung der Mittelklasse für Schilder sowie Acryl- und Holzwerkstätten",
+  "primaryUse": "CO₂-Fertigung der Mittelklasse für Schildermacher und Etsy-Verkäufer, die aus Maschinen der K40-Klasse herausgewachsen sind.",
+  "beginnerNotes": "Dieses Profil behandelt den Monport 55W CO₂. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Planen Sie ein Upgrade des Abluftventilators ein, falls die serienmäßige Belüftung schwach wirkt. Fahren Sie nach der Lieferung einen Rampentest, um den Fokus über den ganzen Arbeitstisch zu prüfen. Halten Sie das Kühlwasser der Röhre sauber: CO₂-Röhren fallen bei schlechter Wartung früh aus.",
+  "bestFor": [
+    "Upgrade für kleine Unternehmen",
+    "CO₂ mit mittlerem Budget",
+    "Schneiden von Acryl & Holz",
+    "K40-Aufsteiger"
+  ],
+  "pros": [
+    "Bei Acryl und Holz stärker als Diodenlaser in derselben Preisklasse",
+    "Das integrierte Gehäuse hilft, Strahl und alltäglichen Rauch einzudämmen, anders als bei Diodenlasern mit offenem Rahmen",
+    "Im Profil aufgeführte Software: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Reststücken"
+  ],
+  "cons": [
+    "Eine Belüftung nach draußen ist bei regelmäßigem Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer der Röhre und Ersatzkosten gehören zum echten Budget für den Betrieb"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Gummi",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Acryl bis ~12 mm",
+      "Holz bis ~15 mm",
+      "Leder",
+      "Stoff"
+    ],
+    "cannot": [
+      "Markieren von blankem Metall",
+      "Aufbauten ganz ohne Belüftung",
+      "Plug-and-play ganz ohne Lernkurve"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Monport 55W oder OMTech 40W der K40-Klasse?",
+      "answer": "Monport bietet in der Regel mehr Leistung, einen größeren Arbeitstisch und das bessere Erlebnis direkt nach dem Auspacken. Der OMTech K40 ist günstiger, wenn Sie gern umbauen. Monport ist die Wahl für alle, die dem K40 entwachsen."
+    },
+    {
+      "question": "Brauche ich eine Wasserkühlung?",
+      "answer": "Ja. CO₂-Glasröhren brauchen einen Wasserkühler oder einen durchgehenden Kühlkreislauf. Betreiben Sie die Röhre niemals ohne ordentliche Kühlung: Wenige Minuten Trockenbetrieb können sie zerstören."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~4–7 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~2–3 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "Monport 55W CO₂-Lasergravierer von Monport"
+    },
+    {
+      "alt": "Monport 55W CO₂-Lasergravierer: Monport"
+    },
+    {
+      "alt": "Monport 55W CO₂-Lasergravierer: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Monport-CO₂-Laser sind für Acrylschilder, dickes Holz und die Fertigung in der Werkstatt gebaut, sobald die Abluft geklärt ist. 55 W geben mehr Spielraum bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Verzichten Sie darauf, wenn keine Abluftführung möglich ist, wenn Sie nur gelegentlich Geschenke fertigen oder wenn Ihr Budget Röhrenwechsel, Strom und Stellfläche ausblendet. Blankes Metall ohne IR-Zubehör bleibt außerhalb des Machbaren."
+  }
+}

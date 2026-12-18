@@ -1,0 +1,103 @@
+{
+  "tagline": "Integrierter 60-W-JPT-MOPA mit Autofokus: Farbmarkierung plus echte Gravurtiefe",
+  "tldr": "Der GM Pro 60W MOPA ist die stärkste Version von Monports integriertem Faserlaser: eine 60-W-JPT-MOPA-Quelle mit 2 mJ Pulsenergie, einstellbarem Puls von 2–500 ns, Ein-Tasten-Autofokus und einem Feld von 175 × 175 mm. Er deckt Farbmarkierung und tiefere Gravur (0,10 mm pro Durchgang angegeben) in einer kompakten Maschine ab. 3.598 $ in Monports Shop im Oktober 2026, etwa 670 $ weniger als der getrennt aufgebaute GT 60W MOPA mit Autofokus.",
+  "mainObjective": "Farbmarkierung, tiefe Gravur und Relief mit einem kompakten MOPA aus einem Stück",
+  "primaryUse": "60-W-MOPA-Faserlaser · Monport GM Pro MOPA",
+  "beginnerNotes": "Dieses Profil beschreibt die 60-W-Variante des GM Pro MOPA, die richtige Version, wenn Farbe und Gravurtiefe beide zählen. Vergleichen Sie die andere Variante über die Schaltflächen.",
+  "proTips": "Nutzen Sie für tiefes Relief lange Pulse und hohe Leistung mit mehreren Durchgängen und fokussieren Sie mit dem Autofokus nach, während die Oberfläche absinkt; wechseln Sie für den letzten Reinigungsdurchgang auf kurze Pulse, um den Grund aufzuhellen.",
+  "bestFor": [
+    "Farbmarkierung",
+    "Tiefe Gravur",
+    "3D-Relief",
+    "Kleinserien"
+  ],
+  "pros": [
+    "2 mJ Pulsenergie bei voller MOPA-Pulskontrolle: Farbarbeiten und tiefe Gravur mit einer Maschine",
+    "Etwa 670 $ weniger als Monports getrennt aufgebauter GT 60W MOPA mit Autofokus (4.270 $, Monport-Shop, Okt. 2026)",
+    "Feld von 175 × 175 mm, Autofokus und elektrische Höhenverstellung auf einer Grundfläche von 40 × 33 cm"
+  ],
+  "cons": [
+    "Nur 98 $ mehr als der GM 60W MOPA mit manuellem Fokus: Prüfen Sie, welche Version im Warenkorb liegt",
+    "400 mm maximale Z-Höhe, gegenüber 550 mm bei der getrennt aufgebauten GT-Serie",
+    "Offener Galvo und Strahl der Laserklasse 4: Ein Gehäuse oder strenger Augenschutz ist erforderlich"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl (schwarz und Farbe)",
+      "Aluminium (blank und eloxiert)",
+      "Messing & Kupfer",
+      "Titan (Farbe)",
+      "Gold & Silber",
+      "Kunststoffe",
+      "Stein"
+    ],
+    "cut": [
+      "Dünnes Metallblech (viele Durchgänge)"
+    ],
+    "cannot": [
+      "Serienfertigung mit Holz und Acryl",
+      "Markieren von transparentem Glas oder Acryl (braucht UV oder CO₂)",
+      "Teile, die größer sind als das Feld von 175 × 175 mm, ohne Umsetzen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was ist der Unterschied zwischen dem GM Pro 60W MOPA und dem GM 60W MOPA?",
+      "answer": "Die Pro-Version hat Ein-Tasten-Autofokus und eine elektrische Höhenverstellung; der GM 60W MOPA, auf derselben Seite im Oktober 2026 für 3.500 $ geführt, wird von Hand eingestellt. Für 98 $ mehr ist die Version mit Autofokus die bequemere Maschine für den Alltag."
+    },
+    {
+      "question": "GM Pro 60W MOPA oder GPro Vision 60W MOPA?",
+      "answer": "Beide nutzen eine 60-W-MOPA-Quelle und ein Feld von 175 × 175 mm. Der GPro Vision ist ein getrennt aufgebauter Faserlaser mit 16-MP-Positionierkamera für 5.299 $; der GM Pro 60W MOPA ist eine Maschine aus einem Stück ohne Kamera für 3.598 $ (Oktober 2026). Zahlen Sie nur dann für die Kamera, wenn Sie Motive auf viele unregelmäßige Fertigteile setzen."
+    },
+    {
+      "question": "Kann der GM Pro 60W MOPA Metall schneiden?",
+      "answer": "Dünnes Blech, in vielen Durchgängen. Mit 2 mJ Pulsenergie ist er die stärkste Variante der Reihe für Ausschnitte und tiefes Relief, bleibt aber ein Markierlaser mit einem Feld von 175 × 175 mm."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~3–6 min"
+      },
+      "cutExample": {
+        "description": "Kein Blechschneider: nur dünnes Metall, in vielen Durchgängen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 3.598 $ nur Maschine, 3.748 $ mit Drehachse, 3.798 $ mit LightBurn Pro; ein GM 60W MOPA mit manuellem Fokus kostet 3.500 $"
+  },
+  "images": [
+    {
+      "alt": "Monport GM Pro 60W MOPA, integrierter Faserlaser: Monport"
+    },
+    {
+      "alt": "Monport GM Pro MOPA, Seitenansicht von Säule und Sockel: Monport"
+    },
+    {
+      "alt": "Farbmarkierung des Monport GM Pro MOPA auf einer Metallplatte: Monport"
+    },
+    {
+      "alt": "Anwendungen des Monport GM Pro MOPA: Farbmarkierung, tiefe Gravur und Schneiden von dünnem Blech: Monport"
+    },
+    {
+      "alt": "Komponenten des Monport GM Pro MOPA: Galvo, F-Theta-Linse, Z-Achse und Bedienfeld: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der GM Pro 60W MOPA ist das preislich stärkste Angebot in Monports MOPA-Reihe: Farbe, schwarze Markierung und tiefe Gravur mit Autofokus, deutlich unter dem Preis der getrennt aufgebauten Maschinen.",
+    "limitations": "Keine Kamera, eine Z-Höhe von 400 mm, die hohe Teile begrenzt, und ein offener Galvo, der ein Gehäuse oder strengen Augenschutz braucht. Die Daten stammen von Monport, bis unabhängige Tests vorliegen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Farbe und Tiefe in einer Maschine",
+      "body": "2 mJ Pulsenergie und ein einstellbarer Puls von 2–500 ns: Oxidfarben auf Edelstahl, schwarze Markierungen auf Aluminium und tiefes Relief im selben kompakten Gehäuse."
+    },
+    {
+      "title": "MOPA 60 W unter 3.600 $",
+      "body": "Mit 3.598 $ im Oktober 2026 unterbietet der GM Pro 60W MOPA Monports getrennt aufgebauten GT 60W MOPA mit Autofokus um etwa 670 $ und den GPro Vision 60W MOPA um etwa 1.700 $."
+    }
+  ]
+}

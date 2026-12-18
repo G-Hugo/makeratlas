@@ -1,0 +1,132 @@
+{
+  "tagline": "Günstigster Laser der Laserklasse 1 mit Gehäuse im Creality-Sortiment: feine Gravuren auf kleinen Objekten",
+  "tldr": "Der Falcon A1C 5W steckt Crealitys 5-W-Diode in dasselbe geschlossene Gehäuse der Laserklasse 1 wie die 10-W-Variante: 150 × 150 mm Arbeitstisch, motorisierte Hubplattform, Autofokus. Er ist in erster Linie eine Gravurmaschine: Kork, Bambus, Leder, Schiefer und Sperrholz werden scharf, das Schneiden beschränkt sich jedoch auf Karton und dünnes Holz. Das 10-W-Modul lässt sich später nachrüsten.",
+  "mainObjective": "Günstiges Gravieren kleiner Objekte im Gehäuse, mit Upgrade-Option auf 10 W",
+  "primaryUse": "5-W-Modul · Creality Falcon A1C",
+  "beginnerNotes": "Dieses Profil beschreibt die 5-W-Variante des Falcon A1C. Sie lohnt sich, wenn Sie nur kleine Objekte gravieren und das Budget so niedrig wie möglich halten möchten. Wenn Sie vermutlich Anhänger oder Formen aus dünnem Sperrholz schneiden werden, kostet die 10-W-Variante 100 $ mehr und erspart Ihnen den späteren Kauf des Moduls (139 $).",
+  "proTips": "Beschränken Sie Schneidaufträge auf Papier, Karton und Filz; bei Holz arbeiten Sie mit mehreren leichten Durchgängen und lassen Luft durch das Gehäuse strömen. Nutzen Sie die Presets für Kork und Bambus als Ausgangspunkt und verringern Sie die Leistung vor dem vollständigen Lauf. Führen Sie vor jedem Auftrag den Autofokus aus.",
+  "bestFor": [
+    "Knappstes Budget",
+    "Nur Gravur",
+    "Personalisierte Kleinteile",
+    "Sicher lernen"
+  ],
+  "pros": [
+    "Günstigster Einstieg in einen Laser der Laserklasse 1 mit Gehäuse: 269 $ für die Basisversion im Creality-Shop (Oktober 2026)",
+    "Gravur auf Kork, Leder und Schiefer in ähnlicher Qualität wie bei der stärkeren Variante, nur langsamer",
+    "Das Infrarotmodul (239 $) ergänzt das Markieren von blankem Edelstahl auf derselben Halterung"
+  ],
+  "cons": [
+    "Das Schneiden endet bei Karton, Filz und sehr dünnem Holz",
+    "Langsame Flächenfüllungen: etwa 18–26 min für ein Foto von 10 × 10 cm in unserem Benchmark",
+    "Der Arbeitstisch von 150 × 150 mm beschränkt Sie auf kleine Objekte"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Kork & Bambus",
+      "Leder",
+      "Schiefer",
+      "Stoff (Denim, Baumwolle)",
+      "Beschichtetes Metall"
+    ],
+    "cut": [
+      "Papier & Karton",
+      "Filz & dünner Stoff",
+      "Lindenholz ~2–3 mm (mehrere Durchgänge, Schätzung)"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Alles, was breiter als 150 mm ist",
+      "Blankes Metall ohne IR-Modul",
+      "Sperrholz, das dicker als ~3 mm ist"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann der Falcon A1C 5W schneiden?",
+      "answer": "Papier, Karton, Filz und dünnen Stoff zuverlässig; Lindenholz von etwa 2–3 mm bestenfalls in mehreren Durchgängen (unsere Schätzung). Ein Quadrat von 10 × 10 cm in 3 mm Lindenholz dauerte in unserem Benchmark etwa 12–18 min über mehrere Durchgänge. Kaufen Sie ihn zum Gravieren."
+    },
+    {
+      "question": "A1C 5W oder 10W: welchen sollte ich kaufen?",
+      "answer": "Die 10-W-Variante kostete im Creality-Shop im Oktober 2026 100 $ mehr (369 $ gegenüber 269 $ bei den Basisversionen). Sie graviert Holz schneller und schneidet Lindenholz bis etwa 5 mm. Nehmen Sie die 5-W-Variante, um mit knappem Budget Untersetzer, Anhänger und Leder zu gravieren; nehmen Sie die 10-W-Variante, wenn Sie Anhänger oder Formen aus 3 mm Material schneiden möchten."
+    },
+    {
+      "question": "Ist es günstiger, die 5W-Variante zu kaufen und das 10W-Modul später nachzurüsten?",
+      "answer": "Nein. Creality verkauft das A1C-10-W-Modul für 139 $, der Kauf der 5-W-Variante mit späterem Upgrade kostet also 408 $, gegenüber 369 $ für die 10-W-Maschine. Das Upgrade lohnt sich nur, wenn Sie die 5-W-Variante bereits besitzen."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Werkzeuglos wechselbare Lasermodule im selben A1C-Gehäuse",
+    "description": "Der Falcon A1C wird mit einem 5-W- oder 10-W-Diodenmodul geliefert. Creality verkauft das 10-W-Diodenmodul und ein 1,2-W-Infrarotmodul mit 1064 nm separat; beide werden ohne Werkzeug auf dieselbe Kopfhalterung geklemmt. Es läuft immer nur ein Modul: Das ist keine Hybridmaschine mit zwei Quellen.",
+    "options": [
+      {
+        "label": "5-W-Diode"
+      },
+      {
+        "label": "10-W-Diode"
+      },
+      {
+        "label": "1,2-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–26 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~12–18 min (mehrere Durchgänge)"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "269 $ Basisversion, 299 $ mit KI-Kamera im Creality-Shop (Okt. 2026); der Einführungspreis betrug 199 $"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon A1C 5W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C mit angehobenem Deckel: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C Seitenansicht mit Not-Aus: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C Rückseite mit Abluftanschluss: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C mit automatisch hebendem Arbeitsvolumen von 150 × 150 × 148 mm: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der A1C 5W ist der günstigste Einstieg in einen richtig geschlossenen Laser mit Autofokus. Bei personalisierten Untersetzern, Schlüsselanhängern, Lederpatches und Schiefer liegt die Gravurqualität nahe an der 10-W-Variante; die Aufträge dauern lediglich länger.",
+    "limitations": "Kaufen Sie ihn nicht zum Schneiden: Über Karton und Filz hinaus braucht dünnes Holz mehrere Durchgänge, und 5 mm Sperrholz sind außer Reichweite. Der kleine Arbeitstisch und die Kunststoffbauweise teilt er mit der 10-W-Variante."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Laserklasse 1 zum niedrigsten Preis",
+      "body": "Deckelverriegelung, Flammenerkennung, Neigungssensor und USB-Sicherheitsschlüssel in einem geschlossenen Gehäuse, für 269 $ in der Basisversion (Creality-Shop, Oktober 2026)."
+    },
+    {
+      "title": "Module wechseln ohne Werkzeug",
+      "body": "Der A1C nimmt weitere Creality-Module auf derselben Halterung auf, darunter einen 1,2-W-Infrarotkopf für blanken Edelstahl."
+    }
+  ],
+  "accessories": [
+    {
+      "note": "Gehäuse der Laserklasse 1 mit Deckelverriegelung"
+    },
+    {
+      "note": "Nur bei der Version mit KI-Kamera: lässt sich nach dem Kauf nicht nachrüsten"
+    },
+    {
+      "note": "Erhältlich in den Home-Clean-Kit-Bundles von Creality"
+    },
+    {}
+  ]
+}

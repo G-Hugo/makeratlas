@@ -1,0 +1,87 @@
+{
+  "tagline": "Sculpfuns CoreXY-Diodenreihe mit Gehäuse: 12W E1 oder 21W E1 Pro, IR-Modul optional",
+  "tldr": "Die Sculpfun-E1-Reihe, im Juni 2026 erschienen, vereint ein CoreXY-Portal, eine Arbeitsfläche von 400 × 320 mm, eine integrierte Kamera, eine Luftpumpe und einen Wabentisch in einem Gehäuse der Laserklasse 1. Zwei Diodenleistungen: 12 W (E1, 499 $) und 21 W (E1 Pro, 849 $). Dual-Bundles ergänzen ein austauschbares 3-W-IR-Modul mit 1064 nm für Metall. Öffnen Sie eine Leistungsvariante für die genauen Daten.",
+  "mainObjective": "Gravieren und Holzschneiden mit einer Diode im Gehäuse auf einem mittelgroßen Arbeitstisch, zum Preis eines Open-Frame-Lasers",
+  "primaryUse": "CoreXY-Diodenlaser mit Gehäuse für Heimwerkstätten und kleine Unternehmen.",
+  "beginnerNotes": "Diese Übersicht behandelt die gesamte Sculpfun-E1-Reihe. Wählen Sie den E1 mit 12 W, wenn das Gravieren im Vordergrund steht, und den E1 Pro mit 21 W, wenn Sie regelmäßig Holz schneiden. Nehmen Sie ein Dual-Bundle nur, wenn Sie blankes Metall markieren wollen.",
+  "proTips": "Lassen Sie beim Schneiden die Luftpumpe an, prüfen Sie den Fokus vor jedem Auftrag und leiten Sie die Abluft nach draußen oder ergänzen Sie den Luftreiniger SP1.",
+  "bestFor": [
+    "Gehäuse mit kleinem Budget",
+    "Heimwerkstatt",
+    "Holz und Leder",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "Gehäuse der Laserklasse 1 mit einer Arbeitsfläche von 400 × 320 mm ab 499 $",
+    "Kamera, Luftpumpe und Wabentisch sind in jeder Version enthalten",
+    "Optionales austauschbares 3-W-IR-Modul für blankes Metall"
+  ],
+  "cons": [
+    "Geringe Durchlasshöhe: 30 mm mit der Wabe",
+    "Manueller Fokus",
+    "Neue Reihe: Die Schneidwerte sind Herstellerangaben"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Dunkles Acryl",
+      "Stein und Keramik",
+      "Beschichtetes Metall",
+      "Blankes Metall und Kunststoffe (mit IR-Modul)"
+    ],
+    "cut": [
+      "Lindenholz und Sperrholz bis 8 mm (12 W) oder 12 mm (21 W), angegeben",
+      "Dunkles Acryl (dünn)",
+      "Leder",
+      "Papier und Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Objekte höher als 42 mm (30 mm mit Wabe)",
+      "Acrylproduktion auf CO₂-Niveau"
+    ]
+  },
+  "faq": [
+    {
+      "question": "E1 oder E1 Pro?",
+      "answer": "Gleiches Gehäuse, gleiches Portal, gleiche Kamera und gleicher Arbeitstisch. Der E1 hat eine 12-W-Diode, der E1 Pro eine 21-W-Diode für schnellere und dickere Schnitte, für 350 $ mehr."
+    },
+    {
+      "question": "Was ergänzt die Dual-Version?",
+      "answer": "Ein 3-W-Infrarotmodul mit 1064 nm, das gegen den Diodenkopf getauscht wird, um blanke Metalle und Kunststoffe zu markieren. Es wird auch separat für 499 $ verkauft."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~7–11 min (21 W)"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~3–5 min (21 W)"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "E1 12W 499 $ bis E1 Pro Dual (21 W + 3 W IR) 1.149 $ im Shop von Sculpfun (Okt. 2026)"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun E1 Lasergravierer mit Gehäuse: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 Vorderansicht: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 in einem Heimarbeitsplatz: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 beim Wechsel zwischen Diodenmodul und 3-W-IR-Modul: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun E1 Pro Lieferumfang: Sculpfun"
+    }
+  ]
+}

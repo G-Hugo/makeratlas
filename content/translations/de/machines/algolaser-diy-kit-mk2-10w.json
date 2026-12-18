@@ -1,0 +1,70 @@
+{
+  "tagline": "10-W-DIY-Kit-MK2 mit offenem Rahmen: gängige Einsteigervariante von AlgoLaser",
+  "tldr": "Das AlgoLaser DIY Kit MK2 10W ist das beliebte 10-W-Set mit offenem Rahmen: Montage erforderlich, mit einem Gehäuse, das separat oder in einem eigenen Bundle verkauft wird.",
+  "mainObjective": "10-W-AlgoLaser-Set mit offenem Rahmen zum Hobby-Gravieren",
+  "primaryUse": "Gravieren im geschlossenen Gehäuse als Hobby, mit leichtem Schneiden.",
+  "beginnerNotes": "Dieses Profil behandelt das AlgoLaser DIY Kit MK2 10W. Lesen Sie vor dem Kauf den Kurz-gesagt-Abschnitt und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Fahren Sie zuerst Tests an Reststücken. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Erste geschlossene Diode",
+    "AlgoLaser-Ökosystem",
+    "Mäßiges Schneiden"
+  ],
+  "pros": [
+    "10 W beim AlgoLaser DIY Kit MK2: Schwerpunkt Gravur: Fotofüllungen und Leder bei mittleren Geschwindigkeiten",
+    "Offener Rahmen: Planen Sie von Anfang an Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz ein",
+    "Arbeitsfläche 400 × 435 mm: Prüfen Sie, ob Ihre üblichen Auftragsgrößen auf den Arbeitstisch passen"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dicke Produktionsschnitte sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Leistung in der Auflistung, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "3 mm Lindenholz"
+    ],
+    "cannot": [
+      "Dickes Schneiden",
+      "Metall",
+      "CO₂-Materialien"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller AlgoLaser-Shop, Okt. 2026: 289 $ bis 659 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "AlgoLaser DIY Kit MK2 10W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser DIY Kit MK2 10W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser DIY Kit MK2 10W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser DIY Kit MK2 10W Lasergravierer: AlgoLaser"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das AlgoLaser DIY Kit MK2 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Verzichten Sie darauf, wenn Sie in der Produktion bereits Schnitte ab 3 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

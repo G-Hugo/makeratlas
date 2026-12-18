@@ -1,0 +1,97 @@
+{
+  "tagline": "S30 Ultra der mittleren Stufe: starkes Schneiden mit einer Diode ohne CO₂-Preise",
+  "tldr": "Der S30 Ultra 20W ist die ausgewogene Wahl der Reihe: Schneiden mit komprimiertem Strahl in dünnem Holz, eine große Bibliothek an Community-Einstellungen und derselbe steife Rahmen wie beim aktualisierten 22W.",
+  "mainObjective": "Alltägliches Gravieren und zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · Sculpfun S30 Ultra",
+  "beginnerNotes": "Dieses Profil beschreibt die 20-W-Variante des Sculpfun S30 Ultra. Lesen Sie oben die Kurzfassung und die Benchmarks und vergleichen Sie vor dem Kauf über die Schaltflächen die anderen Leistungsvarianten.",
+  "proTips": "Nutzen Sie Air Assist zum Schneiden und eine niedrigere Scangeschwindigkeit für Fotogravuren. Mehrere Durchgänge mit mäßiger Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Flaggschiff-Stufe, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gemischtes Gravieren und Schneiden",
+    "Nebengewerbe als Hobby",
+    "Schilder und Boxen",
+    "Geschenke in kleinen Serien"
+  ],
+  "pros": [
+    "Schneidet ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz in unseren Benchmarks in ~4–7 min",
+    "Füllungen mit ~67–134 mm/s: ein Foto von 10 × 10 cm in ~7–12 min",
+    "Bewältigt dunkles Acryl bis etwa 5 mm"
+  ],
+  "cons": [
+    "Die Bezeichnung ist in vielen Angeboten unklar: Prüfen Sie Kopfmodell und optische Leistung",
+    "Mehr Verkohlung als beim Einstiegskopf auf dünnem Holz: Air Assist wird notwendig",
+    "Breiterer Spot von ~0,08 mm, daher sind feinste Fotodetails etwas weicher als beim Einstiegskopf"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Dicke Acrylplatten",
+      "Blankes Metall",
+      "Glasgravur (zuverlässig)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Verkauft Sculpfun tatsächlich einen S30 Ultra 20W?",
+      "answer": "Der eigene Shop von Sculpfun führt den S30 Ultra mit Köpfen mit 11 W, 22 W und 33 W. Ein Angebot als S30 Ultra 20W ist meist eine Bezeichnung eines Wiederverkäufers für einen dieser Köpfe oder eine Verwechslung mit dem separaten S30 Pro Max 20W. Prüfen Sie Kopfmodell und optische Leistung im Angebot, bevor Sie zahlen."
+    },
+    {
+      "question": "Was schneidet diese Konfiguration?",
+      "answer": "In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz etwa 4–7 min bei 5–11 mm/s. Lindenholz bis etwa 8 mm ist in mehreren Durchgängen mit Air Assist realistisch, dunkles Acryl bis etwa 5 mm. Transparentes Acryl bleibt wie bei jeder Diode außer Reichweite."
+    },
+    {
+      "question": "Diese Konfiguration oder der S30 Ultra 22W?",
+      "answer": "Unsere Benchmarks für beide liegen nah beieinander: dieselben 4–7 min für ein 3-mm-Quadrat, wobei das 22W etwas höhere Schneidgeschwindigkeiten erreicht (bis ~14 mm/s gegenüber ~11 mm/s). Bei unseren erfassten Angeboten liegt diese Variante bei 450–650 $ gegenüber 690 $ für das 22W-Bundle mit LightBurn, wählen Sie also die jeweils günstigere echte Variante, sobald die Luftpumpe eingerechnet ist."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~7–12 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "20-W-Lasermodul"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S30 Ultra 20W Lasergravierer: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Sculpfun S30 Ultra 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravuren und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Schutzbrille und Abluft sind Pflicht. Aufrüstweg zum 22W, wenn das Schneiden überwiegt. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder bei schwerer Produktion mit dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Geschwindigkeit fürs Schneiden",
+      "body": "Quadrate aus 3 mm Lindenholz in etwa 4–7 min in unseren Benchmarks, ungefähr doppelt so schnell wie der Einstiegskopf."
+    },
+    {
+      "title": "Dunkles Acryl bis ~5 mm",
+      "body": "Genug Leistung für Schilder und Einlagen aus farbigem und schwarzem Acryl, mit denen der Einstiegskopf Mühe hat."
+    },
+    {
+      "title": "Gemeinsamer S30-Ultra-Rahmen",
+      "body": "Gleicher Rahmen, gleiches Netzteil und gleiches Kabel wie bei den anderen Köpfen des S30 Ultra, sodass Teile und Zubehör austauschbar sind."
+    }
+  ]
+}

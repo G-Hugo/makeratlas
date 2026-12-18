@@ -1,0 +1,104 @@
+{
+  "tagline": "Geschlossener CoreXY-Diodenlaser mit Kamera, verkauft als 24 W, 48 W und 10-W-Diode + 2-W-IR",
+  "tldr": "Der Acmer P3 ist ein geschlossener Laser der Laserklasse 1 mit CoreXY-Portal mit 800 mm/s, einer Kamera über den gesamten Arbeitstisch, Air Assist mit 30 L/min und einem optionalen Förderband für Arbeiten bis 4.000 mm Länge. Acmer verkauft ihn in drei Varianten: eine 24-W-Diode ab 999 $ (Dezember 2026), eine 48-W-Diode, die auch mit 24 W läuft, ab 1.149 $, und einen Dual-Laser-Kopf mit 10-W-Diode und 2-W-Infrarotquelle für blankes Metall ab 999 $ (Shop von Acmer, Oktober 2026). Öffnen Sie eine Variante für genaue Daten und Benchmarks.",
+  "mainObjective": "Gravieren und Schneiden im geschlossenen Gehäuse zu Hause, mit einem Modul für jede Art von Arbeit",
+  "primaryUse": "Geschlossene CoreXY-Diodenlaser-Reihe zum Gravieren und Schneiden zu Hause, mit Infrarot-Option für Metall",
+  "beginnerNotes": "Diese Übersicht deckt die gesamte Acmer-P3-Reihe ab. Nehmen Sie das 24W, wenn Sie hauptsächlich gravieren und dünnes Holz schneiden, das 48W, wenn Schnitte in dickem Sperrholz und dunklem Acryl die Hauptaufgabe sind, und die Variante mit 10-W-Diode + 2-W-IR, wenn Sie auch blankes Metall markieren möchten. Alle drei teilen sich dasselbe Gehäuse, dieselbe Kamera und dieselbe Software.",
+  "proTips": "Führen Sie die Abluft nach draußen oder ergänzen Sie einen Inline-Ventilator, wenn Sie regelmäßig schneiden. Nutzen Sie die Kamera für die Serienplatzierung, fahren Sie aber trotzdem vor der Produktion eine Materialtestmatrix. Das Förderband lohnt sich nur für lange Schilder und Streifen: Die meisten Käufer sind mit dem Rotary-Pack besser bedient.",
+  "bestFor": [
+    "Geschlossene Heimwerkstatt",
+    "Ausrichtung per Kamera",
+    "Serien im Nebengewerbe",
+    "Gravur von Holz und Metall"
+  ],
+  "pros": [
+    "Gehäuse der Laserklasse 1 mit Flammenerkennung, Not-Aus-Schalter und Kamera über den gesamten Arbeitstisch bei jeder Variante",
+    "Drei Module für drei Aufgaben: dünne Schnitte, dicke Schnitte oder Holz plus blankes Metall",
+    "Auf jeder Leistungsstufe deutlich günstiger als das geschlossene S1 von xTool"
+  ],
+  "cons": [
+    "Besitzer berichten, dass der Serienventilator bei langen Schnitten Rauch entweichen lässt",
+    "ACMER Studio ist brauchbar, aber weniger ausgereift als die Software von xTool",
+    "Kleineres Support-Netz als bei den größten Marken"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Blankes Metall (Infrarot-Variante)",
+      "Dunkle Kunststoffe (Infrarot-Variante)"
+    ],
+    "cut": [
+      "Sperrholz bis 18 mm in einem Durchgang (48W)",
+      "Schwarzes Acryl bis 18 mm in einem Durchgang (48W)",
+      "MDF",
+      "Leder, Filz & Papier"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall ohne die Infrarotquelle",
+      "Produktionsschneiden mit CO₂-Geschwindigkeit",
+      "Tiefe Metallgravur"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welchen Acmer P3 sollte ich kaufen?",
+      "answer": "Das 24W (999 $ im Dezember 2026), wenn Sie hauptsächlich gravieren und dünnes Holz schneiden; das 48W (1.149 $), wenn Sie oft Sperrholz oder dunkles Acryl ab 10 mm Stärke schneiden; die Variante mit 10-W-Diode + 2-W-IR (999 $), wenn Sie auch blankes Metall wie Edelstahlanhänger oder Trinkbecher gravieren. Die Preise gelten für Basic Packs im Shop von Acmer im Oktober 2026."
+    },
+    {
+      "question": "Sind die P3-Module austauschbar?",
+      "answer": "Ja. Die Module mit 24 W, 48 W, Dual-Laser und 2-W-Infrarot passen in dasselbe P3-Gehäuse, und laut Acmer passen sie auch in den P2. P2-Module passen nicht in den P3."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Lasermodule im selben P3-Gehäuse",
+    "description": "Der Acmer P3 wird mit einem 24-W-Diodenmodul, einem 48-W-Modul, das auch mit 24 W läuft, oder einem Dual-Laser-Kopf verkauft, der eine 10-W-Diode und eine 2-W-Infrarotquelle (1064 nm) vereint. Ein 2-W-Infrarotmodul wird auch einzeln verkauft. Die Module lassen sich im selben Gehäuse tauschen; nur der Dual-Laser-Kopf trägt zwei Quellen gleichzeitig.",
+    "options": [
+      {
+        "label": "24-W-Diode"
+      },
+      {
+        "label": "48-W-Diode (auf 24 W umschaltbar)"
+      },
+      {
+        "label": "10-W-Diode + 2-W-IR"
+      },
+      {
+        "label": "2-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~3–12 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Acmer-Shop: 24W ab 999 $ (Dezember 2026, 765 $ im Oktober), 48W ab 1.149 $, 10-W-Diode + 2-W-IR ab 999 $ (Basic Packs, Oktober 2026) bis 2.189 $ für das All In One Pack mit Dual-Laser"
+  },
+  "images": [
+    {
+      "alt": "Acmer P3, geschlossener Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P3 im Überblick mit den 24-W- und 48-W-Diodenmodulen: Acmer"
+    },
+    {
+      "alt": "Acmer P3 2IN1 im Überblick mit dem Dual-Laser-Kopf: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der P3 ist die Antwort von Acmer auf das S1 von xTool: ein geschlossener Diodenlaser mit Kamera, schnellerem CoreXY-Portal und größerem Arbeitstisch, auf jeder Leistungsstufe günstiger. Die Modulwahl ist die eigentliche Entscheidung: ein günstiger 24-W-Gravierer, ein 48-W-Schneidlaser, der für Details auf 24 W zurückschaltet, oder ein Dual-Laser-Kopf, der das Markieren von blankem Metall ergänzt.",
+    "limitations": "Jede Variante ist weiterhin eine Diode: kein transparentes Acryl, keine Produktion mit CO₂-Geschwindigkeit. Der Serienventilator und die Software ernten die meisten Beschwerden von Besitzern, und das Support-Netz von Acmer ist kleiner als das von xTool. Prüfen Sie vor der Bestellung, welches Modul ein Pack enthält: Das Gehäuse ist dasselbe, die Fähigkeiten sind es nicht."
+  }
+}

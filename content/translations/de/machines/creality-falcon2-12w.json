@@ -1,0 +1,94 @@
+{
+  "tagline": "Creality-Einstiegsdiode: einfacher Upgrade-Pfad für Besitzer von 3D-Druckern",
+  "tldr": "Der Basis-Falcon2 12W ist Crealitys günstige Diode mit offenem Rahmen. Weniger Leistung als der Falcon2 Pro, dafür schonender fürs Budget. Gut für Anwender, die vor allem gravieren und Creality schon vom 3D-Druck vertrauen. Kein Schneidkraftpaket.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und kleines Unternehmen, mit leichtem, langsamem Schneiden",
+  "primaryUse": "12-W-Modul · Creality Falcon2",
+  "beginnerNotes": "Der Falcon2 12W wird nicht mehr gebaut: Kaufen Sie ihn nur gebraucht, zu einem Gebrauchtpreis. Er graviert gut auf einem Arbeitstisch von 400 × 415 mm, schneidet aber langsam: etwa 9 bis 15 Minuten für ein Quadrat von 10 × 10 cm in 3 mm Lindenholz, und bei etwa 5 mm ist Schluss. Verlangen Sie vor der Zahlung eine Probegravur und einen Probeschnitt. Der Rahmen ist offen: Laserschutzbrille, Belüftung und Brandschutz liegen in Ihrer Verantwortung.",
+  "proTips": "Fahren Sie zuerst Materialtestraster mit Gravurgeschwindigkeiten. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie auf dieser Seite das Profil mit mehr Watt und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Schwerpunkt Gravur",
+    "Geschenke aus Leder & Holz",
+    "Die Reihe kennenlernen",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Saubere Gravur bei mäßiger Geschwindigkeit auf Holz, Leder und beschichtetem Metall",
+    "Großer offener Arbeitstisch von 400 × 415 mm für Schilder und Serien",
+    "Gebraucht günstig, seit er ersetzt wurde"
+  ],
+  "cons": [
+    "Langsames Schneiden: etwa 9–15 min für ein Quadrat von 10 × 10 cm in 3 mm Lindenholz",
+    "Offener Rahmen: Laserschutzbrille, Belüftung und Brandschutz liegen bei Ihnen",
+    "Eingestellt: nur gebraucht kaufbar"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 5 mm)",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Serienfertigung"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Falcon2 12W schneiden?",
+      "answer": "Unsere Materialliste setzt die Grenze bei etwa 5 mm Lindenholz in mehreren Durchgängen; ein Quadrat von 10 × 10 cm in 3 mm Lindenholz dauerte in unserem Benchmark etwa 9–15 min. Formen aus dünnem Sperrholz gehen gut; Boxen aus 6 mm Sperrholz sind mühsame Arbeit."
+    },
+    {
+      "question": "Wird der Falcon2 12W noch verkauft?",
+      "answer": "Im US-Shop von Creality ist er im Oktober 2026 nicht mehr gelistet: Die Falcon2-Reihe mit offenem Rahmen besteht jetzt aus dem 22 W (589 $ Basic Kit) und dem 40 W (639 $ als Einzelgerät). Ein gebrauchter 12 W lohnt sich nur deutlich unter diesen Preisen."
+    },
+    {
+      "question": "Falcon2 12W oder 22W?",
+      "answer": "Der 22 W füllt ein Foto von 10 × 10 cm in etwa 12–18 min gegenüber 17–26 min beim 12 W in unserem Benchmark, und Creality gibt ihn mit 10 mm Lindenholz in einem Durchgang an. Da der 22 W das aktuelle Modell zu einem ähnlichen Neupreis ist, ergibt der 12 W nur als günstiger gebrauchter Gravierer Sinn."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~17–26 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon2 12W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 12W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 12W Lasergravierer: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Creality Falcon2 12W passt zu Makern, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen offenen Rahmen.",
+    "limitations": "Verzichten Sie darauf, wenn Sie bereits Schneiden ab 5 mm in der Produktion anbieten: Sehen Sie sich den 22 W der Reihe an. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Großer Arbeitstisch für kleines Budget",
+      "body": "Der Arbeitstisch von 400 × 415 mm fasst Schilder, Tabletts und Serien von Untersetzern, zu Gebrauchtpreisen weit unter den aktuellen Maschinen."
+    },
+    {
+      "title": "Zuerst eine Gravurmaschine",
+      "body": "Bei dieser Leistung ist der Falcon2 am besten beim Gravieren von Fotos und Logos; das Schneiden beschränkt sich auf dünnes Holz."
+    }
+  ]
+}

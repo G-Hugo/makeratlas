@@ -1,0 +1,106 @@
+{
+  "tagline": "40-W-Premium-Diodenlaser mit offenem Rahmen, ausgelegt auf Geschwindigkeit und feine Gravurdetails",
+  "tldr": "Der Algolaser Alpha MK2 40W ist die 40-W-Variante der Algolaser-Alpha-MK2-Reihe. Algolaser richtet sich an Maker, die schnelleres Gravieren und eine engere Spotkontrolle als bei typischen Budget-Dioden wünschen. Prüfen Sie die optische Leistung in der Auflistung: Gehen Sie nicht von zusammengerechneten Watt-Angaben im Marketing aus.",
+  "mainObjective": "Maximale Schneidgeschwindigkeit und -tiefe der Reihe: Die Gravur bleibt bei abgestimmten Geschwindigkeiten stark",
+  "primaryUse": "40-W-Modul · Algolaser Alpha MK2",
+  "beginnerNotes": "Der 40W ist die Schneid-Version des Alpha MK2: Er schneidet Lindenholz bis 10 mm und dunkles Acryl bis 5 mm, wo der 20W mehr Durchgänge braucht. Wenn Sie hauptsächlich Fotos und kleine Schrift gravieren, kostet der 20W rund 420 $ weniger, und sein feinerer Spot liefert schärfere Details. Transparentes Acryl bleibt außer Reichweite, wie bei jeder Diode. Bei voller Leistung entsteht viel Rauch: Planen Sie eine Abluft nach draußen oder das Gehäuse-Bundle und von Anfang an eine Laserschutzbrille ein.",
+  "proTips": "Behandeln Sie Gravieren und Schneiden als getrennte Profile. Erhöhen Sie die Schneidgeschwindigkeiten erst nach Testquadraten an Ihrem Material. Vergleichen Sie CO₂ erst, wenn transparentes Acryl oder ganztägige Produktion ins Spiel kommen.",
+  "bestFor": [
+    "Maximale Schnitte der Reihe",
+    "Hobby mit Fokus auf Geschwindigkeit",
+    "Dicke Weichhölzer",
+    "Wochen mit viel Schneiden"
+  ],
+  "pros": [
+    "Die Einstellungen von Algolaser halten Lindenholz-Sperrholz bis 15 mm in einem Durchgang (150 mm/min), mit 8 mm bei 350 mm/min",
+    "Höchste Gravur-Voreinstellung der Reihe: 30.000 mm/min auf Lindenholz-Sperrholz",
+    "Schwarzes Acryl bis 8 mm in einem Durchgang mit 200 mm/min, doppelt so schnell wie beim 20W"
+  ],
+  "cons": [
+    "Rund 420 $ mehr als die reine 20-W-Maschine (999 $ gegenüber 579 $ im Oktober 2026)",
+    "Breitester Spot der Reihe bei voller Leistung (0,175 × 0,15 mm) und eine etwas kleinere Arbeitsfläche (400 × 386 mm)",
+    "Mehr Rauch bei voller Leistung: Planen Sie eine Abluft oder das Smart-Gehäuse-Bundle (1.298 $) ein"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz (bis 10 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Schilderproduktion mit CO₂",
+      "Dicke Acrylplatten"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welche Stärke bewältigt der Alpha MK2 40W in einem einzigen Durchgang?",
+      "answer": "Die Einstellungen von Algolaser nennen Lindenholz-Sperrholz in einem Durchgang mit 1.200 mm/min (2 mm), 750 (3 mm), 700 (4–5 mm), 400 (6 mm), 350 (8 mm), 300 (10 mm), 250 (12–13 mm) und 150 mm/min (14–15 mm). Schwarzes Acryl: 3,5 mm mit 500 mm/min, 5 mm mit 250 und 8 mm mit 200, jeweils in einem Durchgang; 10 mm brauchen 4 Durchgänge."
+    },
+    {
+      "question": "Verliert der 40W an Gravurdetails?",
+      "answer": "Leicht bei voller Leistung: Algolaser gibt für den 40W 0,175 × 0,15 mm an, gegenüber 0,16 × 0,14 mm für den 20W. Für Fotos fahren Sie niedrigere Leistung, und unser Fototest von 10 × 10 cm ist trotzdem in ~6–9 min fertig, der schnellste der Reihe. Für Porträtarbeiten in sehr feinem Maßstab behält der kleinere Spot des 10W einen Vorsprung."
+    },
+    {
+      "question": "Lohnt sich der 40W gegenüber dem 20W?",
+      "answer": "Wenn Sie täglich Material ab 8 mm Stärke schneiden, ja: 8 mm läuft mit 350 gegenüber 200 mm/min, und 13–15 mm Sperrholz bleibt ein einziger Durchgang, wo der 20W zwei braucht. Andernfalls bringt der Abstand von 420 $ (nur Maschine, Oktober 2026) für Arbeiten mit Gravur-Schwerpunkt wenig. Das Bundle des 40W mit Smart-Gehäuse kostete 1.298 $."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–9 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~3–6 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "40-W-Optikmodul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "Algolaser Alpha MK2 40W Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 40W Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 40W Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 40W Lasergravierer: Algolaser"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Algolaser Alpha MK2 40W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Extrem feine Fotoarbeiten können auf einer Variante mit Gravur-Schwerpunkt besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "15 mm Sperrholz in einem Durchgang",
+      "body": "Die eigenen Einstellungen von Algolaser schneiden mit dem 40-W-Modul 14–15 mm Lindenholz-Sperrholz in einem einzigen Durchgang mit 150 mm/min."
+    },
+    {
+      "title": "Schnellste Gravur der Reihe",
+      "body": "Gravur-Voreinstellung von 30.000 mm/min auf Lindenholz-Sperrholz und ~6–9 min für unseren Fototest von 10 × 10 cm."
+    },
+    {
+      "title": "8 mm schwarzes Acryl, ein Durchgang",
+      "body": "Undurchsichtiges schwarzes Acryl bis 8 mm wird in einem einzigen Durchgang mit 200 mm/min geschnitten (Einstellungen von Algolaser)."
+    }
+  ]
+}

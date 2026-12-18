@@ -1,0 +1,112 @@
+{
+  "tagline": "CO₂-Laser mit Gehäuse, 500 × 700 mm Arbeitsfläche, 90-W-Glasröhre und Durchschub in vier Richtungen",
+  "tldr": "OMTech verkauft seinen Laser mit Gehäuse und 500 × 700 mm Arbeitsfläche jetzt mit einer 90-W-Glasröhre Yongli H2, unter Modellnummern, die weiterhin auf -80 enden: der MF2028-80 mit manuellem Fokus (2.999,99 $) und der AF2028-80 mit motorisiertem Autofokus auf einem höheren Untergestell (3.299,99 $). Beide haben ein Ruida-Bedienfeld, USB und Ethernet, Durchschubklappen vorn, hinten und seitlich sowie integrierten Air Assist und Abluftventilator. Gekühlt wird im Basispaket mit Pumpe und Tank; ein 6-L-Kühler kostet 500 $ mehr. Er ersetzt unser Profil OMTech 80W. Noch kein unabhängiger Test der 90-W-Version.",
+  "mainObjective": "Produktionsschnitt von Acryl und Holz auf 500 × 700 mm in der Werkstatt, zum Preis eines großen Tisch-CO₂-Lasers",
+  "primaryUse": "90-W-Glasröhre · OMTech MF2028-80 / AF2028-80",
+  "beginnerNotes": "Dieses Profil behandelt die 90-W-Maschinen, die OMTech heute unter den Namen MF2028-80 und AF2028-80 verkauft. Es ist eine Werkstattmaschine, kein Tischgerät: Planen Sie Stellfläche, einen 110-V-Stromkreis, destilliertes Wasser oder einen Kühler und eine Abluftleitung nach draußen, bevor sie ankommt. Planen Sie LightBurn ein, wenn Sie mit einem Mac arbeiten.",
+  "proTips": "Halten Sie Routineschnitte unter etwa 70 % Leistung: OMTech gibt für die Röhre 7.000–8.000 Stunden bei 10–40 % an, aber nur 3.000–4.000 Stunden bei 70–100 %. Prüfen Sie die Spiegeljustierung nach der Lieferung und nach jedem Umzug, beginnend beim ersten Spiegel. Reinigen Sie Linse und Spiegel in der Produktion wöchentlich und halten Sie eine Ersatzlinse im Regal bereit.",
+  "bestFor": [
+    "Schilderwerkstätten",
+    "Dickes Acryl",
+    "Produktionsschnitt",
+    "Umsteiger von K40/55 W"
+  ],
+  "pros": [
+    "90-W-Röhre und 500 × 700 mm Arbeitsfläche ab 2.999,99 $ (OMTech, Okt. 2026): mehr Leistung und Fläche pro Dollar als bei CO₂-Tischgeräten",
+    "Durchschubklappen vorn, hinten und seitlich (835 × 95 mm und 520 × 20 mm) für Platten, die länger sind als die Arbeitsfläche",
+    "Ruida-Bedienfeld mit USB, Ethernet und Offline-Aufträgen vom USB-Stick, von LightBurn unterstützt"
+  ],
+  "cons": [
+    "Das Basispaket kühlt die Röhre mit Pumpe und Tank; ein 6-L-Kühler kostet 500 $ extra und lohnt sich bei langen Läufen",
+    "Keine Kamera und manueller Fokus beim MF2028-80; Autofokus gibt es nur beim AF2028-80 für 300 $ mehr",
+    "103 bis 117 kg und etwa 1,5 m lang: Er braucht einen Werkstattboden, eine 110-V-Steckdose und eine Abluft nach draußen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Stein & Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Acryl bis etwa 9–10 mm in einem Durchgang (Angabe von OMTech)",
+      "Sperrholz & Weichholz",
+      "MDF",
+      "Leder",
+      "Stoff & Filz",
+      "Papier & Karton"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Harthölzer wie Mahagoni in einem Durchgang (Warnung von OMTech)",
+      "PVC und Vinyl (Chlordämpfe)",
+      "Einsatz ohne Rauchabsaugung nach draußen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Warum heißt ein 90-W-Laser MF2028-80?",
+      "answer": "OMTech hat die alten Modellnummern beibehalten, als es die Maschinen mit Gehäuse und 500 × 700 mm Arbeitsfläche mit einer 90-W-Röhre Yongli H2 ausstattete, laut archivierten Shopseiten etwa Anfang 2025. Die heute verkauften MF2028-80 und AF2028-80 sind die 90-W-Maschinen; als 80 W angebotene Gebrauchtgeräte haben meist die ältere 80-W-Röhre."
+    },
+    {
+      "question": "MF2028-80 oder AF2028-80: Welchen sollte ich kaufen?",
+      "answer": "Beide haben dieselbe 90-W-Röhre, dieselbe Arbeitsfläche von 500 × 700 mm, dieselbe Steuerung und dieselben Durchschubklappen. Der AF2028-80 bietet zusätzlich motorisierten Autofokus und steht auf einem höheren Gestell (930 mm hoch statt 680 mm). Wenn Sie die Materialstärke oft wechseln, amortisiert sich der Unterschied von 300 $ über die Rüstzeit; für lange Läufe mit demselben Plattenmaterial reicht der MF2028-80."
+    },
+    {
+      "question": "Brauche ich das Paket mit Wasserkühler?",
+      "answer": "Das Standardpaket enthält eine Tauchpumpe und einen Tank, und OMTech verlangt destilliertes Wasser zwischen 16 und 21 °C. Das funktioniert bei kurzen Aufträgen in einem kühlen Raum. Für die tägliche Produktion oder eine warme Werkstatt hält ein Kühler die Röhre im Temperaturbereich und schützt ihre Lebensdauer; das Paket mit Kühler kostet 500 $ mehr als das Standardpaket."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~4–6 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~1–2 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Okt. 2026: MF2028-80 (manueller Fokus) 2.999,99 $, AF2028-80 (Autofokus) 3.299,99 $; Bundles mit Kühler, LightBurn und Drehachse bis 3.999,99 $ (MF) und 4.299,99 $ (AF)"
+  },
+  "images": [
+    {
+      "alt": "OMTech 90W CO₂ Laser mit Gehäuse (AF2028-80): OMTech"
+    },
+    {
+      "alt": "OMTech 90W CO₂ Vorderansicht mit offenem Deckel über der Arbeitsfläche: OMTech"
+    },
+    {
+      "alt": "OMTech 90W CO₂ mit offenem Deckel, Dreiviertelansicht: OMTech"
+    },
+    {
+      "alt": "OMTech 90W CO₂ mit einer Platte durch die vorderen und hinteren Durchschubklappen: OMTech"
+    },
+    {
+      "alt": "OMTech 90W CO₂ in einer Werkstatt neben seinem Wasserkühler: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der OMTech mit 90 W bietet einer Schilderwerkstatt oder einem wachsenden Unternehmen eine Arbeitsfläche von 500 × 700 mm, echte Durchschubklappen und genug Leistung für 9–10 mm Acryl, etwa zum Preis eines großen Tisch-CO₂-Lasers. Die Ruida-Steuerung ist eine bekannte Größe: LightBurn unterstützt sie, Aufträge laufen offline vom USB-Stick, und Ersatzröhren, Linsen und Spiegel sind leicht zu bekommen.",
+    "limitations": "Es ist ein schweres Gerät mit Gehäuse, das eine Werkstatt, eine Abluft nach draußen und eine ordentliche Kühlung braucht: Pumpe und Tank des Basispakets sind ein Minimum, keine Produktionsausstattung. Es gibt keine Kamera, der Autofokus kostet extra, und die Glasröhre ist ein Verbrauchsteil mit einem Jahr Garantie. Die Angaben stammen von OMTech, bis unabhängige Tests der 90-W-Version vorliegen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "90 W auf 500 × 700 mm für etwa 3.000 $",
+      "body": "Der MF2028-80 kombiniert eine 90-W-Glasröhre mit einer Arbeitsfläche von 500 × 700 mm für 2.999,99 $ im OMTech-Shop im Oktober 2026, weniger als die Polar-2-Tischgeräte von OMTech selbst mit kleinerer Arbeitsfläche und Röhre."
+    },
+    {
+      "title": "Durchschub in vier Richtungen",
+      "body": "Die vorderen und hinteren Klappen öffnen einen Schlitz von 835 × 95 mm, die seitlichen einen Schlitz von 520 × 20 mm, sodass lange Platten und Paneele abschnittsweise bearbeitet werden können."
+    },
+    {
+      "title": "Ruida-Steuerung mit Offline-Aufträgen",
+      "body": "Das Bedienfeld rahmt, pausiert und startet Dateien vom USB-Stick ohne Computer und verbindet sich per USB oder Ethernet. LightBurn unterstützt sie unter Windows und macOS; das mitgelieferte RDWorks läuft nur unter Windows."
+    }
+  ]
+}

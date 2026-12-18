@@ -1,0 +1,104 @@
+{
+  "tagline": "Der günstigste Laser der Laserklasse 1 von Longer: eine 7,5-W-Diode in einer geschlossenen Box für 239,99 $",
+  "tldr": "Der Ray2 7.5W ist die Einstiegsversion des geschlossenen Ray2 von Longer, vorgestellt am 21. Oktober 2026: eine vormontierte Box der Laserklasse 1 mit bernsteinfarbenem Deckel, Flammen- und Neigungsalarm, Not-Aus und einer Arbeitsfläche von 130 × 110 mm. Longer gibt die 7,5-W-Diode für 6 mm Lindenholz in einem Durchgang an, mit einem Spot von 0,08 × 0,08 mm und einer Höchstgeschwindigkeit von 12.000 mm/min. Mit 239,99 $ für das Basic-Set (Longer-US-Shop, Oktober 2026) ist er einer der günstigsten Laser mit Gehäuse, die wir führen, doch der kleine Arbeitstisch beschränkt ihn auf Untersetzer, Anhänger und kleine Geschenke, und es gibt noch keine Berichte von Besitzern.",
+  "mainObjective": "Sicheres, preiswertes Gravieren kleiner Gegenstände zu Hause",
+  "primaryUse": "7,5-W-Version des geschlossenen Longer Ray2: preiswertes Gravieren kleiner Gegenstände zu Hause",
+  "beginnerNotes": "Dieses Profil ist die 7,5-W-Version des Longer Ray2. Sie eignet sich als erster Laser zum Gravieren von Namen, Fotos und Logos auf kleinen Gegenständen aus Holz, Leder und Papier, mit gelegentlichen dünnen Schnitten. Vergleichen Sie die andere Ray2-Version über die Schaltflächen oben, wenn Ihnen das Schneiden wichtig ist.",
+  "proTips": "Führen Sie vor jedem neuen Material ein Testraster an Abfall durch: Dioden mit niedriger Leistung reagieren empfindlich auf Geschwindigkeit und Holzdichte. Beschränken Sie Schnitte auf dünnes Lindenholz und Karton und nutzen Sie für sauberere Kanten zwei Durchgänge statt eines sehr langsamen.",
+  "bestFor": [
+    "Erster Laser zu Hause",
+    "Hobby mit Gravur-Schwerpunkt",
+    "Schlüsselanhänger & Anhänger",
+    "Knappe Budgets"
+  ],
+  "pros": [
+    "239,99 $ für einen Laser mit Gehäuse der Laserklasse 1, etwa der Preis eines Einsteiger-Diodenlasers mit offenem Rahmen",
+    "Flammen- und Neigungsalarm, Deckelstopp und Not-Aus-Taster laut Sicherheitsblatt von Longer",
+    "Vormontiert, mit Unterstützung für LightBurn und LaserGRBL neben LaserBurn von Longer"
+  ],
+  "cons": [
+    "6 mm Lindenholz sind die Grenze für einen Durchgang: Sperrholzboxen und dicke Schnitte sind außer Reichweite",
+    "Der Arbeitstisch von 130 × 110 mm fasst Untersetzer und Anhänger, keine Schneidebretter oder Schilder",
+    "Noch keine Berichte von Besitzern oder unabhängige Tests, und kein Rauchfilter aufgeführt"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Papier & Karton",
+      "Stoff",
+      "Edelstahl (Oberflächenmarkierung, laut Longer)"
+    ],
+    "cut": [
+      "Lindenholz bis 6 mm in einem Durchgang (Angabe von Longer)",
+      "Karton & Papier",
+      "Filz & dünnes Leder"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Alles, was größer als 130 × 110 mm ist",
+      "Dickes Sperrholz oder Hartholz",
+      "Tiefes Gravieren von blankem Metall"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann der Longer Ray2 7.5W schneiden?",
+      "answer": "Longer gibt ihn für 6 mm Lindenholz in einem Durchgang an. Karton, Filz, dünnes Leder und 3 mm Sperrholz sind erreichbar; dichtes Hartholz nicht, und für Acryl veröffentlicht Longer keine Werte. Jedes Teil muss außerdem in den Arbeitstisch von 130 × 110 mm passen."
+    },
+    {
+      "question": "Ray2 7.5W oder 15W?",
+      "answer": "Der 15W kostet 80 $ mehr (319,99 $ gegenüber 239,99 $ im US-Shop von Longer, Oktober 2026), schneidet 10 mm Lindenholz in einem Durchgang statt 6 mm und hat einen feineren Spot von 0,06 mm. Box, Arbeitstisch und Geschwindigkeit sind gleich. Nehmen Sie den 7.5W, wenn Sie hauptsächlich gravieren, den 15W, wenn Sie schneiden wollen."
+    },
+    {
+      "question": "Ist der Ray2 in Innenräumen sicher zu benutzen?",
+      "answer": "Er ist ein geschlossener Laser der Laserklasse 1: Der Deckel filtert den Strahl, und Longer zeigt Flammen- und Neigungsalarm, einen Not-Aus und einen Laser, der beim Öffnen des Deckels stoppt. Der Rauch braucht dennoch einen Abzug: Longer führt keinen Filter auf, planen Sie daher eine Belüftung ein."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–17 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–8 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 239,99 $ Basic-Set"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray2 7.5W Lasergravierer mit Gehäuse: Longer"
+    },
+    {
+      "alt": "Longer Ray2 mit gravierten Mustern aus Holz, Leder und Lampen: Longer"
+    },
+    {
+      "alt": "Sicherheitsfunktionen der Laserklasse 1 beim Longer Ray2: Flammenalarm, Deckelstopp und Not-Aus-Taster: Longer"
+    },
+    {
+      "alt": "Mit dem Longer Ray2 gravierte Projekte auf Messing, Leder, Denim und Schiefer: Longer"
+    },
+    {
+      "alt": "Longer Ray2 für Geschenke, Haustiermarken und Produkte für Handwerksmärkte: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray2 7.5W ist der günstigste uns bekannte Einstieg in einen Laser mit Gehäuse der Laserklasse 1 von einer etablierten Marke. Zum Gravieren von Namen, Fotos und Logos auf kleinen Gegenständen aus Holz, Leder und Papier erledigt er die Aufgabe mit sehr wenig Einrichtung.",
+    "limitations": "Das Schneiden ist auf dünnes Material beschränkt, und der Arbeitstisch von 130 × 110 mm begrenzt die Größe jedes Projekts. Es ist ein neues Produkt ohne Erfahrungswerte: Kaufen Sie im Shop von Longer, um die 12 Monate Garantie zu erhalten."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Mit Gehäuse für 239,99 $",
+      "body": "Das Basic-Set kostete im Oktober 2026 im US-Shop von Longer 239,99 $, einer der niedrigsten Preise, die wir für einen Diodenlaser mit Gehäuse der Laserklasse 1 gesehen haben."
+    },
+    {
+      "title": "Sofort einsatzbereit",
+      "body": "Longer liefert den Ray2 vormontiert, mit Gehäuse, Alarmen und Not-Aus bereits an Ort und Stelle: kein Rahmen aufzubauen oder auszurichten."
+    }
+  ]
+}

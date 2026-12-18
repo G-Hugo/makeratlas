@@ -1,0 +1,111 @@
+{
+  "tagline": "Der Schneid-Ray7S: ein 40-W-Diodenlaser mit Luftpumpe in einem Gehäuse der Laserklasse 1, für dickes Holz und dunkles Acryl",
+  "tldr": "Der Ray7S 40W ist die Spitze der neuen Serie mit Gehäuse von Longer: 849,99 $ für das Basic-Set im Shop von Longer im Oktober 2026, die einzige Ray7S-Version mit Luftpumpe im Lieferumfang. Longer zeigt Schnitte in 30 mm Lindenholz und 35 mm schwarzem Acryl, ohne die Zahl der Durchgänge zu nennen; nach unserer Schätzung schneidet er 10–15 mm Lindenholz in einem Durchgang. Klipper-Firmware, 600 mm/s und ein Gehäuse der Laserklasse 1 kommen mit einem bescheidenen Arbeitstisch von 305 × 300 mm, und er kostet etwa 850 $ weniger als der geschlossene 40W von xTool.",
+  "mainObjective": "Schneiden von dickem Sperrholz und dunklem Acryl in einem geschlossenen Gehäuse der Laserklasse 1 zu Hause",
+  "primaryUse": "40-W-Modul · Longer Ray7S",
+  "beginnerNotes": "Dieses Profil ist die 40-W-Version des Longer Ray7S. Wählen Sie sie, wenn das Schneiden von dickem Sperrholz, Boxen oder dunklem Acryl die Hauptaufgabe ist und Sie den Strahl in einem Gehäuse der Laserklasse 1 eingeschlossen haben wollen. Vergleichen Sie die anderen Ray7S-Versionen über die Schaltflächen oben, wenn Sie meistens gravieren: Kleinere Module haben feinere Spots und kosten weit weniger. Planen Sie von Anfang an einen Abluftweg nach draußen ein.",
+  "proTips": "Führen Sie die Abluft nach draußen: Bei 40 W füllt sich ein geschlossenes Gehäuse schnell mit Rauch. Teilen Sie dicke Schnitte in mehrere schnellere Durchgänge, um Verkohlung und Stichflammen zu begrenzen, und halten Sie den getönten Deckel sauber. Senken Sie die Leistung für Fotos deutlich unter die Hälfte, damit der breite Spot keine Details verwischt.",
+  "bestFor": [
+    "Schnitte in dickem Holz",
+    "Geschlossene Werkstatt zu Hause",
+    "Dunkles Acryl",
+    "Serien im Nebengewerbe"
+  ],
+  "pros": [
+    "Luftpumpe im Lieferumfang, anders als bei den kleineren Ray7S-Versionen, er schneidet also sofort sauber",
+    "Longer zeigt Schnitte in 30 mm Lindenholz und 35 mm schwarzem Acryl; nach unserer Schätzung gehen 10–15 mm Lindenholz in einem Durchgang",
+    "849,99 $ im Oktober 2026, etwa 850 $ weniger als der geschlossene S1 40W von xTool und 300 $ weniger als der P3 48W von Acmer"
+  ],
+  "cons": [
+    "Kleinster Arbeitstisch der Serie mit 305 × 300 mm, weit unter S1 und P3 bei dieser Leistung",
+    "Breitester Spot der Serie mit 0,10 × 0,15 mm laut Longer: feine Fotos sind weicher",
+    "Longer nennt keine Durchgänge für seine Angaben von 30 mm und 35 mm, und es gibt noch keine unabhängigen Schneidtests"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Glas & Fliese (mit Vorsicht)",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "Lindenholz 10–15 mm in einem Durchgang (unsere Schätzung)",
+      "Lindenholz bis 30 mm in mehreren Durchgängen (Longer)",
+      "Schwarzes Acryl bis 35 mm in mehreren Durchgängen (Longer)",
+      "Sperrholz 6–8 mm",
+      "Leder & Filz"
+    ],
+    "cannot": [
+      "Platten größer als 305 × 300 mm",
+      "Transparentes Acryl",
+      "Markieren von blankem Metall",
+      "Produktion mit CO₂-Geschwindigkeit"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kann der Ray7S 40W wirklich 30 mm Lindenholz schneiden?",
+      "answer": "Die Produktseite von Longer zeigt Schnitte in 30 mm Lindenholz und 35 mm schwarzem Acryl, ohne zu sagen, wie viele Durchgänge sie brauchen; solche Tiefen erfordern bei einem Diodenlaser immer mehrere Durchgänge. Nach unserer Schätzung schneidet der 40W mit seiner mitgelieferten Luftpumpe 10–15 mm Lindenholz in einem Durchgang."
+    },
+    {
+      "question": "Ray7S 40W oder xTool S1 40W?",
+      "answer": "Der Ray7S 40W kostet 849,99 $ gegenüber etwa 1.699 $ für den xTool S1 40W (Oktober 2026). Der S1 bietet einen Arbeitstisch von 498 × 319 mm, ein ausgereiftes Ökosystem und eine IR-Option; der Ray7S halbiert den Preis, mit kleinerem Arbeitstisch und noch ohne Erfahrungswerte."
+    },
+    {
+      "question": "Ray7S 40W oder Ray7 40W mit offenem Rahmen?",
+      "answer": "Der Ray7 40W mit offenem Rahmen kostet 669,99 $ und hat einen größeren Arbeitstisch von 405 × 400 mm, aber keine Luftpumpe im Lieferumfang und kein Gehäuse. Der Ray7S 40W kostet 180 $ mehr für das Gehäuse der Laserklasse 1, die Klipper-Firmware und die mitgelieferte Pumpe."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–12 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 849,99 $ Basic-Set mit Luftpumpe (Listenpreis 1.129,99 $)"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray7S 40W Lasergravierer mit Gehäuse der Laserklasse 1: Longer"
+    },
+    {
+      "alt": "Longer Ray7S von oben, mit dem Laserportal über einer gravierten Sperrholzplatte: Longer"
+    },
+    {
+      "alt": "Sicherheitsfunktionen der Laserklasse 1 beim Longer Ray7S: Deckel mit Blaulichtschutz, Not-Aus, Endschalter und Laserschutzbrille: Longer"
+    },
+    {
+      "alt": "Klipper-Firmware des Longer Ray7S und ein Gravurvergleich mit Schwingungskompensation: Longer"
+    },
+    {
+      "alt": "Longer Ray7S Lasergravierer mit Gehäuse und seinem orangefarbenen Deckel: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray7S 40W bringt echte Schneidleistung in ein Gehäuse der Laserklasse 1 für deutlich unter 1.000 $, mit Luftpumpe im Lieferumfang, Klipper-Firmware und Bewegung mit 600 mm/s. Nur wenige 40-W-Diodenlaser mit Gehäuse kosten so wenig.",
+    "limitations": "Der Arbeitstisch von 305 × 300 mm ist für Schilder und Platten klein, der breite Spot ist ein Kompromiss für feines Gravieren, und die Schnittangaben von Longer mit 30 mm / 35 mm kommen ohne Zahl der Durchgänge. Es ist eine brandneue Maschine: Absaugleistung und Haltbarkeit des Gehäuses wurden nicht unabhängig getestet."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Luftpumpe im Lieferumfang",
+      "body": "Die einzige Ray7S-Version, die mit der Air-Assist-Pumpe geliefert wird, bereit zum Schneiden von dickem Material."
+    },
+    {
+      "title": "30 mm Lindenholz, 35 mm schwarzes Acryl",
+      "body": "Die maximalen Schnitte, die Longer für den Ray7S zeigt, in mehreren Durchgängen; Schnitte in einem Durchgang erreichen nach unserer Schätzung etwa 10–15 mm Lindenholz."
+    },
+    {
+      "title": "Halber Preis des xTool S1 40W",
+      "body": "849,99 $ im Oktober 2026, gegenüber etwa 1.699 $ für den geschlossenen 40W von xTool."
+    }
+  ]
+}

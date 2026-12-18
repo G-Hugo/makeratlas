@@ -1,0 +1,70 @@
+{
+  "tagline": "Kompakter Diodenlaser mit festem Fokus: einfacher Desktop-Gravierer für kleine Projekte",
+  "tldr": "Der kompakte Diodengravierer Ray5 20W von Longer: Prüfen Sie, dass Sie die 20-W-Variante kaufen und nicht die Angebote des Ray5 mit 5 W, 10 W oder 40 W.",
+  "mainObjective": "Kompakter Desktop-Gravierer für kleine Geschenke aus Holz & Leder",
+  "primaryUse": "Kompaktes Desktop-Gravieren kleiner Gegenstände aus Holz, Leder und Schiefer mit minimalem Einrichtungsaufwand.",
+  "beginnerNotes": "Ziehen Sie den Ray5 in Betracht, wenn der Platz knapp ist und Sie nur kleine Gegenstände wie Untersetzer und Schlüsselanhänger gravieren. Als erster Hauptlaser bieten Ortur LM3 oder Sculpfun S30 Ultra meist das bessere Preis-Leistungs-Verhältnis auf lange Sicht.",
+  "proTips": "Nutzen Sie eine Erhöhung oder Drehachse für Trinkbecher, falls Ihr Modell sie unterstützt. LightBurn verbessert den Workflow gegenüber der mitgelieferten App. Halten Sie Ihre Erwartungen beim Schneiden niedrig: Dies ist zuerst ein Gravierer.",
+  "bestFor": [
+    "Desktop-Gravur",
+    "Kleine Gegenstände",
+    "Einfache Einrichtung",
+    "Zweitmaschine"
+  ],
+  "pros": [
+    "Touchscreen und fester Fokus vereinfachen die ersten Aufträge",
+    "Kompakte Stellfläche für den Schreibtisch",
+    "Offline-Betrieb mit SD-Karte",
+    "Günstige 20-W-Option für leichte Arbeiten",
+    "Gut als Zweitmaschine für kleine Gravuren"
+  ],
+  "cons": [
+    "Weniger steifer Rahmen als Sculpfun/Ortur bei ähnlichen Preisen",
+    "Nicht konkurrenzfähig für Käufer mit Schwerpunkt auf dem Schneiden",
+    "Kleinere Community als Ortur/xTool",
+    "Der feste Fokus schränkt die Flexibilität bei unebenen Gegenständen ein",
+    "Begrenzte Ausbaumöglichkeiten im Vergleich zu modularen Konkurrenten"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Dünnes Lindenholz 2–5 mm",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Große Produktion",
+      "Metall ohne Spray",
+      "Transparentes Acryl"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~7–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "20-W-Variante: andere Wattzahlen sind separate Angebote von Longer"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray5 20W Lasergravierer: Longer"
+    },
+    {
+      "alt": "Longer Ray5 20W Lasergravierer: Longer"
+    }
+  ]
+}

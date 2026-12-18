@@ -1,0 +1,99 @@
+{
+  "tagline": "Günstiger Acmer mit offenem Rahmen: große Arbeitsfläche zum kleinen Preis",
+  "tldr": "Der Acmer P1 10W ist ein erschwinglicher Gravierer mit offenem Rahmen in der 400-mm-Klasse, zum Lernen und für leichte Geschenke. Verarbeitung und Support liegen im Budget-Bereich: ein gutes Preis-Leistungs-Verhältnis, wenn Sie bereit sind, selbst nachzujustieren.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und leichtes Gewerbe, mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · Acmer P1",
+  "beginnerNotes": "Dieses Profil ist die 10-W-Variante des Acmer P1. Lesen Sie oben den Kurz-gesagt-Abschnitt und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Fahren Sie zuerst Materialtestraster mit Gravurgeschwindigkeiten. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie auf dieser Seite das Profil mit mehr Watt und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Schwerpunkt Gravur",
+    "Geschenke aus Leder & Holz",
+    "Einstieg in die Reihe",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Die eigene 10-W-Voreinstellung von Acmer graviert Holz mit 4.800 mm/min (55 % Leistung): Fotos, Logos und Leder brauchen nicht mehr Leistung",
+    "Feinster Spot der P1-Reihe (~0,07 mm), der kleine Schrift und Fotopunkte scharf hält",
+    "Günstigster Einstieg in den P1-Rahmen von 400 × 400 mm: 259–329 $, rund 70 $ unter dem P1 mit mehr Watt"
+  ],
+  "cons": [
+    "Das Schneiden ist langsam: Die 10-W-Tabelle von Acmer nennt für 6 mm Platte nur 150 mm/min, und 3 mm Lindenholz braucht in unserem Benchmark ~9–15 min für ein Quadrat von 10 × 10 cm",
+    "Schwarzes Acryl ist ab ~4 mm nicht mehr praxistauglich (70 mm/min laut Einstellungen von Acmer)",
+    "Neugeräte sind knapp: Im Oktober 2026 führte der Shop von Acmer den P1 10W nur generalüberholt (229 $)"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier"
+    ],
+    "cut": [
+      "Lindenholz (dünn, mehrere Durchgänge)",
+      "Papier & Karton",
+      "Stoff"
+    ],
+    "cannot": [
+      "Zuverlässigkeit für den Produktionsbetrieb",
+      "Dicke Schnitte",
+      "Metall"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Acmer P1 10W schneiden?",
+      "answer": "Die 10-W-Parametertabelle von Acmer nennt 2 mm Platte mit 360 mm/min, 6 mm mit 150 mm/min und 7,5 mm mit 120 mm/min, jeweils bei voller Leistung, dazu schwarzes Acryl mit 150 mm/min (2 mm) und 70 mm/min (4 mm). Die Tabelle gibt keine Zahl der Durchgänge an. In der Praxis sind 3–4 mm Lindenholz komfortabel, und alles über 6 mm ist ein langsamer Auftrag mit mehreren Durchgängen und Air Assist."
+    },
+    {
+      "question": "Ist der P1 10W schnell genug für Fotogravuren?",
+      "answer": "Für Geschenke und kleine Serien ja. In unserem Benchmark braucht ein gefülltes Foto von 10 × 10 cm auf Birkensperrholz ~18–28 min, gegenüber ~12–18 min beim P1 20W. Die Holz-Voreinstellung von Acmer für dieses Modul beträgt 4.800 mm/min bei 55 % Leistung, sodass Sie bei Gravurarbeiten selten vom Laser ausgebremst werden."
+    },
+    {
+      "question": "P1 10W oder P1 20W: welchen sollte ich kaufen?",
+      "answer": "Nehmen Sie den 10W, wenn Sie hauptsächlich gravieren (Fotos, Leder, Schiefer, Schilder) und nur gelegentlich Karton oder 2–3 mm Holz schneiden: Er kostet rund 70 $ weniger (259–329 $ gegenüber 329–399 $). Nehmen Sie den 20W, wenn geschnittene Teile zu dem gehören, was Sie verkaufen. Acmer verkauft das 20-W-Modul auch einzeln (309 $ im Oktober 2026), aber ein späteres Upgrade kostet mehr als der direkte Kauf des 20W."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Acmer P1 10W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P1 10W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P1 10W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P1 10W Lasergravierer: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Acmer P1 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Verzichten Sie darauf, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten: Siehe den 20W in der Reihe. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Feiner Spot für Detailarbeit",
+      "body": "~0,07 mm Spot beim 10-W-Modul (gegenüber ~0,08 mm beim 20W): Kleine Schriften und Foto-Dithering bleiben auf Leder und Hartholz scharf."
+    },
+    {
+      "title": "Niedrigster Einstiegspreis beim P1-Rahmen",
+      "body": "259–329 $ für denselben Rahmen von 400 × 400 mm wie beim 20W, rund 70 $ weniger. Ein generalüberholtes Gerät kostete im Oktober 2026 im Shop von Acmer 229 $."
+    },
+    {
+      "title": "Spielraum für ein späteres Upgrade",
+      "body": "Acmer verkauft ein 20-W-Modul für den P1 (309 $ im Oktober 2026), sodass der Rahmen bleiben kann, wenn das Schneiden zur Hauptaufgabe wird."
+    }
+  ]
+}

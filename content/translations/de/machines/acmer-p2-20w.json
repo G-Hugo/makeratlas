@@ -1,0 +1,96 @@
+{
+  "tagline": "Acmer P2 der mittleren Klasse: 20 W mit offenem Rahmen und Zubehörpaketen",
+  "tldr": "Der Acmer P2 20W liegt im Sortiment von Acmer zwischen P1 und P3: 20 W mit offenem Rahmen und optionalen Paketen mit Gehäuse und Kamera. Ein gutes Preis-Leistungs-Verhältnis, wenn Sie das vollständige Gehäuse des P3 nicht brauchen.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · Acmer P2",
+  "beginnerNotes": "Dieses Profil ist die 20-W-Variante des Acmer P2. Lesen Sie oben den Kurz-gesagt-Abschnitt und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Nutzen Sie Air Assist zum Schneiden und eine niedrigere Scangeschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mittlerer Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Spitzenvariante, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gravieren & Schneiden gemischt",
+    "Nebengewerbe als Hobby",
+    "Schilder & Boxen",
+    "Geschenke in kleinen Serien"
+  ],
+  "pros": [
+    "Die P2-20W-Tabelle von Acmer schneidet 8 mm Sperrholz in einem Durchgang mit 200 mm/min und 4 mm mit 300 mm/min",
+    "Niedrigster Preis beim P2-Rahmen: Basic-Paket für 539 $ im Shop von Acmer (Dezember 2026)",
+    "Pakete mit Gehäuse, Kamera und Erweiterung (653–1.250 $) erlauben es, einfach zu starten und später Teile zu ergänzen"
+  ],
+  "cons": [
+    "10–12 mm Sperrholz braucht 2 Durchgänge, wo der 33W es in einem schafft: Vergleichen Sie beide, wenn dickes Material geplant ist",
+    "Schwarzes Acryl wird schnell langsam: 4 mm mit 100 mm/min, 6 mm in 3 Durchgängen, 10 mm in 5",
+    "Die Voreinstellung für Lindenholzgravur beträgt 10.000 mm/min: Lange Fotoaufträge dauern ~16–25 min für unseren Test von 10 × 10 cm"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl (dunkel)"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)"
+    ],
+    "cannot": [
+      "Gehäuse der Laserklasse 1 ohne Paket",
+      "Metallmarkierung mit Faserlaser"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Acmer P2 20W schneiden?",
+      "answer": "Die P2-20W-Schneidtabelle von Acmer nennt Sperrholz mit 300 mm/min bei 4 mm und 200 mm/min bei 6 und 8 mm, jeweils in einem Durchgang; 10 und 12 mm brauchen 2 Durchgänge. Mit um 2 mm abgesenktem Fokus nennt sie 15 mm Paulownia in einem Durchgang mit 150 mm/min. Schwarzes Acryl: 4 mm in einem Durchgang mit 100 mm/min, 6 mm in 3 Durchgängen."
+    },
+    {
+      "question": "Welches P2-20W-Paket sollte ich wählen?",
+      "answer": "US-Preise von Acmer im Dezember 2026: Basic 539 $, Camera 653 $, Enclosure 687 $, Extension 791 $, All in One 1.250 $. Das Enclosure-Paket sollten Sie sich ansehen, wenn Sie in einem Wohnraum arbeiten, da der P2 einen offenen Rahmen hat. Das Camera-Paket hilft vor allem beim Platzieren von Motiven auf vorhandenen Objekten."
+    },
+    {
+      "question": "P2 20W oder P2 33W: was ist der bessere Kauf?",
+      "answer": "Die Basic-Pakete liegen nur 50 $ auseinander (539 $ gegenüber 589 $ im Dezember 2026). Der 20W reicht, wenn Ihr Schneiden meist bei höchstens 8 mm Sperrholz bleibt. Wählen Sie den 33W, wenn Sie 10–12 mm dickes Material schneiden oder kürzere Schneidzeiten wünschen: Acmer nennt beim 33W 4 mm Sperrholz mit 500 mm/min, gegenüber 300 mm/min hier. Das spätere Nachkaufen des 33-W-Moduls kostet 499 $, entscheiden Sie also vorher."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~16–25 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~8–14 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Acmer-Shop, Dez. 2026, ohne LightBurn: 539 $ Basic Pack, 653 $ Camera Pack, 687 $ Enclosure Pack, 791 $ Extension Pack, 1.250 $ All In One Pack (484 $ bis 1.195 $ im Oktober)"
+  },
+  "images": [
+    {
+      "alt": "Acmer P2 20W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P2 20W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P2 20W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P2 20W Lasergravierer: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Acmer P2 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Upgrade-Weg zum 33W, wenn das Schneiden überhandnimmt. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder bei schwerer Produktion in dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "8 mm Sperrholz in einem Durchgang",
+      "body": "Die P2-20W-Tabelle von Acmer nennt 4, 6 und 8 mm Sperrholz als Schnitte in einem Durchgang (300 und 200 mm/min), genug für die meisten Schilder und Boxen."
+    },
+    {
+      "title": "Pakete, in die Sie hineinwachsen können",
+      "body": "Starten Sie mit dem Basic-Paket für 539 $ und ergänzen Sie später Gehäuse, LightBurn-Kamera oder L80-Erweiterungssatz (Preise im Shop von Acmer, Dezember 2026)."
+    }
+  ]
+}

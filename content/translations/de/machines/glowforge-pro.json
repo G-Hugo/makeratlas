@@ -1,0 +1,78 @@
+{
+  "tagline": "CO₂-Laser mit Passthrough für Bastler: Komfort auf Premium-Niveau mit Abo-Kosten",
+  "tldr": "Der Glowforge Pro ergänzt einen Passthrough-Schlitz für lange Materialien und bietet gegenüber dem Aura eine stärkere CO₂-Leistung. Weiterhin cloudabhängig mit Abo-Druck. Am besten für gestaltungsorientierte Bastler, die LightBurn nicht anfassen wollen: nichts für kostenbewusste Maker.",
+  "mainObjective": "CO₂-Basteln mit Passthrough für lange Materialien und Software ohne Konfiguration",
+  "primaryUse": "Premium-CO₂-Laser mit Gehäuse für Bastler, die lange dünne Materialien gravieren und schneiden, mit minimalem technischem Aufwand.",
+  "beginnerNotes": "Dieses Profil behandelt den Glowforge Pro. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Rechnen Sie das Abo über 3 Jahre in die Gesamtkosten ein. Der Passthrough-Schlitz glänzt bei langen dünnen Schildern: nicht für dickes industrielles Schneiden.",
+  "bestFor": [
+    "Lange Materialien",
+    "Bastler",
+    "Schulen",
+    "Gestaltungsorientierte Nutzer"
+  ],
+  "pros": [
+    "Stark bei Acryl und Holz im Vergleich zu Dioden in derselben Preisklasse",
+    "Das integrierte Gehäuse hält Strahl und alltäglichen Rauch besser zurück als offene Dioden",
+    "Software im Profil angegeben: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial"
+  ],
+  "cons": [
+    "Eine Entlüftung nach draußen ist bei regelmäßigem Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer und Austauschkosten der Röhre gehören zum echten Budget für den Besitz"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl",
+      "Papier",
+      "Stoff",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Holz bis ~12 mm",
+      "Acryl bis ~12 mm",
+      "Leder",
+      "Papier"
+    ],
+    "cannot": [
+      "Markieren von blankem Metall",
+      "Fortgeschrittene Offline-Workflows ohne Abo",
+      "Bestes Preis-Leistungs-Verhältnis pro Watt gegenüber dem xTool P2",
+      "Durchsatz einer großformatigen Schilderwerkstatt"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~5–8 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Acryl ausschneiden",
+        "time": "~2–4 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "Glowforge Pro Lasergravierer: Glowforge"
+    },
+    {
+      "alt": "Glowforge Pro Lasergravierer: Glowforge"
+    },
+    {
+      "alt": "Glowforge Pro Lasergravierer: Glowforge"
+    },
+    {
+      "alt": "Glowforge Pro Lasergravierer: Glowforge"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Glowforge Pro ist für Acryl-Beschilderung, dickes Holz und die Produktion in der Werkstatt gebaut, sobald die Abluft geklärt ist. 45 W bringen Reserven bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Meiden Sie ihn ohne Abluftleitung, für nur gelegentliche Geschenke oder wenn das Budget Röhrenwechsel, Strom und Stellfläche ignoriert. Blankes Metall ohne IR-Zubehör bleibt außerhalb seiner Möglichkeiten."
+  }
+}

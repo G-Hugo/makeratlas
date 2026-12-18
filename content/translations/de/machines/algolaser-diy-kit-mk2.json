@@ -1,0 +1,63 @@
+{
+  "tagline": "AlgoLaser DIY Kit MK2: modulare Diodenplattform mit Gehäuse",
+  "tldr": "Das AlgoLaser DIY Kit MK2 ist die modulare Set-Reihe der zweiten Generation: Die Leistung wählen Sie beim Kauf, das Design ist weitgehend geschlossen, beliebt bei Makern, die lieber bauen und aufrüsten als einen festen Rahmen zu nehmen.",
+  "mainObjective": "Modularer AlgoLaser für Maker, die die Flexibilität eines Sets wünschen",
+  "primaryUse": "Modulares Gravieren und Schneiden mit Diode.",
+  "beginnerNotes": "Stimmen Sie die Wattzahl des Moduls auf Ihre Auftragsliste ab, bevor Sie das Set kaufen.",
+  "proTips": "Die geschlossene 10-W-Variante des MK2 ist der gängige Einstieg: Siehe die Seiten der Leistungsvarianten.",
+  "bestFor": [
+    "DIY-Bastler",
+    "Upgrade-Wege",
+    "Geschlossene Diode mit kleinem Budget"
+  ],
+  "pros": [
+    "Modulares AlgoLaser-Ökosystem",
+    "Optionen mit Gehäuse",
+    "Aktive Community"
+  ],
+  "cons": [
+    "Montagezeit",
+    "Verwirrung bei Varianten und Modulen",
+    "Der Alpha MK2 konkurriert innerhalb derselben Marke"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl (dunkel)"
+    ],
+    "cut": [
+      "3–6 mm Holz (je nach Leistung)"
+    ],
+    "cannot": [
+      "Schneiden von Metall",
+      "Transparentes Acryl mit CO₂"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "AlgoLaser DIY Kit MK2 10W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser DIY Kit MK2 10W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser DIY Kit MK2 10W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser DIY Kit MK2 10W Lasergravierer: AlgoLaser"
+    }
+  ]
+}

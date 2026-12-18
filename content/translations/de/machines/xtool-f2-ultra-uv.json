@@ -1,0 +1,107 @@
+{
+  "tagline": "UV-Galvo mit Gehäuse, 5 W und 355 nm, für Glas, Kristall und Kunststoffe, mit 3D-Innengravur und zwei 48-MP-Kameras",
+  "tldr": "Der F2 Ultra UV ist die UV-Version des F2 Ultra von xTool: eine einzelne 5-W-UV-Quelle mit 355 nm auf einem Galvo, im selben geschlossenen Gehäuse, mit einem Feld von 200 × 200 mm und zwei 48-MP-Kameras. Die kalte Bearbeitung markiert Glas, Kristall, Kunststoffe, Keramik und hitzeempfindliche Materialien ohne verbrannte Kanten, und eine zweite Linse graviert 3D-Bilder im Inneren von Kristallblöcken bis 70 × 70 mm. Für tiefe Gravuren ist er langsam und nicht zum Schneiden gebaut. Nicht zu verwechseln mit dem F2 Ultra, der einen 60-W-MOPA-Faserlaser mit einer 40-W-Diode kombiniert.",
+  "mainObjective": "Feines, brandfreies Markieren von Glas, Kristall und Kunststoffen sowie 3D-Innengravur für ein kleines Unternehmen",
+  "primaryUse": "UV-Galvo mit Gehäuse für Glas, Kristall, Kunststoffe und 3D-Innengravur",
+  "beginnerNotes": "Dieses Profil behandelt den F2 Ultra UV, eine reine UV-Maschine. Wenn Sie hauptsächlich Metall markieren, ist der F2 Ultra (MOPA-Faserlaser + Diode) zu ähnlichem Preis der bessere Kauf. Wählen Sie die UV-Version für Glas, Kristall, Kunststoffe und feine Detailarbeit.",
+  "proTips": "Wechseln Sie für Kristallblöcke auf die Linse für Innengravur und nutzen Sie die Erhöhung, damit der Block auf der richtigen Höhe sitzt. Führen Sie getrennte Materialvoreinstellungen für das Markieren der Glasoberfläche und für die Innengravur. Bei Serien flacher Teile spart das Förderband-Bundle Zeit beim Neupositionieren.",
+  "bestFor": [
+    "Geschenke aus Glas und Kristall",
+    "3D-Innengravur",
+    "Kunststoffe und Elektronik",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "Kalte Bearbeitung mit 355 nm: saubere Markierungen auf Glas, Kunststoffen und hitzeempfindlichen Materialien ohne verbrannte Kanten",
+    "3D-Innengravur in Kristallblöcken bis 70 × 70 mm, mit einer zweiten Linse und KI-Umwandlung von Fotos in 3D in xTool Studio",
+    "Feld von 200 × 200 mm und zwei 48-MP-Kameras zum Platzieren von Serien, in einem geschlossenen Gehäuse"
+  ],
+  "cons": [
+    "Langsam bei tiefer Arbeit: Ein Tester brauchte etwa 6 Stunden und 256 Durchgänge für eine flache Messingmünze",
+    "4.299 $ für eine einzelne UV-Quelle, während der F2 Ultra MOPA dasselbe kostet",
+    "Nur xTool Studio, kein LightBurn; ein Tester fand keinen echten Autofokus und keinen Ethernet-Anschluss"
+  ],
+  "materials": {
+    "engrave": [
+      "Glas und Kristall (Oberfläche und 3D im Inneren)",
+      "Kunststoffe (ABS, PE, PP, PET, EVA)",
+      "Acryl",
+      "Keramik",
+      "Silikon",
+      "Holz, Leder und beschichtetes Metall"
+    ],
+    "cut": [
+      "Dünne Kunststoffe, Folien und Papier (xTool nennt keine Dicke)"
+    ],
+    "cannot": [
+      "Schneiden von Metall",
+      "Tiefes Gravieren in Metall oder Holz",
+      "Schneiden von Holz oder Acryl in der Produktion",
+      "Objekte breiter als 200 mm"
+    ]
+  },
+  "faq": [
+    {
+      "question": "F2 Ultra UV oder F2 Ultra: welcher?",
+      "answer": "Sie teilen sich das Gehäuse, aber nicht den Laser. Der F2 Ultra kombiniert einen 60-W-MOPA-Faserlaser mit einer 40-W-Diode zum Markieren von Metall sowie für Farbe auf Edelstahl und Holz. Der F2 Ultra UV hat eine einzelne 5-W-UV-Quelle mit 355 nm für Glas, Kristall, Kunststoffe und 3D-Innengravur. Beide beginnen im Shop von xTool (Oktober 2026) bei 4.299 $: Wählen Sie nach dem Material."
+    },
+    {
+      "question": "Kann der F2 Ultra UV im Inneren von Kristall gravieren?",
+      "answer": "Ja. Eine zweite, umschaltbare Linse fokussiert den Strahl im Inneren des Blocks, und xTool nennt eine Innengravurzone von 70 × 70 mm. xTool Studio kann dafür ein Foto oder einen Text in ein 3D-Modell umwandeln. Ein Praxistest fand dies das herausragende Merkmal der Maschine."
+    },
+    {
+      "question": "Kann er Materialien schneiden?",
+      "answer": "Nur dünne. xTool nennt Schneiden für Holz, Acryl, Glas und Kunststoffe, ohne Dicken anzugeben, und Tester beschreiben ihn als Markiermaschine, nicht als Schneidlaser. Zum Schneiden von Acryl oder Holz ist ein CO₂-Laser deutlich schneller."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Feine Markierung auf einer Glasplatte",
+        "time": "~8–15 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller xTool-Shop, Okt. 2026: 4.299 $ einzeln, 4.749 $ mit Förderband, 5.959 $ Deluxe-Bundle mit Drehachse und Luftreiniger"
+  },
+  "images": [
+    {
+      "alt": "xTool F2 Ultra UV Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F2 Ultra UV mit einem Anwender, der einen gravierten Kristallblock hält: xTool"
+    },
+    {
+      "alt": "xTool F2 Ultra UV 3D-Innengravur aus einem 2D-Bild: xTool"
+    },
+    {
+      "alt": "xTool F2 Ultra UV Linsen für Oberflächen- und Innengravur: xTool"
+    },
+    {
+      "alt": "xTool F2 Ultra UV gravierte Muster aus Kristall, Glas und Schmuck: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der F2 Ultra UV ist für Unternehmen gebaut, die Glaswaren, Kristallpreise, Kunststoffteile und Elektronik personalisieren: Kalte UV-Markierungen bleiben auf Materialien sauber, die unter Dioden- und Faserlasern verbrennen oder schmelzen, und die Innengravur eröffnet eine Produktlinie, die andere Desktop-Laser nicht bieten können. Gehäuse, Kameras und geführte Software von xTool halten den Betrieb einfach.",
+    "limitations": "Mit 5 W ist er für tiefe Gravuren langsam und schneidet nur dünne Materialien. Er kostet so viel wie der F2 Ultra MOPA, der das bessere Werkzeug für Metall ist. Die Software beschränkt sich auf xTool Studio, und ein Praxistest bemerkte keinen echten Autofokus und keinen Ethernet-Anschluss."
+  },
+  "standoutFeatures": [
+    {
+      "title": "3D-Innengravur",
+      "body": "Eine umschaltbare Linse graviert 3D-Bilder im Inneren von Kristallblöcken bis 70 × 70 mm, aus Fotos oder Text, die in xTool Studio umgewandelt werden."
+    },
+    {
+      "title": "Kaltes Markieren mit 355 nm",
+      "body": "Der UV-Strahl markiert Glas, Kunststoffe und hitzeempfindliche Materialien mit sehr wenig Hitze, sodass die Kanten ohne Vorbeschichtung oder Polieren sauber bleiben."
+    },
+    {
+      "title": "Zwei 48-MP-Kameras",
+      "body": "Zwei Kameras platzieren Designs auf kleinen Teilen und Serien über das Feld von 200 × 200 mm."
+    }
+  ]
+}

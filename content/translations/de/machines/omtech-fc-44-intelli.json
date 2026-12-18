@@ -1,0 +1,64 @@
+{
+  "tagline": "Kompakter OMTech-Intelli-Faserlaser: Schneid- und Markierplattform mittlerer Größe",
+  "tldr": "Der OMTech FC-44 Intelli ist ein kleineres Faserlasersystem als der FC-105 für Betriebe, die Metallbearbeitung ohne den vollen Platzbedarf einer Industrieanlage brauchen. Dennoch eine Maschine für Gewerbe: kein Ersatz für Diodenlaser oder Faserlaser-Galvo-Markierer für den Tisch.",
+  "mainObjective": "Faserlaser mittleren Formats für kleine, auf Metall ausgerichtete Unternehmen",
+  "primaryUse": "Faserlasersystem mittlerer Größe zum Metallschneiden und für die Produktionsmarkierung.",
+  "beginnerNotes": "Dieses Profil behandelt den OMTech FC-44 Intelli. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Abfallmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Kleine Metallwerkstatt",
+    "Einstieg ins Faserlaser-Schneiden",
+    "OMTech-Ökosystem"
+  ],
+  "pros": [
+    "Der Faserlaser schneidet Blech: Er schneidet kein Holz und kein Acryl",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Abfallmaterial",
+    "Arbeitsfläche 1300 × 1300 mm (4 × 4 ft): Klären Sie Stellfläche, 3-Phasen-Strom und Beladung vor der Bestellung"
+  ],
+  "cons": [
+    "Schneidet kein Holz, Leder oder Acryl: nur Blechschneiden",
+    "Rauchabsaugung bleibt wichtig bei beschichteten Metallen und Markiersprays"
+  ],
+  "materials": {
+    "engrave": [
+      "Metall"
+    ],
+    "cut": [
+      "Blech (dünn)"
+    ],
+    "cannot": [
+      "Holzwerkstatt",
+      "Nur Hobby-Geschenke"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Okt. 2026: gelistet mit 56.999 $ (auf Anfrage; 1,5 bis 3 kW IPG-Quelle)"
+  },
+  "images": [
+    {
+      "alt": "OMTech FC-44 Intelli Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech FC-44 Intelli Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech FC-44 Intelli Lasergravierer: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der OMTech FC-44 Intelli ist ein industrieller Faserlaser-Schneider (IPG-Quelle mit 1,5–3 kW, Arbeitsfläche 1300 × 1300 mm) für Teile aus Stahl, Edelstahl und Aluminium. Er eignet sich für Metallbaubetriebe, die das Blechschneiden selbst übernehmen statt auslagern wollen.",
+    "limitations": "Nicht geeignet zum Gravieren, für Holz, Leder oder Acryl, und auch nicht ohne 3-Phasen-Strom mit 380 V, Schneidgas und Stellfläche für eine Maschine von mehreren Tonnen. Die Preise gelten auf Anfrage, und die Installation ist ein eigenes Projekt."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "tagline": "Sculpfun-S30-Pro-Max-Reihe: 20-W-Flaggschiff vor dem Ultra",
+  "tldr": "Sammelseite für den Sculpfun S30 Pro Max. Die Katalogdaten finden Sie bei der 20-W-Variante.",
+  "mainObjective": "Übersicht der Varianten des S30 Pro Max",
+  "primaryUse": "Familienübersicht für den Sculpfun S30 Pro Max (Katalogstufe 20 W).",
+  "beginnerNotes": "Betrachten Sie dies als Seite einer älteren Familie. Wenn Sie neu kaufen, beginnen Sie mit den Profilen des S30 Ultra, es sei denn, Sie haben ein starkes Angebot für Restbestände des Pro Max gefunden.",
+  "proTips": "Gebrauchte Pro Max können ein sehr gutes Angebot sein: Prüfen Sie bei Erhalt die Riemenspannung, die Sauberkeit der Linse und die tatsächliche optische Leistung.",
+  "bestFor": [
+    "Sculpfun-Käufer"
+  ],
+  "pros": [
+    "Der S30 Pro Max war Sculpfuns auf das Schneiden ausgerichtete Reihe vor der Ultra-Generation",
+    "Die 20-W-Stufe bleibt ein Referenzpunkt für Käufer auf dem Gebrauchtmarkt",
+    "Viele Rezepte aus der großen Community gelten weiterhin für zahlreiche Open-Frame-Aufbauten"
+  ],
+  "cons": [
+    "Übersichtsseite: Öffnen Sie die 20-W-Variante für aktuelle Vorteile, Nachteile und Benchmarks",
+    "Neue Käufer sollten zuerst die Verfügbarkeit des S30 Ultra 22W/33W prüfen",
+    "Sicherheit und Abluft beim offenen Rahmen liegen weiterhin bei Ihnen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer"
+    ],
+    "cut": [
+      "Lindenholz und dünnes Material (20-W-Stufe)"
+    ],
+    "cannot": [
+      "Alle Grenzen finden Sie auf der Seite der 20-W-Stufe",
+      "Acrylproduktion mit transparentem Acryl",
+      "Für Neukäufer in vielen Regionen vom S30 Ultra abgelöst"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Okt. 2026: 480 bis 979 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S30 Pro Max Lasergravierer: Sculpfun"
+    }
+  ]
+}

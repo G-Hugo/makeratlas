@@ -1,0 +1,61 @@
+{
+  "tagline": "Tragbarer Infrarot-LaserPecker zum Markieren von Metall und Kunststoff",
+  "tldr": "Der LaserPecker LP3 konzentriert sich auf Infrarot-Markierung von Metall und technischen Kunststoffen in tragbarer Bauform. Anders als LP4/LP5: Bevorzugen Sie ihn, wenn Ihre Arbeit aus Metallanhängern und Kunststoff besteht, nicht aus dem Schneiden großer Holzteile.",
+  "mainObjective": "Tragbare IR-Markierung zum Personalisieren von Metall und Kunststoff",
+  "primaryUse": "Tragbare Infrarot-Markierung für Gegenstände aus Metall und Kunststoff.",
+  "beginnerNotes": "Dieses Profil behandelt den LaserPecker LP3. Lesen Sie vor dem Kauf das „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Abfallmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeaussagen.",
+  "bestFor": [
+    "Metallmarkierung",
+    "Kunststoff",
+    "Tragbar",
+    "Arbeiten im Schmuckformat"
+  ],
+  "pros": [
+    "Gepulstes Infrarot mit 1064 nm: markiert blankes Metall und Kunststoffe, an die blaue Dioden nicht herankommen",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow vor der Produktion an Abfallmaterial"
+  ],
+  "cons": [
+    "Transparentes Gussacryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Wattzahl im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Kunststoffe",
+      "Einige Metalle",
+      "Lackierte Metalle"
+    ],
+    "cut": [],
+    "cannot": [
+      "Schneiden großer Holzteile",
+      "Produktion in der Werkstatt",
+      "CO₂-Acrylarbeiten"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "LaserPecker LP3 Lasergravierer: LaserPecker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der LaserPecker LP3 (1 W gepulstes IR mit 1064 nm) ist ein tragbarer Markierer für Metallanhänger, Werkzeuge und Kunststoffe: feine Markierungen ohne Faserlaser-Arbeitstisch.",
+    "limitations": "Nur Markieren: Er schneidet weder Holz noch Acryl, und das Feld ist klein (115 × 80 mm oval). Kein Faserlaser für die Produktion."
+  }
+}

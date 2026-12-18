@@ -1,0 +1,71 @@
+{
+  "tagline": "AlgoLaser Delta: 22 W, optional mit Gehäuse, mit Delta-Kinematik",
+  "tldr": "Der AlgoLaser Delta 22W nutzt ein Bewegungssystem im Delta-Stil auf kompakter Grundfläche, mit optionalem Gehäuse. Eine Alternative zum kartesischen Alpha MK2: Prüfen Sie vor dem Kauf in der Community Zuverlässigkeit und Ersatzteile.",
+  "mainObjective": "22-W-AlgoLaser mit Gehäuse-Option für Maker, die Delta-Kinematik möchten",
+  "primaryUse": "Kompakter AlgoLaser mit 22 W zum Gravieren und für leichtes bis mittleres Schneiden.",
+  "beginnerNotes": "Dieses Profil behandelt den AlgoLaser Delta 22W. Lesen Sie vor dem Kauf den Kurz-gesagt-Abschnitt und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Fahren Sie zuerst Tests an Reststücken. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "AlgoLaser-Fans",
+    "Schneiden mit 22 W",
+    "Kompaktes Delta-Design",
+    "Gehäuse-Option"
+  ],
+  "pros": [
+    "Größte Schneidreserve der Reihe: in Benchmarks etwa 5 mm Material der Lindenholz-Klasse",
+    "22 W: der am stärksten aufs Schneiden ausgelegte Kopf der AlgoLaser-Delta-Reihe",
+    "Das integrierte Gehäuse hilft, den Strahl und den alltäglichen Rauch einzudämmen, im Vergleich zu Dioden mit offenem Rahmen"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dicke Produktionsschnitte sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Leistung in der Auflistung, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl (dunkel)"
+    ],
+    "cut": [
+      "5 mm Lindenholz",
+      "Dünnes Acryl"
+    ],
+    "cannot": [
+      "Leistung der Klasse des Alpha MK2 40W",
+      "Riesige Arbeitstische"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller AlgoLaser-Shop (US-Abverkauf), Okt. 2026: 499 $ bis 749 $ je nach Bundle (Option nur Maschine ausverkauft)"
+  },
+  "images": [
+    {
+      "alt": "AlgoLaser Delta 22W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser Delta 22W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser Delta 22W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "AlgoLaser Delta 22W Lasergravierer: AlgoLaser"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der AlgoLaser Delta 22W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Extrem feine Fotoarbeiten können auf einer Variante mit Gravur-Schwerpunkt besser aussehen."
+  }
+}

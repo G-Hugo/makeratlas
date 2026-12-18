@@ -1,0 +1,97 @@
+{
+  "tagline": "20W: Verbesserter TTS-Rahmen mit besserer Steifigkeit und festem Fokus",
+  "tldr": "Der TwoTrees TTS-55 Pro 20W ist die 20-W-Variante der TwoTrees-TTS-55-Pro-Reihe. Der TTS-55 Pro verbessert den Basis-TTS-55 mit steiferem Rahmen und einfacherem Fokus-Ablauf. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von kombinierten Watt-Angaben aus.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · TwoTrees TTS-55 Pro",
+  "beginnerNotes": "Dieses Profil beschreibt die 20-W-Variante des TwoTrees TTS-55 Pro. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Nutzen Sie Air Assist für Schnitte und eine niedrigere Scan-Geschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mäßiger Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Spitzenstufe, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gravieren und Schneiden gemischt",
+    "Hobby-Nebengewerbe",
+    "Schilder und Boxen",
+    "Geschenke in Kleinserien"
+  ],
+  "pros": [
+    "Lindenholz bis 8 mm in unserem Profil, auf einem kompakten Rahmen von 300 × 300 mm",
+    "Kürzeste Zeiten der TTS-55-Pro-Reihe in unserem Benchmark: ~12–18 min für ein Foto von 10 × 10 cm, ~6–10 min für ein Quadrat aus 3 mm Lindenholz",
+    "TwoTrees verkauft das passende 20-W-Modul für 359 $ (Oktober 2026), daher sind Ersatzteile verfügbar"
+  ],
+  "cons": [
+    "Der Rahmen erreicht in unserem Profil höchstens 220 mm/s, was den Gewinn bei großen Fotofüllungen begrenzt",
+    "Größter Spot der Reihe (~0,10 mm): nicht die erste Wahl für feine Porträts",
+    "Die Preisspanne ist groß (159–433 $), weil Angebote reine Module, Sets und Altbestand mischen: Prüfen Sie, was enthalten ist"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Papier"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Blankes Metall",
+      "Serienfertigung"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was schneidet der TTS-55 Pro 20W?",
+      "answer": "Unser Profil nennt Lindenholz bis 8 mm, mit mehreren Durchgängen nahe dieser Grenze, sowie Papier. Unser Benchmark schneidet ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in ~6–10 min bei 3–7 mm/s. TwoTrees veröffentlicht für diese Stufe keine Tabelle der Dicke pro Durchgang."
+    },
+    {
+      "question": "Warum schwankt die Preisspanne so stark?",
+      "answer": "Die Angebote dieser Stufe reichen von 159 $ bis 433 $, weil sie komplette Maschinen, das separate 20-W-Modul (359 $ im Shop von TwoTrees im Oktober 2026) und Restposten mischen. Prüfen Sie, dass Rahmen, Modul, Netzteil und Schutzabdeckung enthalten sind, bevor Sie Preise vergleichen."
+    },
+    {
+      "question": "Ist der 20W auf einem Rahmen von 300 mm die richtige Wahl?",
+      "answer": "Ja, wenn Sie eher kleine Teile (Anhänger, Untersetzer, kleine Boxen) schneiden, als große Fotos zu gravieren: Die Schneidzeit sinkt um etwa ein Drittel gegenüber dem 10W. Wenn Sie große Schilder brauchen, ist ein 20-W-Gerät der 400-mm-Klasse oder das Erweiterungsset von TwoTrees mit 600 × 600 mm (89 $) der bessere Weg."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Optisches 20-W-Modul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "TwoTrees TTS-55 Pro 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Pro 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Pro 20W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 Pro 20W Lasergravierer: TwoTrees"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der TwoTrees TTS-55 Pro 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Echtes Schneiden auf einem kompakten Rahmen",
+      "body": "Lindenholz bis 8 mm in unserem Profil und ~6–10 min für unser Testquadrat von 3 mm, auf einer Stellfläche von 300 × 300 mm."
+    },
+    {
+      "title": "Modul einzeln erhältlich",
+      "body": "TwoTrees führt das 20-W-Modul für den TTS-55 Pro für 359 $ (Oktober 2026), was Reparaturen unkompliziert macht."
+    }
+  ]
+}

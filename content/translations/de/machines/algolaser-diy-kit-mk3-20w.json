@@ -1,0 +1,119 @@
+{
+  "tagline": "Aufs Schneiden ausgelegtes 20-W-Modul des MK3 mit kostenloser Luftpumpe: 12 mm Holz in einem Durchgang angegeben",
+  "tldr": "Das DIY Kit MK3 20W ist die oberste Variante: der Rahmen von 400 × 400 mm, der AlgoOS-Touchscreen und der Fokusstab des MK3 mit einem größeren 20-W-Diodenmodul und enthaltener Luftpumpe. AlgoLaser gibt es für 12 mm Holz in einem Durchgang an, der einzige Schneidwert, den es für das MK3 veröffentlicht. Für 459 $ kostet es 150 $ mehr als das 15W. Es gibt noch keinen unabhängigen Test, der die Angabe bestätigt.",
+  "mainObjective": "Regelmäßiges Schneiden von Holz und schnelleres Gravieren auf einem günstigen Gerät mit offenem Rahmen",
+  "primaryUse": "20-W-Modul · AlgoLaser DIY Kit MK3",
+  "beginnerNotes": "Dieses Profil ist die 20-W-Variante des DIY Kit MK3. Vergleichen Sie sie mit dem 15W: Wählen Sie das 20W, wenn Sie jede Woche Holz schneiden, da die enthaltene Luftpumpe den tatsächlichen Preisabstand verringert. Wenn Sie überwiegend gravieren, bietet das 15W das bessere Preis-Leistungs-Verhältnis.",
+  "proTips": "Lassen Sie die Luftpumpe bei jedem Schnitt laufen und reinigen Sie das Linsenfenster oft: Bei dicken Schnitten verschmutzt es schnell. Betrachten Sie 12 mm als Bestfall bei weichem Holz; dichtes Sperrholz und Hartholz brauchen langsamere Geschwindigkeiten oder zusätzliche Durchgänge. Lüften Sie nach draußen oder ergänzen Sie den Luftreiniger, da sich beim Schneiden schnell Rauch aufbaut.",
+  "bestFor": [
+    "Schneiden von Holz",
+    "Schilder & ausgeschnittene Formen",
+    "Kleines Unternehmen mit knappem Budget",
+    "Garage oder Werkstatt"
+  ],
+  "pros": [
+    "AlgoLaser gibt das Modul für 12 mm Holz in einem einzigen Durchgang an",
+    "Luftpumpe auch bei der Variante nur mit Maschine enthalten",
+    "Schnellste Gravur der MK3-Reihe auf demselben Rahmen von 400 × 400 mm"
+  ],
+  "cons": [
+    "150 $ mehr als die mittlere Variante, und die Angabe von 12 mm ist ungeprüft",
+    "Mehr Rauch und Hitze: Eine Abluft nach draußen ist ein Muss, und das Gehäuse kostet 299 $ extra",
+    "Größeres Modul ohne veröffentlichte Spotgröße, daher ist die Leistung bei feinen Details unbekannt"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Dunkles Acryl",
+      "Papier & Karton",
+      "Beschichtetes und eloxiertes Metall"
+    ],
+    "cut": [
+      "Lindenholz & Sperrholz bis 12 mm (Angabe von AlgoLaser, ein Durchgang)",
+      "Dunkles Acryl (dünn)",
+      "Leder, Papier & Filz"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall (für das MK3 ist kein Infrarotmodul gelistet)",
+      "Betrieb im geschlossenen Raum ohne das optionale Gehäuse"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kann das DIY Kit MK3 20W wirklich 12 mm Holz in einem Durchgang schneiden?",
+      "answer": "Das ist die Angabe von AlgoLaser auf seinen Produktbildern, und kein unabhängiger Test hat sie bisher bestätigt. Solche Diodenwerte werden meist an weichem Holz mit Air Assist gemessen; Sperrholz und Hartholz dauern länger. In unserem Benchmark braucht ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 5–8 min."
+    },
+    {
+      "question": "Ist die Luftpumpe wirklich enthalten?",
+      "answer": "Ja: Im Shop von AlgoLaser ist die 20-W-Maschine im Oktober 2026 für 459 $ mit kostenloser Luftpumpe gelistet. Das Basic-Set für 659 $ ergänzt einen Wabentisch, die RR2-Rotationsrolle und ein Erhöhungsset."
+    },
+    {
+      "question": "20W MK3 oder Alpha MK2 20W?",
+      "answer": "Das MK3 20W ist günstiger (459 $ gegenüber 579 $ für die Maschine Alpha MK2 20W im Shop von AlgoLaser, Oktober 2026) und bringt einen eigenständigen Touchscreen mit. Der Alpha MK2 ist ein stabilerer, etablierterer Rahmen mit einem optionalen Infrarotmodul für Metall. Wählen Sie das MK3 zum günstigen Schneiden, den Alpha für eine langfristige Werkstattmaschine."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Drei Diodenmodule auf demselben MK3-Rahmen",
+    "description": "Das DIY Kit MK3 wird mit einem 8-W-, 15-W- oder 20-W-Diodenmodul auf demselben Rahmen von 400 × 400 mm und demselben Touchscreen verkauft. Die Leistung wählen Sie beim Kauf; die Module passen auf dieselbe Kopfhalterung, jeweils eines.",
+    "options": [
+      {
+        "label": "8-W-Diode"
+      },
+      {
+        "label": "15-W-Diode"
+      },
+      {
+        "label": "20-W-Diode"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~9–14 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–8 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller AlgoLaser-Shop, Okt. 2026: 459 $ Maschine mit kostenloser Luftpumpe, 659 $ Basic-Set (ergänzt Wabentisch, RR2-Rotationsrolle und Erhöhungsset)"
+  },
+  "images": [
+    {
+      "alt": "AlgoLaser DIY Kit MK3 20W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "Funktionsüberblick des AlgoLaser DIY Kit MK3: AlgoOS, Touchscreen und Rahmen: AlgoLaser"
+    },
+    {
+      "alt": "Eingebauter klappbarer Fokusstab des AlgoLaser DIY Kit MK3: AlgoLaser"
+    },
+    {
+      "alt": "AlgoOS-Touchscreen des AlgoLaser DIY Kit MK3: AlgoLaser"
+    },
+    {
+      "alt": "Inhalt des Basic-Sets des AlgoLaser DIY Kit MK3 20W: AlgoLaser"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 20W macht das MK3 zu einer günstigen Schneidmaschine: ein größeres Modul, eine Luftpumpe im Karton und die Angabe von AlgoLaser für 12 mm in einem Durchgang, auf einem Rahmen von 400 × 400 mm mit Offline-Touchscreen. Für 459 $ eignet es sich für Maker, die jede Woche Schilder und Formen schneiden.",
+    "limitations": "Die Schneidangabe ist ungeprüft, der Rahmen ist offen, und der Umgang mit Rauch wird bei dieser Leistung zu einem echten Kostenfaktor. Käufer, die überwiegend gravieren, zahlen 150 $ für Geschwindigkeit, die sie selten nutzen werden."
+  },
+  "standoutFeatures": [
+    {
+      "title": "12 mm in einem Durchgang, laut Angabe",
+      "body": "AlgoLaser gibt das 20-W-Modul für 12 mm Holz in einem einzigen Durchgang an, der einzige Schneidwert, den es für das MK3 veröffentlicht."
+    },
+    {
+      "title": "Luftpumpe enthalten",
+      "body": "Anders als die Varianten 8W und 15W nur mit Maschine wird das 20W mit einer Luftpumpe für sauberere Schnitte geliefert."
+    }
+  ]
+}

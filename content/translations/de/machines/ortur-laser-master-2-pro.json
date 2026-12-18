@@ -1,0 +1,66 @@
+{
+  "tagline": "Der klassische Ortur LM2 Pro: Altgerät mit offenem Rahmen (Gebrauchtmarkt)",
+  "tldr": "Der Ortur Laser Master 2 Pro ist ein eingestellter Ortur-Klassiker, der gebraucht noch zu finden ist. Gut zum Lernen, wenn er günstig ist; Neukäufer sollten stattdessen LM3, H10 oder H20 wählen.",
+  "mainObjective": "Günstiger Ortur vom Gebrauchtmarkt für einfache Gravuren",
+  "primaryUse": "Älterer Ortur mit offenem Rahmen für Hobby-Gravuren mit kleinem Budget.",
+  "beginnerNotes": "Dieses Profil behandelt den Ortur Laser Master 2 Pro. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Flashen Sie die Firmware sorgfältig: Viele LM2-Anleitungen sind noch online.",
+  "bestFor": [
+    "Gebraucht-Schnäppchen",
+    "Lernen",
+    "Ortur-Geschichtsfans"
+  ],
+  "pros": [
+    "10 W beim Ortur Laser Master 2 Pro: auf Gravur ausgelegt: Fotofüllungen und Leder bei mäßigen Geschwindigkeiten",
+    "Offener Rahmen: Planen Sie Laserschutzbrillen, Abluft und Arbeitsplatzregeln von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow an Abfallmaterial, bevor Sie in Produktion gehen"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie die optische Leistung im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier"
+    ],
+    "cut": [
+      "3 mm Lindenholz"
+    ],
+    "cannot": [
+      "Support des Herstellers für Neugeräte",
+      "Moderne Geschwindigkeit wie beim H20"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Ortur Laser Master 2 Pro Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master 2 Pro Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master 2 Pro Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master 2 Pro Lasergravierer: Ortur"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ortur Laser Master 2 Pro 10W passt zu Makern, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Ein vernünftiger Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 3 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

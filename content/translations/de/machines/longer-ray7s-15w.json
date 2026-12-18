@@ -1,0 +1,105 @@
+{
+  "tagline": "Der Ray7S mit gutem Preis-Leistungs-Verhältnis: ein 15-W-Diodenlaser in einem Gehäuse der Laserklasse 1, der fein graviert und 3 mm Holz schneidet",
+  "tldr": "Der Ray7S 15W kostet 429,99 $ für das Basic-Set im Shop von Longer (Dezember 2026). Im selben Gehäuse der Laserklasse 1 mit Klipper-Firmware und einem Arbeitstisch von 305 × 310 mm bleibt seine Diode mit 0,06 × 0,08 mm fein genug für Fotos und schneidet nach unserer Schätzung 3 mm Lindenholz in einem Durchgang. Er unterbietet den günstigsten xTool S1 mit Gehäuse um mehr als 600 $, mit kleinerem Arbeitstisch und noch ohne Tests.",
+  "mainObjective": "Gravieren mit Gehäuse und leichtes Schneiden von 3–5 mm Holz für die Werkstatt zu Hause",
+  "primaryUse": "15-W-Modul · Longer Ray7S",
+  "beginnerNotes": "Dieses Profil ist die 15-W-Version des Longer Ray7S. Sie eignet sich für Heimanwender, die einen geschlossenen Laser zum Gravieren mit gelegentlichen Schnitten in 3 mm Holz wollen: Anhänger, Untersetzer, kleine Boxen. Vergleichen Sie die anderen Ray7S-Versionen über die Schaltflächen oben, wenn Sie häufig dickeres Sperrholz schneiden wollen. Ergänzen Sie die optionale Luftpumpe, wenn Sie schneiden.",
+  "proTips": "Montieren Sie die optionale Luftpumpe vor den ersten Schnitten; in einem geschlossenen Gehäuse hilft sie auch, Rauch von der Linse fernzuhalten. Führen Sie die Abluft bei jedem Schneidvorgang aus dem Fenster. Lassen Sie den Deckel geschlossen, solange der Laser läuft: Die Laserklasse 1 gilt nur bei geschlossenem Deckel.",
+  "bestFor": [
+    "Geschlossene Werkstatt zu Hause",
+    "Anhänger & kleine Boxen",
+    "Preis-Leistung",
+    "Gemeinsam genutzte Räume"
+  ],
+  "pros": [
+    "Schneidet nach unserer Schätzung 3 mm Lindenholz in einem Durchgang und etwa 5 mm mit Air Assist, in einem Gehäuse der Laserklasse 1",
+    "Behält laut Longer einen feinen Spot von 0,06 × 0,08 mm, nah am Einstiegsmodul beim Gravieren",
+    "429,99 $ im Dezember 2026, mehr als 600 $ unter dem günstigsten xTool S1 mit Gehäuse"
+  ],
+  "cons": [
+    "Luftpumpe bei dieser Leistung nicht enthalten: Für saubere Schnitte brauchen Sie die optionale Pumpe",
+    "Der Arbeitstisch von 305 × 310 mm begrenzt größere Schilder und Platten",
+    "Noch keine unabhängigen Tests des Gehäuses und der Abluft des Ray7S"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Glas & Fliese (mit Vorsicht)",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "Lindenholz 3 mm in einem Durchgang, ~5 mm mit Luft (unsere Schätzung)",
+      "Sperrholz bis ~6 mm in mehreren Durchgängen",
+      "Leder, Filz & Karton"
+    ],
+    "cannot": [
+      "Platten größer als 305 × 310 mm",
+      "Transparentes Acryl",
+      "Markieren von blankem Metall",
+      "Produktion mit dickem Material"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Ray7S 15W schneiden?",
+      "answer": "Longer veröffentlicht keine Werte pro Version. Nach unserer Schätzung schneidet er 3 mm Lindenholz in einem Durchgang, etwa 5 mm mit Air Assist und 6 mm Sperrholz in mehreren Durchgängen."
+    },
+    {
+      "question": "Ray7S 15W oder Ray7S 20W?",
+      "answer": "Der 20W kostet 529,99 $ gegenüber 429,99 $ für das Basic-Set des 15W (Longer-Shop, Dezember 2026). Die 100 $ Aufpreis kaufen schnellere Schnitte in 5–8 mm Holz; zum Gravieren mit leichten Schnitten genügt der 15W und lässt Budget für die Luftpumpe."
+    },
+    {
+      "question": "Ray7S 15W oder Ray7 15W mit offenem Rahmen?",
+      "answer": "Der Ray7 15W mit offenem Rahmen kostet 299,99 $, also 130 $ weniger, mit einem größeren Arbeitstisch von 405 × 410 mm. Der Ray7S ergänzt das Gehäuse der Laserklasse 1 und die Klipper-Firmware: lohnend, wenn der Laser einen Raum mit Familie oder Haustieren teilt."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~16–24 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~11–18 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Dez. 2026: 429,99 $ Basic-Set (369,99 $ im Oktober)"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray7S 15W Lasergravierer mit Gehäuse der Laserklasse 1: Longer"
+    },
+    {
+      "alt": "Longer Ray7S von oben, mit dem Laserportal über einer gravierten Sperrholzplatte: Longer"
+    },
+    {
+      "alt": "Sicherheitsfunktionen der Laserklasse 1 beim Longer Ray7S: Deckel mit Blaulichtschutz, Not-Aus, Endschalter und Laserschutzbrille: Longer"
+    },
+    {
+      "alt": "Klipper-Firmware des Longer Ray7S und ein Gravurvergleich mit Schwingungskompensation: Longer"
+    },
+    {
+      "alt": "Longer Ray7S Lasergravierer mit Gehäuse und seinem orangefarbenen Deckel: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray7S 15W balanciert Preis und Leistungsfähigkeit: ein Gehäuse der Laserklasse 1, Klipper-Firmware und WLAN, ein feiner Spot zum Gravieren und genug Leistung für Hobbyschnitte in 3 mm, für unter 450 $.",
+    "limitations": "Dickeres Sperrholz braucht mehrere Durchgänge, und der Arbeitstisch von 305 × 310 mm ist bescheiden. Die Luftpumpe kostet extra. Abdichtung und Absaugung des Gehäuses sind von unabhängigen Testern bisher nicht geprüft."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Schnitte von 3 mm im geschlossenen Gehäuse",
+      "body": "Nach unserer Schätzung Schnitte in 3 mm Lindenholz in einem Durchgang bei geschlossenem Deckel und eingeschlossenem Strahl."
+    },
+    {
+      "title": "Weit unter dem xTool S1",
+      "body": "429,99 $ im Dezember 2026, mehr als 600 $ weniger als der günstigste xTool S1 mit Gehäuse, mit kleinerem Arbeitstisch."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "tagline": "Einstiegsmodul 8 W des MK3: feines Gravieren auf einem offenen Rahmen von 400 × 400 mm für 259 $",
+  "tldr": "Das DIY Kit MK3 8W ist der günstigste Einstieg in das neue Set von AlgoLaser: derselbe Rahmen von 400 × 400 mm, derselbe AlgoOS-Touchscreen und derselbe Fokusstab wie bei den anderen Varianten, mit einer 8-W-Diode, die AlgoLaser für Detailarbeit bewirbt („Präzision 0,03 mm“). Es graviert Holz, Leder und Schiefer gut und schneidet dünnes Material langsam. AlgoLaser veröffentlicht für dieses Modul keinen Schneidwert, und es gibt noch keinen unabhängigen Test.",
+  "mainObjective": "Günstiges, detailreiches Gravieren auf einem mittelgroßen Arbeitstisch, mit gelegentlichem Schneiden von dünnem Material",
+  "primaryUse": "8-W-Modul · AlgoLaser DIY Kit MK3",
+  "beginnerNotes": "Dieses Profil ist die 8-W-Variante des DIY Kit MK3. Vergleichen Sie sie vor dem Kauf mit dem 15W: Für 50 $ mehr graviert das 15W schneller und schneidet 3 mm Holz mit mehr Reserve. Nehmen Sie das 8W nur, wenn Sie ausschließlich gravieren möchten.",
+  "proTips": "Fahren Sie Fotos mit mittlerer Geschwindigkeit und vorher mehreren Testquadraten: Dioden mit niedriger Leistung belohnen langsamere, sauberere Durchgänge. Nutzen Sie zum Schneiden Air Assist und mehrere Durchgänge statt eines einzigen sehr langsamen, und betrachten Sie 3 mm als praktische Grenze.",
+  "bestFor": [
+    "Erster Laser mit kleinem Budget",
+    "Foto- & Detailgravur",
+    "Untersetzer & Anhänger",
+    "Arbeiten ohne Computer"
+  ],
+  "pros": [
+    "259 $ für einen Rahmen von 400 × 400 mm mit Touchscreen und eingebautem Fokusstab",
+    "Von AlgoLaser für Detailarbeit beworben, mit „Präzision 0,03 mm“ in der Vergleichstabelle",
+    "Die niedrige Leistung hält Rauch und Hitze beim Fotogravieren auf hellen Hölzern gering"
+  ],
+  "cons": [
+    "Langsam bei 3 mm Holz und ungeeignet für dickere Schnitte",
+    "Das Basic-Set kostet 200 $ mehr als die Maschine, nahe am Preis des 15-W-Sets",
+    "AlgoLaser sagt nicht, ob 0,03 mm die Spotgröße oder ein Positionierwert ist"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Dunkles Acryl",
+      "Papier & Karton",
+      "Beschichtetes und eloxiertes Metall"
+    ],
+    "cut": [
+      "Lindenholz & Sperrholz bis ~3 mm (langsam, wahrscheinlich mehrere Durchgänge)",
+      "Papier, Karton & Filz",
+      "Dünne dunkle Acrylfolie"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall (für das MK3 ist kein Infrarotmodul gelistet)",
+      "Betrieb im geschlossenen Raum ohne das optionale Gehäuse"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kann das DIY Kit MK3 8W Holz schneiden?",
+      "answer": "Dünnes Holz, langsam. AlgoLaser nennt für das 8W keinen Schneidwert; rechnen Sie mit etwa 3 mm Lindenholz in mehreren Durchgängen, in unserem Benchmark etwa 9–14 min für ein Quadrat von 10 × 10 cm. Für regelmäßiges Schneiden sind das 15W oder 20W die bessere Wahl."
+    },
+    {
+      "question": "8W oder 15W?",
+      "answer": "Das 15W kostet im Shop von AlgoLaser (Oktober 2026) 309 $, gegenüber 259 $ für das 8W. Die zusätzlichen 50 $ kaufen deutlich schnelleres Gravieren (in unserem Benchmark etwa 11–17 min gegenüber 16–24 min für ein Foto von 10 × 10 cm) und leichteres Schneiden. Wählen Sie das 8W nur, wenn Sie gravieren und nie schneiden werden."
+    },
+    {
+      "question": "Lohnt sich das Basic-Set des 8W für 200 $ mehr?",
+      "answer": "Es ergänzt einen Wabentisch, die RR2-Rotationsrolle, ein Erhöhungsset und eine Luftpumpe (insgesamt 459 $, Oktober 2026). Wenn Sie die Drehachse für Trinkbecher möchten, ja; andernfalls lassen sich Wabentisch und Luftpumpe später nachkaufen, und das Basic-Set des 15W kostet nur 50 $ mehr."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Drei Diodenmodule auf demselben MK3-Rahmen",
+    "description": "Das DIY Kit MK3 wird mit einem 8-W-, 15-W- oder 20-W-Diodenmodul auf demselben Rahmen von 400 × 400 mm und demselben Touchscreen verkauft. Die Leistung wählen Sie beim Kauf; die Module passen auf dieselbe Kopfhalterung, jeweils eines.",
+    "options": [
+      {
+        "label": "8-W-Diode"
+      },
+      {
+        "label": "15-W-Diode"
+      },
+      {
+        "label": "20-W-Diode"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~16–24 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–14 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller AlgoLaser-Shop, Okt. 2026: 259 $ nur Maschine, 459 $ Basic-Set (Wabentisch, RR2-Rotationsrolle, Erhöhungsset, Luftpumpe)"
+  },
+  "images": [
+    {
+      "alt": "AlgoLaser DIY Kit MK3 8W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "Funktionsüberblick des AlgoLaser DIY Kit MK3: AlgoOS, Touchscreen und Rahmen: AlgoLaser"
+    },
+    {
+      "alt": "Eingebauter klappbarer Fokusstab des AlgoLaser DIY Kit MK3: AlgoLaser"
+    },
+    {
+      "alt": "AlgoOS-Touchscreen des AlgoLaser DIY Kit MK3: AlgoLaser"
+    },
+    {
+      "alt": "Inhalt des Basic-Sets des AlgoLaser DIY Kit MK3 8W: AlgoLaser"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Die 8-W-Variante bietet das volle MK3-Erlebnis, Touchscreen, Fokusstab und Rahmen von 400 × 400 mm, zum niedrigsten Preis. Sie eignet sich für Einsteiger, die hauptsächlich Fotos, Namen und Logos auf Holz, Leder und Schiefer gravieren.",
+    "limitations": "Das Schneiden ist langsam und auf dünnes Material beschränkt, und der Preisabstand zum 15W ist klein. Die Angabe „Präzision 0,03 mm“ von AlgoLaser ist vage, und kein unabhängiger Test hat das Modul bisher gemessen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Set mit Touchscreen für 259 $",
+      "body": "Die 8-W-Variante ist das günstigste MK3, mit demselben AlgoOS-Bildschirm, demselben Fokusstab und demselben Rahmen von 400 × 400 mm wie die stärkeren Module."
+    },
+    {
+      "title": "Für Details beworben",
+      "body": "AlgoLaser vermarktet das 8W als sein Modul für feine Gravuren, für Fotos, kleine Schrift und Porträts auf hellen Hölzern."
+    }
+  ]
+}

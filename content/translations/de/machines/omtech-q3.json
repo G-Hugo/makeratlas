@@ -1,0 +1,84 @@
+{
+  "tagline": "Q-Switch-Faserlaser-Markierer für Werkbank, Split- oder Handbetrieb, in den Versionen 30 W und 50 W",
+  "tldr": "Der Q3, bei OMTech auch HQ Series genannt, ist ein Q-Switch-Faserlaser-Markierer, der Ende Oktober 2026 im OMTech-Shop gelistet wurde. Er arbeitet auf drei Arten: als Tischgerät mit Säule, als Split-Aufbau, bei dem die Bearbeitungseinheit den Fuß verlässt (Umbau in etwa 15 Minuten), und im Handmodus, bei dem ein 3,2 kg schwerer Schnellwechselkopf an große oder fest montierte Teile gedrückt wird und das Feld von 150 × 150 mm beibehält. OMTech gibt 3 mm tiefe Gravur, eine minimale Linienbreite von 0,06 mm, 10.000 mm/s und eine Bearbeitungshöhe von 170 mm an. Preise: 1.799,99 $ für die 30 W und 2.699,99 $ für die 50 W (OMTech-Shop, Oktober 2026). Der Fokus ist manuell, und der Laser gehört zur Laserklasse 4. Öffnen Sie eine Version für die genauen Daten und Benchmarks.",
+  "mainObjective": "Metallmarkieren auf der Werkbank und an Teilen, die zu groß sind, um sie zur Maschine zu bringen",
+  "primaryUse": "Q-Switch-Faserlaser-Markierer-Reihe für das Metallmarkieren auf der Werkbank, im Split- oder im Handbetrieb",
+  "beginnerNotes": "Diese Übersicht deckt die OMTech-Q3-Reihe ab. Nehmen Sie die 30 W, wenn ein niedrigerer Preis wichtiger ist als Geschwindigkeit, und die 50 W, wenn Sie tiefe Logos gravieren oder wiederkehrende Aufträge fahren, bei denen es auf die Zeit ankommt. Beide haben dieselben Modi, dasselbe Feld und dieselbe Software; vergleichen Sie sie mit den Schaltflächen oben.",
+  "proTips": "Bauen Sie für den Tischmodus eine einfache Haltevorrichtung und reservieren Sie den Handkopf für Teile, die sich nicht bewegen lassen: Es ist dasselbe Feld von 150 × 150 mm, nur von Hand geführt. Prüfen Sie den Fokus jedes Mal neu, wenn sich die Höhe des Teils ändert, denn es gibt keinen Autofokus.",
+  "bestFor": [
+    "Metallanhänger & Typenschilder",
+    "Werkzeuge & Maschinenteile",
+    "Große oder fest montierte Werkstücke",
+    "Kleine Metallwerkstätten"
+  ],
+  "pros": [
+    "Drei Arbeitsmodi in einer Maschine, darunter ein Handkopf für Teile, die nicht unter eine Säule passen",
+    "Größeres Feld von 150 × 150 mm als bei den meisten kompakten Tisch-Faserlasern, in jedem Modus",
+    "170 mm Bearbeitungshöhe und 0–30° Kopfneigung für hohe oder schräge Teile"
+  ],
+  "cons": [
+    "Manueller Fokus und keine Kamera: Höhe und Platzierung werden für jedes Teil von Hand eingestellt",
+    "Offener Laser der Laserklasse 4: Schutzbrille und ein kontrollierter Bereich sind Pflicht",
+    "Q-Switch-Quelle: keine Farbmarkierung auf Edelstahl"
+  ],
+  "materials": {
+    "engrave": [
+      "Stahl & Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Titan",
+      "Gold & Silber",
+      "Einige harte Kunststoffe und Stein (nach Test)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Holz und Papier (Warnung von OMTech)",
+      "PVC und PTFE",
+      "Farbmarkierung auf Edelstahl (braucht einen MOPA)",
+      "Felder größer als 150 × 150 mm in einem Zug"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welchen OMTech Q3 sollte ich kaufen?",
+      "answer": "Die 30 W (1.799,99 $), wenn die niedrigeren Anschaffungskosten am wichtigsten sind; die 50 W (2.699,99 $), wenn Sie tiefe Logos gravieren oder wiederkehrende Aufträge fahren. Im eigenen Beispiel von OMTech für tiefe Gravur brauchte die 30-W-Version etwa 110 Minuten und die 50-W-Version etwa 60. Preise im OMTech-Shop im Oktober 2026."
+    },
+    {
+      "question": "Was bedeutet 3-in-1 beim OMTech Q3?",
+      "answer": "Dieselbe Maschine arbeitet als Tischmarkierer auf ihrer Säule, als Split-Aufbau, bei dem die Bearbeitungseinheit vom Fuß abgesetzt wird (Umbau in etwa 15 Minuten), oder als Handmarkierer, bei dem der 3,2 kg schwere Schnellwechselkopf flach auf das Teil gedrückt wird. Das Markierfeld bleibt in jedem Modus 150 × 150 mm groß."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~3–10 min"
+      },
+      "cutExample": {
+        "description": "Kein Schneiden mit dieser Maschine",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Okt. 2026: 30 W 1.799,99 $, 50 W 2.699,99 $ (reguläre Preise 3.599,99 $ und 4.899,99 $)"
+  },
+  "images": [
+    {
+      "alt": "OMTech Q3 Faserlaser-Markierer im Tischmodus: OMTech"
+    },
+    {
+      "alt": "OMTech Q3 mit drei Arbeitsmodi: Tisch, Split und Hand: OMTech"
+    },
+    {
+      "alt": "OMTech Q3 Handkopf beim Markieren eines großen fest montierten Werkstücks: OMTech"
+    },
+    {
+      "alt": "Mit dem OMTech Q3 markierte Metallkarten, Schmuck, Werkzeuge und Typenschilder: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Q3 bietet, was fest montierten Tisch-Faserlasern fehlt: einen Schnellwechselkopf, der zum Teil kommt. Für Betriebe, die Werkzeugschränke, Maschinenpaneele, Formen oder andere Objekte markieren, die nicht unter eine Säule passen, ersetzt er einen separaten Handmarkierer, und das Feld von 150 × 150 mm bleibt in jedem Modus gleich.",
+    "limitations": "Es ist eine Maschine der Laserklasse 4 mit manuellem Fokus, die mehr Sorgfalt verlangt als ein Faserlaser mit Gehäuse. Die Q-Switch-Quelle markiert schwarz, weiß und mit Tiefe, nicht in Farben, und OMTech verbietet Holz und Papier. Die Reihe ist brandneu, es gibt noch keine Rückmeldungen von Besitzern."
+  }
+}

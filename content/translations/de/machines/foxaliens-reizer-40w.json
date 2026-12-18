@@ -1,0 +1,64 @@
+{
+  "tagline": "FoxAlien Reizer 40W: Modul der 40-W-Klasse (10 W optisch) auf einem offenen Rahmen der CNC-Marke",
+  "tldr": "Der FoxAlien Reizer 40W (verkauft als Reizer Pro 40W) war die stärkste Diode in FoxAliens Laserreihe, für Maker, die bereits im FoxAlien-CNC-Ökosystem arbeiten. Die Angabe 40 W ist die elektrische Eingangsleistung: FoxAlien nennt 10 W optische Ausgangsleistung; vergleichen Sie ihn also mit 10-W-Maschinen und nicht mit echten optischen 40-W-Dioden wie dem Atomstack A40 oder dem Ortur H20 40W.",
+  "mainObjective": "40-W-FoxAlien mit offenem Rahmen für Hobby oder Nebengewerbe mit Schwerpunkt Schneiden",
+  "primaryUse": "Leistungsstarker FoxAlien-Laser zum Schneiden und schnellen Gravieren.",
+  "beginnerNotes": "Dieses Profil behandelt den FoxAlien Reizer 40W. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks, und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Restmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Marketingversprechen.",
+  "bestFor": [
+    "Besitzer von FoxAlien-CNC",
+    "Schneiden mit 40 W",
+    "Arbeiten auf großem Arbeitstisch"
+  ],
+  "pros": [
+    "Größte Schneidreserve der Reihe: in Benchmarks etwa 8 mm Material der Klasse Lindenholz",
+    "10 W optisch (40 W elektrisch): der am stärksten auf Schneiden ausgelegte Kopf der FoxAlien-Reizer-Reihe",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Serienfertigung sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl"
+    ],
+    "cut": [
+      "8 mm Lindenholz (prüfen)",
+      "Acryl (dunkel)"
+    ],
+    "cannot": [
+      "Die Präzision einer FoxAlien-CNC auf allen Materialien",
+      "Faserlaser für Metall"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis im offiziellen FoxAlien-Shop: 429,99 $ (Reizer Pro 40W)"
+  },
+  "images": [
+    {
+      "alt": "FoxAlien Reizer 40W Lasergravierer: FoxAlien"
+    },
+    {
+      "alt": "FoxAlien Reizer 40W Lasergravierer: FoxAlien"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der FoxAlien Reizer 40W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Ultrafeine Fotoarbeiten können auf einer Variante mit Gravurfokus besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  }
+}

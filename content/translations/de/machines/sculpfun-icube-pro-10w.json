@@ -1,0 +1,104 @@
+{
+  "tagline": "10 W kompakter Sculpfun mit Gehäuse: kleine Stellfläche, voll geschlossene Sicherheitskabine",
+  "tldr": "Der Sculpfun iCube Pro Max 10W ist die 10-W-Variante der Sculpfun-Reihe iCube Pro. Sculpfuns Desktop-Laser mit Gehäuse für Maker, die die Schneidleistung der Marke in einer sichereren Kabine wollen. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von zusammengerechneten Watt-Angaben aus dem Marketing aus.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und kleines Gewerbe, mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · Sculpfun iCube Pro Max",
+  "beginnerNotes": "Der iCube ist ein kompakter Laser mit Gehäuse für kleine Gegenstände: Schlüsselanhänger, Untersetzer, Etiketten, Lederpatches. Seine Fläche von 120 × 120 mm ist die eigentliche Grenze: Messen Sie Ihr größtes Projekt, bevor Sie kaufen, denn mehr Leistung ändert daran nichts. Das 10W schneidet Lindenholz bis 5 mm; für sehr feine Schrift und Porträts hat das 5W einen etwas feineren Spot. Der integrierte Filter bewältigt das Gravieren, aber bei langen Schneidaufträgen sollten Sie ein Fenster öffnen oder eine Abluft ergänzen.",
+  "proTips": "Führen Sie zuerst Materialtestraster mit Gravurgeschwindigkeiten durch. Ergänzen Sie für leichte Schnitte Air Assist. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie das Profil mit mehr Watt auf dieser Seite und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Auf Gravur ausgerichtete Werkstätten",
+    "Geschenke aus Leder und Holz",
+    "Die Serie kennenlernen",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Schneidet 3 mm Lindenholz in unseren Benchmarks etwa doppelt so schnell wie der iCube mit weniger Leistung",
+    "Gefüllte Gravur mit ~75–160 mm/s: Untersetzer und Anhänger sind schnell fertig",
+    "Gleiche kompakte Stellfläche, gleiche Rauchfilterung und gleicher Augenschutz wie der Rest der iCube-Reihe"
+  ],
+  "cons": [
+    "Breiterer Fokus von 0,08 mm: Sehr kleine Schrift ist etwas weicher als beim feinsten iCube",
+    "Lange Schneiddurchläufe erzeugen mehr Rauch, als der integrierte Filter bequem bewältigt",
+    "Die kleine Arbeitsfläche begrenzt die Plattengröße, egal wie stark der Laser ist"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 5 mm)",
+      "Schwarzes Acryl (dünn)",
+      "Papier"
+    ],
+    "cannot": [
+      "Große Schilder (kleiner Arbeitstisch)",
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Dicke Schnitte in der Produktion"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ist der iCube Pro 10W derselbe wie der iCube Pro Max?",
+      "answer": "Ja. Sculpfun verkauft die 10-W-Version als iCube Pro Max: eine 10-W-Diode mit 0,08 mm Fokus und derselben Höchstgeschwindigkeit von 10.000 mm/min wie das 5-W-Modell. Sculpfun verkauft sie auch im Bundle mit einem LightBurn-Core-Lizenzschlüssel, vergleichen Sie also die Bundles, bevor Sie die Preise vergleichen."
+    },
+    {
+      "question": "Wie dick kann der iCube Pro 10W schneiden?",
+      "answer": "In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz etwa 6–10 min bei 4–12 mm/s. Lindenholz bis etwa 5 mm ist in einigen Durchgängen realistisch, dünnes schwarzes Acryl funktioniert, transparentes Acryl nicht. Die kleine Arbeitsfläche ist bei Schneidprojekten die größere Grenze."
+    },
+    {
+      "question": "Wann lohnt sich das 10W gegenüber dem iCube Pro 5W?",
+      "answer": "Sobald das Schneiden mehr als gelegentlich vorkommt: Es halbiert die Schneidzeiten bei 3 mm ungefähr (6–10 min gegenüber 9–15 min) und füllt schneller, für etwa 100–150 $ Aufpreis bei unseren erfassten Angeboten. Wenn Sie nur kleine Schrift und Fotos gravieren, ist der feinere Fokus des 5W von 0,06 mm ein echtes Argument."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "10-W-Lasermodul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun iCube Pro Max 10W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun iCube Pro Max 10W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun iCube Pro Max 10W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun iCube Pro Max 10W Lasergravierer: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Sculpfun iCube Pro Max 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Mit dem Gehäuse lebt es sich zu Hause leichter.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 5 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Echtes leichtes Schneiden in einem kompakten Gerät",
+      "body": "Quadrate aus 3 mm Lindenholz in etwa 6–10 min in unseren Benchmarks, selten bei einer so kleinen Maschine."
+    },
+    {
+      "title": "Schnelle kleine Serien",
+      "body": "Füllungen mit grob 75–160 mm/s machen Serien von Anhängern, Untersetzern und Schlüsselanhängern schnell."
+    },
+    {
+      "title": "LightBurn-Bundle erhältlich",
+      "body": "Sculpfun verkauft eine Version mit einem LightBurn-Core-Lizenzschlüssel, praktisch, wenn Sie von Anfang an mit LightBurn arbeiten wollen."
+    }
+  ]
+}

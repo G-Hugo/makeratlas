@@ -1,0 +1,102 @@
+{
+  "tagline": "Kompakter Diodenlaser der Laserklasse 1 mit Gehäuse und wechselbaren 5-W-, 10-W- und 1,2-W-IR-Modulen",
+  "tldr": "Der Falcon A1C ist Crealitys Einsteigerlaser mit Gehäuse, im Juli 2026 vorgestellt: ein Arbeitstisch von 150 × 150 mm mit motorisierter Hubplattform und Autofokus in einem geschlossenen Gehäuse der Laserklasse 1. Er wird mit einer 5-W- oder 10-W-Diode geliefert, mit oder ohne KI-Kamera; ein 1,2-W-Infrarotmodul für blankes Metall gibt es separat. Öffnen Sie eine Leistungsvariante für genaue Daten und Benchmarks.",
+  "mainObjective": "Sicheres Gravieren kleiner Objekte zu Hause im Gehäuse, mit modularem Upgrade-Pfad",
+  "primaryUse": "Kompakter Diodenlaser mit Gehäuse für kleine Geschenke, Untersetzer und personalisierte Objekte zu Hause.",
+  "beginnerNotes": "Diese Übersicht deckt die gesamte Falcon-A1C-Reihe ab. Wählen Sie die 10-W-Variante, wenn Sie dünnes Holz schneiden möchten, die 5-W-Variante, wenn Sie nur gravieren. Entscheiden Sie sich beim Kauf für die KI-Kamera: Sie lässt sich nicht nachrüsten.",
+  "proTips": "Führen Sie vor jedem Auftrag den Autofokus aus. Testen Sie Presets an Restmaterial; Bambus und Kork reagieren stark. Rüsten Sie das 1,2-W-IR-Modul nach, statt Markierspray zu verwenden, wenn Sie regelmäßig Edelstahl gravieren möchten.",
+  "bestFor": [
+    "Erster Laser für zu Hause",
+    "Untersetzer & kleine Geschenke",
+    "Kinder oder Haustiere in der Nähe",
+    "Kleine Schreibtische"
+  ],
+  "pros": [
+    "Vollständig geschlossenes Gehäuse der Laserklasse 1 mit Deckelverriegelung, Flammenerkennung und Neigungssensor zum Einstiegspreis",
+    "Motorisierter Hubtisch und Autofokus für Objekte bis 148 mm Höhe",
+    "Werkzeuglose Modulwechsel: 5-W- und 10-W-Diode sowie 1,2-W-IR im selben Gehäuse"
+  ],
+  "cons": [
+    "Arbeitstisch von 150 × 150 mm: nur kleine Objekte",
+    "Kunststoffbauweise; nur WLAN mit 2,4 GHz",
+    "Die KI-Kamera lässt sich nach dem Kauf nicht nachrüsten"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Kork & Bambus",
+      "Leder",
+      "Schiefer",
+      "Stoff (Denim, Baumwolle)",
+      "Beschichtetes Metall"
+    ],
+    "cut": [
+      "Lindenholz & Sperrholz bis ~5 mm (10 W, ein langsamer Durchgang)",
+      "Papier & Karton",
+      "Filz & Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Alles, was breiter als 150 mm ist",
+      "Blankes Metall ohne IR-Modul",
+      "Schneiden dicker Teile in der Serienfertigung"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welchen Falcon A1C sollte ich kaufen, 5W oder 10W?",
+      "answer": "Die 10-W-Variante, wenn Sie Anhänger oder dünnes Sperrholz schneiden möchten (im Test bis etwa 5 mm in einem langsamen Durchgang). Die 5-W-Variante, wenn Sie nur gravieren und den niedrigsten Preis wünschen; das 10-W-Modul können Sie später nachrüsten."
+    },
+    {
+      "question": "Was ist der Unterschied zwischen der Basisversion und der Version mit KI-Kamera?",
+      "answer": "Die Version mit KI-Kamera bringt eine integrierte HD-Kamera zum Platzieren von Designs auf Objekten und zur Materialerkennung mit, für etwa 30 $ Aufpreis. Sie lässt sich bei einer Basismaschine nicht nachträglich ergänzen."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Werkzeuglos wechselbare Lasermodule im selben A1C-Gehäuse",
+    "description": "Der Falcon A1C wird mit einem 5-W- oder 10-W-Diodenmodul geliefert. Creality verkauft das 10-W-Diodenmodul und ein 1,2-W-Infrarotmodul mit 1064 nm separat; beide werden ohne Werkzeug auf dieselbe Kopfhalterung geklemmt. Es läuft immer nur ein Modul: Das ist keine Hybridmaschine mit zwei Quellen.",
+    "options": [
+      {
+        "label": "5-W-Diode"
+      },
+      {
+        "label": "10-W-Diode"
+      },
+      {
+        "label": "1,2-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min (10 W)"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min (10 W)"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "5 W Basis 269 $ bis 10 W mit KI-Kamera 399 $ im Creality-Shop (Okt. 2026); Einführungspreise 199 $ / 299 $"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon A1C Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C Vorderansicht mit orangefarbenem Deckel der Laserklasse 1: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C mit geöffnetem Deckel und Hubtisch: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C Seitenansicht mit Not-Aus: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C mit automatisch hebendem Arbeitsvolumen von 150 × 150 × 148 mm: Creality"
+    }
+  ]
+}

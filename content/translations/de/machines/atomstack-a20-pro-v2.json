@@ -1,0 +1,103 @@
+{
+  "tagline": "Aktuelle Generation des Atomstack A20 Pro: 20 W mit dem Air-Assist-Ökosystem F60",
+  "tldr": "Der AtomStack A20 Pro V2 ersetzt den älteren A20 Pro mit aktualisierter Optik und Bundle-Optionen. Mittelklasse von Atomstack zwischen P1 und A40: starke Details, nicht die höchste Wattklasse.",
+  "mainObjective": "Atomstack 20 W der aktuellen Generation für feines Gravieren und mäßiges Schneiden",
+  "primaryUse": "Atomstack-Diodenlaser der mittleren Klasse für detailreiche Arbeiten.",
+  "beginnerNotes": "Der Fokus ist beim V2 manuell: Stellen Sie die Höhe vor jedem Auftrag mit der Lehre ein. Offener Rahmen: Tragen Sie die mitgelieferte Brille und führen Sie den Rauch ab. Gravieren Sie ein Testraster auf einem Reststück, bevor Sie Ihr erstes Kundenstück anfertigen.",
+  "proTips": "Die Flammenerkennung funktioniert nur mit dem Z-Achsen-Schlitten Z2 und lohnt sich daher für Schnitte ohne Aufsicht. Für blankes Metall passt das optionale 1,8-W-IR-Modul auf denselben Rahmen.",
+  "bestFor": [
+    "Gravieren & Schneiden gemischt",
+    "Nebengewerbe als Hobby",
+    "Schilder & Boxen",
+    "Geschenke in kleinen Serien"
+  ],
+  "pros": [
+    "Spot von 0,08 × 0,10 mm und Höchstgeschwindigkeit von 400 mm/s laut Datenblatt von Atomstack: gute Details bei Fotos und kleiner Schrift",
+    "Sicherheitsgrundlagen inklusive: Flammenerkennung (mit dem Z-Achsen-Schlitten Z2), Kippalarm ab 15° und Fortsetzen nach einer Unterbrechung",
+    "Das optionale 1,8-W-IR-Modul (1064 nm, 269 $ im Oktober 2026) ergänzt das Markieren von blankem Metall auf demselben Rahmen"
+  ],
+  "cons": [
+    "Die Arbeitsfläche beträgt 400 × 365 mm, kürzer als die Rahmen von 400 × 400 mm, mit denen er oft verglichen wird",
+    "Schneiden über ~5 mm Lindenholz hinaus erfordert mehrere Durchgänge: Vergleichen Sie den A40 Pro V2, wenn das Schneiden überwiegt",
+    "Nur manueller Fokus, und Atomstack veröffentlicht für den V2 keine Schneidtabelle pro Materialstärke"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl (dunkel)"
+    ],
+    "cut": [
+      "5 mm Lindenholz"
+    ],
+    "cannot": [
+      "Produktionsschneiden mit 40 W",
+      "Klarheit von CO₂-Acryl"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der A20 Pro V2 schneiden?",
+      "answer": "Die V2-Seite von Atomstack nennt Holz und schwarzes Acryl unter den Schneidmaterialien, gibt aber keine Stärke pro Durchgang an. Der frühere A20 Pro wurde mit dem Schneiden von 12 mm Massivholz in einem Durchgang beworben, ein Bestfall-Wert. Unser Profil nennt 5 mm Lindenholz, und unser Benchmark schneidet ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in ~6–10 min bei 4–10 mm/s."
+    },
+    {
+      "question": "Was kostet der A20 Pro V2 im Oktober 2026?",
+      "answer": "Im US-Shop von Atomstack: 369 $ nur Maschine, 409 $ Basic-Bundle, 449 $ Air-Bundle, 489 $ Gehäuse- oder Pro-Bundle, 619 $ Rotary-Bundle und 729 $ All-in-One. Das Ersatzmodul mit 20 W kostete 279 $. Die Preise ändern sich bei Aktionen oft, prüfen Sie daher den Inhalt des Bundles statt des Schlagzeilen-Rabatts."
+    },
+    {
+      "question": "A20 Pro V2 oder A40 Pro V2: welcher?",
+      "answer": "Der A20 Pro V2 passt zu Arbeiten mit Gravur-Schwerpunkt und gelegentlichen dünnen Schnitten. Der A40 Pro V2 schaltet zwischen 24 W und 48 W um, wird für deutlich dickere Schnitte in einem Durchgang beworben und kostete im Oktober 2026 nur als Maschine 769 $, rund 400 $ mehr. Wenn Sie hauptsächlich Geschenke und Schilder gravieren, ist der 20W das besser angelegte Geld."
+    },
+    {
+      "question": "A20 Pro V2 oder der ursprüngliche A20 Pro?",
+      "answer": "Der ursprüngliche A20 Pro wird nicht mehr neu verkauft; der V2 hat ihn bei Atomstack ersetzt. Beide sind 20-W-Dioden mit feinem Spot. Der V2 ergänzt den Kippalarm, die Flammenerkennung (mit dem Schlitten Z2) und das Fortsetzen nach einem Stopp. Kaufen Sie den ursprünglichen nur gebraucht und zu einem deutlich niedrigeren Preis."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Atomstack-Shop, Okt. 2026: 369 $ bis 729 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "AtomStack A20 Pro V2 Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A20 Pro V2 Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A20 Pro V2 Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A20 Pro V2 Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der AtomStack A20 Pro V2 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder bei schwerer Produktion in dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Sicherheitssensoren inklusive",
+      "body": "Flammenerkennung (erfordert den Z-Achsen-Schlitten Z2), Kippalarm ab 15° und Fortsetzen der Gravur nach einem Stopp, laut Datenblatt von Atomstack."
+    },
+    {
+      "title": "IR-Erweiterung für Metall",
+      "body": "Das 1,8-W-Modul R20-A (1064 nm) von Atomstack passt auf den A20 Pro V2 und markiert blankes Metall, das eine blaue Diode nur schlecht bearbeitet (269 $ im Oktober 2026)."
+    },
+    {
+      "title": "Feiner Spot von 0,08 × 0,10 mm",
+      "body": "Ein enger Spot für eine 20-W-Diode, der Foto-Dithering und kleine Schrift sauber hält."
+    }
+  ]
+}

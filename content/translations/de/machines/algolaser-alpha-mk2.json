@@ -1,0 +1,75 @@
+{
+  "tagline": "Premium-Diodenlaser mit offenem Rahmen, ausgelegt auf Geschwindigkeit und feine Gravurdetails",
+  "tldr": "Algolaser richtet sich an Maker, die schnelleres Gravieren und eine engere Spotkontrolle als bei typischen Budget-Dioden wünschen. Der Alpha MK2 konkurriert bei der Leistung mit Sculpfun und dem xTool D1 Pro. Der Preis liegt bei vielen Konfigurationen über Ortur, aber unter xTool.",
+  "mainObjective": "Schnelles, detailreiches Gravieren mit offenem Rahmen für Maker, denen Einsteiger-Dioden zu klein geworden sind",
+  "primaryUse": "Leistungsorientierter Diodenlaser mit offenem Rahmen für detailreiche Gravuren in Holz und Leder bei überdurchschnittlicher Geschwindigkeit.",
+  "beginnerNotes": "Wählen Sie den Alpha MK2 statt Ortur, wenn Gravurgeschwindigkeit und feine Details wichtiger sind als eine Ersparnis von 150 $. Verzichten Sie darauf, wenn Sie ein Gehäuse brauchen: Sehen Sie sich Acmer P3 oder xTool S1 an.",
+  "proTips": "Algolaser glänzt bei Strichzeichnungen und flachen Füllungen: Erhöhen Sie die Geschwindigkeit bei Vektoren erst nach Testgravuren. Nutzen Sie den Vorteil des verdichteten Spots für Fotogravuren auf beschichtetem Holz.",
+  "bestFor": [
+    "Feine Gravur",
+    "Hobby-Anwender mit Fokus auf Geschwindigkeit",
+    "Details in Holz & Leder",
+    "Leichte Produktion"
+  ],
+  "pros": [
+    "Enger Spot für feinere Details in der Diodenklasse",
+    "Schnelle Flächengravur mit optimierten Einstellungen",
+    "Große Arbeitsfläche",
+    "Workflow mit LightBurn an erster Stelle",
+    "Solide Steifigkeit des Rahmens"
+  ],
+  "cons": [
+    "Offener Rahmen: Laserschutzbrille ist Pflicht",
+    "Die Angaben zur optischen Leistung von 40 W müssen an Ihrem Gerät überprüft werden",
+    "Kleinere Community als bei Ortur/xTool",
+    "Premium-Preis gegenüber Ortur bei ähnlicher Wattklasse",
+    "Air Assist wird oft separat verkauft"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz bis ~8 mm (40W)",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Schilderproduktion mit CO₂",
+      "Dicke Acrylplatten"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~7–11 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Algolaser Alpha MK2 Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 Lasergravierer: Algolaser"
+    }
+  ]
+}

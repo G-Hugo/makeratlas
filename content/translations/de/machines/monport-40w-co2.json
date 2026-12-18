@@ -1,0 +1,72 @@
+{
+  "tagline": "Alternative der K40-Klasse mit Monport-Verarbeitungsqualität und Support",
+  "tldr": "Monports 40-W-Desktop-CO₂-Laser steht neben der OMTech-K40-Klasse und bietet oft das bessere Erlebnis direkt nach dem Auspacken. Einstiegs-CO₂-Laser für Acryl und Holz. Belüftung und Einarbeitung bleiben nötig.",
+  "mainObjective": "Einstieg ins CO₂-Schneiden mit weniger Pflichtumbauten als beim klassischen K40",
+  "primaryUse": "Günstiger Desktop-CO₂-Laser, um das Schneiden von Acryl und Holz zu lernen.",
+  "beginnerNotes": "Dieses Profil behandelt den Monport 40W CO₂. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Testen Sie zuerst an Reststücken. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Erster CO₂-Laser",
+    "K40-Alternative",
+    "Hobby mit Acryl",
+    "CO₂ mit kleinem Budget"
+  ],
+  "pros": [
+    "Bei Acryl und Holz stärker als Diodenlaser in derselben Preisklasse",
+    "Das integrierte Gehäuse hilft, Strahl und alltäglichen Rauch einzudämmen, anders als bei Diodenlasern mit offenem Rahmen",
+    "Im Profil aufgeführte Software: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Reststücken"
+  ],
+  "cons": [
+    "Eine Belüftung nach draußen ist bei regelmäßigem Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer der Röhre und Ersatzkosten gehören zum echten Budget für den Betrieb"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Gummi"
+    ],
+    "cut": [
+      "Acryl bis ~8 mm",
+      "Holz bis ~8 mm",
+      "Leder"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Große Platten (kleiner Arbeitstisch)",
+      "Plug-and-play ohne Einarbeitung"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–9 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~3–5 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 599,99 $ bis 1.259,96 $ je nach Bundle (beide Bundles nicht vorrätig)"
+  },
+  "images": [
+    {
+      "alt": "Monport 40W CO₂-Lasergravierer: Monport"
+    },
+    {
+      "alt": "Monport 40W CO₂-Lasergravierer: Monport"
+    },
+    {
+      "alt": "Monport 40W CO₂-Lasergravierer: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Monport-CO₂-Laser sind für Acrylschilder, dickes Holz und die Fertigung in der Werkstatt gebaut, sobald die Abluft geklärt ist. 40 W geben mehr Spielraum bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Verzichten Sie darauf, wenn keine Abluftführung möglich ist, wenn Sie nur gelegentlich Geschenke fertigen oder wenn Ihr Budget Röhrenwechsel, Strom und Stellfläche ausblendet. Blankes Metall ohne IR-Zubehör bleibt außerhalb des Machbaren."
+  }
+}

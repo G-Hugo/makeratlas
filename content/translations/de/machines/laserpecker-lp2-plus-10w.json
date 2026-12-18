@@ -1,0 +1,65 @@
+{
+  "tagline": "LaserPecker LP2 Plus: der Nachfolger des LP2 mit 10 W und 4.000 mm/s",
+  "tldr": "Der LaserPecker LP2 Plus ist der 10-W-Nachfolger des LP2: gleiches tragbares Format mit Mehrwinkel-Betrieb, etwa sechsmal schneller (bis 4.000 mm/s) und in der Lage, dünnes Lindenholz zu schneiden. Die Standardfläche beträgt 100 × 100 mm; die Schlittenverlängerung erweitert sie auf 160 × 300 mm, und die Walze verarbeitet lange Gegenstände.",
+  "mainObjective": "Desktop-LaserPecker mit 10 W zum Personalisieren in einer kleinen Werkstatt",
+  "primaryUse": "LaserPecker-Gravur im Kleinformat für Geschenke und Etiketten.",
+  "beginnerNotes": "Dieses Profil behandelt den LaserPecker LP2 Plus 10W. Lesen Sie vor dem Kauf das „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Prüfen Sie vor dem Kauf eines Gebrauchtgeräts Firmware und App-Unterstützung.",
+  "bestFor": [
+    "LaserPecker-Fans",
+    "Kleiner Schreibtisch",
+    "Geschenke mit 10 W",
+    "Mobiles Schneiden"
+  ],
+  "pros": [
+    "10 W beim LaserPecker LP2 Plus: Gravur an erster Stelle: Fotofüllungen und Leder bei mäßiger Geschwindigkeit",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow vor der Produktion an Abfallmaterial"
+  ],
+  "cons": [
+    "Transparentes Gussacryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Wattzahl im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Kunststoff"
+    ],
+    "cut": [
+      "Papier",
+      "Dünnes Holz"
+    ],
+    "cannot": [
+      "Große Platten",
+      "Metalltiefe des LP5-Hybrids"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller LaserPecker-US-Shop, Okt. 2026: 859 $ bis 1.499 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "LaserPecker LP2 Plus 10W Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker LP2 Plus 10W Lasergravierer: LaserPecker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der LaserPecker LP2 Plus 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten. Nicht für Gussacryl oder blankes Metall ohne Spray."
+  }
+}

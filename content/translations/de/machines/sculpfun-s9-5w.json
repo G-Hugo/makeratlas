@@ -1,0 +1,104 @@
+{
+  "tagline": "Sculpfuns bewährte 5-W-Budget-Reihe: bei preisbewussten Makern weiterhin beliebt",
+  "tldr": "Der Sculpfun S9 5W ist die 5-W-Variante der Sculpfun-S9-Reihe. Vor dem S30 Ultra war der S9 das Arbeitspferd von Sculpfun. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von kombinierten Watt-Angaben aus.",
+  "mainObjective": "Detailreiches Gravieren auf organischen Materialien und beschichtetem Metall: nur gelegentlich dünne Schnitte",
+  "primaryUse": "Gravurorientierter Desktop-Diodenlaser für Maker, denen Markierungsqualität wichtiger ist als Schneidgeschwindigkeit",
+  "beginnerNotes": "Dieses Profil beschreibt die 5-W-Variante des Sculpfun S9. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Optimieren Sie auf das Gravieren: niedrigere DPI bei Fotos, höhere Scan-Geschwindigkeit bei Strichzeichnungen, nach Testbränden. Air Assist verbessert die Klarheit weiterhin. Vergleichen Sie die Benchmark-Zeiten der nächsten Stufe, bevor Sie annehmen, dass Sie mehr Leistung brauchen.",
+  "bestFor": [
+    "Feine Gravuren",
+    "Foto- und Logoarbeiten",
+    "Geschenke und Untersetzer",
+    "Erste Maschine"
+  ],
+  "pros": [
+    "Niedrigster Einstiegspreis auf dem S9-Rahmen: 199–299 $ in unseren beobachteten Angeboten, gebraucht oft weniger",
+    "Der feine Spot von ~0,09 mm hält kleine Schrift und Strichzeichnungen auf Holz und Leder scharf",
+    "Wenig Hitze und Rauch bei Gravuraufträgen, in einem kleinen Raum leicht beherrschbar"
+  ],
+  "cons": [
+    "Das Schneiden endet bei etwa 3 mm Lindenholz; dickeres Material braucht mehrere langsame Durchgänge",
+    "Fotofüllungen laufen mit ~16–38 mm/s, daher dauert ein Foto von 10 × 10 cm ~18–28 min",
+    "Eingestellt: Die meisten Geräte werden gebraucht oder generalüberholt verkauft, die Garantie hängt vom Verkäufer ab"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 3 mm)",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dickes Hartholz",
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Serienfertigung in großen Stückzahlen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Lohnt sich der Sculpfun S9 5W gebraucht noch?",
+      "answer": "Sculpfun verkauft heute die Reihen S10 und S30 als aktuelle Modelle, daher ist der S9 meist ein Gebraucht- oder Refurbished-Kauf: Im eigenen Shop von Sculpfun wurde im Oktober 2026 ein generalüberholter S9 für 129,99 $ angeboten. Dieses Profil entspricht dem ursprünglichen S9 mit einer optischen 5,5-W-Diode. Prüfen Sie die Betriebsstunden des Moduls, die Linse und ob der Rahmen rechtwinklig ist, und zahlen Sie für ein Gebrauchtgerät möglichst nicht viel mehr als 150–200 $."
+    },
+    {
+      "question": "Wie dick kann der S9 5W schneiden?",
+      "answer": "Das ursprüngliche Angebot von Sculpfun nannte bis zu 15 mm Holz und 10 mm schwarzes Acryl, doch dafür sind viele langsame Durchgänge nötig. In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 9–15 min bei 2–3 mm/s, daher sind 3 mm die praktische Grenze für saubere Schnitte. Transparentes Acryl lässt sich gar nicht schneiden."
+    },
+    {
+      "question": "S9 5W oder S9 10W: Welcher passt zu mir?",
+      "answer": "Nehmen Sie den 5W, wenn Sie vor allem Holzschilder, Leder und Schiefer gravieren und den niedrigsten Preis wollen (199–299 $ in unseren beobachteten Angeboten, gegenüber 299–449 $ beim 10W). Nehmen Sie den 10W, wenn Sie regelmäßig 3–5 mm Sperrholz schneiden: In unseren Tests füllt er mit etwa 60–140 mm/s gegenüber 16–38 mm/s, sodass auch Fotoaufträge um ein Vielfaches schneller fertig sind."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Optisches 5-W-Modul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S9 5W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S9 5W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S9 5W Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S9 5W Lasergravierer: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Sculpfun S9 5W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen offenen Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie bereits Schnitte ab 3 mm in der Produktion anbieten: Siehe den 10W in der Reihe. Nicht geeignet für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Feine Details für den Preis",
+      "body": "Etwa 0,09 mm Spot in unserem Benchmark-Profil: Kleine Schrift, Strichzeichnungen und Ledermarkierungen bleiben scharf."
+    },
+    {
+      "title": "Günstiger Weg zum Lernen",
+      "body": "Generalüberholte Geräte kosteten im Oktober 2026 im Shop von Sculpfun 129,99 $, genug, um LightBurn oder LaserGRBL zu lernen, bevor Sie mehr ausgeben."
+    },
+    {
+      "title": "Ersatzmodul weiterhin gelistet",
+      "body": "Sculpfun hat im Oktober 2026 weiterhin ein S9-Ersatz-Lasermodul (169,99 $) angeboten, sodass sich eine verschlissene Diode an einem Gebrauchtgerät tauschen lässt."
+    }
+  ]
+}

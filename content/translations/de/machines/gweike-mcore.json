@@ -1,0 +1,121 @@
+{
+  "tagline": "Vorbestellung: 400-W-Faserlaser zum Schneiden von Metall plus 80-W-CO₂-Laser in einer geschlossenen Maschine mit 711 × 411 mm",
+  "tldr": "Der Gweike MCore kombiniert einen 400-W-Faserlaser, der laut Hersteller bis zu 5 mm Edelstahl, Kohlenstoffstahl, Messing und Aluminium schneidet, mit einem 80-W-CO₂-Laser für Holz und Acryl bis 20 mm in einer geschlossenen Maschine mit 711 × 411 mm und einer 16-MP-Kamera. Gweike gibt 1.200 mm/s und 0,01 mm Bewegungsgenauigkeit an. Vorbestellung: Ende Oktober 2026 nahm der Shop von Gweike wieder Bestellungen zu 6.999 $ an, mit Versand per Seefracht aus China im November; weder ein Praxistest noch ein Erfahrungsbericht von Besitzern lag vor. Alle Angaben hier sind Herstellerangaben.",
+  "mainObjective": "Dünnes Blech schneiden und Holz und Acryl gravieren oder schneiden, mit einer Maschine in einer kleinen Werkstatt",
+  "primaryUse": "Hybrid aus schneidendem Faserlaser und CO₂-Laser für kleine Werkstätten, die sowohl mit Metall als auch mit organischen Materialien arbeiten",
+  "beginnerNotes": "Der MCore ist keine Maschine für Einsteiger: Er vereint einen metallschneidenden Faserlaser und einen CO₂-Laser in einem Gehäuse, mit entsprechenden Risiken. Warten Sie die ersten Berichte von Besitzern ab, bevor Sie zahlen, planen Sie eine Abluft nach draußen ein und klären Sie den Liefertermin vor der Bestellung mit Gweike.",
+  "proTips": "Für Kohlenstoffstahl empfiehlt Gweike sein optionales Druckluftsystem (1,2 MPa, ölfrei, mit Trockner); planen Sie dafür Budget ein, wenn Stahlteile Ihr Ziel sind. Halten Sie die Parameterbibliotheken für Faser und CO₂ getrennt und machen Sie Probeschnitte an Resten, um die 5-mm-Angabe an Ihrem Material zu prüfen, bevor Sie Aufträge anbieten.",
+  "bestFor": [
+    "Dünne Blechteile",
+    "Schilder & Materialmix",
+    "Kleines Unternehmen",
+    "Werkstatt mit Platz für 135 kg"
+  ],
+  "pros": [
+    "Metallschnitt bis 5 mm und CO₂-Schnitt bis 20 mm Acryl in einer Maschine, laut Gweike",
+    "Arbeitsfläche 711 × 411 mm, 16-MP-Kamera und automatische Kantenerkennung",
+    "Läuft an einphasigem Strom mit 110 V oder 220 V, ohne industrielle Installation"
+  ],
+  "cons": [
+    "Vorbestellung: im Oktober 2026 noch nicht an Shop-Käufer ausgeliefert, kein Praxistest",
+    "135 kg und 1280 × 800 × 582 mm: braucht eine stabile Werkbank und zwei Personen zum Bewegen",
+    "Nur Windows-Software Mlaser und widersprüchliche Angaben auf den Seiten von Gweike (Konnektivität, Acrylstärke, Gewicht)"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Acryl",
+      "Leder",
+      "Edelstahl & Aluminium",
+      "Messing & Titan",
+      "Stein & Glas"
+    ],
+    "cut": [
+      "Edelstahl, Kohlenstoffstahl, Messing & Aluminium bis 5 mm (laut Hersteller, ein Durchgang)",
+      "Acryl bis 20 mm (laut Hersteller, ein Durchgang)",
+      "Holz, MDF, Leder & Stoff"
+    ],
+    "cannot": [
+      "Metall dicker als 5 mm",
+      "Platten größer als 711 × 411 mm ohne das Förderband",
+      "Betrieb in einem kleinen Raum ohne Abluft und Stromplanung",
+      "LightBurn verwenden (nur Mlaser)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kann ich den MCore jetzt kaufen, und wann wird er geliefert?",
+      "answer": "Nur als Vorbestellung. Am 29. Oktober 2026 nahm der Shop von Gweike nach einer Phase der Ausverkauft-Anzeige wieder Bestellungen für den MCore zu 6.999 $ an (Listenpreis 9.999 $), mit dem Hinweis „Shipment from China by sea in Nov.“. Die Kickstarter-Kampagne startete am 26. Mai 2026, die Auslieferung war ab August geplant, doch wir haben keinen bestätigten Bericht eines Besitzers gefunden. Prüfen Sie das Lieferfenster bei Gweike, bevor Sie zahlen."
+    },
+    {
+      "question": "Was kann er wirklich schneiden?",
+      "answer": "Gweike gibt bis zu 5 mm Edelstahl, Kohlenstoffstahl, Messing, Aluminium und Titan mit dem 400-W-Faserlaser an sowie bis zu 20 mm Acryl in einem Durchgang mit dem 80-W-CO₂-Laser. Die Seiten sind nicht einheitlich: Die FAQ nennt 4 mm für Kohlenstoffstahl mit dem Druckluftsystem, und die Anzahlungsseite nannte 25 mm Acryl. Kein unabhängiger Test hat diese Werte bisher bestätigt."
+    },
+    {
+      "question": "Ersetzt er einen Faserlaser zum Markieren?",
+      "answer": "Nicht ganz. Der 400-W-Faserlaser des MCore zielt auf das Schneiden von Blech auf einem Arbeitstisch von 711 × 411 mm, während Galvo-Faserlaser zum Markieren wie der Gweike G2 für schnelles Markieren und tiefes Gravieren kleiner Teile gebaut sind. Wenn Ihre Arbeit überwiegend aus Markieren besteht, ist ein Galvo-Faserlaser günstiger und schneller."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "400-W-Faserlaser + 80-W-CO₂-Laser in einer Maschine",
+    "description": "Der MCore kombiniert einen 400-W-Faserlaser zum Schneiden und Gravieren von Metall mit einem 80-W-CO₂-Laser für Holz, Acryl und Leder, über demselben Arbeitstisch von 711 × 411 mm. Gweike nennt den Typ der Faserquelle nicht.",
+    "options": [
+      {
+        "label": "400-W-Faserlaser"
+      },
+      {
+        "label": "80-W-CO₂-Laser"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~3–5 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~1–2 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Gweike-Shop, Okt. 2026: 6.999 $ Vorbestellung (Listenpreis 9.999 $), am 29. Oktober nach Ausverkauf wieder bestellbar, Versand per Seefracht aus China im November; der Kickstarter-Frühbucherpreis lag bei 4.999 $"
+  },
+  "images": [
+    {
+      "alt": "Gweike MCore Faser- und CO₂-Laserschneider: Gweike"
+    },
+    {
+      "alt": "Gweike MCore mit 400-W-Faserlaser für Metall und 80-W-CO₂-Laser für Nichtmetalle: Gweike"
+    },
+    {
+      "alt": "Gweike MCore Funktionen: Kamera, Förderband, Drehachse und Servomotoren: Gweike"
+    },
+    {
+      "alt": "Gweike MCore mit Förderband, das ein langes Brett zuführt: Gweike"
+    },
+    {
+      "alt": "Gweike MCore und die Metalle und Nichtmetalle, die er bearbeitet: Gweike"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Auf dem Papier füllt der MCore eine Lücke: Schneiden von dünnem Blech und ein vollwertiger CO₂-Laser in einem Gehäuse in Desktop-Größe an Haushaltsstrom, für weniger Geld als viele eigenständige Faserschneider. Für eine Werkstatt, die Schilder, Halterungen, Namensschilder und gemischte Metall- und Holzprodukte fertigt, könnte er zwei Maschinen ersetzen.",
+    "limitations": "Er ist noch eine Vorbestellung: kein Praxistest, keine Berichte von Besitzern, und die eigenen Seiten von Gweike widersprechen sich bei mehreren Werten. Er wiegt 135 kg, läuft nur mit Windows-Software, und das Schneiden von Stahl kann das optionale Druckluftsystem erfordern. Warten Sie unabhängige Tests ab, bevor Sie ihn als Produktionswerkzeug betrachten."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Metallschnitt und CO₂ in einem Gehäuse",
+      "body": "Ein 400-W-Faserlaser für 5 mm Stahl, Messing oder Aluminium und ein 80-W-CO₂-Laser für 20 mm Acryl teilen sich einen Arbeitstisch von 711 × 411 mm."
+    },
+    {
+      "title": "Haushaltsstrom",
+      "body": "Gweike gibt einphasigen Strom mit 110 V oder 220 V an, die Maschine braucht also keinen Dreiphasenanschluss."
+    },
+    {
+      "title": "Kamera und Kantenerkennung",
+      "body": "Eine 16-MP-Panoramakamera und eine automatische Kantenerkennung platzieren Aufträge auf unregelmäßigen Resten."
+    }
+  ]
+}

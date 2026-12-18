@@ -1,0 +1,102 @@
+{
+  "tagline": "22-W-Hochleistungsdiode mit eingebautem Air Assist und Farbgravur als Gimmick",
+  "tldr": "Die 22-W-Variante von Crealitys Falcon2 Pro mit Gehäuse: ein Gehäuse der Laserklasse 1 mit Air Assist, das Holz und Leder sauber graviert und dünnes Sperrholz schneidet. Der sinnvolle Einstieg in eine Diode mit Gehäuse, wenn Sie keine schnellen dicken Schnitte brauchen.",
+  "mainObjective": "Schnelleres Schneiden und tiefere Hobby-Schnitte bei weiterhin solider Gravurleistung",
+  "primaryUse": "Auf Schneiden ausgelegte Diodenstufe für Maker, denen die Auftragszeiten mit 10–20 W zu lang wurden, die aber beim selben Rahmen bleiben",
+  "beginnerNotes": "Der Falcon2 Pro ist ein 22 W mit Gehäuse: Die Abdeckung hält den Strahl drinnen, braucht aber einen eigenen Tisch und einen Schlauch zum Fenster für den Rauch. Er schneidet Lindenholz bis 8 mm und dunkles Acryl bis 5 mm. Fotogravur ist bei dieser Leistung langsam: Rechnen Sie mit etwa 20 Minuten für ein Foto von 10 × 10 cm. Die Preise reichen von 899 $ bis 1.599 $ je nach Set und der Option mit 2-W-Infrarot: Prüfen Sie, was im Karton ist.",
+  "proTips": "Stimmen Sie die Schneiddurchgänge mit Air Assist und Fokuskontrolle ab. Gravieren Sie Fotos langsamer als Ihre Schneid-Presets: Dieser Kopf ist auf Durchsatz bei Holz optimiert, nicht nur auf Feinheit.",
+  "bestFor": [
+    "Schnelleres Schneiden",
+    "Dickeres Lindenholz",
+    "Plattenarbeiten",
+    "Upgrade von 10 W"
+  ],
+  "pros": [
+    "Gehäuse der Laserklasse 1 mit 360°-Sichtfenstern: im Normalbetrieb keine Laserschutzbrille nötig",
+    "10 mm Lindenholz in einem Durchgang, laut Creality",
+    "Günstigster Einstieg in den Falcon2 Pro (899 $ als Einzelgerät, Oktober 2026)"
+  ],
+  "cons": [
+    "Langsame Flächenfüllungen bei dieser Leistung: etwa 17–26 min für ein Foto von 10 × 10 cm in unserem Benchmark",
+    "Bei dieser Stufe kein zweites Modul für feine Details im Karton",
+    "Das Gehäuse braucht mehr Platz als ein offener Rahmen: Planen Sie einen eigenen Tisch ein"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Edelstahl (Farbe und dunkle Markierung)",
+      "Eloxiertes Aluminium",
+      "Schiefer"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Acryl-Serienfertigung auf CO₂-Niveau",
+      "Tiefe Metallgravur",
+      "Großer gewerblicher Durchsatz ohne Upgrades"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Falcon2 Pro 22W schneiden?",
+      "answer": "Die europäische Website von Creality gibt das 22-W-Modul mit 10 mm Lindenholz in einem Durchgang an; einige Händler nennen 15 mm, was wir für optimistisch halten. Unser Benchmark dauerte etwa 9–14 min für ein Quadrat von 10 × 10 cm in 3 mm Lindenholz, und dunkles Acryl funktioniert bis etwa 5 mm."
+    },
+    {
+      "question": "Falcon2 Pro 22W oder 40W?",
+      "answer": "Das 22-W-Einzelgerät kostete im Creality-Shop im Oktober 2026 899 $, der 40 W (mit einem 1,6-W-Modul für feine Details verkauft) 1.349 $: 450 $ mehr. Nehmen Sie den 22 W zum Gravieren und für gelegentliche Schnitte bis 6 mm; nehmen Sie den 40 W, wenn Sie jede Woche Sperrholz oder dunkles Acryl schneiden."
+    },
+    {
+      "question": "Was ändert das Pro-Gehäuse im Vergleich zum offenen Falcon2?",
+      "answer": "Der Falcon2 Pro ist eine Maschine der Laserklasse 1 mit Gehäuse und Sichtfenstern, läuft im Normalbetrieb also ohne Laserschutzbrille und hält den Rauch für die Absaugung zusammen. Das kostet etwa 300 $ mehr als der offene Falcon2 22W (899 $ als Einzelgerät gegenüber 589 $ für das Falcon2-22W-Basic-Kit, Oktober 2026)."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~17–26 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~9–14 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Creality-Shop, Okt. 2026: 899 $ bis 1.599 $ je nach Set und 2-W-IR-Option"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon2 Pro 22W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 Pro 22W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 Pro 22W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon2 Pro 22W Lasergravierer: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Creality Falcon2 Pro 22W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als bei den schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Ultrafeine Fotoarbeiten können auf einer Variante mit Gravurfokus besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Geschlossen und einsehbar",
+      "body": "Zertifizierung als Laserklasse 1 mit 360°-Sichtfenstern: Sie beobachten den Auftrag ohne Laserschutzbrille, und der Rauch bleibt für die Abluft im Inneren."
+    },
+    {
+      "title": "Der Einstiegs-Falcon2-Pro",
+      "body": "Für 899 $ als Einzelgerät (Creality-Shop, Oktober 2026) ist der 22 W der günstigste Weg zum Gehäuse des Falcon2 Pro."
+    }
+  ]
+}

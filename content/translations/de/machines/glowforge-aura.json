@@ -1,0 +1,78 @@
+{
+  "tagline": "Verbraucherfreundlicher Diodenlaser zum Basteln mit der einfachsten Einrichtung",
+  "tldr": "Glowforges kompakter 6-W-Dioden-Craft-Laser für Bastler. Einfache Software, Autofokus, schnelle Einrichtung und ein Passthrough-Schlitz für lange Projekte, doch das Schneiden beschränkt sich auf dünne Materialien. Der Haken: eine cloudbasierte App (optionales Premium-Abo ab 20 $/Monat) und weit weniger Leistung als bei CO₂-Maschinen wie dem xTool P2S.",
+  "mainObjective": "Die einfachste Laser-Einrichtung für Bastler, die gar nicht tüfteln wollen",
+  "primaryUse": "Einfaches Schneiden und Gravieren mit Diodenlaser für Bastler, denen Bedienkomfort wichtiger ist als Leistung und Kosteneffizienz.",
+  "beginnerNotes": "Der Aura gehört zu den einfachsten Maschinen für den Einstieg: Alles läuft in Glowforges Web-App, mit fast keinen Einstellungen zu lernen. Die Kehrseite: Er braucht zum Arbeiten eine Internetverbindung, und LightBurn läuft nicht. Das Premium-Abo ab 20 $ im Monat ist optional. Das Schneiden endet bei etwa 6 mm, und der Arbeitstisch misst 305 × 305 mm. Sie müssen ihn trotzdem nach draußen entlüften oder einen Filter ergänzen.",
+  "proTips": "Wenn Sie das optionale Premium-Abo nehmen, rechnen Sie es über 2–3 Jahre in Ihr Budget ein. Proofgrade-Materialien sind bequem, aber teuer: Sperrholz von Drittanbietern funktioniert nach Tests. Der Aura ist für Bastelarbeiten ausgelegt, nicht für den Maßstab einer Schilderwerkstatt.",
+  "bestFor": [
+    "Bastler",
+    "Nutzer ohne technische Vorkenntnisse",
+    "Schulen & Bibliotheken",
+    "Einfaches Schneiden"
+  ],
+  "pros": [
+    "Craft-Laser mit Gehäuse, Autofokus und Passthrough für lange Projekte",
+    "Das integrierte Gehäuse hält Strahl und alltäglichen Rauch besser zurück als offene Dioden",
+    "Software im Profil angegeben: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial"
+  ],
+  "cons": [
+    "Eine Entlüftung nach draußen oder ein Filter ist wie bei jedem Laserschneider weiterhin nötig",
+    "Das Schneiden ist auf dünne Materialien beschränkt: laut Glowforge höchstens 1/4 in (6 mm)"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl",
+      "Papier",
+      "Stoff",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Dünnes Holz (~6 mm max.)",
+      "Dünnes Acryl",
+      "Leder",
+      "Papier"
+    ],
+    "cannot": [
+      "Dickes Acryl/Holz wie mit einem 55-W-CO₂-Laser",
+      "Markieren von blankem Metall",
+      "Großformatige Arbeiten",
+      "Offline-Nutzung (cloudbasierte Glowforge-App)"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–9 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~3–5 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Glowforge-Shop, Okt. 2026: 999 $ (Listenpreis 1.199 $); optionales Premium-Abo ab 20 $/Monat"
+  },
+  "images": [
+    {
+      "alt": "Glowforge Aura Lasergravierer: Glowforge"
+    },
+    {
+      "alt": "Glowforge Aura Lasergravierer: Glowforge"
+    },
+    {
+      "alt": "Glowforge Aura Lasergravierer: Glowforge"
+    },
+    {
+      "alt": "Glowforge Aura Lasergravierer: Glowforge"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Glowforge Aura ist für Bastler gebaut: Papier, Karton, dünnes Holz, Leder und Gravur, mit Autofokus und einem Passthrough-Schlitz für lange Teile. Seine 6-W-Diode hält ihn kompakt, begrenzt das Schneiden aber auf dünnes Material.",
+    "limitations": "Meiden Sie ihn für dickes Holz oder Acryl, das Volumen einer Schilderwerkstatt oder die Offline-Nutzung. Das Markieren von blankem Metall bleibt außerhalb seiner Möglichkeiten."
+  }
+}

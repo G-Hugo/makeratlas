@@ -1,0 +1,118 @@
+{
+  "tagline": "Der Spitzen-Ortur H20: 40-W-Diodenlaser mit Strahlbündelung für ernsthaftes Schneiden",
+  "tldr": "Der Ortur H20 40W ist der stärkste Diodenlaser der H-Serie von Ortur: Multidioden-Bündelung für tiefere Schnitte in Holz und schnellere Füllungen. Premiumpreis; vergleichen Sie vor dem Kauf mit dem Longer B1 40W und dem Atomstack A40.",
+  "mainObjective": "Maximale Schneidgeschwindigkeit und -tiefe der Reihe: Das Gravieren bleibt bei abgestimmten Geschwindigkeiten stark",
+  "primaryUse": "40-W-Modul · Ortur H20",
+  "beginnerNotes": "Dieses Profil ist die Variante mit 40 W des Ortur H20. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf über die Schaltflächen die anderen Module.",
+  "proTips": "Behandeln Sie Gravieren und Schneiden beim H20 als getrennte Profile. Erhöhen Sie die Schneidgeschwindigkeit erst nach Testquadraten auf Ihrem Material. Ziehen Sie CO₂ erst in Betracht, wenn transparentes Acryl oder Ganztagsproduktion ins Spiel kommen.",
+  "bestFor": [
+    "Maximale Schnitte der Reihe",
+    "Geschwindigkeitsorientiertes Hobby",
+    "Dicke Weichhölzer",
+    "Wochen mit viel Schneiden"
+  ],
+  "pros": [
+    "Autofokus, einzigartig bei diesem Modul der H20-Reihe",
+    "Schneidet Quadrate aus 3 mm Lindenholz in ~6–10 min, das schnellste H20-Ergebnis in unseren Benchmarks",
+    "Die einzige H20-Leistungsstufe, die im Oktober 2026 im US-Shop von Ortur noch lieferbar war"
+  ],
+  "cons": [
+    "Kleinere Arbeitsfläche mit diesem Modul: 410 × 275 mm laut Ortur",
+    "Breiterer Spot von ~0,10 × 0,11 mm: Fotodetails sind weicher als bei den schwächeren Modulen",
+    "1.909 $ bei Ortur, 2.099–2.399 $ in unseren beobachteten Angeboten"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 10 mm)",
+      "5 mm Acryl",
+      "Leder"
+    ],
+    "cannot": [
+      "Acryl-Klarheit auf CO₂-Niveau",
+      "Industrielles Metallschneiden",
+      "Riesige Platten"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was bringt das 40-W-Modul beim H20 zusätzlich?",
+      "answer": "Autofokus (die anderen H20-Module werden von Hand fokussiert), einen gebündelten 40-W-Diodenlaser und das schnellste Schneiden der Reihe. Im Oktober 2026 führte Ortur es mit 1.909 $ mit kostenloser Luftpumpe auf, und mit 2.548 $ mit zusätzlichem 2-W-IR-Modul; es war die einzige H20-Leistungsstufe, die im US-Shop noch lieferbar war."
+    },
+    {
+      "question": "Wie dick kann der H20 40W schneiden?",
+      "answer": "In unseren Benchmarks braucht ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 6–10 min bei 4–10 mm/s. Lindenholz bis etwa 10 mm und 5 mm Acryl (dunkel) sind in mehreren Durchgängen realistisch. Ortur nennt ihn ideal für dickes Schneiden, veröffentlicht aber keine Angaben zur Dicke."
+    },
+    {
+      "question": "Lohnen sich die 40 W, wenn ich überwiegend gravieren will?",
+      "answer": "Nicht wirklich. Er füllt schnell (~60–150 mm/s in unseren Tests), aber sein Spot von ~0,10 × 0,11 mm ist breiter als bei den schwächeren Modulen, und das Bundle mit 20 W von Ortur war etwa 530 $ günstiger. Nehmen Sie die 40 W, wenn das Schneiden von Material mit 6–10 mm eine wöchentliche Aufgabe ist."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Dioden- & IR-Module",
+    "description": "Der H20 wird als Chassis mit austauschbaren Diodenmodulen mit 10 W, 20 W oder 40 W und optionalen 2-W-IR-Köpfen zum Metallmarkieren geliefert: Prüfen Sie, welches Modul im Karton liegt.",
+    "options": [
+      {
+        "label": "10-W-Diodenlaser"
+      },
+      {
+        "label": "20-W-Diodenlaser"
+      },
+      {
+        "label": "40-W-Diodenlaser"
+      },
+      {
+        "label": "2-W-IR (optional)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Ortur H20 40W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur H20 40W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur H20 40W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur H20 40W Lasergravierer: Ortur"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 40-W-Diodenmodul ist der am stärksten aufs Schneiden ausgerichtete Kopf des Ortur H20: dickeres Lindenholz und schnellere Füllungen als die Einstiegsmodule auf demselben Chassis.",
+    "limitations": "Übertrieben, wenn Sie nur fein gravieren. Weiterhin ein Diodenlaser: Für transparentes gegossenes Acryl braucht es CO₂. Planen Sie Schutzbrillen und Abluft ein, wenn das Chassis einen offenen Rahmen hat."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Autofokus",
+      "body": "Ortur verbaut den Autofokus nur im 40-W-Modul des H20, was beim Wechsel zwischen Materialien unterschiedlicher Dicke Zeit spart."
+    },
+    {
+      "title": "Ernsthaftes Schneiden im Gehäuse",
+      "body": "Quadrate aus 3 mm Lindenholz in etwa 6–10 min in unseren Benchmarks, mit rund 10 mm in mehreren Durchgängen erreichbar."
+    },
+    {
+      "title": "Luftpumpe inklusive",
+      "body": "Ortur legt dem 40-W-Modul eine kostenlose Luftpumpe bei."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "tagline": "20-W-Atomstack der Mittelklasse mit besserem Rahmen und Schneidversprechen der 40-W-Klasse",
+  "tldr": "Der Atomstack A40 Pro 20W ist die 20-W-Variante der Atomstack-A40-Pro-Reihe. Ein Schritt über dem A5 Pro mit steiferem Rahmen und stärkerer Schneid-Werbung (40 W kombiniert). Prüfen Sie die optische Leistung im Angebot: Verlassen Sie sich nicht auf Werbung mit kombinierten Watt.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · Atomstack A40 Pro",
+  "beginnerNotes": "Dieses Profil ist die 20-W-Variante des Atomstack A40 Pro. Lesen Sie „Kurz gesagt“ und die Benchmarks oben und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Nutzen Sie Air Assist zum Schneiden und eine niedrigere Scan-Geschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mäßiger Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Spitzenvariante, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gemischtes Gravieren & Schneiden",
+    "Hobby-Nebengewerbe",
+    "Schilder & Boxen",
+    "Geschenke in Kleinserie"
+  ],
+  "pros": [
+    "Nur noch gebraucht erhältlich: bei oder unter den 349 $ am unteren Ende unserer Preisspanne unterbietet er aktuelle 20-W-Maschinen derselben Schneidklasse",
+    "~0,07 mm Spot, feiner als das 40-W-Modul auf demselben Rahmen: besser für Fotos und kleine Schriften",
+    "Derselbe steife A40-Pro-Rahmen mit 410 × 400 mm wie beim 40W"
+  ],
+  "cons": [
+    "Eingestellt: kein Neubestand mehr von Atomstack, sodass Garantie und Ersatzmodule vom Verkäufer abhängen",
+    "Langsames Schneiden in unserem Benchmark: ~9–15 min für ein Quadrat von 10 × 10 cm in 3 mm Lindenholz bei 2–3 mm/s",
+    "Fotofüllungen dauern ~18–28 min für unseren 10 × 10 cm-Test, etwa 50 % länger als beim 40W"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Gleichmäßigkeit auf Produktionsniveau",
+      "Dickes Hartholz zuverlässig"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Lohnt sich der Atomstack A40 Pro 20W gebraucht noch?",
+      "answer": "Nur bei einem deutlichen Preisnachlass. Der A40 Pro wird nicht mehr neu verkauft (Atomstack verkauft jetzt den A40 Pro V2, 769 $ nur die Maschine im Oktober 2026). Prüfen Sie also, ob das Lasermodul funktioniert, verlangen Sie das Originalnetzteil und gehen Sie von keiner Werksgarantie aus. Unter etwa 350 $ ist er ein vernünftiger Lasergravierer; darüber sollten Sie aktuelle 20-W-Modelle mit Garantie vergleichen."
+    },
+    {
+      "question": "Wie dick kann der A40 Pro 20W schneiden?",
+      "answer": "Die Werbung von Atomstack für die A40-Pro-Familie nannte sehr dicke Schnitte in einem Durchgang, die für das Spitzenmodul gelten, nicht für dieses. Unser Profil nennt Lindenholz bis 8 mm (bei dieser Dicke mehrere Durchgänge) und dunkles Acryl bis 5 mm; unser Testquadrat aus 3 mm Lindenholz dauert ~9–15 min."
+    },
+    {
+      "question": "Auf dem Gebrauchtmarkt: A40 Pro mit 20 W oder 40 W?",
+      "answer": "Nehmen Sie den 20W, wenn Sie deutlich mehr gravieren als schneiden: Sein Spot ist feiner (~0,07 mm gegenüber ~0,08 mm) und die Angebote liegen meist niedriger (349–499 $ gegenüber 399–599 $ in unserer Preisspanne). Nehmen Sie den 40W, wenn das Schneiden wichtig ist, denn er halbiert die Schneidzeit in unserem Benchmark etwa."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "20-W-Optikmodul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "Atomstack A40 Pro 20W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A40 Pro 20W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A40 Pro 20W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A40 Pro 20W Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Atomstack A40 Pro 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravuren und leichte Schnitte in Holz oder Leder mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Upgrade-Weg zum 40W, wenn das Schneiden überwiegt. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Preis-Leistung auf dem Gebrauchtmarkt",
+      "body": "Unsere Preisspanne beginnt bei 349 $; ein Gebrauchtgerät bei oder unter diesem Preis bringt einen steifen Rahmen mit 410 × 400 mm für Gravurarbeiten."
+    },
+    {
+      "title": "Feinerer Spot als beim 40W",
+      "body": "~0,07 mm Spot in unserem Profil, etwas enger als beim 40-W-Modul, was bei Fotos und dichtem Text hilft."
+    }
+  ]
+}

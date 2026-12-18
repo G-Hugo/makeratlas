@@ -1,0 +1,100 @@
+{
+  "tagline": "Inoffizielle 40-W-Kombination auf dem TTS-55-Rahmen: TwoTrees verkauft nur 10-W- und 20-W-Module",
+  "tldr": "TwoTrees verkauft keinen TTS-55 40W: Der TTS-55 Pro wird mit einem 5,5-W-Modul geliefert, und der Shop von TwoTrees führt für die TTS-Familie Upgrade-Module mit 10 W und 20 W, keines mit 40 W. Dieses Profil behandelt Angebote, die den Rahmen mit einem 40-W-Modul aus anderer Quelle kombinieren. Betrachten Sie es als inoffizielle Konfiguration und klären Sie Hersteller, optische Leistung und Garantie des Moduls.",
+  "mainObjective": "Maximale Schneidgeschwindigkeit und -tiefe der Reihe: Das Gravieren bleibt bei abgestimmten Geschwindigkeiten stark",
+  "primaryUse": "Inoffizielle 40-W-Kombination · TwoTrees TTS-55",
+  "beginnerNotes": "Dieses Profil behandelt eine inoffizielle 40-W-Konfiguration: TwoTrees verkauft für den TTS-55 Module mit 10 W und 20 W, keine mit 40 W. Lesen Sie die FAQ unten und vergleichen Sie vor dem Kauf die Profile 10W und 20W über die Schaltflächen.",
+  "proTips": "Behandeln Sie Gravieren und Schneiden als getrennte Profile. Erhöhen Sie die Schneidgeschwindigkeit erst nach Testquadraten auf Ihrem Material. Vergleichen Sie CO₂ nur, wenn transparentes Acryl oder ganztägige Produktion ins Spiel kommt.",
+  "bestFor": [
+    "Maximale Schnitte der Reihe",
+    "Hobby mit Fokus auf Geschwindigkeit",
+    "Dickes Weichholz",
+    "Wochen mit viel Schneiden"
+  ],
+  "pros": [
+    "Kürzeste Zeiten der TTS-55-Reihe in unserem Benchmark: ~12–18 min für ein Foto von 10 × 10 cm, ~6–10 min für ein Quadrat aus 3 mm Lindenholz",
+    "Lindenholz bis 10 mm in unserem Profil",
+    "Füllgeschwindigkeiten von 45–110 mm/s, ein Mehrfaches des 10-W-Moduls"
+  ],
+  "cons": [
+    "Der eigene Shop von TwoTrees führt für die TTS-Familie kein 40-W-Modul: Klären Sie Hersteller, optische Leistung und Garantie des Moduls",
+    "Mit 349–499 $ überschneidet er sich mit neueren, schnelleren Maschinen der 400-mm-Klasse",
+    "Größter Spot der Reihe (~0,10 mm) und mehr Rauch auf einem offenen Rahmen von 300 × 300 mm"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Lindenholz (bis 10 mm)",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Blankes Metall",
+      "Transparentes Acryl",
+      "Verlässliche Produktion im Gewerbe"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wer stellt das 40-W-Modul an einem TTS-55 her?",
+      "answer": "Prüfen Sie das Angebot genau. Im Oktober 2026 bot der eigene Shop von TwoTrees 20-W-Module für die TTS-Familie an, aber kein 40-W-Modul; Angebote für einen TTS-55 mit 40 W kombinieren den Rahmen daher möglicherweise mit einem Modul eines Drittanbieters oder einem älteren Modul. Fragen Sie nach der optischen Leistung (nicht der elektrischen Eingangsleistung) und danach, wer die Garantie übernimmt."
+    },
+    {
+      "question": "Was bringt der 40W gegenüber dem 20W auf diesem Rahmen?",
+      "answer": "In unserem Benchmark sinken die Fotofüllungen von ~18–28 min auf ~12–18 min und das Lindenholz-Quadrat von 3 mm von ~9–15 min auf ~6–10 min. Unser Profil hebt die Grenze für Lindenholz von 8 auf 10 mm an. Die Obergrenze des Rahmens von 200 mm/s begrenzt den Gewinn bei großen Gravuren."
+    },
+    {
+      "question": "Ist ein TTS-55 40W 2026 ein sinnvoller Kauf?",
+      "answer": "Nur am unteren Ende seiner Spanne von 349–499 $. Für dieses Geld gibt es neuere Maschinen mit 20–40 W, größerem Arbeitstisch, Air Assist und aktuellem Support. Am sinnvollsten ist er, wenn Sie bereits Zubehör für den TTS-55 besitzen oder eine kompakte Stellfläche von 300 × 300 mm brauchen."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Inoffizielle Konfiguration: TwoTrees führt kein 40-W-Modul für den TTS-55 (Okt. 2026), daher handelt es sich um Händlerpreise"
+  },
+  "images": [
+    {
+      "alt": "TwoTrees TTS-55 40W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 40W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 40W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 40W Lasergravierer: TwoTrees"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der TwoTrees TTS-55 40W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als die schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Ultrafeine Fotoarbeiten können mit einer Variante mit Gravurschwerpunkt besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Schnellste TTS-55-Konfiguration",
+      "body": "~12–18 min für ein Foto von 10 × 10 cm und ~6–10 min für ein Quadrat aus 3 mm Lindenholz in unserem Benchmark."
+    },
+    {
+      "title": "Lindenholz bis 10 mm",
+      "body": "Das tiefste Schneiden der TTS-55-Stufen in unserem Profil, Air Assist empfohlen."
+    }
+  ]
+}

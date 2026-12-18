@@ -1,0 +1,95 @@
+{
+  "tagline": "10 W Ortur LM2 S2: schnelleres Gravieren als mit 5 W auf demselben Rahmen",
+  "tldr": "Der Ortur LM2 S2 10W ist die Variante mit mehr Leistung in der Familie LM2 S2: besseres Schneiden dünnen Holzes und schnellere Füllungen als mit 5 W, weiterhin mit offenem Rahmen und auf ein kleines Budget ausgelegt.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und kleines Gewerbe, mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · Ortur LM2 S2",
+  "beginnerNotes": "Dieses Profil beschreibt die 10-W-Variante des Ortur LM2 S2. Lesen Sie oben die Kurzfassung und die Benchmarks und vergleichen Sie vor dem Kauf über die Schaltflächen die anderen Leistungsvarianten.",
+  "proTips": "Führen Sie zuerst Materialtestraster mit Gravurgeschwindigkeiten durch. Ergänzen Sie für leichte Schnitte Air Assist. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie das Profil mit mehr Watt auf dieser Seite und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Auf Gravur ausgerichtete Werkstätten",
+    "Geschenke aus Leder und Holz",
+    "Die Serie kennenlernen",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Schneidet Quadrate aus 3 mm Lindenholz in unseren Benchmarks in ~6–10 min",
+    "Gefüllte Gravur mit ~60–150 mm/s: ein Foto von 10 × 10 cm in ~12–18 min",
+    "Gleicher Rahmen und gleiches Zubehör wie beim LM2 S2 mit weniger Leistung"
+  ],
+  "cons": [
+    "Das Angebot für das Modul LU2-10A von Ortur war im Oktober 2026 nicht vorrätig",
+    "Etwas breiterer Spot von ~0,08 mm: Kleine Schrift ist etwas weniger scharf als mit dem Modul mit weniger Leistung",
+    "Material dicker als 5 mm erfordert mehrere Durchgänge und Air Assist"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer (dunkel)"
+    ],
+    "cut": [
+      "Lindenholz (dünn, mehrere Durchgänge)",
+      "Papier und Karton",
+      "Stoff"
+    ],
+    "cannot": [
+      "Dickes Material",
+      "Metall",
+      "Produktionsdurchsatz"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ist der LM2 S2 10W noch neu erhältlich?",
+      "answer": "Der Shop von Ortur führte den LM2 S2 mit dem 10-W-Modul LU2-10A im Oktober 2026 für 209,99 $, aber nicht vorrätig. Rechnen Sie damit, ihn gebraucht oder aus verbleibenden Beständen von Wiederverkäufern zu kaufen; Ortur bietet für seine älteren Maschinen auch Angebote mit Gebrauchtware an."
+    },
+    {
+      "question": "Wie dick kann der LM2 S2 10W schneiden?",
+      "answer": "Die Seite von Ortur zeigt 12 mm Holz und 5 mm Acryl in einem Durchgang geschnitten, aber diese Bilder stehen im Abschnitt des LM2 Pro S2 und gelten möglicherweise nicht für diesen Rahmen. In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz etwa 6–10 min bei 4–10 mm/s; planen Sie 3–5 mm in einem oder zwei Durchgängen ein."
+    },
+    {
+      "question": "Lohnt sich das 10W gegenüber dem LM2 S2 5W?",
+      "answer": "Für etwa 70 $ Aufpreis bei unseren erfassten Angeboten ja, in den meisten Fällen: Die Schneidzeiten bei 3 mm sinken von 9–15 min auf 6–10 min, und Fotofüllungen laufen mit etwa 60–150 mm/s statt mit 16–42 mm/s. Das 5W ist nur sinnvoll, wenn Sie ausschließlich gravieren und das kleinstmögliche Budget haben."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Ortur LM2 S2 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur LM2 S2 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur LM2 S2 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur LM2 S2 10W Lasergravierer: Ortur"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ortur LM2 S2 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Vernünftiger Einstiegspreis für einen Open-Frame-Laser.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Großer Schritt für einen kleinen Preisunterschied",
+      "body": "Etwa ein Drittel schneller bei 3-mm-Schnitten und um ein Mehrfaches schneller bei Füllungen als der LM2 S2 mit weniger Leistung, für etwa 70 $ mehr."
+    },
+    {
+      "title": "Guter Gebrauchtwert",
+      "body": "Im Oktober 2026 neu nicht vorrätig, taucht er oft gebraucht zu Einstiegspreisen auf, mit einem großen Rahmen von 400 × 400 mm."
+    }
+  ]
+}

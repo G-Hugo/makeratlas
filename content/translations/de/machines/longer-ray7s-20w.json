@@ -1,0 +1,106 @@
+{
+  "tagline": "Der Allrounder Ray7S: ein 20-W-Diodenlaser in einem Gehäuse der Laserklasse 1 zum Gravieren und für regelmäßige Sperrholzschnitte",
+  "tldr": "Der Ray7S 20W ist die Version für gemischten Einsatz des geschlossenen Lasers von Longer: 529,99 $ für das Basic-Set im Shop von Longer im Oktober 2026, etwa 770 $ weniger als der geschlossene S1 20W von xTool. Nach unserer Schätzung schneidet er 6–8 mm Lindenholz in einem Durchgang mit Air Assist, graviert mit bis zu 600 mm/s mit Schwingungskompensation durch Klipper und hält den Strahl in einem Gehäuse der Laserklasse 1. Der Arbeitstisch misst 305 × 305 mm, und die Luftpumpe ist bei dieser Leistung weiterhin eine Option.",
+  "mainObjective": "Gravieren mit Gehäuse und regelmäßiges Schneiden von Sperrholz für ein Nebengewerbe zu Hause",
+  "primaryUse": "20-W-Modul · Longer Ray7S",
+  "beginnerNotes": "Dieses Profil ist die 20-W-Version des Longer Ray7S. Wählen Sie sie, wenn Sie etwa gleich viel gravieren und schneiden und den Strahl und den größten Teil des Rauchs in einem Gehäuse halten wollen. Vergleichen Sie die anderen Ray7S-Versionen über die Schaltflächen oben, wenn Sie meistens gravieren oder täglich dickes Material schneiden. Planen Sie Budget für die optionale Luftpumpe ein.",
+  "proTips": "Kaufen Sie die Luftpumpe mit der Maschine: Schneiden ohne sie verschmutzt in einem geschlossenen Gehäuse schnell Linse und getönten Deckel. Führen Sie die Abluft nach draußen. Richten Sie bei Serien die Teile mit einer Vorrichtung auf dem Arbeitstisch aus, da die Kamera ein Extra ist.",
+  "bestFor": [
+    "Gravieren & Schneiden gemischt",
+    "Geschlossene Werkstatt zu Hause",
+    "Serien im Nebengewerbe",
+    "Schilder & Boxen"
+  ],
+  "pros": [
+    "Schneidet nach unserer Schätzung 6–8 mm Lindenholz in einem Durchgang mit Air Assist, genug für die meisten Arbeiten an Boxen und Schildern mit Gehäuse",
+    "529,99 $ im Oktober 2026, etwa 770 $ weniger als der geschlossene S1 20W von xTool",
+    "Schwingungskompensation durch Klipper und Bewegung mit 600 mm/s für schnellere, sauberere Füllungen bei größeren Gravuren"
+  ],
+  "cons": [
+    "Luftpumpe für 529,99 $ weiterhin optional, obwohl das Schneiden bei dieser Leistung ein Hauptzweck ist",
+    "Der Arbeitstisch schrumpft mit diesem Modul auf 305 × 305 mm, gegenüber 498 × 319 mm beim xTool S1",
+    "Breiterer Spot von 0,08 × 0,10 mm als bei den kleineren Ray7S-Modulen für feine Fotos"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Glas & Fliese (mit Vorsicht)",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "Lindenholz 6–8 mm in einem Durchgang mit Luft (unsere Schätzung)",
+      "Sperrholz 3–5 mm",
+      "Dunkles Acryl ~3 mm",
+      "Leder, Filz & Karton"
+    ],
+    "cannot": [
+      "Platten größer als 305 × 305 mm",
+      "Transparentes Acryl",
+      "Markieren von blankem Metall",
+      "Schneiden mit CO₂-Geschwindigkeit"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Ray7S 20W schneiden?",
+      "answer": "Longer veröffentlicht keine Schneidwerte pro Version. Nach unserer Schätzung schneidet er mit Air Assist 6–8 mm Lindenholz und 3–5 mm Sperrholz in einem Durchgang und etwa 10 mm Lindenholz in mehreren Durchgängen."
+    },
+    {
+      "question": "Ray7S 20W oder xTool S1 20W?",
+      "answer": "Der Ray7S 20W kostet 529,99 $ gegenüber etwa 1.299 $ für den xTool S1 20W (Oktober 2026). Der S1 hat einen größeren Arbeitstisch von 498 × 319 mm, ein ausgereiftes Software-Ökosystem und Jahre an Tests; der Ray7S ist weit günstiger, aber neu."
+    },
+    {
+      "question": "Ray7S 20W oder Ray7S 40W?",
+      "answer": "Der 40W kostet 849,99 $, also 320 $ mehr, und enthält die Luftpumpe (Oktober 2026). Er halbiert die Schnittzeiten etwa und erschließt Holz ab 10 mm und dicker. Nehmen Sie den 20W, wenn Schneiden regelmäßig, aber nicht die Hauptaufgabe ist."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~8–13 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 529,99 $ Basic-Set (Listenpreis 699,99 $)"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray7S 20W Lasergravierer mit Gehäuse der Laserklasse 1: Longer"
+    },
+    {
+      "alt": "Longer Ray7S von oben, mit dem Laserportal über einer gravierten Sperrholzplatte: Longer"
+    },
+    {
+      "alt": "Sicherheitsfunktionen der Laserklasse 1 beim Longer Ray7S: Deckel mit Blaulichtschutz, Not-Aus, Endschalter und Laserschutzbrille: Longer"
+    },
+    {
+      "alt": "Klipper-Firmware des Longer Ray7S und ein Gravurvergleich mit Schwingungskompensation: Longer"
+    },
+    {
+      "alt": "Longer Ray7S Lasergravierer mit Gehäuse und seinem orangefarbenen Deckel: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray7S 20W ist die ausgewogene Wahl mit Gehäuse: Sicherheit der Laserklasse 1, Klipper-Firmware und WLAN sowie genug Leistung, um das 3–6 mm dicke Sperrholz zu schneiden, das die meisten Produkte verwenden, für weit weniger als die etablierten Marken mit Gehäuse.",
+    "limitations": "Der Arbeitstisch von 305 × 305 mm ist für Schilder klein, die Luftpumpe kostet extra, und der Spot ist breiter als bei den kleineren Modulen. Ohne unabhängigen Test stehen Absaugleistung und Verarbeitungsqualität des Gehäuses noch aus."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Regelmäßige Schnitte bei geschlossenem Deckel",
+      "body": "Nach unserer Schätzung 6–8 mm Lindenholz in einem Durchgang mit Air Assist in einem Gehäuse der Laserklasse 1."
+    },
+    {
+      "title": "Etwa 770 $ unter dem xTool S1 20W",
+      "body": "529,99 $ im Oktober 2026, gegenüber etwa 1.299 $ für den geschlossenen 20W von xTool."
+    }
+  ]
+}

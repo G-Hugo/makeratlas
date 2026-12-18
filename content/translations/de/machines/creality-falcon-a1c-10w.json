@@ -1,0 +1,132 @@
+{
+  "tagline": "Geschlossener Mini-Diodenlaser der Laserklasse 1 mit Autofokus: ein sicherer erster Laser für kleine Geschenke und Untersetzer",
+  "tldr": "Der Falcon A1C 10W ist der kleinste geschlossene Laser von Creality: ein Arbeitstisch von 150 × 150 mm in einer vollständig geschlossenen Box der Laserklasse 1 mit motorisierter Hebeplattform und Autofokus. Er graviert Kork, Bambus, Schiefer, Leder und Sperrholz sauber und schnitt in einem Praxistest 5 mm Sperrholz in einem Durchgang, allerdings nur knapp. Kleiner Arbeitstisch und Kunststoffgehäuse sind die Kompromisse für den Preis.",
+  "mainObjective": "Sicheres Gravieren kleiner Gegenstände im Gehäuse zu Hause, mit leichtem Schneiden von dünnem Holz",
+  "primaryUse": "10-W-Modul · Creality Falcon A1C",
+  "beginnerNotes": "Dieses Profil ist die 10-W-Variante des Falcon A1C. Vergleichen Sie sie mit dem 5W: Nehmen Sie den 10W, wenn Sie dünnes Sperrholz schneiden oder schneller gravieren wollen; Gehäuse, Arbeitstisch und Software sind identisch. Die Version mit KI-Kamera kostet etwa 30 $ mehr und lässt sich nicht nachrüsten.",
+  "proTips": "Führen Sie vor jedem Auftrag den Autofokus aus: Die Software erzwingt ihn nicht. Nutzen Sie die Voreinstellungen als Ausgangspunkt und testen Sie die Leistung an Restmaterial, besonders Bambus brennt tiefer als erwartet. Für 5 mm Sperrholz gehen Sie langsamer vor (um 300 mm/min bei hoher Leistung) und rechnen Sie mit wenig Spielraum.",
+  "bestFor": [
+    "Erster Laser zu Hause",
+    "Untersetzer & kleine Geschenke",
+    "Kinder oder Haustiere in der Nähe",
+    "Kleine Schreibtische"
+  ],
+  "pros": [
+    "Schneidet laut Creality 5 mm Lindenholz in einem Durchgang, im Praxistest mit wenig Spielraum bestätigt",
+    "Motorisierter Hebetisch und Autofokus für Objekte bis 148 mm Höhe",
+    "Dasselbe Sicherheitspaket der Laserklasse 1 wie bei der Einstiegsversion: Deckelverriegelung, Flammenerkennung, Kippsensor, USB-Schlüssel"
+  ],
+  "cons": [
+    "5 mm sind die Grenze, bei langsamer Geschwindigkeit: dickeres Material ist außer Reichweite",
+    "Arbeitstisch von 150 × 150 mm: keine Schilder oder Schneidebretter",
+    "Kunststoffgehäuse und nur WLAN mit 2,4 GHz"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Kork & Bambus",
+      "Leder",
+      "Schiefer",
+      "Stoff (Denim, Baumwolle)",
+      "Beschichtetes Metall"
+    ],
+    "cut": [
+      "Lindenholz & Sperrholz bis ~5 mm (ein langsamer Durchgang im Test)",
+      "Papier & Karton",
+      "Filz & Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Alles, was breiter ist als 150 mm",
+      "Blankes Metall ohne das IR-Modul",
+      "Dickes Schneiden in der Produktion"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Falcon A1C 10W schneiden?",
+      "answer": "Die A1C-FAQ von Creality nennt 5 mm Lindenholz in einem Durchgang, und ein Praxistest schnitt 5 mm Sperrholz in einem Durchgang bei 90 % Leistung und 300 mm/min mit wenig Spielraum. Betrachten Sie 3 mm als komfortabel: Unser Benchmark schnitt ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in etwa 6–10 min."
+    },
+    {
+      "question": "Ist der A1C 10W die 100 $ Aufpreis gegenüber dem 5W wert?",
+      "answer": "Für die meisten Käufer ja: 369 $ gegenüber 269 $ für die Basisversionen im Shop von Creality (Oktober 2026), schnelleres Gravieren auf Holz (etwa 12–18 min gegenüber 18–26 min für ein Foto von 10 × 10 cm in unserem Benchmark) und echtes Schneiden bis 5 mm. Verzichten Sie nur darauf, wenn Sie nie schneiden werden und jeder Dollar zählt."
+    },
+    {
+      "question": "Ist die Version mit KI-Kamera die 30 $ Aufpreis wert?",
+      "answer": "Wenn Sie auf vorhandenen Objekten wie Untersetzern, Geldbörsen oder Anhängern gravieren, ja: Die Kamera zeigt, wo das Design landet. Sie lässt sich bei der Basisversion nicht nachrüsten, entscheiden Sie also beim Kauf (369 $ Basis gegenüber 399 $ mit Kamera, Oktober 2026)."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Werkzeuglos wechselbare Lasermodule am selben A1C-Gehäuse",
+    "description": "Der Falcon A1C wird mit einem 5-W- oder 10-W-Diodenmodul geliefert. Creality verkauft die 10-W-Diode und ein 1,2-W-Infrarotmodul mit 1064 nm separat; beide werden ohne Werkzeug an dieselbe Kopfhalterung geklemmt. Sie betreiben jeweils ein Modul: Dies ist keine Hybridmaschine mit zwei Quellen.",
+    "options": [
+      {
+        "label": "5-W-Diode"
+      },
+      {
+        "label": "10-W-Diode"
+      },
+      {
+        "label": "1,2-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "369 $ Basis, 399 $ mit KI-Kamera im Shop von Creality (Okt. 2026); der Einführungspreis lag bei 299 $"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon A1C 10W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C Vorderansicht mit orangefarbenem Deckel der Laserklasse 1: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C mit geöffnetem Deckel und Hebetisch: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C Seitenansicht mit Not-Aus: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1C mit automatisch hebendem Arbeitsvolumen von 150 × 150 × 148 mm: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der A1C 10W ist die Version, die Sie kaufen sollten, wenn Sie das Gehäuse für die Sicherheit wollen, aber trotzdem Anhänger, Schilder oder Formen aus 3 mm Sperrholz schneiden möchten. Dasselbe Gehäuse, derselbe Arbeitstisch und dieselbe Software wie beim 5W, mit etwa doppelter Gravurgeschwindigkeit auf Holz und echtem (wenn auch langsamem) Schneiden bis 5 mm.",
+    "limitations": "Der Arbeitstisch von 150 × 150 mm ist die harte Grenze: keine Schilder, keine Schneidebretter, keine Serien mit mehr als ein paar Untersetzern. Das Gehäuse ist aus Kunststoff, das WLAN nur 2,4 GHz, und die Zeitschätzungen für Aufträge lagen in unabhängigen Tests etwa 25 % zu niedrig."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Echtes Schneiden in einem kompakten Gerät",
+      "body": "Creality gibt für den A1C 10W 5 mm Lindenholz in einem Durchgang an, genug für Anhänger, Schilder und kleine Formen aus 3 mm Sperrholz."
+    },
+    {
+      "title": "Hebetisch und Autofokus",
+      "body": "Die motorisierte Plattform senkt sich, um Objekte bis 148 mm Höhe aufzunehmen, und der Autofokus stellt die Höhe ohne Fühlerlehren ein."
+    }
+  ],
+  "accessories": [
+    {
+      "note": "Gehäuse der Laserklasse 1 mit Deckelverriegelung"
+    },
+    {
+      "note": "Nur bei der Version mit KI-Kamera: nach dem Kauf nicht nachrüstbar"
+    },
+    {
+      "note": "Wird in den Home-Clean-Kit-Bundles von Creality verkauft"
+    },
+    {}
+  ]
+}

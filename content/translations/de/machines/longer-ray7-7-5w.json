@@ -1,0 +1,105 @@
+{
+  "tagline": "Der Einstiegs-Ray7: ein feiner 7,5-W-Diodenlaser auf einem offenen Rahmen mit 405 × 410 mm für detailreiches Gravieren unter 250 $",
+  "tldr": "Der Ray7 7.5W ist die günstigste Version des neuen Gravierers mit offenem Rahmen von Longer: 249,99 $ im Shop von Longer im Dezember 2026. Er behält den Rahmen des Ray7, die Bewegung mit 600 mm/s, WLAN und den Arbeitstisch von 405 × 410 mm, mit dem feinsten Spot der Serie von 0,06 × 0,06 mm. Er ist zuerst ein Gravierer: Das Schneiden endet bei dünnem Holz, Karton und Filz und braucht mehrere Durchgänge.",
+  "mainObjective": "Detailreiches Gravieren auf Holz, Leder und Schiefer auf einem Arbeitstisch in voller Größe zum niedrigsten Preis",
+  "primaryUse": "7,5-W-Modul · Longer Ray7",
+  "beginnerNotes": "Dieses Profil ist die 7,5-W-Version des Longer Ray7. Wählen Sie sie, wenn Sie hauptsächlich Geschenke, Schilder und Fotos gravieren und selten schneiden. Vergleichen Sie die anderen Ray7-Versionen über die Schaltflächen oben, wenn das Schneiden von Sperrholz wichtig ist: Rahmen, Arbeitstisch und Software bleiben gleich, nur das Lasermodul ändert sich. Es ist eine neue Maschine ohne unabhängige Tests.",
+  "proTips": "Arbeiten Sie für dunkle, gleichmäßige Fotogravuren mit hoher Leistung und mäßiger Geschwindigkeit und sparen Sie sich das Schneiden für Papier, Karton, Filz und 2–3 mm Lindenholz in zwei Durchgängen. Gehen Sie mit dem Fokusabstand von 50 mm sorgfältig um: Ohne den optionalen Autofokus müssen Sie jedes Mal neu fokussieren, wenn sich die Materialstärke ändert.",
+  "bestFor": [
+    "Foto- & Textgravur",
+    "Erster Laser",
+    "Knappes Budget",
+    "Personalisierte Geschenke"
+  ],
+  "pros": [
+    "Feinster Strahl der Ray7-Serie mit 0,06 × 0,06 mm laut Longer, gut geeignet für Fotos und kleine Schrift",
+    "249,99 $ für einen Arbeitstisch von 405 × 410 mm mit WLAN und Bewegung mit 600 mm/s (Longer-Shop, Dezember 2026)",
+    "Das Modul mit niedriger Leistung lässt sich auf Leder, Papier und Karton leichter abstimmen, ohne durchzubrennen"
+  ],
+  "cons": [
+    "Das Schneiden ist auf dünnes Material beschränkt: nach unserer Schätzung etwa 2–3 mm Lindenholz pro Durchgang",
+    "Fotofüllungen dauern nach unserer Schätzung etwa 24–36 min für 10 × 10 cm, die langsamsten der Serie",
+    "Luftpumpe, Autofokus und Kamera sind alle Extras zusätzlich zum Preis von 249,99 $"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Glas & Fliese (mit Vorsicht)",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "Lindenholz ~2–3 mm pro Durchgang (unsere Schätzung)",
+      "Papier & Karton",
+      "Filz & dünnes Leder"
+    ],
+    "cannot": [
+      "Sperrholz dicker als ~3 mm in der Praxis",
+      "Transparentes Acryl",
+      "Markieren von blankem Metall",
+      "Schneiden in der Produktion"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann der Ray7 7.5W schneiden?",
+      "answer": "Longer veröffentlicht für diese Version keine Schneidwerte. Nach unserer Schätzung schneidet er Papier, Karton, Filz, dünnes Leder und etwa 2–3 mm Lindenholz pro Durchgang; 3 mm Sperrholz braucht zwei Durchgänge oder mehr. Betrachten Sie ihn als Gravierer mit gelegentlichen leichten Schnitten."
+    },
+    {
+      "question": "Ray7 7.5W oder Ray7 15W?",
+      "answer": "Der 15W kostet 299,99 $ gegenüber 249,99 $ für den 7.5W (Longer-Shop, Dezember 2026). Für 50 $ mehr verdoppelt er die Schneidleistung etwa und beschleunigt die Füllungen; behalten Sie den 7.5W nur, wenn Sie fast ausschließlich gravieren und den feinsten Spot schätzen."
+    },
+    {
+      "question": "Ist der Ray7 7.5W ein guter erster Laser?",
+      "answer": "Ja zum Gravieren mit kleinem Budget: Die Riemen sind vorinstalliert, er verbindet sich per WLAN und funktioniert mit Longer Studio oder LightBurn. Als Laser mit offenem Rahmen braucht er Laserschutzbrille, Belüftung und eine feuersichere Unterlage."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~24–36 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~18–30 min (2 Durchgänge)"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Dez. 2026: 249,99 $ (229,99 $ im Oktober)"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray7 7.5W Lasergravierer mit offenem Rahmen, gezeigt mit der optionalen Drehachse: Longer"
+    },
+    {
+      "alt": "Longer Ray7 Rahmen mit Lasermodul und Steuerbox: Longer"
+    },
+    {
+      "alt": "Arbeitsfläche des Longer Ray7 von 405 × 410 mm: Longer"
+    },
+    {
+      "alt": "Steuerbox des Longer Ray7 mit Not-Aus, USB- und TF-Karten-Anschlüssen: Longer"
+    },
+    {
+      "alt": "Funktionsübersicht des Longer Ray7: 36.000 mm/min, Sicherheitsfunktionen und die vier Lasermodule: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray7 7.5W bringt den neuen Rahmen von Longer, WLAN und Bewegung mit 600 mm/s zu einem günstigen Preis, und sein Spot von 0,06 × 0,06 mm ist der schärfste der Serie für Porträts, feine Schrift und kleine Logos.",
+    "limitations": "Er ist kein Schneidlaser: Alles jenseits von dünnem Lindenholz, Karton und Filz braucht viele Durchgänge. Offener Rahmen: Tragen Sie eine Laserschutzbrille und saugen Sie den Rauch ab. Der Ray7 ist neu, daher ist die Langzeitzuverlässigkeit noch nicht durch unabhängige Tests belegt."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Spot von 0,06 × 0,06 mm",
+      "body": "Der kleinste Laserspot, den Longer für den Ray7 angibt, für schärfere Porträts und kleine Schrift."
+    },
+    {
+      "title": "Arbeitstisch in voller Größe für 249,99 $",
+      "body": "Dieselbe Arbeitsfläche von 405 × 410 mm wie bei den größeren Modulen, zum niedrigsten Ray7-Preis im Dezember 2026."
+    }
+  ]
+}

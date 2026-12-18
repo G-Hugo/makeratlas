@@ -1,0 +1,75 @@
+{
+  "tagline": "Cloudfähiger CO₂-Laser für den Schreibtisch: beliebt in Maker-Communities",
+  "tldr": "Der Gweike Cloud Pro bietet CO₂-Schneiden mit Gehäuse, Cloud-Funktionen und einen konkurrenzfähigen Preis gegenüber dem xTool P2. Ein guter CO₂-Laser der gehobenen Mittelklasse, wenn Sie LightBurn und Community-Support wünschen. Prüfen Sie vor dem Kauf die Garantie vor Ort.",
+  "mainObjective": "Vernetzter CO₂-Laser mit Gehäuse für Acryl und Holz im kleinen Unternehmen",
+  "primaryUse": "CO₂-Laser mit Gehäuse der gehobenen Mittelklasse für Unternehmen mit Acryl- und Holzprodukten.",
+  "beginnerNotes": "Ein CO₂-Laser wie der Cloud Pro ist der nächste Schritt, wenn Sie Acryl, auch transparente Platten, und dickeres Holz schnell schneiden möchten. Er braucht einen Abluftschlauch nach draußen: Planen Sie den Anschluss am Fenster oder an der Wand, bevor die Maschine ankommt. Die Glasröhre verschleißt mit der Nutzung, rechnen Sie also einen Austausch ins langfristige Budget ein. Klären Sie vor der Bestellung, wer in Ihrem Land die Garantie abwickelt.",
+  "proTips": "Nutzen Sie LightBurn für Produktionsaufträge, auch wenn die Cloud-Oberfläche für Tests bequem ist.",
+  "bestFor": [
+    "Schilderhersteller",
+    "Fans des Cloud-Workflows",
+    "CO₂ der gehobenen Mittelklasse",
+    "Etsy-Produktion"
+  ],
+  "pros": [
+    "Stark bei Acryl und Holz im Vergleich zu Dioden in derselben Preisklasse",
+    "Das integrierte Gehäuse hält Strahl und alltäglichen Rauch besser zurück als offene Dioden",
+    "Software im Profil angegeben: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial"
+  ],
+  "cons": [
+    "Eine Entlüftung nach draußen ist bei regelmäßigem Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer und Austauschkosten der Röhre gehören zum echten Budget für den Besitz"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Gummi"
+    ],
+    "cut": [
+      "Acryl bis ~12 mm",
+      "Holz bis ~15 mm",
+      "Leder"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Einsatz ohne Abluftanlage",
+      "Leiser Betrieb in der Wohnung"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~5–8 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Acryl ausschneiden",
+        "time": "~2–4 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Gweike-Shop, Okt. 2026: 1.659 $ bis 2.539 $ je nach Bundle (Cloud Pro II, 50W oder 55W)"
+  },
+  "images": [
+    {
+      "alt": "Gweike Cloud Pro Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike Cloud Pro Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike Cloud Pro Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike Cloud Pro Lasergravierer: Gweike"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Gweike Cloud Pro ist für Acryl-Beschilderung, dickes Holz und die Produktion in der Werkstatt gebaut, sobald die Abluft geklärt ist. 50 W bringen Reserven bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Meiden Sie ihn ohne Abluftleitung, für nur gelegentliche Geschenke oder wenn das Budget Röhrenwechsel, Strom und Stellfläche ignoriert. Blankes Metall ohne IR-Zubehör bleibt außerhalb seiner Möglichkeiten."
+  }
+}

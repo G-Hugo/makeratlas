@@ -1,0 +1,86 @@
+{
+  "tagline": "Faser-Markierer mit geteiltem Gehäuse und Platz für Drehachse und Spannvorrichtungen",
+  "tldr": "Der Gweike G6 Split ist eine größere Fasermarkierplattform mit separatem Gehäuse für die Laserquelle: ein gängiges Format für die Kleinserienfertigung. Erhältlich bis 100 W; dieses Profil behandelt die beliebte 30-W-Stufe.",
+  "mainObjective": "Einstieg in die Fasermarkierung kleiner Metallteile",
+  "primaryUse": "Fasermarkierung auf dem Schreibtisch für Arbeiten im Schmuckformat und für Tests",
+  "beginnerNotes": "Dieses Profil beschreibt die 30-W-Variante des Gweike G6 Split. Lesen Sie oben „Kurz gesagt“ und die Benchmarks, und vergleichen Sie vor dem Kauf über die Schaltflächen weitere Leistungsvarianten.",
+  "proTips": "Fixieren Sie Teile fest; beginnen Sie mit Testquadraten bei niedriger Leistung auf Restmetall. Die Drehachse erhöht die Komplexität: Planen Sie Zeit ein, um das Indexieren zu lernen.",
+  "bestFor": [
+    "Schmuckanhänger",
+    "Kleine Metallteile",
+    "Faserlaser lernen",
+    "Markieren am Arbeitsplatz"
+  ],
+  "pros": [
+    "Günstigster G6 Split, ab 2.399 $ mit manueller Höhenverstellung im US-Shop von Gweike",
+    "Drei Optionen bei der Höhenverstellung: manuell, elektrisch oder elektrisch mit Autofokus (2.999 $)",
+    "Genug Leistung für das tägliche Markieren von Anhängern, Werkzeugen und Trinkbechern mit der Standardlinse von 175 × 175 mm (6,9 in)"
+  ],
+  "cons": [
+    "Jede 30-W-Konfiguration war im Oktober 2026 im US-Shop von Gweike als ausverkauft gelistet",
+    "Gweikes Ersatzlinse von 300 × 300 mm ist für den 50 W und darüber gelistet, nicht für den 30 W",
+    "Q-Switch-Quelle: keine MOPA-Farbkontrolle (dafür gibt es die separate Reihe G6 Split MOPA)"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Kunststoffe",
+      "Tiefe Metallgravur"
+    ],
+    "cut": [],
+    "cannot": [
+      "Schneiden organischer Materialien",
+      "Acrylarbeiten wie mit einem CO₂-Laser"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ist der G6 Split 30W noch erhältlich?",
+      "answer": "Im US-Shop von Gweike war im Oktober 2026 jede 30-W-Konfiguration des G6 Split (2.399 $ bis 2.999 $ je nach Höhenverstellung und Farbe) als ausverkauft gelistet, während die stärkeren Modelle auf Lager waren. Prüfen Sie die Verfügbarkeit, bevor Sie damit planen. Der G6 Split MOPA 30W (ab 4.099 $) ist eine andere, farbfähige Maschine."
+    },
+    {
+      "question": "Was kann der 30W gravieren, und wie schnell?",
+      "answer": "Er nutzt eine Raycus-Q-Switch-Quelle (20–100 kHz) mit einer Liniengeschwindigkeit von bis zu 7.000 mm/s laut Gweike. Er schafft Oberflächenmarkierungen, schwarze Markierungen und flache Gravuren auf Stahl, Messing und Aluminium. In unserem Benchmark dauert ein gefülltes Logo von 10 × 10 cm auf Edelstahl etwa 4–11 Minuten; tiefe Reliefs brauchen viele Durchgänge."
+    },
+    {
+      "question": "Sollte ich den 30W kaufen oder eine Stufe höher gehen?",
+      "answer": "Der 30 W ist die Budgetoption für Seriennummern, Anhänger und das Markieren von Werkzeugen. Wenn Sie tiefere Gravuren, Ausschnitte in dünnem Blech oder große Platten mit der 300-×-300-mm-Linse planen, passt die nächsthöhere Stufe (ab 3.899 $ mit manueller Höhenverstellung) besser, da Gweike diese Linse erst ab dem 50 W aufwärts listet."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~4–11 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Gweike G6 Split 30W Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike G6 Split 30W Lasergravierer: Gweike"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Gweike G6 Split 30W passt zu Werkstätten, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne eine CO₂-Maschine. Eine solide Option für den Arbeitsplatz bei Schmuck, Anhängern und kleinen Serien.",
+    "limitations": "Verzichten Sie darauf, wenn Holz, Leder oder gegossenes Acryl Ihr Einkommen sichern. Tiefes Schneiden von Metall und große Industrieplatten erfordern oft mehr Faserleistung (50 W, 70 W oder 100 W) oder eine andere Maschinenklasse."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Geteiltes Gehäuse zum niedrigsten G6-Preis",
+      "body": "Ab 2.399 $ mit manueller Höhenverstellung bietet der 30 W das G6-Split-Layout (separates Quellengehäuse, Platz unter dem Kopf für Drehachsen und Spannvorrichtungen) etwa zum Preis eines kompakten integrierten Faserlasers."
+    },
+    {
+      "title": "Ausgelegt für Markierarbeiten",
+      "body": "Raycus-Q-Switch-Quelle, 20–100 kHz und bis zu 7.000 mm/s Liniengeschwindigkeit laut Gweike. Für Seriennummern, Logos und QR-Codes auf Metall verkürzt zusätzliche Leistung vor allem tiefe Aufträge, für die diese Stufe nicht gedacht ist."
+    }
+  ]
+}

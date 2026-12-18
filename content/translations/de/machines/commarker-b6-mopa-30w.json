@@ -1,0 +1,70 @@
+{
+  "tagline": "MOPA-Faserlaser für Farbmarkierung und tiefere Metallgravur",
+  "tldr": "Der ComMarker B6 bringt einen MOPA-Faserlaser für Farbeffekte auf Edelstahl und feinere Kontrolle bei tiefer Metallgravur. Ein Schritt über dem B4 für Werkstätten, die Farbmarkierung oder schnellere Produktion brauchen.",
+  "mainObjective": "MOPA-Faserlaser-Markierung mit Farbe auf Edelstahl und für die Metallproduktion",
+  "primaryUse": "Professionelle Metallmarkierung mit optionalen Farbeffekten für hochwertige Personalisierung.",
+  "beginnerNotes": "Dieses Profil behandelt den ComMarker B6 MOPA 30W. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Bauen Sie Aufspannvorrichtungen für wiederkehrende Aufträge. Halten Sie die Linse sauber: Verschmutzung zeigt sich bei kontrastreichen Markierungen.",
+  "bestFor": [
+    "Farbige Metallmarkierung",
+    "Produktionsmarkierung",
+    "Tiefe Gravur",
+    "Messer & Werkzeuge"
+  ],
+  "pros": [
+    "Der Faserlaser markiert Metall: er schneidet weder Holz noch Acryl",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial"
+  ],
+  "cons": [
+    "Schneidet kein Holz, Leder und kein Acryl: nur für Metallmarkierung",
+    "Eine Rauchabsaugung bleibt bei beschichteten Metallen und Markiersprays wichtig"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl (auch farbig)",
+      "Aluminium",
+      "Messing",
+      "Titan",
+      "Kunststoffe (ausgewählte)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Holz",
+      "Schneiden von Acryl",
+      "Großformatige Arbeiten mit organischen Materialien"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–4 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller ComMarker-Shop, Okt. 2026: 3.099 $ bis 3.966 $ je nach Bundle (30 W)"
+  },
+  "images": [
+    {
+      "alt": "ComMarker B6 MOPA 30W Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker B6 MOPA 30W Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker B6 MOPA 30W Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker B6 MOPA 30W Lasergravierer: ComMarker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der ComMarker B6 MOPA 30W passt zu Werkstätten, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne einen CO₂-Platz zu haben. Eine solide Tischlösung für Schmuck, Schilder und Kleinserien.",
+    "limitations": "Nicht geeignet, wenn Holz, Leder oder gegossenes Acryl Ihr Geld verdienen. Tiefes Schneiden von Metall und große Industrieplatten erfordern oft mehr Faserlaser-Reserve oder eine andere Maschinenklasse."
+  }
+}

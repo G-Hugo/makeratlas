@@ -1,0 +1,87 @@
+{
+  "tagline": "CO₂-Tischlaser mit 28 × 14 in Arbeitsfläche: 70-W-Glasröhre oder 50-W-RF-Röhre",
+  "tldr": "Der Polar 2, im Juli 2026 erschienen, löst den ursprünglichen Polar ab, mit einer Arbeitsfläche von 710 × 360 mm, einer 16-MP-Kamera für die gesamte Arbeitsfläche, Autofokus auf Knopfdruck, Air Assist, Abluftventilator und einer Drehachse im Karton. Zwei Quellen: eine wassergekühlte 70-W-Glasröhre (3.699,99 $) zum Schneiden oder eine luftgekühlte 50-W-RF-Röhre (4.999,99 $) für schnelles, feines Gravieren. Öffnen Sie eine Leistungsvariante für die genauen Daten.",
+  "mainObjective": "CO₂-Tischlaser für Acryl und Holz auf größerer Arbeitsfläche, als Komplettpaket",
+  "primaryUse": "CO₂-Tischlaser für Acryl, Holz und die Produktion in kleinen Unternehmen.",
+  "beginnerNotes": "Diese Übersicht deckt die gesamte Polar-2-Reihe ab. Wählen Sie die 70-W-Glasversion, wenn Sie überwiegend Acryl und Holz schneiden, und die 50-W-RF-Version, wenn Sie überwiegend gravieren und möglichst wenig Wartung wollen.",
+  "proTips": "Planen Sie den Abluftweg vor der Lieferung. Behalten Sie bei der Glasversion das interne Kühlmittel im Auge; halten Sie bei der RF-Version die Lufteinlässe sauber.",
+  "bestFor": [
+    "Acryl-Schilder",
+    "Kleines Unternehmen",
+    "Umstieg vom Diodenlaser",
+    "Serien gravieren"
+  ],
+  "pros": [
+    "Deutlich größere Arbeitsfläche als beim ursprünglichen Polar und trotzdem ein Tischgerät",
+    "Kamera, Autofokus, Air Assist, Abluftventilator, Drehachse und LightBurn-Schlüssel inklusive",
+    "Wahl der Röhre: Glas für Schneiden mit gutem Preis-Leistungs-Verhältnis, RF für Gravurgeschwindigkeit und Langlebigkeit"
+  ],
+  "cons": [
+    "Kein Durchschub",
+    "Etwa 1,2 m breit: braucht einen stabilen Tisch und eine Abluft nach draußen",
+    "Neues Modell: Die Angaben stammen von OMTech, bis unabhängige Tests vorliegen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Stein & Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Acryl bis ~8–10 mm je nach Röhre (Schätzung)",
+      "Sperrholz & Hartholz bis ~8–10 mm (Schätzung)",
+      "Leder",
+      "Stoff & Filz"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Platten, die länger sind als die Arbeitsfläche (kein Durchschub)",
+      "Einsatz ohne Rauchabsaugung nach draußen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "70-W-Glasröhre oder 50 W RF?",
+      "answer": "Glas zum Schneiden dickeren Materials zu einem niedrigeren Preis; RF für schnelleres, feineres Gravieren, etwa die dreifache Nennlebensdauer der Röhre und Luftkühlung."
+    },
+    {
+      "question": "Ersetzt der Polar 2 den ursprünglichen Polar?",
+      "answer": "Ja. Der ursprüngliche Polar 50W wird von OMTech nicht mehr neu verkauft; der Polar 2 ist sein Nachfolger mit größerer Arbeitsfläche."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~1–2 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "70 W Glas 3.699,99 $, 50 W RF 4.999,99 $ im OMTech-Shop (Okt. 2026)"
+  },
+  "images": [
+    {
+      "alt": "OMTech Polar 2 CO₂-Tischlaser: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 Vorderansicht: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 mit offenem Deckel, der das Portal zeigt: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 mit offenem Deckel, Vorderansicht: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 Arbeitsfläche 28 × 14 in: OMTech"
+    }
+  ]
+}

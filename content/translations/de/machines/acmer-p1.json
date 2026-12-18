@@ -1,0 +1,62 @@
+{
+  "tagline": "Acmer-P1-Reihe mit offenem Rahmen: Varianten mit 10 W und 20 W",
+  "tldr": "Übersichtsseite für die Acmer-P1-Lasergravierer. Wählen Sie die Leistungsvariante 10 W oder 20 W für Preise und Leistungsdaten.",
+  "mainObjective": "Die Leistungsvarianten des Acmer P1 durchsuchen",
+  "primaryUse": "Übersicht über die Diodengravierer Acmer P1 10W und 20W.",
+  "beginnerNotes": "Nutzen Sie diese Seite nur, um zwischen 10 W und 20 W zu wählen. Jedes Profil einer Variante enthält die vollständigen Materialien, Benchmarks und Kaufhinweise.",
+  "proTips": "Prüfen Sie die optische Leistung in der Händlerauflistung, bevor Sie zur Kasse gehen. Vergleichen Sie die Rückgabebedingungen, wenn Sie zwischen dem P1 und dem geschlossenen Acmer P3 schwanken.",
+  "bestFor": [
+    "Käufer mit knappem Acmer-Budget"
+  ],
+  "pros": [
+    "Die Acmer-P1-Reihe deckt günstige Optionen mit offenem Rahmen in 10 W und 20 W ab",
+    "Workflow mit LightBurn-Unterstützung zu einem niedrigeren Preis als bei Premium-Marken",
+    "Gutes Sprungbrett vor geschlossenen Maschinen oder CO₂-Maschinen"
+  ],
+  "cons": [
+    "Diese Seite ist eine Übersicht: Wählen Sie 10 W oder 20 W für echte Vor- und Nachteile und Preise",
+    "Sicherheit und Belüftung bei offenem Rahmen liegen in Ihrer Verantwortung",
+    "Für Schilderarbeiten in der Wohnung nicht mit geschlossenen Maschinen oder CO₂-Maschinen vergleichbar"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer (je nach Variante)"
+    ],
+    "cut": [
+      "Dünnes Lindenholz (je nach Variante)"
+    ],
+    "cannot": [
+      "Die Daten unterscheiden sich zwischen den Varianten 10 W und 20 W: Öffnen Sie unten eine Variantenseite",
+      "Produktion mit transparentem Acryl",
+      "Blankes Metall ohne Spray oder IR-Zubehör"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Acmer P1 10W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P1 10W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P1 10W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P1 10W Lasergravierer: Acmer"
+    }
+  ]
+}

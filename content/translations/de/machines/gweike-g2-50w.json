@@ -1,0 +1,96 @@
+{
+  "tagline": "50-W-Faser-Markierer für den Schreibtisch für Metall und ausgewählte Kunststoffe",
+  "tldr": "Der Gweike G2 Max 50W Fiber ist die 50-W-Variante der Gweike-G2-Reihe. Der Gweike G2 packt einen 20-W-Faser-Galvo in eine Bauform für den Schreibtisch. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von zusammengerechneten Watt-Werten im Marketing aus.",
+  "mainObjective": "Fasermarkierung mit Blick auf die Produktion für kleine Unternehmen",
+  "primaryUse": "Faserlaser mittlerer Leistung für Werkstätten, die täglich Metall markieren",
+  "beginnerNotes": "Dieses Profil beschreibt die 50-W-Variante des Gweike G2 Max Fiber. Lesen Sie oben „Kurz gesagt“ und die Benchmarks, und vergleichen Sie vor dem Kauf über die Schaltflächen weitere Leistungsvarianten.",
+  "proTips": "Bündeln Sie ähnliche Aufträge, um den Rüstaufwand zu senken. Nutzen Sie die Drehachse nur, wenn Ihre Angebote Zylinderarbeiten enthalten: Sie bremst die Tage mit Flachmaterial.",
+  "bestFor": [
+    "Tägliches Markieren von Metall",
+    "Werkzeuge & Messer",
+    "Etiketten für die Werkstatt",
+    "Serienläufe"
+  ],
+  "pros": [
+    "Tiefste Gravur der G2-Reihe: etwa 4,5 mm in Messing in Gweikes zweistündigem Test, bis 5 mm auf Metall angegeben",
+    "Schneidet 0,5 mm Messing in etwa 4 Durchgängen mit 10 mm/s (Gweike-Demo), der schnellste G2 für Schmuckrohlinge",
+    "Wird serienmäßig mit der 150-mm-Linse und elektrischer Höhenverstellung geliefert"
+  ],
+  "cons": [
+    "Mit 2.499 $ kostet er ungefähr so viel wie einige Faserlaser mit geteiltem Gehäuse und größerem Chassis",
+    "Dasselbe kompakte Chassis und dasselbe 150-mm-Feld wie bei den günstigeren G2-Modellen: mehr Leistung, nicht mehr Arbeitsfläche",
+    "Weiterhin Q-Switch: keine MOPA-Farbkontrolle trotz des höheren Preises"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "ABS",
+      "Einige beschichtete Metalle"
+    ],
+    "cut": [],
+    "cannot": [
+      "Holz",
+      "Acryl",
+      "Große Platten"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie tief graviert der G2 Max 50W?",
+      "answer": "Gweike gibt ihn mit bis zu 5 mm auf Metall bei ausreichend Durchgängen an. In seinem Vergleichsvideo erreichten zwei Stunden mit 1.000 mm/s etwa 4,5 mm in Messing, und eine Stunde erreichte 3,2 mm in Schiefer. Die Tiefe pro Durchgang ist deutlich geringer: Reliefarbeiten bedeuten viele wiederholte Durchgänge."
+    },
+    {
+      "question": "Kann der 50W dünnes Messing oder Silber für Schmuck schneiden?",
+      "answer": "Dünnes Material, ja. Gweikes Demo schneidet 0,5 mm Messing mit 10 mm/s in 4 Durchgängen. Rechnen Sie bei dickeren oder stärker reflektierenden Metallen wie Silber mit mehr Durchgängen und einer Kante, die leicht nachbearbeitet werden muss. Er ersetzt keinen Blechschneider."
+    },
+    {
+      "question": "Lohnt sich der G2 Max für 700 $ mehr als der G2 Pro?",
+      "answer": "Bei 2.499 $ (Gweike-US-Shop, Oktober 2026) gegenüber 1.799 $ für den Pro in derselben Konfiguration mit 150 mm und elektrischer Höhenverstellung bezahlen Sie für Tiefe und weniger Durchgänge, nicht für feinere Details oder Farbe. Es zahlt sich aus, wenn Sie wöchentlich Rohlinge schneiden oder tief gravieren; für Oberflächenmarkierungen erledigt der Pro dieselbe Aufgabe."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Gweike-Shop, Okt. 2026: 2.499 $ je nach elektrischer Höhenverstellung"
+  },
+  "images": [
+    {
+      "alt": "Gweike G2 Max 50W Faser-Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike G2 Max 50W Faser-Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike G2 Max 50W Faser-Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike G2 Max 50W Faser-Lasergravierer: Gweike"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Gweike G2 Max Fiber 50W passt zu Werkstätten, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne eine CO₂-Maschine. Eine solide Option für den Arbeitsplatz bei Schmuck, Anhängern und kleinen Serien.",
+    "limitations": "Verzichten Sie darauf, wenn Holz, Leder oder gegossenes Acryl Ihr Einkommen sichern. Tiefes Schneiden von Metall und große Industrieplatten erfordern oft mehr Faserleistung oder eine andere Maschinenklasse."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Tiefe Gravur in einem tragbaren Gerät",
+      "body": "Gweike gibt den G2 Max mit bis zu 5 mm auf Metall an. Der eigene Test erreichte nach zwei Stunden 4,5 mm in Messing, mehr als das Doppelte der 2,1 mm des Einstiegs-G2, in einer Maschine von etwa 6,5 kg."
+    },
+    {
+      "title": "Der praktische G2 für dünne Ausschnitte",
+      "body": "Vier Durchgänge durch 0,5 mm Messing mit 10 mm/s in Gweikes Demo, gegenüber sieben beim Pro und elf beim Einstiegs-G2. Bei Anhängern, Marken und kleinen Messingteilen ist das der Unterschied zwischen einem brauchbaren und einem mühsamen Workflow."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "tagline": "Der ursprüngliche kompakte Infrarot- + Diodenlaser: Metallmarkierung in einer tragbaren Box",
+  "tldr": "Der F1 hat die Kategorie der kompakten Doppellaser begründet. Langsamer als der F1 Ultra, aber im Angebot oft günstiger. Weiterhin ein Spezialist für Metallmarkierung mit kleinem Arbeitstisch: kein Allround-Laser für die Werkstatt.",
+  "mainObjective": "Kompaktes Markieren von Metall plus leichtes Gravieren mit der Diode für kleine Gegenstände",
+  "primaryUse": "Kompakter Doppellaser für Einsteiger zur Personalisierung von Metall und zum Gravieren kleiner organischer Materialien.",
+  "beginnerNotes": "Der F1 wird nicht mehr neu verkauft: xTool hat ihn durch den F2 ersetzt. Gebraucht bleibt er eine der schnellsten kleinen Maschinen für personalisierte Geschenke: Der 2-W-Infrarotlaser markiert Edelstahl und Messing, die 10-W-Diode graviert Holz und Leder. Sein Feld von 115 × 115 mm und das sehr eingeschränkte Schneiden machen ihn zu einer Maschine für kleine Gegenstände, nicht für Schilder oder Ausschnitte. Fragen Sie nach, wie viel er genutzt wurde, und vergleichen Sie den Preis mit einem neuen F2.",
+  "proTips": "Nutzen Sie die Drehachse für Ringe. Der F1 Ultra lohnt das Upgrade, wenn Sie Metall in Serien produzieren.",
+  "bestFor": [
+    "Metallanhänger",
+    "Schmuck",
+    "Mobiles Markieren",
+    "Günstiger als der F1 Ultra"
+  ],
+  "pros": [
+    "10 W beim xTool F1: Gravurschwerpunkt: Fotofüllungen und Leder bei mäßiger Geschwindigkeit",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Resten"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Holz",
+      "Leder"
+    ],
+    "cut": [
+      "Dünnes Holz und Leder (Diode, eingeschränkt)"
+    ],
+    "cannot": [
+      "Große Schilder",
+      "Schneiden von Acryl wie mit CO₂",
+      "Produktion mit dickem Material"
+    ]
+  },
+  "moduleSystem": {
+    "headline": "Kompakter Gravierer mit zwei Quellen",
+    "description": "Der F1 kombiniert einen 2-W-Infrarotlaser (1064 nm) zum Markieren von Metall und Kunststoff mit einer 10-W-Diode zum Gravieren. Andere Produktklasse als die modularen S1-Köpfe.",
+    "options": [
+      {
+        "label": "2 W IR (1064 nm)"
+      },
+      {
+        "label": "10-W-Diode"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~4–8 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "xTool F1 Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F1 Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F1 Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool F1 Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der F1 eignet sich für Maker, die kleine Metall- und Lederwaren, Fotos und Geschenke markieren: Sein 2-W-Infrarotlaser markiert blankes Metall, und der Galvo-Kopf ist schnell. Heute meist generalüberholt oder gebraucht zu finden.",
+    "limitations": "Kleines Feld von 115 × 115 mm und nur sehr leichtes Schneiden: kein Werkzeug für Platten, gegossenes Acryl oder Schneiden in der Produktion."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "tagline": "Integrierter 30-W-Faserlaser mit Ein-Tasten-Autofokus: Monports günstiger Alltagsmarkierer",
+  "tldr": "Der GM Pro 30W ist ein integrierter Faserlaser zum Markieren mit 30-W-MAX-Quelle, Ein-Tasten-Autofokus, elektrischer Höhenverstellung und einem Feld von 150 × 150 mm. Monport nennt 10.000 mm/s, 0,08 mm maximale Markiertiefe und M² unter 1,5. Mit 1.999,99 $ in Monports Shop im Oktober 2026 liegt er etwa 440 $ unter dem getrennt aufgebauten GT 30W. Keine Farbmarkierung: Die Quelle hat einen festen Puls.",
+  "mainObjective": "Alltägliches Markieren von Anhängern, Werkzeugen und Trinkbechern mit Autofokus",
+  "primaryUse": "30-W-Faserlaser · Monport GM Pro",
+  "beginnerNotes": "Dieses Profil beschreibt die 30-W-Variante des GM Pro, die Standardwahl für alltägliches Markieren von Metall mit Autofokus. Vergleichen Sie die anderen Varianten über die Schaltflächen.",
+  "proTips": "Beginnen Sie mit Monports Materialvoreinstellungen und verfeinern Sie dann Geschwindigkeit und Frequenz an Testquadraten. Reinigen Sie die F-Theta-Linse regelmäßig: Rückstände von beschichteten Trinkbechern setzen sich schnell ab.",
+  "bestFor": [
+    "Anhänger & Schmuck",
+    "Werkzeuge & Messer",
+    "Trinkbecher (Drehachse)",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "Autofokus und elektrische Höhenverstellung für 1.999,99 $, etwa 440 $ weniger als der getrennt aufgebaute GT 30W (Monport-Shop, Okt. 2026)",
+    "Enger Strahl (M² unter 1,5) für kleine Schrift, Seriennummern und QR-Codes",
+    "Im Lieferumfang: Schutzbrille, Positionierleisten und Test-Aluminiumbleche"
+  ],
+  "cons": [
+    "Gütegeschaltete MAX-Quelle mit festem Puls von 80–120 ns: keine kontrollierte Farbmarkierung",
+    "0,78 mJ Pulsenergie und 0,08 mm angegebene Tiefe: langsam bei tiefer Gravur",
+    "Schwerste Variante der Reihe mit 17,1 kg, obwohl sie die geringste Leistung mit Autofokus hat"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium (blank und eloxiert)",
+      "Messing & Kupfer",
+      "Titan",
+      "Gold & Silber",
+      "Harte Kunststoffe",
+      "Stein"
+    ],
+    "cut": [
+      "Dünnes Metallblech (viele Durchgänge)"
+    ],
+    "cannot": [
+      "Serienfertigung mit Holz und Acryl",
+      "Markieren von transparentem Glas oder Acryl (braucht UV oder CO₂)",
+      "Teile, die größer sind als das Feld von 150 × 150 mm, ohne Umsetzen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie tief kann der GM Pro 30W gravieren?",
+      "answer": "Monport nennt eine maximale Markiertiefe von 0,08 mm pro Auftragseinstellung bei 0,78 mJ Pulsenergie; tieferes Relief entsteht durch wiederholte Durchgänge. Nach unserer Benchmark-Schätzung dauert ein gefülltes Logo von 10 × 10 cm auf Edelstahl je nach Fülldichte etwa 4–11 Minuten."
+    },
+    {
+      "question": "GM Pro 30W oder GM Pro 50W?",
+      "answer": "Der 30W (1.999,99 $) deckt Markieren, Anhänger und leichte Gravur ab. Der 50W (2.498 $) teilt sich Feld, Gehäuse und Autofokus, bringt aber mehr Pulsenergie (1,1 mJ gegenüber 0,78 mJ) und eine tiefere angegebene Markierung (0,10 mm), was tiefe Logos und Ausschnitte in dünnem Metall verkürzt. Für 500 $ mehr ist der 50W die bessere Wahl, wenn die Gravurtiefe Ihr Geld verdient."
+    },
+    {
+      "question": "Braucht der GM Pro 30W ein Gehäuse?",
+      "answer": "Er ist ein offener Galvo mit unsichtbarem Strahl der Laserklasse 4. Monport legt eine Schutzbrille bei; ein Gehäuse (Monport verkauft eines für integrierte Faserlaser) wird dringend empfohlen, wenn andere Personen oder Haustiere den Raum teilen."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~4–11 min"
+      },
+      "cutExample": {
+        "description": "Kein Blechschneider: nur dünnes Metall, in vielen Durchgängen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 1.999,99 $ nur Maschine, 2.149,99 $ mit Drehachse, 2.199,99 $ mit LightBurn Pro"
+  },
+  "images": [
+    {
+      "alt": "Monport GM Pro 30W, integrierter Faserlaser: Monport"
+    },
+    {
+      "alt": "Monport GM Pro, Seitenansicht von Säule und Sockel: Monport"
+    },
+    {
+      "alt": "Komponenten des Monport GM Pro: Galvo, F-Theta-Linse, Z-Achse und Bedienfeld: Monport"
+    },
+    {
+      "alt": "Rückseitige Anschlüsse des Monport GM Pro: USB, Drehachse, Fußschalter und Gehäusesignal: Monport"
+    },
+    {
+      "alt": "Lieferumfang des Monport GM Pro 30W: Schutzbrille, Positionierleisten, Testbleche und Kabel: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der GM Pro 30W bietet einem kleinen Betrieb Autofokus und einen präzisen Strahl zum Preis eines einfachen Faserlasers mit manuellem Fokus, was gut zu Anhängern, Werkzeugen und personalisierten Trinkbechern passt.",
+    "limitations": "Keine Farbmarkierung, mäßige Tiefe pro Durchgang und ein Feld von 150 × 150 mm. Die Daten stammen von Monport; es gibt noch keinen unabhängigen Test."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Autofokus unter 2.000 $",
+      "body": "Ein-Tasten-Autofokus und elektrische Z-Höhenverstellung für 1.999,99 $ im Oktober 2026: Der Wechsel zwischen einem flachen Anhänger und einem höheren Werkzeug erfordert keinen manuellen Fokus mehr."
+    },
+    {
+      "title": "Feiner Strahl für Details",
+      "body": "Monport nennt M² unter 1,5 für den 30W, den engsten der beiden MAX-Quellen der Reihe, was kleine Schrift und dichte QR-Codes gegenüber roher Tiefe begünstigt."
+    }
+  ]
+}

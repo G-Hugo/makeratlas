@@ -1,0 +1,104 @@
+{
+  "tagline": "20-W-Faser-Galvo auf kompaktem Ständer mit motorisierter Z-Achse: Metallmarkierung und tiefe Gravur für unter 1.500 $",
+  "tldr": "Der Sculpfun G20 ist ein 20-W-Faser-Galvo mit 1064 nm auf einem offenen Ständer, im August 2026 erschienen. Er markiert und graviert Edelstahl, Aluminium, Messing, Gold und Titan auf einem Feld von 150 × 150 mm, mit motorisierter Z-Säule, doppeltem Rotpunkt-Fokus und WLAN. Sculpfun gibt 10.000 mm/s, einen Spot von 0,01 mm, Gravuren bis 1,5 mm Tiefe und Farbmarkierung auf Edelstahl und Titan an. Noch kein unabhängiger Test; durch den offenen Rahmen kümmern Sie sich selbst um die Sicherheit bei 1064 nm.",
+  "mainObjective": "Erschwingliches Markieren und tiefes Gravieren von Metall auf dem Schreibtisch für Schmuck, Anhänger und kleine Teile",
+  "primaryUse": "20-W-Faser-Galvo zum Markieren von Metall, für tiefe Gravuren und Farbtests auf Edelstahl und Titan",
+  "beginnerNotes": "Faser-Galvos markieren Metall: Sie schneiden weder Holz noch Acryl und kommen mit organischen Materialien im Vergleich zu einer Diode schlecht zurecht. Wenn Sie hauptsächlich Waren aus Holz oder Leder verkaufen, ist ein Diodenlaser der bessere erste Laser. Wenn Ihre Aufträge Anhänger, Schmuck, Werkzeuge oder Metallkarten sind, gehört der G20 zu den günstigsten kompletten 20-W-Fasersystemen mit motorisiertem Fokus.",
+  "proTips": "Stellen Sie den Fokus vor jedem Auftrag mit den beiden roten Punkten ein und fahren Sie dann auf Restmaterial ein kleines Parameterraster: Die Farbe auf Edelstahl hängt von Frequenz, Geschwindigkeit und Linienabstand zusammen ab. Nutzen Sie für tiefe Gravuren viele schnelle Durchgänge statt eines langsamen. Planen Sie das Gehäuse der G-Serie oder einen eigenen Raum ein und kaufen Sie eine Laserschutzbrille für 1064 nm.",
+  "bestFor": [
+    "Schmuck und Hundemarken",
+    "Visitenkarten aus Metall",
+    "Kleine Metallteile",
+    "Erster Faserlaser"
+  ],
+  "pros": [
+    "Vollwertiger 20-W-Faser-Galvo mit motorisierter Z-Achse und doppeltem Rotpunkt-Fokus für 1.499 $",
+    "Feld von 150 × 150 mm, größer als die Linse mit 110 × 110 mm bei den meisten Einsteiger-Fasermarkierern",
+    "Nimmt die Schiebeverlängerung G9 SE (350 × 150 mm) und die Drehachse RA Pro Max für Ringe und Trinkbecher auf"
+  ],
+  "cons": [
+    "Offener Ständer: kein Gehäuse im Karton, und Licht bei 1064 nm erfordert passende Laserschutzbrillen mit OD-Einstufung",
+    "Die Farbmarkierung stützt sich auf einen Frequenzbereich von 30–60 kHz, nicht auf eine MOPA-Quelle: Rechnen Sie mit einer schmaleren Palette",
+    "Im August 2026 erschienen: Die Angaben zu Geschwindigkeit, Tiefe und Farbe sind noch nicht durch einen unabhängigen Test bestätigt"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium (blank und eloxiert)",
+      "Messing, Kupfer, Gold und Silber",
+      "Titan",
+      "Harte Kunststoffe",
+      "Leder, dunkles Glas, farbige Keramik, schwarzes Acryl, Stein (laut Sculpfun)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Schneiden von Holz, Acryl oder Blech",
+      "Klares Glas und transparentes Acryl",
+      "Alles, was breiter als 150 mm ist, ohne das Schiebeverlängerungs-Set"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kann der Sculpfun G20 wie ein MOPA-Laser Farben markieren?",
+      "answer": "Sculpfun sagt ja, auf Edelstahl und Titan, mit mehr als 30 Farben über eine einstellbare Frequenz von 30–60 kHz. Er wird nicht als MOPA-Quelle verkauft, die auch die Pulsbreite variiert: Rechnen Sie mit weniger und weniger gut wiederholbaren Farben als bei einer MOPA-Maschine und planen Sie Testraster ein, bevor Sie Farbaufträge annehmen."
+    },
+    {
+      "question": "Braucht der G20 ein Gehäuse?",
+      "answer": "Er wird als offener Ständer mit einer Schutzbrille und zwei Sicherheitsschlüsseln geliefert. Sculpfun verkauft ein optionales Gehäuse, das für die G-Serie entwickelt wurde. Ohne es sollten Sie die Maschine in einem geschlossenen Raum betreiben und eine Laserschutzbrille für 1064 nm tragen: Das Licht des Faserlasers ist unsichtbar und wird von Metall reflektiert."
+    },
+    {
+      "question": "Ist der G20 eine gute Alternative zum ComMarker B4 20W?",
+      "answer": "Auf dem Papier ja: gleiche 20-W-Klasse, ein größeres Feld von 150 × 150 mm und motorisierte Z-Achse für 1.499 $ im Shop von Sculpfun (Oktober 2026). Beim B4 stehen Jahre an Nutzereinstellungen und Tests dahinter; der G20 erschien im August 2026, seine Angaben brauchen daher noch eine unabhängige Bestätigung."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Okt. 2026: 1.499 $ (Listenpreis 1.799 $), gleicher Preis mit Stecker für US, EU, UK oder AU"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun G20 20W Faserlaser-Gravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun G20 Faserlaserquelle und Metallgravurproben: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun G20 motorisierte Z-Säule und Hubtasten: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun G20 Farbmarkierungsproben auf Titan und Edelstahl: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun G20 mit optionalem Gehäuse, Drehachse und Schiebeverlängerung: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der G20 bringt einen 20-W-Faser-Galvo mit motorisiertem Fokus und einem Feld von 150 × 150 mm auf 1.499 $, nahe an den günstigsten 20-W-Markierern, aber mit größerem Feld und WLAN. Er passt zu Verkäufern, die Anhänger, Schmuck, Messer und Metallkarten personalisieren, und die Schiebeverlängerung und die Drehachse decken längere Platten und Ringe ab.",
+    "limitations": "Er ist ein Markierer, kein Schneidlaser: Für Holz, Leder und Acryl sind eine Diode oder ein CO₂-Laser besser geeignet. Der Ständer ist offen, die Sicherheit liegt also bei Ihnen, und die Angaben zu Farbe, Tiefe und Geschwindigkeit stammen von Sculpfun, bis unabhängige Tests erscheinen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Motorisierter Fokus zum Einstiegspreis",
+      "body": "Eine elektrische Z-Säule mit doppelter Rotpunkt-Ausrichtung ersetzt die Handkurbel, die bei den meisten Fasermarkierern dieser Preisklasse üblich ist."
+    },
+    {
+      "title": "Feld von 150 × 150 mm",
+      "body": "Größer als die übliche Linse mit 110 × 110 mm, und das optionale Schiebe-Set erweitert es für lange Platten auf 350 × 150 mm."
+    },
+    {
+      "title": "Farbmarkierung angegeben",
+      "body": "Sculpfun gibt den G20 über seinen Frequenzbereich von 30–60 kHz für mehr als 30 Farben auf Edelstahl und Titan an."
+    }
+  ]
+}

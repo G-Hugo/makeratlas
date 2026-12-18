@@ -1,0 +1,70 @@
+{
+  "tagline": "Reiner Faserlaser A24 Pro: Metall und Kunststoff markieren in einem kompakten Atomstack",
+  "tldr": "Der AtomStack A24 Pro 1064nm ist die reine Faserlaser-Variante ohne Dioden-Teil: für Anwender, die nur Metall und Kunststoff auf kleiner Stellfläche markieren wollen, nicht Holz schneiden.",
+  "mainObjective": "Faserlaser-Markierung auf dem Schreibtisch ohne separaten Dioden-Gravierer",
+  "primaryUse": "Kompakte Faserlaser-Markierung für Metall und technische Kunststoffe.",
+  "beginnerNotes": "Dieses Profil behandelt den AtomStack A24 Pro 1064nm. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Drehachse und Qualität der Aufspannung sind für Ringe und Stifte wichtiger als die reine Wattzahl.",
+  "bestFor": [
+    "Metallschilder",
+    "Werkzeuge",
+    "Schmuckmarkierung",
+    "Kleinserien"
+  ],
+  "pros": [
+    "Der Faserlaser markiert Metall: er schneidet weder Holz noch Acryl",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial",
+    "Arbeitsfläche ~110 × 110 mm Markierfeld: Prüfen Sie, ob Ihre üblichen Auftragsgrößen auf den Arbeitstisch passen"
+  ],
+  "cons": [
+    "Schneidet kein Holz, Leder und kein Acryl: nur für Metallmarkierung",
+    "Eine Rauchabsaugung bleibt bei beschichteten Metallen und Markiersprays wichtig"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Kunststoffe"
+    ],
+    "cut": [],
+    "cannot": [
+      "Holz schneiden",
+      "Große CO₂-Arbeiten",
+      "Tiefe 3D-Gravur in Metall"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Atomstack-Shop, Okt. 2026: 1.159 $ (US-Stecker) oder 909 $ (EU-Stecker), nur die Maschine; derzeit ausverkauft"
+  },
+  "images": [
+    {
+      "alt": "AtomStack A24 Pro 1064nm Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A24 Pro 1064nm Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A24 Pro 1064nm Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A24 Pro 1064nm Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der AtomStack A24 Pro 1064nm mit 20 W passt zu Werkstätten, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne einen CO₂-Platz zu haben. Eine solide Tischlösung für Schmuck, Schilder und Kleinserien.",
+    "limitations": "Nicht geeignet, wenn Holz, Leder oder gegossenes Acryl Ihr Geld verdienen. Tiefes Schneiden von Metall und große Industrieplatten erfordern oft mehr Faserlaser-Reserve oder eine andere Maschinenklasse."
+  }
+}

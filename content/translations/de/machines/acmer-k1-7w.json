@@ -1,0 +1,105 @@
+{
+  "tagline": "Mittleres K1: geschlossener 2,4-kg-Mini-Diodenlaser zum Gravieren, mit leichtem Schneiden von dünnem Holz",
+  "tldr": "Das K1 7W ist die mittlere Variante des geschlossenen Mini-Gravierers von Acmer: gleiche Arbeitsfläche von 150 × 150 mm, gleiches 2,4-kg-Gehäuse, gleiche Deckel- und Neigungssensoren und gleicher Abluftventilator wie die anderen Varianten, für 229,99 $. Es graviert Holz, Leder, Papier und dunkles Acryl in angemessenem Tempo und schneidet dünnes Holz in mehreren Durchgängen. Die Tabelle von Acmer nennt bis zu 10 mm Sperrholz, ohne die Zahl der Durchgänge anzugeben.",
+  "mainObjective": "Gravieren kleiner Objekte im geschlossenen Gehäuse zu Hause, mit gelegentlichem Schneiden von dünnem Holz",
+  "primaryUse": "7-W-Modul · Acmer K1",
+  "beginnerNotes": "Dieses Profil ist die 7-W-Variante des Acmer K1. Vergleichen Sie sie mit der 12-W-Variante: Wählen Sie die 7-W-Variante, wenn Sie hauptsächlich gravieren und nur gelegentlich schneiden; Gehäuse, Arbeitsfläche und Software sind identisch. Zum reinen Gravieren spart die 3,5-W-Variante 30 $.",
+  "proTips": "Verwenden Sie zum Schneiden lieber mehrere Durchgänge bei mittlerer Geschwindigkeit als einen einzigen sehr langsamen, und halten Sie den Deckel geschlossen, damit der Ventilator den Rauch abführt. Starten Sie mit den Voreinstellungen von ACMER Studio und stimmen Sie die Leistung an einem Reststück desselben Materials fein ab.",
+  "bestFor": [
+    "Erster Laser zu Hause",
+    "Kleine Geschenke",
+    "Leder & Papier",
+    "Knappes Budget"
+  ],
+  "pros": [
+    "Gute Balance beim Gravieren: etwa 18–26 min für ein Foto von 10 × 10 cm auf Sperrholz in unserem Benchmark-Profil",
+    "Geschlossenes Gehäuse mit Deckel- und Neigungssensoren für 229,99 $",
+    "Schneidet 3 mm Lindenholz in wenigen Durchgängen, genug für gelegentliche Anhänger und Ornamente"
+  ],
+  "cons": [
+    "Das Schneiden ist langsam: etwa 8–14 min für ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in unserem Benchmark-Profil",
+    "Keine Kamera, kein WLAN, kein Autofokus",
+    "Arbeitsfläche von 150 × 150 mm: nur kleine Objekte"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Papier & Karton",
+      "Leder",
+      "Dunkles Acryl",
+      "Kork & Bambus",
+      "Beschichtetes Metall"
+    ],
+    "cut": [
+      "Sperrholz bis 10 mm und Paulownia bis 13 mm (Tabelle von Acmer, Durchgänge nicht angegeben)",
+      "Dunkles Acryl (dünn)",
+      "Papier & Karton"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Alles, was breiter als 150 mm ist",
+      "Regelmäßiges Schneiden in dicken Stärken"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Kann das K1 7W Holz schneiden?",
+      "answer": "Dünnes Holz ja, in mehreren Durchgängen. Die Tabelle von Acmer nennt bis zu 10 mm Sperrholz, ohne Geschwindigkeit oder Durchgänge anzugeben; unser Benchmark-Profil schneidet ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in etwa 8–14 min. Jenseits von 3 mm wird das Schneiden langsam."
+    },
+    {
+      "question": "K1 7W oder K1 12W?",
+      "answer": "Für 40 $ mehr (269,99 $ gegenüber 229,99 $ im Shop von Acmer, Oktober 2026) halbiert die 12-W-Variante die Schneidzeit ungefähr und graviert Holz etwas schneller. Wenn Sie hauptsächlich gravieren, reicht die 7-W-Variante."
+    },
+    {
+      "question": "Kann das K1 7W Metall gravieren?",
+      "answer": "Nur beschichtetes oder lackiertes Metall, indem die Beschichtung abgetragen wird. Blanker Edelstahl oder Aluminium erfordert einen Infrarot- oder Faserlaser, den das K1 nicht bietet."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–26 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~8–14 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Acmer-Shop, Okt. 2026: 229,99 $ (Listenpreis 399 $)"
+  },
+  "images": [
+    {
+      "alt": "Acmer K1 7W, geschlossener Mini-Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Maße und Gravurfläche von 150 × 150 mm des Acmer K1: Acmer"
+    },
+    {
+      "alt": "Deckelsensor und Neigungssensor des Acmer K1: Acmer"
+    },
+    {
+      "alt": "Acmer K1 auf einer Werkbank mit gravierten Holzteilen: Acmer"
+    },
+    {
+      "alt": "Schneidtiefen-Tabelle des Acmer K1 nach Leistung: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Die 7-W-Variante ist der goldene Mittelweg der K1-Reihe: spürbar schnelleres Gravieren als die 3,5-W-Variante und genug Leistung für gelegentliche Schnitte in dünnem Holz, im selben geschlossenen 2,4-kg-Gehäuse. Für Geschenke, Untersetzer, Lederanhänger und Papierprojekte deckt sie die meisten Bedürfnisse ab.",
+    "limitations": "Das Schneiden bleibt langsam, und die Arbeitsfläche von 150 × 150 mm beschränkt es auf kleine Objekte. Es gibt weder Kamera noch WLAN noch Autofokus, und die Schneidtabelle ist eine Herstellerangabe ohne Zahl der Durchgänge."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Ausgewogen zum Gravieren",
+      "body": "Graviert ein Foto von 10 × 10 cm auf Sperrholz in etwa 18–26 min in unserem Benchmark-Profil, mit leichtem Schneiden als Zugabe."
+    },
+    {
+      "title": "Geschlossenes Gehäuse unter 250 $",
+      "body": "Deckelsensor, Neigungssensor und Abluftventilator in einem geschlossenen Gehäuse, das im Shop von Acmer für 229,99 $ verkauft wird."
+    }
+  ]
+}

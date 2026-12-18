@@ -1,0 +1,71 @@
+{
+  "tagline": "Kompakter Desktop-Faser-Galvo zum Markieren von blankem Metall",
+  "tldr": "Der ComMarker B4 ist ein beliebter Einsteiger-Faser-Galvo-Gravierer für Schmuck, Werkzeuge und Geschenke aus Metall. Er markiert Edelstahl, Aluminium und Messing ohne Spray. Kleines Markierfeld: kein Schneidlaser für Holz oder Acryl.",
+  "mainObjective": "Erschwingliche Faserlaser-Markierung für die Personalisierung von Metall und für kleine Unternehmen",
+  "primaryUse": "Desktop-Faserlaser-Markierung für Schmuck, Anhänger, Werkzeuge und die Personalisierung von Metall.",
+  "beginnerNotes": "Der B4 20W ist für Geschenke aus Metall und kleine Teile gemacht: Schmuck, Tiermarken, Messer, Werkzeuge und Trinkbecher mit einer Drehachse. Er markiert Edelstahl, Aluminium und Messing ohne Spray, ist aber nicht für Holz gedacht und schneidet nicht. Das Feld von 110 × 110 mm entspricht etwa einem großen Untersetzer: Größere Motive müssen abschnittsweise gearbeitet werden. Planen Sie trotzdem eine Abluft ein: Beschichtete Metalle und Kunststoffe geben Dämpfe ab.",
+  "proTips": "Nutzen Sie die Drehachse für Ringe. Stellen Sie Schraffur und Geschwindigkeit an Restmaterial ein: Faserlaser-Leistung verzeiht bei dünnem Metall nichts.",
+  "bestFor": [
+    "Metallmarkierung",
+    "Schmuck",
+    "Hundemarken",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "Der Faserlaser markiert Metall: er schneidet weder Holz noch Acryl",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial"
+  ],
+  "cons": [
+    "Schneidet kein Holz, Leder und kein Acryl: nur für Metallmarkierung",
+    "Eine Rauchabsaugung bleibt bei beschichteten Metallen und Markiersprays wichtig"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Vergoldete Gegenstände",
+      "Einige Kunststoffe"
+    ],
+    "cut": [],
+    "cannot": [
+      "Holzproduktion",
+      "Transparentes Acryl",
+      "Große Schilderplatten",
+      "Dickes Schneiden organischer Materialien"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller ComMarker-Shop, Okt. 2026: 1.399 $ bis 1.632 $ je nach Bundle (20 W)"
+  },
+  "images": [
+    {
+      "alt": "ComMarker B4 20W Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker B4 20W Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker B4 20W Lasergravierer: ComMarker"
+    },
+    {
+      "alt": "ComMarker B4 20W Lasergravierer: ComMarker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der ComMarker B4 20W passt zu Werkstätten, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne einen CO₂-Platz zu haben. Eine solide Tischlösung für Schmuck, Schilder und Kleinserien.",
+    "limitations": "Nicht geeignet, wenn Holz, Leder oder gegossenes Acryl Ihr Geld verdienen. Tiefes Schneiden von Metall und große Industrieplatten erfordern oft mehr Faserlaser-Reserve oder eine andere Maschinenklasse."
+  }
+}

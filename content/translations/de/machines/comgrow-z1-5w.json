@@ -1,0 +1,95 @@
+{
+  "tagline": "5-W-Budget-Diodenlaser von Comgrow: oft in Angeboten mit 3D-Druckern gebündelt",
+  "tldr": "Der Comgrow Z1 5W ist die 5-W-Variante der Comgrow-Z1-Reihe. Der Z1 von Comgrow richtet sich an Einsteiger und wird oft zusammen mit Ender-3D-Druckern verkauft. Prüfen Sie die optische Leistung im Angebot: Verlassen Sie sich nicht auf Werbung mit kombinierten Watt.",
+  "mainObjective": "Detaillierte Gravur auf organischen Materialien und beschichtetem Metall: nur gelegentlich dünne Schnitte",
+  "primaryUse": "Desktop-Diodenlaser mit Schwerpunkt Gravur für Maker, denen die Markierqualität wichtiger ist als die Schneidgeschwindigkeit",
+  "beginnerNotes": "Dieses Profil ist die 5-W-Variante des Comgrow Z1. Lesen Sie „Kurz gesagt“ und die Benchmarks oben und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Optimieren Sie auf Gravur: niedrigere DPI bei Fotos, höhere Scan-Geschwindigkeit bei Strichzeichnungen nach Testbränden. Air Assist hilft weiterhin für mehr Klarheit. Vergleichen Sie die Benchmark-Zeiten der nächsten Variante, bevor Sie annehmen, dass Sie mehr Leistung brauchen.",
+  "bestFor": [
+    "Feine Gravur",
+    "Foto- & Logoarbeiten",
+    "Geschenke & Untersetzer",
+    "Erste Maschine"
+  ],
+  "pros": [
+    "Niedrigster Preis der Z1-Reihe: 179–249 $",
+    "Feinster Spot der drei Varianten in unserem Profil (~0,08 mm): gut für Text, Logos und Strichzeichnungen",
+    "Die geringe Leistung hält Rauch und Verkohlung auf Leder, Karton und dünnem Holz gering"
+  ],
+  "cons": [
+    "Sehr langsame Fotofüllungen: ~28–43 min für unseren Test von 10 × 10 cm, bei 2–4 mm/s",
+    "Das Schneiden beschränkt sich auf dünnes Material: Ein Quadrat von 10 × 10 cm in 3 mm Lindenholz dauert in unserem Benchmark ~14–24 min",
+    "Praktisch kein Schneiden von Acryl und kein Weg zu dickem Holz ohne Modulwechsel"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer"
+    ],
+    "cut": [
+      "Lindenholz (dünn, mehrere Durchgänge)",
+      "Papier & Karton",
+      "Stoff"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Blankes Metall",
+      "Gewerbliche Produktion"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann der Comgrow Z1 5W realistisch schneiden?",
+      "answer": "Papier, Karton, Stoff und dünnes Lindenholz, ab etwa 3 mm mit mehreren Durchgängen. Comgrow veröffentlicht keine Schneidtabelle je Materialstärke; in unserem Benchmark dauert ein Quadrat von 10 × 10 cm in 3 mm Lindenholz ~14–24 min bei 2–3 mm/s. Alles Dickere gehört auf eine Maschine mit mehr Watt."
+    },
+    {
+      "question": "Wie lange dauert eine Fotogravur auf dem Z1 5W?",
+      "answer": "Rechnen Sie in unserem Benchmark mit ~28–43 min für ein gefülltes Foto von 10 × 10 cm auf Birkensperrholz, gegenüber ~18–28 min beim 10W. Bei Strichzeichnungen und Text ist der Abstand kleiner, da Umrisse weit weniger Laserzeit brauchen als Füllungen."
+    },
+    {
+      "question": "Reicht der 5W für Einsteiger, oder sollte ich mit dem 10W anfangen?",
+      "answer": "Der 5W reicht, wenn Sie lernen und kleine Geschenke mit knappem Budget gravieren wollen (179–249 $). Wenn Sie schon wissen, dass Sie Anhänger oder Puzzles schneiden wollen, kostet der 10W (219–299 $) etwa 40 $ mehr und spart ein Drittel der Zeit beim Schneiden und beim Gravieren."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~28–43 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~14–24 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "5-W-Optikmodul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "Comgrow Z1 5W Lasergravierer: Comgrow"
+    },
+    {
+      "alt": "Comgrow Z1 5W Lasergravierer: Comgrow"
+    },
+    {
+      "alt": "Comgrow Z1 5W Lasergravierer: Comgrow"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Comgrow Z1 5W passt zu Makern, die Markierungen, Fotos und Geschenke verkaufen und weniger täglich Platten schneiden. Angemessener Einstiegspreis für einen offenen Rahmen.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten: Sehen Sie sich den 10W oder 20W der Reihe an. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Niedrigster Einstiegspreis",
+      "body": "179–249 $, der günstigste Weg auf die Comgrow-Z1-Plattform und ihre Unterstützung für LightBurn und LaserGRBL."
+    },
+    {
+      "title": "Feinster Spot der Reihe",
+      "body": "~0,08 mm Spot in unserem Profil, etwas enger als bei den Modulen mit 10 W und 20 W, was zu Text und Linienarbeit passt."
+    }
+  ]
+}

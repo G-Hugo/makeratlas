@@ -1,0 +1,100 @@
+{
+  "tagline": "40W: Die beliebte TS2-Plattform von TwoTrees: 20 W mit offenem Rahmen und aktiver Community",
+  "tldr": "Der TwoTrees TS2 40W ist die 40-W-Variante der TwoTrees-TS2-Reihe. Der TS2 20W gehört zu den bekanntesten Laserreihen von TwoTrees: Er wird bei aggressiven Aktionspreisen oft mit Ortur und Sculpfun verglichen. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von kombinierten Watt-Angaben aus.",
+  "mainObjective": "Maximale Schneidgeschwindigkeit und -tiefe der Reihe: Das Gravieren bleibt bei abgestimmten Geschwindigkeiten stark",
+  "primaryUse": "40-W-Modul · TwoTrees TS2",
+  "beginnerNotes": "Der TS2 40W ist die Schneidvariante des TS2: Lindenholz bis 10 mm und dunkles Acryl bis 5 mm. Sein Preis schwankt stark: Der eigene Shop von TwoTrees verlangt etwa 1.100 $ bei Versand nur in die USA, deutlich mehr als viele Händler. Vergleichen Sie daher vor dem Kauf und klären Sie, wer die Garantie abwickelt. Der größere Spot und der stärkere Rauch erfordern eine Abluft und Air Assist; wenn Sie überwiegend gravieren, genügt der 20W. Transparentes Acryl erfordert einen CO₂-Laser.",
+  "proTips": "Behandeln Sie Gravieren und Schneiden als getrennte Profile. Erhöhen Sie die Schneidgeschwindigkeit erst nach Testquadraten auf Ihrem Material. Vergleichen Sie CO₂ nur, wenn transparentes Acryl oder ganztägige Produktion ins Spiel kommt.",
+  "bestFor": [
+    "Maximale Schnitte der Reihe",
+    "Hobby mit Fokus auf Geschwindigkeit",
+    "Dickes Weichholz",
+    "Wochen mit viel Schneiden"
+  ],
+  "pros": [
+    "Kürzeste Zeiten der TS2-Reihe in unserem Benchmark: ~12–18 min für ein Foto von 10 × 10 cm, ~6–10 min für ein Quadrat aus 3 mm Lindenholz",
+    "Lindenholz bis 10 mm in unserem Profil, mit Füllgeschwindigkeiten von 70–150 mm/s",
+    "Behält den automatischen Fokus und den Arbeitstisch von 410 × 400 mm des TS2"
+  ],
+  "cons": [
+    "Der Preis schwankt stark: Der eigene Shop von TwoTrees hat den TS2-40W für 1.097 $ bei Versand nur in die USA gelistet (Oktober 2026), weit über vielen Händlerangeboten",
+    "Größerer Spot (~0,09 mm) und mehr Rauch als beim 20W: Planen Sie Abluft und Air Assist ein",
+    "Dunkles Acryl endet in unserem Profil weiterhin bei etwa 5 mm: Transparentes Acryl erfordert CO₂"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 10 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Serienfertigung mit CO₂-Laser",
+      "Garantierter Premium-Support"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wo kann ich den TS2 40W kaufen, und zu welchem Preis?",
+      "answer": "Im Oktober 2026 hat der eigene Shop von TwoTrees den TS2-40W für 1.097 $ und den TS2-40W Max für 1.113 $ gelistet, beide mit Versand nur in die USA. Händlerpreise sind oft deutlich niedriger; prüfen Sie, ob das Angebot 40 W optische Leistung nennt und ob die Garantie in Ihrem Land abgewickelt wird."
+    },
+    {
+      "question": "Was bringt der 40W gegenüber dem TS2 20W?",
+      "answer": "Vor allem Geschwindigkeit. In unserem Benchmark sinkt die Zeit für das Foto von 10 × 10 cm von ~18–28 min auf ~12–18 min und für das Lindenholz-Quadrat von 3 mm von ~9–15 min auf ~6–10 min, bei Schneidgeschwindigkeiten von 4–11 mm/s. Unser Profil hebt zudem die Grenze für Lindenholz von 8 auf 10 mm an."
+    },
+    {
+      "question": "Passt der TS2 40W zu einer kleinen Produktionswerkstatt?",
+      "answer": "Für das tägliche Schneiden von 3–6 mm Holz ja: Die Zeitersparnis pro Auftrag rechtfertigt ihn. Für foto-lastige Arbeit passen der feinere Spot des 20W (~0,08 mm gegenüber ~0,09 mm) und sein niedrigerer Preis besser."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller TwoTrees-Shop, Okt. 2026: 1.097 $ bis 1.113 $ je nach Max-Version (Versand nur in die USA)"
+  },
+  "images": [
+    {
+      "alt": "TwoTrees TS2 40W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TS2 40W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TS2 40W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TS2 40W Lasergravierer: TwoTrees"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der TwoTrees TS2 40W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als die schwächeren Varianten derselben Reihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Ultrafeine Fotoarbeiten können mit einer Variante mit Gravurschwerpunkt besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Schnellster TS2",
+      "body": "~12–18 min für ein Foto von 10 × 10 cm und ~6–10 min für ein Quadrat aus 3 mm Lindenholz in unserem Benchmark, die besten Zeiten der Reihe."
+    },
+    {
+      "title": "Lindenholz bis 10 mm",
+      "body": "Unser Profil nennt 10 mm Lindenholz und 5 mm dunkles Acryl, mit Schneidgeschwindigkeiten von 4–11 mm/s bei 3 mm Holz."
+    }
+  ]
+}

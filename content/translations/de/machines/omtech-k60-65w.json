@@ -1,0 +1,122 @@
+{
+  "tagline": "65-W-Tisch-CO₂-Laser mit 600 × 400 mm Arbeitsfläche, Durchschub von vorn nach hinten, Air Assist und integrierter Abluft, ab 1.299,99 $",
+  "tldr": "Der K60 ist der neue Budget-CO₂-Laser für den Tisch von OMTech, am 26. November 2026 in dessen Shop gelistet: eine wassergekühlte 65-W-Glasröhre, eine Arbeitsfläche von 600 × 400 mm, ein Durchschub von vorn nach hinten, Air Assist und ein integrierter Abluftventilator, für 1.299,99 $ mit LaserGRBL. OMTech gibt 400 mm/s und bis zu 20 mm Holz oder Acryl pro Schnitt an. Er behält die Grundzüge eines klassischen blauen CO₂-Kastens: manueller Fokus, Positionierung per Rotpunkt, ein digitales Amperemeter und eine Wasserpumpe, die Sie in Ihren eigenen Behälter stellen. Noch kein unabhängiger Test.",
+  "mainObjective": "Holz und Acryl schneiden und gravieren mit einem 65-W-CO₂-Laser auf 600 × 400 mm Arbeitsfläche, zum Preis eines großen Diodenlasers",
+  "primaryUse": "65-W-Glasröhre · OMTech K60",
+  "beginnerNotes": "Der K60 ist ein klassischer CO₂-Laser in einem modernen Gehäuse: Sie stellen den Fokus von Hand mit dem Lineal ein, füllen einen Eimer für die Pumpe und leiten die Abluft nach draußen. Vergleichen Sie ihn mit dem Monport Reno 65 (gleiche 65 W und Arbeitsfläche, integrierter Wassertank, 1.599,99 $), wenn Sie lieber auf den Eimer verzichten.",
+  "proTips": "Verwenden Sie destilliertes Wasser und halten Sie es kühl: OMTech verlangt ab etwa 5 Stunden Dauerschneiden einen Kühler. LaserGRBL ist kostenlos und einfach; LightBurn, im Paket für 1.499,99 $, kommt mit Aufträgen aus mehreren Ebenen für Schneiden und Gravieren besser zurecht. Kontrollieren Sie das Amperemeter bei langen Schnitten und betreiben Sie die Laserröhre nicht den ganzen Tag mit vollem Strom.",
+  "bestFor": [
+    "Umstieg vom Diodenlaser",
+    "Budget-CO₂",
+    "Acryl & Holz schneiden",
+    "Lange Materialien"
+  ],
+  "pros": [
+    "65-W-Röhre und 600 × 400 mm Arbeitsfläche für 1.299,99 $: der niedrigste Preis für einen CO₂-Laser ab 60 W in unserem Katalog (OMTech, Dez. 2026)",
+    "Durchschub von vorn nach hinten, 600 mm breit, für Bretter, die länger sind als die Arbeitsfläche",
+    "Air Assist und Abluftventilator integriert, Wasserpumpe und Schläuche im Karton",
+    "Digitales Amperemeter und Temperaturanzeige zur Überwachung der Laserröhre"
+  ],
+  "cons": [
+    "Manueller Fokus und Positionierung per Rotpunkt: keine Kamera, kein Autofokus",
+    "Den Wasserbehälter stellen Sie selbst, und laut OMTech ist nach etwa 5 Stunden Dauerbetrieb ein Kühler nötig",
+    "LightBurn kostet 200 $ extra (mitgeliefert wird LaserGRBL), und es gibt noch keinen unabhängigen Test",
+    "Die Durchschuböffnung ist nur etwa 5 mm (0,19 in) hoch"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Keramik",
+      "Beschichtetes oder lackiertes Metall"
+    ],
+    "cut": [
+      "Acryl bis 20 mm (Angabe von OMTech)",
+      "Holz bis 20 mm (Angabe von OMTech)",
+      "Leder",
+      "Stoff & Filz",
+      "Papier & Karton"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "PVC und Vinyl (Chlordämpfe)",
+      "Einsatz ohne Rauchabsaugung nach draußen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kostet der OMTech K60?",
+      "answer": "Im Dezember 2026 listet der OMTech-Shop drei Pakete: 1.299,99 $ mit der Software LaserGRBL, 1.499,99 $ mit LightBurn und 1.659,99 $ mit LightBurn und einer Rollen-Drehachse."
+    },
+    {
+      "question": "Braucht der K60 einen Wasserkühler?",
+      "answer": "Nicht zu Beginn: Eine Wasserpumpe und Schläuche liegen im Karton, den Behälter stellen Sie selbst. OMTech weist darauf hin, dass bei etwa 5 Stunden Dauerbetrieb ein Kühler erforderlich ist, was bei langen Produktionsläufen eine Rolle spielt."
+    },
+    {
+      "question": "OMTech K60 oder Monport Reno 65?",
+      "answer": "Beide haben eine 65-W-Röhre und eine Arbeitsfläche von 600 × 400 mm. Der K60 kostet 300 $ weniger (1.299,99 $ gegenüber 1.599,99 $ für den Reno 65 Basic im Monport-Shop, Dezember 2026) und wird mit Air Assist und Abluftventilator geliefert. Der Reno 65 hat statt Pumpe und Eimer einen integrierten 3-L-Wassertank, eine schnellere Basic-Version mit 500 mm/s und einen Durchschub von 640 × 7 mm."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Dez. 2026: 1.299,99 $ Essentials-Paket (LaserGRBL), 1.499,99 $ mit LightBurn, 1.659,99 $ mit LightBurn und Drehachse"
+  },
+  "images": [
+    {
+      "alt": "OMTech K60 65W CO₂-Tischlaser: OMTech"
+    },
+    {
+      "alt": "OMTech K60 mit offenem Deckel über der Arbeitsfläche von 600 × 400 mm: OMTech"
+    },
+    {
+      "alt": "OMTech K60 von oben gesehen, Deckel geschlossen: OMTech"
+    },
+    {
+      "alt": "OMTech K60 Durchschub von vorn nach hinten mit einem langen Brett: OMTech"
+    },
+    {
+      "alt": "OMTech K60 von oben mit offenem Deckel, über dem Wabentisch: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der K60 bringt eine 65-W-Röhre, eine Arbeitsfläche von 600 × 400 mm und einen Durchschub in die Reichweite eines Diodenlaser-Budgets, mit bereits verbautem Air Assist und Abluft. Für Schilder aus Holz und Acryl schneidet ein 65-W-CO₂-Laser dickeres Material und gravierte transparentes Acryl, was ein Diodenlaser nicht kann.",
+    "limitations": "Alles, was einen CO₂-Laser einfach macht, fehlt oder kostet extra: keine Kamera, kein Autofokus, LightBurn nur in einem teureren Paket und eine Pumpe im Eimer statt integrierter Kühlung. Alle Angaben stammen von OMTech, ein unabhängiger Test steht noch aus."
+  },
+  "standoutFeatures": [
+    {
+      "title": "65 W und 600 × 400 mm für 1.299,99 $",
+      "body": "Röhrenleistung und Arbeitsfläche von CO₂-Tischgeräten der Mittelklasse, mit bereits verbautem Air Assist und Abluftventilator, zum Preis eines großen Diodenlasers."
+    },
+    {
+      "title": "Durchschub von vorn nach hinten",
+      "body": "Ein 600 mm breiter Schlitz lässt dünne Bretter, die länger sind als die Arbeitsfläche, hindurchgleiten, für Schilder und lange Paneele."
+    }
+  ],
+  "accessories": [
+    {},
+    {},
+    {
+      "note": "Integrierter Abluftventilator und Rohr: nach draußen leiten"
+    },
+    {},
+    {
+      "note": "Im Paket für 1.659,99 $ mit LightBurn"
+    },
+    {
+      "note": "200 $ extra im LightBurn-Paket"
+    }
+  ]
+}

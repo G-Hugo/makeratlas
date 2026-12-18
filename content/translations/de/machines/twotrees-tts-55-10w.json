@@ -1,0 +1,100 @@
+{
+  "tagline": "10W: Ultra-günstiger Diodenlaser mit überraschender Verarbeitungsqualität für den Preis",
+  "tldr": "Der TwoTrees TTS-55 10W ist die 10-W-Variante der TwoTrees-TTS-55-Reihe. TwoTrees unterbietet Atomstack und Ortur beim Preis und bietet dabei eine brauchbare 5. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von kombinierten Watt-Angaben aus.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und kleines Unternehmen, mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · TwoTrees TTS-55",
+  "beginnerNotes": "Dieses Profil beschreibt die 10-W-Variante des TwoTrees TTS-55. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Führen Sie zuerst Materialtest-Raster mit Gravurgeschwindigkeiten durch. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie das Profil mit mehr Watt auf dieser Seite und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Gravurschwerpunkt",
+    "Geschenke aus Leder und Holz",
+    "Die Reihe kennenlernen",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Günstigste TTS-55-Konfiguration mit echter Schneidfähigkeit: 179–279 $",
+    "Lindenholz bis 5 mm in unserem Profil, gegenüber dünnem Material bei der ursprünglichen 5-W-Maschine",
+    "Feinster Spot der TTS-55-Reihe in unserem Profil (~0,08 mm)"
+  ],
+  "cons": [
+    "Langsame Füllungen in unserem Benchmark: ~28–43 min für ein Foto von 10 × 10 cm bei 3–8 mm/s",
+    "Das Schneiden eines Quadrats von 10 × 10 cm in 3 mm Lindenholz dauert ~14–24 min",
+    "Älterer, schlichter Rahmen (so Tom's Hardware in seinem Test) mit einem Arbeitstisch von 300 × 300 mm"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Lindenholz (bis 5 mm)",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dicke Schnitte",
+      "Blankes Metall",
+      "Transparentes Acryl",
+      "Verlässliche Produktion im Gewerbe"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie schneidet der TTS-55 10W im Vergleich zum ursprünglichen TTS-55 mit 5 W ab?",
+      "answer": "Der TTS-55 kam mit einem 5-W-Laser auf den Markt; im Test von Tom's Hardware schnitt er mit Geduld dennoch 8 mm dünnes Sperrholz. Das 10-W-Modul verdoppelt die Leistung auf demselben Rahmen von 300 × 300 mm ungefähr, und unser Profil nennt Lindenholz bis 5 mm als praktische Grenze."
+    },
+    {
+      "question": "Ist der TTS-55 10W schnell genug für Gravuraufträge?",
+      "answer": "Für gelegentliche Aufträge ja, für Stückzahlen nein. Unser Benchmark nennt für ein gefülltes Foto von 10 × 10 cm ~28–43 min, gegenüber ~18–28 min mit dem 20-W-Modul. Text und Strichzeichnungen laufen deutlich schneller als vollflächige Fotofüllungen."
+    },
+    {
+      "question": "Sollte ich den 10W kaufen oder gleich den 20W nehmen?",
+      "answer": "Wenn Ihr Budget bei etwa 200 $ endet, ist der 10W (179–279 $) ein fairer Einstieg. TwoTrees verkauft ein 20-W-Modul für den TTS-55 für 359 $ (Oktober 2026); wenn das Schneiden zählt, ist eine Maschine, die bereits mit 20 W geliefert wird, günstiger als ein späteres Upgrade."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~28–43 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~14–24 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Optisches 10-W-Modul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "TwoTrees TTS-55 10W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 10W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 10W Lasergravierer: TwoTrees"
+    },
+    {
+      "alt": "TwoTrees TTS-55 10W Lasergravierer: TwoTrees"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der TwoTrees TTS-55 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen offenen Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie bereits Schnitte ab 5 mm in der Produktion anbieten: Siehe den 20W in der Reihe. Nicht geeignet für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Günstiger Einstieg mit Schneidfähigkeit",
+      "body": "179–279 $ für eine 10-W-Diode auf dem TTS-55-Rahmen von 300 × 300 mm, mit Lindenholz bis 5 mm in unserem Profil."
+    },
+    {
+      "title": "Feinster Spot der Reihe",
+      "body": "~0,08 mm Spot in unserem Profil, der engste der TTS-55-Stufen, was zu Text und Strichzeichnungen passt."
+    }
+  ]
+}

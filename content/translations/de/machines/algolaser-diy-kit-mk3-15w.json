@@ -1,0 +1,119 @@
+{
+  "tagline": "Ausgewogenes 15-W-Modul des MK3: Gravieren und Schneiden von 3 mm auf einem Rahmen von 400 × 400 mm für 309 $",
+  "tldr": "Das DIY Kit MK3 15W ist die mittlere Variante und die, die AlgoLaser „Everyday Maker's Choice“ nennt: der Rahmen von 400 × 400 mm, der AlgoOS-Touchscreen und der Fokusstab des MK3 mit einer 15-W-Diode für schnelleres Gravieren und routinemäßiges Schneiden von 3 mm. Für 309 $ kostet es nur 50 $ mehr als das 8W. AlgoLaser veröffentlicht für dieses Modul keinen Schneidwert, und es gibt noch keinen unabhängigen Test.",
+  "mainObjective": "Gravieren und leichtes Schneiden für alle Fälle auf einem mittelgroßen Arbeitstisch zum Budgetpreis",
+  "primaryUse": "15-W-Modul · AlgoLaser DIY Kit MK3",
+  "beginnerNotes": "Dieses Profil ist die 15-W-Variante des DIY Kit MK3, die Sie als Erstes vergleichen sollten. Gegenüber dem 8W bietet sie für 50 $ mehr Geschwindigkeit und Schneidreserve; gegenüber dem 20W spart sie 150 $, die Air Assist und einen Wabentisch bezahlen. Nehmen Sie das 20W nur, wenn das Schneiden von Holz Ihre Hauptaufgabe ist.",
+  "proTips": "Kombinieren Sie das 15W mit Air Assist, bevor Sie irgendetwas schneiden: Das hält die Kanten sauber und die Linse frei von Rauch. Fahren Sie Serien von Untersetzern über die gespeicherten Projekte des Touchscreens und wechseln Sie für Fotoarbeiten zu LightBurn. Rechnen Sie bei 3 mm mit einem oder zwei Durchgängen und planen Sie darüber hinaus mehr Durchgänge ein.",
+  "bestFor": [
+    "Erster Laser mit kleinem Budget",
+    "Serien von Untersetzern & Schildern",
+    "Gravieren & leichtes Schneiden",
+    "Arbeiten ohne Computer"
+  ],
+  "pros": [
+    "Nur 50 $ mehr als das Einstiegsmodul für deutlich schnelleres Gravieren",
+    "Bewältigt routinemäßige Schnitte in 3 mm Lindenholz und Sperrholz mit Air Assist",
+    "Volles MK3-Paket: Touchscreen, Fokusstab und Rahmen von 400 × 400 mm für 309 $"
+  ],
+  "cons": [
+    "Keine veröffentlichte Schneidstärke und kein Test der optischen Leistung für dieses Modul",
+    "Air Assist ist bei der Variante nur mit Maschine nicht enthalten",
+    "Offener Rahmen, im Karton ist kein Gehäuse enthalten"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Dunkles Acryl",
+      "Papier & Karton",
+      "Beschichtetes und eloxiertes Metall"
+    ],
+    "cut": [
+      "Lindenholz & Sperrholz 3 mm (routinemäßig), dicker mit mehreren Durchgängen",
+      "Dunkles Acryl (dünn)",
+      "Papier, Karton & Filz"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall (für das MK3 ist kein Infrarotmodul gelistet)",
+      "Betrieb im geschlossenen Raum ohne das optionale Gehäuse"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann das DIY Kit MK3 15W schneiden?",
+      "answer": "AlgoLaser veröffentlicht für das 15W keinen Wert. Rechnen Sie mit 3 mm Lindenholz oder Sperrholz als Routine, in unserem Benchmark etwa 6–9 min für ein Quadrat von 10 × 10 cm, und mit mehreren Durchgängen für 5–6 mm. Die Angabe von AlgoLaser zu 12 mm in einem Durchgang gilt nur für das 20W."
+    },
+    {
+      "question": "15W oder 20W?",
+      "answer": "Das 20W kostet im Shop von AlgoLaser (Oktober 2026) 459 $ mit kostenloser Luftpumpe, gegenüber 309 $ für das 15W. Das 20W schneidet schneller, und AlgoLaser gibt es für 12 mm Holz in einem Durchgang an. Wenn Sie überwiegend gravieren und etwas 3 mm schneiden, ist das 15W plus ein Air Assist für 69 $ der bessere Kauf."
+    },
+    {
+      "question": "Braucht das 15W einen Computer?",
+      "answer": "Für einfache Aufträge nicht: Der AlgoOS-Touchscreen graviert Text, Skizzen und über 400 gespeicherte Projekte allein. Für Fotos, Vektordateien und präzise Layouts verbinden Sie LightBurn, LaserGRBL oder die AlgoLaser-App."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Drei Diodenmodule auf demselben MK3-Rahmen",
+    "description": "Das DIY Kit MK3 wird mit einem 8-W-, 15-W- oder 20-W-Diodenmodul auf demselben Rahmen von 400 × 400 mm und demselben Touchscreen verkauft. Die Leistung wählen Sie beim Kauf; die Module passen auf dieselbe Kopfhalterung, jeweils eines.",
+    "options": [
+      {
+        "label": "8-W-Diode"
+      },
+      {
+        "label": "15-W-Diode"
+      },
+      {
+        "label": "20-W-Diode"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~11–17 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–9 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller AlgoLaser-Shop, Okt. 2026: 309 $ nur Maschine, 509 $ Basic-Set (Wabentisch, RR2-Rotationsrolle, Erhöhungsset, Luftpumpe)"
+  },
+  "images": [
+    {
+      "alt": "AlgoLaser DIY Kit MK3 15W Lasergravierer: AlgoLaser"
+    },
+    {
+      "alt": "Funktionsüberblick des AlgoLaser DIY Kit MK3: AlgoOS, Touchscreen und Rahmen: AlgoLaser"
+    },
+    {
+      "alt": "Eingebauter klappbarer Fokusstab des AlgoLaser DIY Kit MK3: AlgoLaser"
+    },
+    {
+      "alt": "AlgoOS-Touchscreen des AlgoLaser DIY Kit MK3: AlgoLaser"
+    },
+    {
+      "alt": "Inhalt des Basic-Sets des AlgoLaser DIY Kit MK3 15W: AlgoLaser"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 15W ist die vernünftige Standardwahl der MK3-Reihe: preislich nah am 8W, im Einsatz deutlich schneller und ausreichend für routinemäßiges Schneiden von 3 mm. Mit Touchscreen und einem Rahmen von 400 × 400 mm für 309 $ unterbietet es die meisten Konkurrenten mit offenem Rahmen ähnlicher Größe.",
+    "limitations": "AlgoLaser nennt für dieses Modul keinen geprüften Schneidwert, Air Assist kostet bei der Variante nur mit Maschine extra, und der offene Rahmen braucht Belüftung und Augenschutz. Bisher hat es kein unabhängiger Test geprüft."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Die ausgewogene Variante",
+      "body": "AlgoLaser positioniert das 15W als sein Alltagsmodul: schnelleres Gravieren als das 8W und routinemäßige Schnitte in 3 mm für nur 50 $ mehr."
+    },
+    {
+      "title": "Offline-Touchscreen",
+      "body": "Text, Skizzen und gespeicherte Projekte laufen direkt vom AlgoOS-Bildschirm, sodass Serien von Untersetzern keinen Computer brauchen."
+    }
+  ]
+}

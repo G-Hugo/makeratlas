@@ -1,0 +1,84 @@
+{
+  "tagline": "KI-gestützter Diodenlaser mit Gehäuse und Live-Vorschau: smarter Laser für Einsteiger",
+  "tldr": "Der Diodenlaser mit Gehäuse von WeCreat ergänzt eine Kamera und KI-Funktionen zur Materialerkennung und visuellen Vorschau. Reizvoll für Einsteiger, die Anleitung wünschen. Die Laserleistung selbst ist mit anderen Diodenlasern mit Gehäuse vergleichbar: Sie zahlen für die smarten Funktionen.",
+  "mainObjective": "KI-geführtes Gravieren im Gehäuse mit visuellem, einsteigerfreundlichem Workflow",
+  "primaryUse": "Smarter Diodenlaser mit Gehäuse für Einsteiger, die visuelle Anleitung und gefilterten Betrieb zu Hause wünschen.",
+  "beginnerNotes": "Der Vision ist ein 20-W-Laser mit Gehäuse, mit Kamera und KI-Funktionen, die das Material erkennen und den Auftrag in der Vorschau zeigen: Er führt Einsteiger. Beim Schneiden und Gravieren leistet er etwa das, was andere 20-W-Diodenlaser mit Gehäuse leisten: Sie zahlen für die smarten Funktionen. Er schneidet Lindenholz bis etwa 6 mm in mehreren Durchgängen und dünnes schwarzes Acryl, kein transparentes Acryl. Die Preise reichen je nach Bundle von 1.140 $ bis 1.990 $: Vergleichen Sie, was jedes davon ergänzt.",
+  "proTips": "Nutzen Sie die Kameravorschau zum Platzieren in Serien, fahren Sie bei neuen Materialien aber trotzdem Testkarten: Die KI-Voreinstellungen sind Ausgangspunkte, keine Gebote. LightBurn bietet mehr Kontrolle, wenn Sie der mitgelieferten App entwachsen.",
+  "bestFor": [
+    "Technikinteressierte Einsteiger",
+    "Visuelle Lerntypen",
+    "Sicherheit durch Gehäuse",
+    "Personalisierte Geschenke"
+  ],
+  "pros": [
+    "Alltagsmix aus Gravieren und leichtem Schneiden: typisch 6 mm Lindenholz in mehreren Durchgängen",
+    "Das integrierte Gehäuse hilft, den Strahl und den alltäglichen Rauch einzugrenzen, im Vergleich zu Diodenlasern mit offenem Rahmen",
+    "Software im Profil: Testen Sie Ihren Workflow an Resten, bevor Sie produzieren"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz 3–6 mm",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Dicke Schnitte in der Produktion",
+      "Blankes Metall",
+      "Acrylarbeiten auf CO₂-Niveau"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ist die KI-Funktion tatsächlich nützlich?",
+      "answer": "Für Einsteiger ja: Sie beschleunigt die ersten Projekte und verringert Ausrichtungsfehler. Profis werden sie voraussichtlich ignorieren und LightBurn mit manuellen Einstellungen nutzen."
+    },
+    {
+      "question": "WeCreat oder xTool S1?",
+      "answer": "Ähnliche Kategorie: Diodenlaser mit Gehäuse. xTool hat die größere Community und die längere Erfolgsbilanz. WeCreat punktet mit der Bedienung über KI und Kamera. Wählen Sie xTool wegen des Ökosystems; WeCreat, wenn Ihnen die smarte Vorschau zusagt."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~9–14 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller WeCreat-Shop, Okt. 2026: 1.140 $ bis 1.990 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "WeCreat Vision Lasergravierer: WeCreat"
+    },
+    {
+      "alt": "WeCreat Vision Lasergravierer: WeCreat"
+    },
+    {
+      "alt": "WeCreat Vision Lasergravierer: WeCreat"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der WeCreat Vision 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  }
+}

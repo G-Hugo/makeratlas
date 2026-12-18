@@ -1,0 +1,64 @@
+{
+  "tagline": "Monport Desktop-CO₂-Laser mit Kamera-Autofokus: 45-W-Klasse",
+  "tldr": "Der Monport Reno45 Pro Vision ergänzt Autofokus mit Kameraunterstützung und eine 45-W-CO₂-Röhre in einem Desktop-Format. Ein starker Schneidlaser für Acryl und Holz für Maker, die vom Diodenlaser umsteigen: Planen Sie Belüftung und Platz ein.",
+  "mainObjective": "Desktop-CO₂-Laser mit Kameraunterstützung für Schilder und Acrylarbeiten",
+  "primaryUse": "Desktop-CO₂-Fertigung mit kamerabasierter Ausrichtung.",
+  "beginnerNotes": "Dieses Profil behandelt den Monport Reno45 Pro Vision 45W. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Testen Sie zuerst an Reststücken. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Umstieg auf CO₂",
+    "Acrylschilder",
+    "Schneiden von Holz",
+    "Ausrichtung per Kamera"
+  ],
+  "pros": [
+    "Bei Acryl und Holz stärker als Diodenlaser in derselben Preisklasse",
+    "Das integrierte Gehäuse hilft, Strahl und alltäglichen Rauch einzudämmen, anders als bei Diodenlasern mit offenem Rahmen",
+    "Im Profil aufgeführte Software: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Reststücken"
+  ],
+  "cons": [
+    "Eine Belüftung nach draußen ist bei regelmäßigem Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer der Röhre und Ersatzkosten gehören zum echten Budget für den Betrieb"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glasoberfläche"
+    ],
+    "cut": [
+      "Acryl",
+      "Holz",
+      "Leder"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Wohnung ohne Abluft"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–10 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~3–5 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "Monport Reno45 Pro Vision 45W Lasergravierer: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Monport Reno45 Pro Vision ist für Acrylschilder, dickes Holz und die Fertigung in der Werkstatt gebaut, sobald die Abluft geklärt ist. 45 W geben mehr Spielraum bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Verzichten Sie darauf, wenn keine Abluftführung möglich ist, wenn Sie nur gelegentlich Geschenke fertigen oder wenn Ihr Budget Röhrenwechsel, Strom und Stellfläche ausblendet. Blankes Metall ohne IR-Zubehör bleibt außerhalb des Machbaren."
+  }
+}

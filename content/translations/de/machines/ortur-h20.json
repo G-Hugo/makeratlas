@@ -1,0 +1,54 @@
+{
+  "tagline": "Die modulare H20-Plattform von Ortur: Wählen Sie Ihre Leistungsvariante",
+  "tldr": "Sammelseite für die Ortur-H20-Reihe. Wählen Sie eine bestimmte Variante mit 10 W, 20 W oder 40 W: Bei einigen Bundles gibt es ein optionales 2-W-IR-Modul zum Metallmarkieren.",
+  "mainObjective": "Die Leistungsvarianten des Ortur H20 durchsehen",
+  "primaryUse": "Index der Ortur-H20-Varianten.",
+  "beginnerNotes": "Öffnen Sie unten ein bestimmtes H20-Profil mit der gewünschten Wattzahl.",
+  "proTips": "Stimmen Sie das Modul auf Ihre Materialien ab, bevor Sie Bundles kaufen.",
+  "bestFor": [
+    "Ortur-Upgrades"
+  ],
+  "pros": [
+    "Modulare Ortur-Plattform"
+  ],
+  "cons": [
+    "Wählen Sie die Seite einer Leistungsvariante"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz"
+    ],
+    "cut": [
+      "Holz"
+    ],
+    "cannot": [
+      "—"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Ortur H20 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur H20 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur H20 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur H20 10W Lasergravierer: Ortur"
+    }
+  ]
+}

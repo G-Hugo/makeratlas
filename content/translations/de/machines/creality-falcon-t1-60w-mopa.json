@@ -1,0 +1,108 @@
+{
+  "tagline": "60-W-MOPA-Modul: farbiger Edelstahl und tieferes Metall auf dem T1-Galvo",
+  "tldr": "Der 60-W-MOPA-WaveSync-Kopf ist Crealitys Spitzenmodul für Metall am Falcon T1: Pulssteuerung für Farbeffekte auf Edelstahl und schnelleres tiefes Gravieren als mit der 20-W-Faseroption. Für Werkstätten, die sich bereits auf das T1-Chassis festgelegt haben und einen Metalldurchsatz für die Serienfertigung brauchen.",
+  "mainObjective": "MOPA-Faser-Markierung mit Farbeffekten auf der modularen T1-Plattform",
+  "primaryUse": "60-W-MOPA-Fasermodul für anspruchsvolle Metallmarkierung auf dem Falcon-T1-Galvo-Chassis.",
+  "beginnerNotes": "MOPA ist die Faserquelle für Farben auf Edelstahl und feinere Kontrolle bei Kunststoffen. Wenn Sie auf Metall nur schwarze oder tiefe Markierungen brauchen, erledigt ein Standard-Faserlaser das für deutlich weniger Geld. Farben erfordern vor dem ersten Auftrag Testraster auf jedem Material: Rechnen Sie mit mehreren Abenden Abstimmung. Er schneidet nichts: kein Holz, kein Leder, kein Acryl. Fragen Sie bei diesem Preis vor der Bestellung bei Creality nach, wer in Ihrem Land die Garantie abwickelt.",
+  "proTips": "Kalkulieren Sie MOPA, Chassis und Diodenmodul zusammen, bevor Sie sich festlegen: Die Summe kann Bundles mit fest verbautem F2 Ultra übersteigen.",
+  "bestFor": [
+    "Tiefe Metallgravur",
+    "Hoher Durchsatz",
+    "Angebote für die Serienfertigung",
+    "Große Markierungsaufträge"
+  ],
+  "pros": [
+    "Pulssteuerung für Farbmarkierungen auf Edelstahl und schwarze Markierungen auf eloxiertem Aluminium",
+    "Leistungsstärkstes Metallmodul des T1: die schnellste tiefe Gravur in unserem Benchmark",
+    "Feiner Spot (etwa 0,02 mm) für detailreiche Metallarbeiten"
+  ],
+  "cons": [
+    "Teuerste T1-Option: 4.299 $ als Bundle oder 2.699 $ einzeln (Oktober 2026)",
+    "Farbmarkierung erfordert Testraster und Zeit zur Abstimmung auf jedes Material",
+    "Kein Schneiden von Holz, Leder oder Acryl"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl (Farbe)",
+      "Aluminium",
+      "Messing",
+      "Titan (leicht)",
+      "Kunststoffe (ausgewählte)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Holz oder Leder",
+      "Dickes Acryl wie mit einem CO₂-Laser",
+      "Käufer, die nur ein Hobby-Budget haben"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was bringt das MOPA-Modul gegenüber dem Fasermodul zusätzlich?",
+      "answer": "Eine einstellbare Pulsbreite. Damit erzeugen Sie Farbmarkierungen auf Edelstahl, schwarze Markierungen auf eloxiertem Aluminium und sauberere Markierungen auf Kunststoffen; außerdem graviert die Ausgangsleistung von 60 W tiefer und schneller. Ein tiefes Logo von 10 × 10 cm auf Edelstahl dauerte in unserem Benchmark etwa 1–3 min."
+    },
+    {
+      "question": "Wie viel kostet das T1 MOPA, und ist es erhältlich?",
+      "answer": "Im US-Shop von Creality im Oktober 2026: 4.299 $ für das T1 mit MOPA-Modul, 2.699 $ für das Modul allein. Das einzeln erhältliche Modul war vorbestellbar und ab dem 20. Oktober 2026 angekündigt."
+    },
+    {
+      "question": "Lohnt sich das MOPA für 1.600 $ mehr als das Faser-Bundle?",
+      "answer": "Nur wenn Farbmarkierung oder tiefe Metallgravur bezahlte Arbeit ist, zum Beispiel bei individuellen Messern, Anhängern oder Schmuck. Für Logos und Seriennummern erledigt das 20-W-Fasermodul dieselbe Aufgabe günstiger."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Wechselbare WaveSync-Galvo-Module",
+    "description": "Ein geschlossenes T1-Chassis nimmt Creality-Module als Diode (20 W/40 W), Faser (20 W), MOPA (60 W) und UV (5 W) auf: Es wird immer nur ein Kopf installiert.",
+    "options": [
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "40-W-Diode"
+      },
+      {
+        "label": "20-W-Faser"
+      },
+      {
+        "label": "60-W-MOPA"
+      },
+      {
+        "label": "5-W-UV"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Tiefes Logo auf einer Edelstahlplatte",
+        "time": "~1–3 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Creality-Shop, Okt. 2026: 4.299 $, komplette Maschine"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon T1 60-W-MOPA-Modul"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 60-W-MOPA-Modul ist Crealitys Spitzenkopf für Metall am T1: Pulssteuerung für farbigen Edelstahl und schnellere tiefe Markierungen als mit der 20-W-Faseroption auf demselben Chassis.",
+    "limitations": "Premium-Modulpreis zusätzlich zum Chassis und wahrscheinlich früheren Diodenkäufen. Für gelegentliche Metallgeschenke überdimensioniert. Die Galvo-Feldgröße begrenzt weiterhin große Platten."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Farbe auf Edelstahl",
+      "body": "Die einstellbare Pulsbreite lässt die MOPA-Quelle Oxidfarben auf Edelstahl erzeugen, was eine Standard-Faserquelle nicht kann."
+    },
+    {
+      "title": "Tiefe Metallgravur",
+      "body": "Die Ausgangsleistung von 60 W trägt Material schnell ab: Ein tiefes Logo von 10 × 10 cm auf Edelstahl dauerte in unserem Benchmark etwa 1–3 min."
+    }
+  ]
+}

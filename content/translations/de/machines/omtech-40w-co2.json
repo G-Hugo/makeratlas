@@ -1,0 +1,78 @@
+{
+  "tagline": "Der klassische Budget-CO₂-Laser: leistungsstark, verlangt aber Bastelgeist",
+  "tldr": "Die moderne Weiterentwicklung des berühmten K40. Echte CO₂-Schneidleistung zum niedrigsten CO₂-Preis. Hervorragende Preis-Leistung, wenn Sie gern aufrüsten und reparieren. Die falsche Wahl, wenn Sie ein Plug-and-play-Gerät direkt aus dem Karton wollen.",
+  "mainObjective": "Budget-CO₂-Schneiden für Maker, die bereit sind aufzurüsten und zu warten",
+  "primaryUse": "Budget-CO₂-Laserschneiden und -gravieren für Maker, die bereit sind, ihre Maschine umzubauen und zu warten.",
+  "beginnerNotes": "Dieses Profil behandelt den OMTech 40W CO₂ (Klasse K40). Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Installieren Sie LightBurn und ein Mini-Gerbil-Board oder Ähnliches, wenn Sie der Standard-Software entwachsen. Tauschen Sie den serienmäßigen Abluftventilator sofort aus. Halten Sie einen Feuerlöscher griffbereit: CO₂ schneidet brennbare Materialien.",
+  "bestFor": [
+    "Tüftler",
+    "Budget-CO₂",
+    "CO₂ kennenlernen",
+    "Schilderbauer mit kleinem Budget"
+  ],
+  "pros": [
+    "Stark bei Acryl und Holz im Vergleich zu Diodenlasern derselben Preisklasse",
+    "Das integrierte Gehäuse hilft, den Strahl und den alltäglichen Rauch einzudämmen, anders als bei Diodenlasern mit offenem Rahmen",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Abfallmaterial"
+  ],
+  "cons": [
+    "Belüftung nach draußen ist für regelmäßiges Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer und Ersatzkosten der Laserröhre gehören zum echten Budget des Besitzes"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Gummi",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Acryl bis ~8 mm",
+      "Holz bis ~8 mm",
+      "Leder",
+      "Stoff"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Sehr dicke Materialien in einem Durchgang",
+      "Großformat (kleine Arbeitsfläche)",
+      "Sicherer Betrieb ohne Lüftungs-Upgrades"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~5–8 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~2–4 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Okt. 2026: 599,99 $ bis 999,99 $ je nach Bundle (als K40+ verkauft)"
+  },
+  "images": [
+    {
+      "alt": "OMTech 40W CO₂ (Klasse K40) Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech 40W CO₂ (Klasse K40) Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech 40W CO₂ (Klasse K40) Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech 40W CO₂ (Klasse K40) Lasergravierer: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der OMTech CO₂ (Klasse K40) ist für Acryl-Beschilderung, dickes Holz und die Werkstattproduktion gebaut, sobald die Abluft geklärt ist. 40 W bieten zusätzliche Reserven bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Nicht geeignet ohne Abluftleitung, nur für gelegentliche Geschenke, oder wenn das Budget Röhrenersatz, Strom und Stellfläche außer Acht lässt. Blankes Metall ohne IR-Zubehör bleibt außerhalb des Machbaren."
+  }
+}

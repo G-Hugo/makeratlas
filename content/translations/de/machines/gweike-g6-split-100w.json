@@ -1,0 +1,95 @@
+{
+  "tagline": "100-W-Faser-Markierer mit geteiltem Gehäuse und Platz für Drehachse und Spannvorrichtungen",
+  "tldr": "Der Gweike G6 Split 100W ist die 100-W-Variante der Gweike-G6-Split-Reihe. Der Gweike G6 Split ist eine größere Fasermarkierplattform mit separatem Gehäuse für die Laserquelle: ein gängiges Format für die Kleinserienfertigung. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von zusammengerechneten Watt-Werten im Marketing aus.",
+  "mainObjective": "Höchste Markiergeschwindigkeit und -tiefe der Reihe mit Faserlaser",
+  "primaryUse": "Leistungsstarker Faserlaser für Metallwerkstätten, die den Spitzendurchsatz der Reihe brauchen",
+  "beginnerNotes": "Dieses Profil beschreibt die 100-W-Variante des Gweike G6 Split. Lesen Sie oben „Kurz gesagt“ und die Benchmarks, und vergleichen Sie vor dem Kauf über die Schaltflächen weitere Leistungsvarianten.",
+  "proTips": "Erhöhen Sie die Geschwindigkeit erst nach Tiefentests an Ihrer Metalllegierung. Kühlung und saubere Linse zählen bei dieser Leistung noch mehr.",
+  "bestFor": [
+    "Tiefe Metallgravur",
+    "Hoher Durchsatz",
+    "Angebote für die Serienfertigung",
+    "Große Markierungsaufträge"
+  ],
+  "pros": [
+    "Schnellster G6 Split in unserem Benchmark: etwa 2–5 min für ein gefülltes Logo von 10 × 10 cm auf Edelstahl",
+    "Genug Leistung, um tiefe Arbeiten mit der 300-×-300-mm-Linse praktikabel zu halten",
+    "300–400 $ weniger als der G6 Split MOPA 100W"
+  ],
+  "cons": [
+    "6.299 $ bis 6.699 $: über 1.000 $ mehr als der 70 W für einen bescheidenen Gewinn bei der Oberflächenmarkierung",
+    "Keine MOPA-Pulssteuerung: keine Farbmarkierung trotz der Spitzenleistung",
+    "Tiefe Aufträge mit hoher Leistung erzeugen viel Rauch und Spritzer: Die Absaugung ist nicht optional"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Kunststoffe",
+      "Tiefe Metallgravur"
+    ],
+    "cut": [],
+    "cannot": [
+      "Schneiden organischer Materialien",
+      "Acrylarbeiten wie mit einem CO₂-Laser"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wofür eignet sich der G6 Split 100W am besten?",
+      "answer": "Tiefe Gravur und Ausschnitte in Metall in der Serienfertigung: geprägte Logos, tiefe Seriennummern auf Werkzeugen, Münzen und Teile aus dünnem Blech. In unserem Benchmark dauert ein gefülltes Logo von 10 × 10 cm auf Edelstahl etwa 2–5 Minuten, am schnellsten der G6-Split-Reihe. Für leichte Oberflächenmarkierungen ändert die zusätzliche Leistung wenig."
+    },
+    {
+      "question": "Wie viel kostet der G6 Split 100W, und mit welchen Optionen?",
+      "answer": "Im US-Shop von Gweike im Oktober 2026: 6.299 $ mit manueller Höhenverstellung, 6.399 $ mit elektrischer Höhenverstellung und 6.699 $ mit elektrischer Höhenverstellung und Autofokus. Der farbfähige G6 Split MOPA 100W kostet in denselben drei Konfigurationen 6.599–7.099 $."
+    },
+    {
+      "question": "Standard-100W oder G6 Split MOPA 100W?",
+      "answer": "Der Standard-100-W nutzt eine Raycus-Q-Switch-Quelle mit festen Pulsen: gutes Preis-Leistungs-Verhältnis für Tiefe und schwarze Markierungen. Die MOPA-Version, 300–400 $ teurer, bringt eine einstellbare Pulsbreite für Farbe auf Edelstahl und sauberere Markierungen auf Kunststoffen und eloxiertem Aluminium mit. Wenn Farbarbeiten nicht zu Ihrem Angebot gehören, ist das Standardmodell der günstigere Weg zu 100 W."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Gweike-Shop, Dez. 2026: 6.299 $ mit manueller Höhenverstellung bis 6.699 $ mit elektrischer Höhenverstellung und Autofokus"
+  },
+  "images": [
+    {
+      "alt": "Gweike G6 Split 100W Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike G6 Split 100W Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike G6 Split 100W Lasergravierer: Gweike"
+    },
+    {
+      "alt": "Gweike G6 Split 100W Lasergravierer: Gweike"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Gweike G6 Split 100W passt zu Werkstätten, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne eine CO₂-Maschine. Eine solide Option für den Arbeitsplatz bei Schmuck, Anhängern und kleinen Serien.",
+    "limitations": "Verzichten Sie darauf, wenn Holz, Leder oder gegossenes Acryl Ihr Einkommen sichern. Tiefes Schneiden von Metall und große Industrieplatten erfordern oft mehr Faserleistung oder eine andere Maschinenklasse."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Höchster Durchsatz der G6-Split-Reihe",
+      "body": "Etwa 2–5 Minuten für ein gefülltes Logo von 10 × 10 cm auf Edelstahl in unserem Benchmark, und die größte Reserve für Ausschnitte mit mehreren Durchgängen und Prägungen auf Werkzeugen und Platten."
+    },
+    {
+      "title": "Leistung für Linsen mit großem Feld",
+      "body": "Eine 300-×-300-mm-Linse verteilt die Energie auf einen größeren Spot. Mit 100 W bleibt tiefe Gravur auf großen Platten praktikabel, wo die niedrigeren Stufen stark einbrechen."
+    }
+  ]
+}

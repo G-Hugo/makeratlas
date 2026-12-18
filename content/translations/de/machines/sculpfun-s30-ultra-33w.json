@@ -1,0 +1,109 @@
+{
+  "tagline": "Oberster S30-Ultra-Kopf: dicke Holzschnitte auf demselben Rahmen von 590 × 595 mm",
+  "tldr": "Das 33W ist der stärkste von Sculpfuns drei S30-Ultra-Köpfen (11 W, 22 W, 33 W). Sculpfun gibt 15 mm Sperrholz und 20 mm Balsa in einem Durchgang an, auf demselben Rahmen, mit demselben Netzteil und Kabel wie beim 22W. Es kostet etwa 200–230 $ mehr als die Maschine mit 22 W und erzeugt bei langen Schnitten mehr Rauch.",
+  "mainObjective": "Schneiden von dickem Material mit einer Diode auf einem großen offenen Rahmen, mit Gravur als Nebenaufgabe",
+  "primaryUse": "33-W-Modul · Sculpfun S30 Ultra",
+  "beginnerNotes": "Wählen Sie den 33-W-Kopf, wenn Sie hauptsächlich schneiden: Er schneidet in der S30-Ultra-Reihe am schnellsten durch dickes Sperrholz. Für Fotos und kleine Schrift liefert der 11-W- oder 22-W-Kopf feinere Details für weniger Geld. Dicke Schnitte erzeugen viel Rauch und können Feuer fangen: Leiten Sie die Abluft nach draußen und lassen Sie einen Schnitt nie unbeaufsichtigt laufen. Die Arbeitsfläche misst fast 60 × 60 cm, und der Rahmen ist noch größer: Messen Sie zuerst Ihren Tisch aus.",
+  "proTips": "Lassen Sie bei jedem Schnitt die Luftpumpe an und prüfen Sie den Fokus vor dickem Material: Angaben zum Schnitt in einem Durchgang setzen eine saubere Linse und einen scharfen Fokus voraus. Ersetzen Sie die Schutzlinse, wenn die Schnitttiefe nachlässt. Senken Sie bei Fotos die Leistung und gehen Sie langsamer, statt die Schneid-Presets wiederzuverwenden.",
+  "bestFor": [
+    "Schneiden von dickem Holz",
+    "Ausschnitte in Serie",
+    "Große Platten",
+    "Schilderbau"
+  ],
+  "pros": [
+    "Sculpfun gibt 15 mm Sperrholz und 20 mm Balsa in einem einzigen Durchgang an, das dickste der drei S30-Ultra-Köpfe",
+    "Quadrate aus 3 mm Lindenholz in etwa 2–4 min in unserem Referenzprofil, ungefähr die Hälfte der Zeit des mittleren Kopfes",
+    "Gleicher Rahmen von 590 × 595 mm, gleiche Luftpumpe und gleiche Bluetooth-Platine wie bei den günstigeren Köpfen: Der Mehrpreis fließt in den Laser"
+  ],
+  "cons": [
+    "769,99 $ für die Maschine allein, etwa 200–230 $ mehr als der mittlere Kopf, für Vorteile, die sich nur beim Schneiden zeigen",
+    "Dicke Schnitte erzeugen viel Rauch und verkohlte Kanten: Planen Sie Absaugung und Brandaufsicht ein",
+    "Breiterer Spot von ~0,10 mm: Winzige Schrift und feine Fotodetails sind weicher als beim Einstiegskopf"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Sperrholz (bis 15 mm, ein Durchgang laut Sculpfun)",
+      "Balsa (bis 20 mm, ein Durchgang laut Sculpfun)",
+      "Dunkles Acryl (dünne Platten, mehrere Durchgänge)",
+      "Papier und Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Dicke Acrylplatten",
+      "Blankes Metall",
+      "Glasgravur (zuverlässig)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der S30 Ultra 33W schneiden?",
+      "answer": "Sculpfun gibt 15 mm Sperrholz und 20 mm Balsa in einem Durchgang mit Air Assist an. Wir haben diese Werte nicht überprüft; unser Referenzprofil schätzt ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz auf etwa 2–4 min. Die echten Ergebnisse hängen vom Holz, vom Fokus und von einer sauberen Linse ab."
+    },
+    {
+      "question": "Lohnt sich das 33W für etwa 200 $ mehr als das 22W?",
+      "answer": "Nur, wenn Sie oft schneiden. Im Oktober 2026 verkaufte Sculpfun die Maschine mit 33 W für 769,99 $ gegenüber 539,99–569,99 $ für das 22W, auf demselben Rahmen. Beim Gravieren bringt die zusätzliche Leistung wenig, und der breitere Spot ist bei kleinen Details etwas weicher."
+    },
+    {
+      "question": "Kann ich einen vorhandenen S30 Ultra stattdessen auf 33 W aufrüsten?",
+      "answer": "Ja. Sculpfun sagt, dass die Köpfe mit 11 W, 22 W und 33 W Netzteil, Struktur und Laserkabel teilen. Im Oktober 2026 kostete das 33-W-Upgrade-Set 549,99 $ und enthielt den Kopf, ein Mainboard, eine Luftpumpe und das Netzteil. Wenn Sie bereits einen S30 Ultra besitzen, kostet das Set weniger als eine neue Maschine; die Maschine für 769,99 $ ist sinnvoll, wenn Sie bei null anfangen."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–9 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausgeschnitten",
+        "time": "~2–4 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Sculpfun-Shop, Okt. 2026: 769,99 $ für die Maschine (Lager in den USA ausverkauft, Lager in China und der EU verfügbar), 859,99 $ mit LightBurn Core (ausverkauft)"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S30 Ultra 33W Lasergravierer mit Ausschnitten aus dickem Holz: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Ultra 33W beim Gravieren einer großen Holzplatte: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Ultra Seitenansicht mit Steuerbox und Luftpumpe: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Ultra Laserkopf und Air-Assist-Düse: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S30 Ultra 33W Lieferumfang: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Sculpfun S30 Ultra 33W passt zu Werkstätten, in denen Schneidaufträge den Großteil der Woche füllen: Schilder aus dickem Sperrholz, mehrlagige Platten, Serien von Ausschnitten auf einem großen offenen Arbeitstisch. Weniger Durchgänge verkürzen auch die Zeit, die Sie mit der Überwachung jedes Auftrags verbringen.",
+    "limitations": "Für diesen Kopf zu zahlen ergibt wenig Sinn, wenn Sie hauptsächlich Fotos oder kleine Schrift gravieren: Der breitere Spot bringt dort keinen Gewinn. Lange, dicke Schnitte erzeugen viel Rauch und Verkohlung, daher sind ein Gehäuse oder eine Absaugung in Innenräumen fast Pflicht. Offener Rahmen, keine Kamera, kein WLAN."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Dickste Schnitte der Reihe",
+      "body": "Sculpfun gibt 15 mm Sperrholz und 20 mm Balsa in einem Durchgang an, gegenüber den 8 mm, die wir für den mittleren Kopf aufführen."
+    },
+    {
+      "title": "Kürzere Schneidaufträge",
+      "body": "Etwa 2–4 min für ein Quadrat von 10 × 10 cm aus 3 mm Lindenholz in unserem Referenzprofil, mit Schneidgeschwindigkeiten bis ~20 mm/s bei dünnem Holz."
+    },
+    {
+      "title": "Austauschbare Schutzlinse",
+      "body": "Die Linse vor den Dioden ist ein günstiges Ersatzteil: Ihr Austausch stellt die Schneidleistung nach starkem Rauch wieder her, eine Ersatzlinse liegt im Karton."
+    }
+  ]
+}

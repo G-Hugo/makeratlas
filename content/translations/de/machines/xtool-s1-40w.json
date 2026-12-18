@@ -1,0 +1,117 @@
+{
+  "tagline": "40-W-Diode mit Gehäuse: das stärkste Schneiden für zu Hause in der Gehäuse-Reihe von xTool",
+  "tldr": "Der S1 40W ist die leistungsstarke Diode mit Gehäuse von xTool. Weiterhin kein CO₂, aber die zusätzliche optische Leistung hilft bei dickerem Lindenholz im Vergleich zum Gehäuse mit 20 W.",
+  "mainObjective": "Maximale Schneidgeschwindigkeit und -tiefe der Reihe: Das Gravieren bleibt bei abgestimmten Geschwindigkeiten stark",
+  "primaryUse": "40-W-Modul · xTool S1",
+  "beginnerNotes": "Dieses Profil beschreibt die 40-W-Variante des xTool S1. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Module über die Schaltflächen.",
+  "proTips": "Behandeln Sie Gravieren und Schneiden als getrennte Profile. Erhöhen Sie die Schneidgeschwindigkeit erst nach Testquadraten auf Ihrem Material. Vergleichen Sie CO₂ nur, wenn transparentes Acryl oder ganztägige Produktion ins Spiel kommt.",
+  "bestFor": [
+    "Maximale Schnitte der Reihe",
+    "Hobby mit Fokus auf Geschwindigkeit",
+    "Dickes Weichholz",
+    "Wochen mit viel Schneiden"
+  ],
+  "pros": [
+    "Die meiste Schneidleistung der S1-Reihe: 15 mm Lindenholz-Sperrholz und 15 mm schwarzes Acryl in einem Durchgang (xTool-Angabe)",
+    "15 mm/s bei 3 mm Lindenholz laut xTool: das schnellste Serienschneiden unter den S1-Köpfen",
+    "Schnellste Füllungen in unserem S1-Benchmark: etwa 6–9 min für ein Foto von 10 × 10 cm"
+  ],
+  "cons": [
+    "Mehr Rauch pro Auftrag: Planen Sie bei täglichem Schneiden den Luftreiniger oder eine Abluftleitung durchs Fenster ein",
+    "Der breitere Spot (0,08 × 0,10 mm laut xTool) macht sehr feine Rasterung und kleine Schrift weicher",
+    "Teuerstes S1-Bundle: 1.699 $ Basic im US-Shop von xTool im Oktober 2026"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz (bis 10 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Acrylproduktion auf CO₂-Niveau",
+      "Blankes Metall ohne Spray",
+      "Dickes Hartholz in einem Durchgang"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der xTool S1 40W schneiden?",
+      "answer": "xTool gibt ihn für 15 mm Lindenholz-Sperrholz, 18 mm Kirsche, 15 mm Nussbaum und 15 mm schwarzes Acryl in einem Durchgang an, dazu 0,1 mm Edelstahlblech. Das sind Bestwerte mit Air Assist; unsere Materialliste bleibt mit etwa 10 mm Lindenholz für saubere, reproduzierbare Schnitte vorsichtiger."
+    },
+    {
+      "question": "Ist der 40W auch eine gute Wahl zum Gravieren?",
+      "answer": "Für die Geschwindigkeit ja: Er füllt in unserem Benchmark ein Foto von 10 × 10 cm in etwa 6–9 min, schneller als jeder andere S1-Kopf. Sein breiterer Spot (0,08 × 0,10 mm laut xTool) macht sehr feine Rasterung und winzige Schrift etwas weicher als bei den Köpfen mit wenig Leistung. Fahren Sie daher vor der Produktion Testraster auf Ihrem Material."
+    },
+    {
+      "question": "Lohnt sich der 40W für 400 $ mehr als der 20W?",
+      "answer": "Wenn Sie jede Woche schneiden, ja: laut xTool 15 mm/s bei 3 mm Lindenholz gegenüber 9 mm/s beim 20W und dickeres Material in einem einzigen Durchgang. Wenn Sie überwiegend Geschenke gravieren, leistet der 20W Basic für 1.299 $ (US-Shop von xTool, Oktober 2026) dieselbe Gravurarbeit für weniger als der 40W Basic für 1.699 $."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Laserköpfe am selben S1-Gehäuse",
+    "description": "Der xTool S1 wird mit verschiedenen Diodenmodulen (10 W, 20 W oder 40 W) oder als reines Gehäuse verkauft: Die Köpfe werden mit zwei Schrauben und einem Stecker getauscht. Ein optionales Infrarotmodul mit 2 W und 1064 nm ergänzt das Markieren von Metall ohne vollständigen Faser-Galvo. Das ist keine „Hybrid“-Maschine: Sie ersetzen jeweils einen Kopf.",
+    "options": [
+      {
+        "label": "10-W-Diode"
+      },
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "40-W-Diode"
+      },
+      {
+        "label": "2-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–9 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~3–5 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Seit November 2026 nicht mehr neu im US-Shop von xTool erhältlich, nur noch generalüberholt (am 9. Dezember nicht vorrätig); letzte Neupreise 1.699 $ bis 3.049 $ (Oktober 2026)"
+  },
+  "images": [
+    {
+      "alt": "xTool S1 40W Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool S1 40W Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool S1 40W Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 40-W-Diodenmodul ist der am stärksten aufs Schneiden ausgerichtete Kopf des xTool S1: dickeres Lindenholz und schnellere Füllungen als die Einstiegsmodule auf demselben Chassis.",
+    "limitations": "Übertrieben, wenn Sie nur fein gravieren. Weiterhin ein Diodenlaser: Bei transparentem gegossenem Acryl führt der Weg zu CO₂. Planen Sie Laserschutzbrille und Abluft ein, wenn das Chassis einen offenen Rahmen hat."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Schneidet dicker als die meisten Dioden",
+      "body": "xTool gibt 15 mm Lindenholz-Sperrholz und 15 mm schwarzes Acryl in einem Durchgang an. In der Praxis deckt das Schilder-Rohlinge, Fingerzinken in 6–10 mm Sperrholz und Schriftzüge aus dunklem Acryl ohne CO₂-Röhre ab."
+    },
+    {
+      "title": "Schnellstes Schneiden der S1-Reihe",
+      "body": "15 mm/s bei 3 mm Lindenholz laut xTool und etwa 3–5 min für einen Ausschnitt von 10 × 10 cm in unserem Benchmark."
+    }
+  ]
+}

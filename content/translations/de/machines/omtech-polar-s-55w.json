@@ -1,0 +1,117 @@
+{
+  "tagline": "CO₂-Tischlaser mit 600 × 305 mm Arbeitsfläche, 55-W-Röhre, integrierter Wasserkühlung und Durchschub",
+  "tldr": "Der Polar S ist der neue kompakte CO₂-Tischlaser von OMTech: eine 55-W-Röhre mit interner Wasserkühlung (4,3 L Kreislauf), eine Arbeitsfläche von 600 × 305 mm, eine 16-MP-Kamera, Autofokus und ein Durchschub von vorn nach hinten, für 2.599,99 $, nachdem der Vorbestellpreis von 2.399,99 $ ausgelaufen ist. Er liegt unter dem Polar 2 70W und zielt direkt auf den Bambu Lab R1 und den xTool P2S. OMTech hat den Versand für den 3. Dezember 2026 angekündigt, und der Shop zeigt keine Vorbestellung mehr; noch kein unabhängiger Test.",
+  "mainObjective": "CO₂-Schneiden und -Gravieren von Holz und Acryl auf dem Tisch, ohne externen Kühler, zu einem niedrigeren Preis als der Polar 2",
+  "primaryUse": "55-W-Glasröhre · OMTech Polar S",
+  "beginnerNotes": "Der Polar S ist der Einstieg in die wassergekühlten CO₂-Tischgeräte von OMTech. Vergleichen Sie ihn mit dem Bambu Lab R1 (gleiche 55-W-Klasse und Arbeitsfläche) und mit dem Polar 2 70W, wenn Sie eine größere Arbeitsfläche und mehr Schneidleistung brauchen.",
+  "proTips": "Prüfen Sie vor langen Schneidläufen den Kühlmittelstand, auch bei internem Kreislauf. Leiten Sie die Abluft nach draußen. Nutzen Sie die Messerplattform zum Schneiden von Acryl und den Wabentisch zum Gravieren und für dünne Platten.",
+  "bestFor": [
+    "Umstieg vom Diodenlaser",
+    "Acryl-Schilder",
+    "Holzbastelei",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "Interner geschlossener Wasserkreislauf mit 4,3 L: kein separater Kühler und kein Eimer anzuschließen",
+    "Durchschub von vorn nach hinten für Bretter, die länger sind als die Arbeitsfläche",
+    "16-MP-Kamera und Autofokus bei 2.599,99 $ inklusive",
+    "Flammenerkennung, Not-Aus und zwei Arbeitsplattformen (Wabentisch und Messerplattform) im Karton"
+  ],
+  "cons": [
+    "Seit Dezember 2026 im Versand: Die Angaben stammen von OMTech, ein unabhängiger Test steht noch aus",
+    "Kleinere Arbeitsfläche als der Polar 2 70W (710 × 360 mm)",
+    "Glasröhre: ein Verschleißteil, das nach einigen tausend Stunden zu ersetzen ist"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Stein & Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Acryl bis 15 mm (Angabe von OMTech)",
+      "Holz bis 15 mm (Angabe von OMTech)",
+      "Leder",
+      "Stoff & Filz"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Einsatz ohne Rauchabsaugung nach draußen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wird der OMTech Polar S schon ausgeliefert?",
+      "answer": "OMTech hat den Versand für den 3. Dezember 2026 angekündigt, und sein Shop zeigt keinen Hinweis auf eine Vorbestellung mehr. Im Dezember 2026 führt er den Polar S 55W mit 2.599,99 $ auf, oder mit 2.729,99 $ mit Drehachse; der Vorbestellpreis von 2.399,99 $ ist ausgelaufen."
+    },
+    {
+      "question": "Braucht der Polar S einen Wasserkühler?",
+      "answer": "Keinen separaten: OMTech führt ein geschlossenes Wasserkühlsystem mit 4,3 L im Inneren der Maschine auf. Füllen Sie das Kühlmittel nach und sorgen Sie für eine vernünftige Raumtemperatur."
+    },
+    {
+      "question": "Polar S oder Polar 2 70W?",
+      "answer": "Der Polar 2 70W hat eine größere Arbeitsfläche von 710 × 360 mm und eine stärkere Röhre, für 3.699,99 $. Der Polar S kostet 1.300 $ weniger, behält die interne Wasserkühlung und die 16-MP-Kamera und bietet zusätzlich einen Durchschub von vorn nach hinten bei einer Arbeitsfläche von 600 × 305 mm."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Dez. 2026: 2.599,99 $ für die Maschine oder das Standard-Bundle, 2.729,99 $ mit Drehachse, kein Hinweis auf Vorbestellung mehr, seit der Versand für den 3. Dezember 2026 angekündigt wurde; der Vorbestellpreis im November lag bei 2.399,99 $"
+  },
+  "images": [
+    {
+      "alt": "OMTech Polar S CO₂-Tischlaser mit offenem Deckel: OMTech"
+    },
+    {
+      "alt": "OMTech Polar S Vorderansicht: OMTech"
+    },
+    {
+      "alt": "OMTech Polar S Arbeitsfläche 600 × 305 mm: OMTech"
+    },
+    {
+      "alt": "OMTech Polar S Durchschub von vorn nach hinten: OMTech"
+    },
+    {
+      "alt": "OMTech Polar S interner Kühlkreislauf mit 4,3 L: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Polar S bringt die interne Wasserkühlung und die 16-MP-Kamera des Polar 2 auf 2.599,99 $ herunter, ergänzt einen Durchschub, den der Polar 2 nicht hat, und enthält LightBurn. Auf dem Papier konkurriert er direkt mit dem Bambu Lab R1, mit dem Vorteil der Standard-Software LightBurn.",
+    "limitations": "Noch ist nichts ausgeliefert: Alle Angaben stammen von OMTech. Die Arbeitsfläche ist kleiner als beim Polar 2, die Glasröhre wird eines Tages ersetzt werden müssen, und der Rauch muss nach draußen abgeleitet werden."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Wasserkühlung integriert",
+      "body": "Ein interner geschlossener Kreislauf mit 4,3 L ersetzt den externen Kühler oder Eimer, den die meisten CO₂-Laser mit Glasröhre brauchen."
+    },
+    {
+      "title": "Durchschub von vorn nach hinten",
+      "body": "Bretter, die länger sind als die Arbeitsfläche von 600 × 305 mm, gleiten durch die Maschine, was der Polar 2 nicht kann."
+    }
+  ],
+  "accessories": [
+    {},
+    {
+      "note": "16-MP-Kamera"
+    },
+    {
+      "note": "130 $ extra im Paket mit Drehachse"
+    },
+    {
+      "note": "LightBurn in beiden OMTech-Paketen"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "tagline": "Getrennt aufgebauter MOPA-Faserlaser mit 16-MP-Kamera und Autofokus: mehr Leistung für tiefe Gravur und Relief",
+  "tldr": "Der GPro Vision 100W MOPA behält die 16-MP-Kamera, den Autofokus und das Feld von 175 × 175 mm der Reihe und bringt eine 100-W-MOPA-Quelle für tiefere Gravur, 3D-Relief und das Schneiden von dünnem Blech mit, dazu Farbmarkierung. 6.919,99 $ in Monports Shop im Oktober 2026, ohne Lieferverzögerung angezeigt. Im Juni 2026 erschienen; noch kein unabhängiger Test.",
+  "mainObjective": "Tiefe Metallgravur und Reliefarbeiten mit Platzierung per Kamera",
+  "primaryUse": "100-W-MOPA-Faserlaser · Monport GPro Vision",
+  "beginnerNotes": "Dieses Profil beschreibt die 100-W-MOPA-Variante des GPro Vision. Kaufen Sie sie, wenn Tiefe und Durchsatz Ihr Geld verdienen; für Farbe und feine Markierung allein vergleichen Sie die unteren Varianten über die Schaltflächen.",
+  "proTips": "Nutzen Sie für tiefe Gravur mehrere schnelle Durchgänge statt eines langsamen, um Wärmestau und Verzug bei dünnen Teilen zu begrenzen. Halten Sie die Linse sauber: Bei dieser Leistung brennt sich Schmutz schnell ein.",
+  "bestFor": [
+    "Tiefe Gravur",
+    "3D-Relief",
+    "Schneiden von dünnem Metall",
+    "Angebote für die Fertigung"
+  ],
+  "pros": [
+    "Schnellerer Materialabtrag bei tiefer Gravur, Relief und Prägung, mit weiterhin verfügbarer MOPA-Farbmarkierung",
+    "Platzierung per Kamera und Autofokus für Wiederholteile und Serienlayouts",
+    "Im Oktober 2026 in Monports Shop ohne Lieferverzögerung angezeigt"
+  ],
+  "cons": [
+    "6.919,99 $: etwa 320 $ mehr als Monports GT ohne Kamera mit gleicher Leistung (6.600 $)",
+    "Kein größeres Feld als bei der günstigeren MOPA-Variante: 175 × 175 mm",
+    "Mehr Wärme bei dünnen Teilen: Farbarbeiten erfordern sorgfältige Parametertests"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium (blank und eloxiert)",
+      "Messing & Kupfer",
+      "Titan",
+      "Gold & Silber",
+      "Kunststoffe",
+      "Stein & Leder"
+    ],
+    "cut": [
+      "Dünnes Stahl-, Messing- und Kupferblech (viele Durchgänge)"
+    ],
+    "cannot": [
+      "Serienfertigung mit Holz und Acryl",
+      "Markieren von transparentem Glas oder Acryl (braucht UV oder CO₂)",
+      "Teile, die größer sind als das Feld von 175 × 175 mm, ohne Umsetzen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "GPro Vision 100W oder GT 100W?",
+      "answer": "Beide nutzen eine 100-W-MOPA-Quelle und Autofokus. Der GPro Vision 100W (6.919,99 $, Oktober 2026) ergänzt die 16-MP-Kamera und die Kompatibilität mit dem Förderband; der GT 100W war ab 6.600 $ gelistet. Wenn Sie überwiegend flaches Material markieren, das mit Schablonen positioniert wird, reicht der GT; bei vielfältigen Fertigteilen rechtfertigt die Kamera ihre Kosten."
+    },
+    {
+      "question": "Was kann der 100-W-MOPA, was der 60-W nicht kann?",
+      "answer": "Nichts grundsätzlich anderes, aber er tut es schneller: tiefere Gravur pro Durchgang, schnelleres 3D-Relief und Prägen und praxistauglicheres Schneiden von dünnem Stahl oder Messing. Monport veröffentlicht für diese Variante keine Schneidstärken; rechnen Sie nur mit dünnem Blech, in vielen Durchgängen."
+    },
+    {
+      "question": "Brauche ich ein Gehäuse für den GPro Vision?",
+      "answer": "Er ist ein offener, getrennt aufgebauter Galvo mit Strahl der Laserklasse 4. Monport legt Brillen mit OD7 bei und verkauft ein Gehäuse mit Türsicherheitsschalter (509 $ im Oktober 2026). In einem gemeinsam genutzten Raum oder einer Werkstatt mit Besuchern ist das Gehäuse die sicherere Wahl; eine Rauchabsaugung wird zudem bei beschichteten Metallen und Kunststoffen empfohlen."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~2–4 min"
+      },
+      "cutExample": {
+        "description": "Kein Blechschneider: nur dünnes Metall, in vielen Durchgängen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 6.919,99 $ nur Maschine, 7.119,99 $ mit LightBurn Pro"
+  },
+  "images": [
+    {
+      "alt": "Monport GPro Vision 100W MOPA, getrennt aufgebauter Faserlaser: Monport"
+    },
+    {
+      "alt": "Quellengehäuse und Galvo-Kopf des Monport GPro Vision: Monport"
+    },
+    {
+      "alt": "Quellengehäuse des Monport GPro Vision, Vorderansicht: Monport"
+    },
+    {
+      "alt": "Monport GPro Vision auf einer Werkbank mit Laptop und markierten Teilen: Monport"
+    },
+    {
+      "alt": "Rückwand und Faserkabel des Monport GPro Vision: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Die 100-W-Variante eignet sich für Betriebe, die tiefe Gravur, Reliefarbeiten, Werkzeugmarkierung und kleine Ausschnitte in Metall verkaufen und mit der Kamera die Rüstzeit bei Fertigwaren verkürzen wollen.",
+    "limitations": "Die zusätzliche Leistung kostet etwa 1.600 $ gegenüber der günstigeren MOPA-Variante, ohne dass das Feld größer wird. Sie ist mehr, als reine Farbarbeiten oder leichtes Markieren brauchen, und verlangt weiterhin ein Gehäuse oder strengen Augenschutz."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Tiefe und Relief",
+      "body": "Die 100-W-MOPA-Quelle macht tiefe Gravur, 3D-Prägung und das Schneiden von dünnem Blech in Fertigungszeiten praktikabel und behält dabei die MOPA-Farbkontrolle."
+    },
+    {
+      "title": "Gebaut für Wiederholfertigung",
+      "body": "Platzierung per Kamera, Autofokus und Kompatibilität mit Monports Förderband-Zubehör passen zu nummerierten Teilen und wiederholten Logos."
+    }
+  ]
+}

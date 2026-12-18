@@ -1,0 +1,108 @@
+{
+  "tagline": "Geschlossener A1 Pro mit zwei Quellen: Diode plus Infrarot für mehr Materialien",
+  "tldr": "Der Creality Falcon A1 Pro 20W ergänzt einen Dual-Laser-Aufbau in einem geschlossenen Gehäuse für schnelleres Gravieren und einige Metall- und Kunststoffmarkierungen. Der Mittelweg zwischen dem A1 10W und der offenen Falcon-2-Pro-40W-Reihe.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · Creality Falcon A1 Pro",
+  "beginnerNotes": "Der A1 Pro ist ein geschlossener 20-W-Laser mit Sicherheitssensoren und integriertem Air Assist, eine beruhigende Wahl für zu Hause. Er kostet etwa doppelt so viel wie der Einstiegs-A1: Der Unterschied bezahlt die 20 W und, je nach Bundle, das Infrarotmodul, das blankes Metall und Kunststoffe markiert. Prüfen Sie vor der Bestellung, dass das Infrarot im Karton enthalten ist. Seine Markierungen auf Metall sind flach: Für tiefe Gravur oder Produktion auf Metall sehen Sie sich einen Faserlaser an.",
+  "proTips": "Nutzen Sie Air Assist zum Schneiden und eine niedrigere Scan-Geschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mäßiger Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Spitzenvariante, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gemischtes Gravieren & Schneiden",
+    "Hobby-Nebengewerbe",
+    "Schilder & Boxen",
+    "Geschenke in Kleinserie"
+  ],
+  "pros": [
+    "Zwei Laser: eine blaue 20-W-Diode zum Schneiden und ein 2-W-Infrarotlaser für blankes Metall und Kunststoffe",
+    "Schneidet laut Datenblatt von Creality 10 mm Lindenholz und 8 mm schwarzes Acryl",
+    "Mehr Sicherheitssensoren (Flammenerkennung, Kippstopp, Luftstromüberwachung) plus integrierter Air Assist"
+  ],
+  "cons": [
+    "Etwa doppelt so teuer wie der Einstiegs-A1 (1.099 $ im Shop von Creality, Oktober 2026)",
+    "Ob das Infrarotmodul enthalten ist, hängt vom Bundle ab: Prüfen Sie das vor dem Kauf",
+    "Infrarot-Markierungen sind flach: kein Ersatz für einen Faserlaser"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Kunststoff",
+      "Einige Metalle",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)"
+    ],
+    "cannot": [
+      "Produktion im Großformat",
+      "Dicke Acryl-Serien wie mit CO₂",
+      "Metalltiefe auf Faserlaser-Niveau"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Falcon A1 Pro schneiden?",
+      "answer": "Das Datenblatt von Creality, zitiert im Test von CNX Software, nennt 10 mm Lindenholz und 8 mm schwarzes Acryl; dickeres Material braucht mehrere Durchgänge. In unserem Benchmark dauerte ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 4–7 min."
+    },
+    {
+      "question": "Was bringt der 2-W-Infrarotlaser zusätzlich?",
+      "answer": "Das Markieren auf blankem Edelstahl, anderen Metallen und vielen Kunststoffen, was die blaue Diode ohne Spray nicht kann. Er ist für feine Markierungen auf Anhängern, Trinkbechern und Werkzeugen gedacht, nicht für tiefe Gravur. Laut Angebot von Creality hängt der Lieferumfang des Moduls vom Bundle ab, prüfen Sie also, ob der Infrarotkopf im gekauften Set enthalten ist."
+    },
+    {
+      "question": "A1 Pro oder A1 10W: Welcher?",
+      "answer": "Der A1 Pro kostet etwa doppelt so viel (1.099 $ gegenüber 549 $ im Shop von Creality, Oktober 2026). Er ist die richtige Wahl, wenn Sie Metallmarkierung, KI-Autofokus bei Objekten unterschiedlicher Höhe oder Schnitte von 6–10 mm brauchen. Zum Gravieren von Geschenken auf Holz und Leder erledigt der A1 10W die Aufgabe zum halben Preis."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Diode + Infrarot in einem Gehäuse",
+    "description": "Der A1 Pro kombiniert eine leistungsstarke Diode mit einer Infrarotquelle für eine größere Materialauswahl im geschlossenen Gehäuse.",
+    "options": [
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "Infrarot-Markierung"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–12 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon A1 Pro 20W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1 Pro 20W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1 Pro 20W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1 Pro 20W Lasergravierer: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Creality Falcon A1 Pro 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravuren und leichte Schnitte in Holz oder Leder mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder schwerer Produktion mit dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Diode und Infrarot in einem Gerät",
+      "body": "Die 20-W-Diode schneidet und graviert Holz, Leder und dunkles Acryl; der 2-W-Infrarotkopf markiert blanke Metalle und Kunststoffe im selben Gehäuse."
+    },
+    {
+      "title": "KI-gestützter visueller Autofokus",
+      "body": "Der visuelle Autofokus von Creality stellt die Fokushöhe für jedes Objekt ein, was manuelles Messen erspart, wenn Sie Gegenstände unterschiedlicher Dicke gravieren."
+    }
+  ]
+}

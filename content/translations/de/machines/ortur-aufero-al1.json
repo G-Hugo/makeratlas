@@ -1,0 +1,75 @@
+{
+  "tagline": "Kompakter, tragbarer Ortur: schreibtischfreundlicher Gravierer für kleine Geschenke",
+  "tldr": "Der Aufero AL1 ist die kompakte Diodenlaser-Reihe von Ortur für kleine Arbeitsflächen und tragbare Aufbauten. Weniger Leistung als LM3 oder H10, dafür passt er leichter auf einen vollen Schreibtisch. Am besten für leichte Gravuren: kein Arbeitstier zum Schneiden.",
+  "mainObjective": "Platzsparender Ortur für Geschenkgravuren und zum Lernen mit kleinem Budget",
+  "primaryUse": "Kompakter Einsteiger-Ortur für kleine Geschenkgravuren und das Erlernen der Laser-Grundlagen.",
+  "beginnerNotes": "Dieses Profil behandelt den Ortur Aufero AL1. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Nutzen Sie beim AL1 kleinere Benchmark-Aufträge (5×5 cm) für Fotos: Füllungen von 10×10 cm dauern bei 5 W spürbar länger.",
+  "bestFor": [
+    "Kleine Geschenke",
+    "Wenig Platz auf dem Schreibtisch",
+    "Erste Laser-Experimente",
+    "Tragbare Aufbauten"
+  ],
+  "pros": [
+    "5 W beim Ortur Aufero AL1: auf Gravur ausgelegt: Fotofüllungen und Leder bei mäßigen Geschwindigkeiten",
+    "Offener Rahmen: Planen Sie Laserschutzbrillen, Abluft und Arbeitsplatzregeln von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow an Abfallmaterial, bevor Sie in Produktion gehen"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie die optische Leistung im Angebot, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Papier",
+      "Dünnes Lindenholz 2–3 mm",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dickes Holz schneiden",
+      "Große Schilder",
+      "Blankes Metall",
+      "Produktionsserien"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~12–18 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Ortur-Shop, Okt. 2026: 129,99 $ (Modul mit 1,6 W) bis 209,99 $ (Modul mit 5,5 W), alle Varianten ausverkauft"
+  },
+  "images": [
+    {
+      "alt": "Ortur Aufero AL1 Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Aufero AL1 Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Aufero AL1 Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Aufero AL1 Lasergravierer: Ortur"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ortur Aufero AL1 5W passt zu Makern, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Ein vernünftiger Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 3 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

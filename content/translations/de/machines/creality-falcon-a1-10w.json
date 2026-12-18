@@ -1,0 +1,90 @@
+{
+  "tagline": "Crealitys kompakter geschlossener A1: einsteigerfreundlicher Diodenlaser auf kleiner Stellfläche",
+  "tldr": "Der Creality Falcon A1 10W packt einen Diodengravierer in ein geschlossenes Desktop-Gehäuse mit dem Software-Ökosystem von Creality. Weniger Leistung als der Falcon 2 Pro, aber auf kleinem Raum angenehmer im Alltag.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und leichtes Gewerbe mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · Creality Falcon A1",
+  "beginnerNotes": "Dieses Profil ist die 10-W-Variante des Creality Falcon A1. Lesen Sie „Kurz gesagt“ und die Benchmarks oben und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Führen Sie zuerst Materialtestraster mit Gravurgeschwindigkeiten durch. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie das Profil der stärkeren Variante auf dieser Website und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Schwerpunkt Gravur",
+    "Geschenke aus Leder & Holz",
+    "Die Reihe kennenlernen",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Kommt vollständig montiert, mit integrierter HD-Kamera zum Platzieren von Designs auf Objekten",
+    "Gehäuse der Laserklasse 1: im normalen Betrieb keine Schutzbrille nötig, und der Laser stoppt, wenn der Deckel geöffnet wird",
+    "Niedrigster Preis der A1-Familie (549 $ im Shop von Creality, Oktober 2026)"
+  ],
+  "cons": [
+    "Das Schneiden beschränkt sich auf dünnes Holz und etwa 5 mm dunkles Acryl",
+    "Füllungen sind bei dieser Leistung langsam: etwa 12–18 min für ein Foto von 10 × 10 cm in unserem Benchmark",
+    "Das Gehäuse hält den Rauch zurück, beseitigt ihn aber nicht: Ein Abluftschlauch oder Luftreiniger ist weiterhin nötig"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "Lindenholz (dünn, mehrere Durchgänge)",
+      "Papier & Karton",
+      "Stoff"
+    ],
+    "cannot": [
+      "Dickes Schneiden in der Produktion",
+      "Große Acryl-Serien wie mit CO₂",
+      "Metall ohne Zusätze"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann der Falcon A1 10W schneiden?",
+      "answer": "Die Datenblätter der Händler nennen etwa 5–6 mm Lindenholz und rund 5 mm schwarzes Acryl in einem Durchgang. Unsere Materialliste ist vorsichtiger und sieht dünnes Lindenholz in mehreren Durchgängen als komfortablen Bereich. Ein Quadrat von 10 × 10 cm in 3 mm Lindenholz dauerte in unserem Benchmark etwa 6–11 min."
+    },
+    {
+      "question": "Falcon A1 10W oder A1 Pro 20W?",
+      "answer": "Der A1 10W (549 $ im Shop von Creality, Oktober 2026) passt zum Gravieren von Geschenken, mit der integrierten Kamera zum Platzieren. Der A1 Pro (1.099 $) verdoppelt die Diodenleistung, ergänzt einen 2-W-Infrarotlaser für blankes Metall und Kunststoffe und schneidet laut Datenblatt von Creality etwa 10 mm Lindenholz. Zahlen Sie die 550 $ Unterschied nur für Metallmarkierung oder regelmäßige dicke Schnitte."
+    },
+    {
+      "question": "Gerät allein, Basic-Set oder All-in-One-Set?",
+      "answer": "Im Oktober 2026 listete Creality den A1 10W allein für 549 $, das Basic-Set für 599 $ und das All-in-One-Set für 699 $. Die Sets enthalten Zubehör, dessen Inhalt je nach Angebot variiert. Vergleichen Sie es daher mit dem, was Sie schon besitzen (Abluft, Luftreiniger, Materialien), bevor Sie die 50–150 $ Aufpreis zahlen."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–11 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon A1 10W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon A1 10W Lasergravierer: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Creality Falcon A1 10W passt zu Makern, die Markierungen, Fotos und Geschenke verkaufen und weniger täglich Platten schneiden. Das geschlossene Format ist zu Hause angenehmer im Alltag.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten: Sehen Sie sich den 20W der Reihe an. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Platzierung per Kamera ab Werk",
+      "body": "Die integrierte HD-Kamera zeigt eine Vorschau des Arbeitstischs, sodass Sie das Design auf dem Bildschirm auf das Objekt ziehen, statt es von Hand auszurichten."
+    },
+    {
+      "title": "Montiert und Laserklasse 1",
+      "body": "Der A1 wird vormontiert in einem geschlossenen Gehäuse der Laserklasse 1 mit Deckelverriegelung geliefert, was ihn zu einem der einfachsten Wege macht, in Innenräumen sicher mit dem Gravieren zu beginnen."
+    }
+  ]
+}

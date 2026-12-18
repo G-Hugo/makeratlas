@@ -1,0 +1,90 @@
+{
+  "tagline": "Einsteiger-Tragbarer von Longer: kompakter Diodenlaser für kleine Projekte",
+  "tldr": "Der Longer Nano 6W ist ein kompakter tragbarer Gravierer für kleine Geschenke und zum Lernen. Passt zum Zubehör-Ökosystem von Longer. Wechseln Sie zum Nano Pro 12W, wenn Sie echte Schnittgeschwindigkeit brauchen.",
+  "mainObjective": "Detailreiches Gravieren auf organischen Materialien und beschichtetem Metall: nur gelegentlich dünne Schnitte",
+  "primaryUse": "Desktop-Diodenlaser mit Gravur-Schwerpunkt für Maker, denen Markierungsqualität wichtiger ist als Schnittgeschwindigkeit",
+  "beginnerNotes": "Dieses Profil ist die 6-W-Variante des Longer Nano. Lesen Sie oben das „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsstufen über die Schaltflächen.",
+  "proTips": "Optimieren Sie auf das Gravieren: niedrigere DPI bei Fotos, höhere Scangeschwindigkeit bei Strichgrafik nach Testbränden. Air Assist verbessert weiterhin die Klarheit. Vergleichen Sie die Benchmark-Zeiten der nächsten Stufe, bevor Sie annehmen, dass Sie mehr Leistung brauchen.",
+  "bestFor": [
+    "Feine Gravur",
+    "Foto- & Logoarbeiten",
+    "Geschenke & Untersetzer",
+    "Erste Maschine"
+  ],
+  "pros": [
+    "Galvo-Kopf, laut Longer bis zu 5.000 mm/s für schnelle kleine Markierungen",
+    "Basic-Set für 399,99 $ im Shop von Longer (Oktober 2026)",
+    "Kompakt und tragbar, funktioniert mit LightBurn, LaserGRBL und LaserBurn"
+  ],
+  "cons": [
+    "Präzision von 0,05 mm laut Longer, gröber als beim Nano Pro mit Feldlinse",
+    "Kleines Feld von 100 × 100 mm, sofern Sie nicht die Schlittenverlängerung hinzufügen",
+    "Das Schneiden von 3 mm Lindenholz dauert in unseren Benchmarks ~9–15 min"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier",
+      "Kunststoff"
+    ],
+    "cut": [
+      "Lindenholz (dünn, mehrere Durchgänge)",
+      "Papier & Karton",
+      "Stoff"
+    ],
+    "cannot": [
+      "Große Platten",
+      "Schneiden in der Produktion",
+      "Metall"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann der Nano 6W schneiden?",
+      "answer": "Longer gibt eine Schnitttiefe von 6 mm in Holz an. Der Nano ist eine Galvo-Maschine, Schnitte entstehen also aus vielen schnellen Durchgängen: In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 9–15 min. Papier, Karton und Stoff sind einfach; behandeln Sie dickeres Holz als langsame Arbeit in mehreren Durchgängen."
+    },
+    {
+      "question": "Wie groß kann ein Motiv auf dem Nano 6W sein?",
+      "answer": "Longer nennt ein Arbeitsfeld von 100 × 100 mm, mit der Schlittenverlängerung erweiterbar auf 100 × 300 mm. Das passt für Anhänger, Schmuckschachteln, Handyhüllen und Lederpatches, nicht für Schilder oder Platten."
+    },
+    {
+      "question": "Nano 6W oder Nano Pro 12W?",
+      "answer": "Im Shop von Longer kosteten die Basic-Sets im Oktober 2026 399,99 $ (6W) und 559,99 $ (Pro 12W). Für 160 $ mehr bringt der Pro eine zweite Diode und eine F-Theta-Feldlinse mit, mit einer Präzisionsangabe von 0,01 mm gegenüber 0,05 mm und einer Schnitttiefe von 10 mm gegenüber 6 mm. Für kleine Gravurarbeiten genügt der 6W."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 400 $ bis 960 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "Longer Nano 6W Lasergravierer: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Longer Nano 6W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten: siehe 12 W in der Serie. Nicht für Gussacryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Galvo-Tempo in einer kleinen Box",
+      "body": "Laut Longer bis zu 5.000 mm/s beim Gravieren und 32.000 mm/s in der Vorschau, ideal für wiederholte kleine Markierungen."
+    },
+    {
+      "title": "Einstiegspreis für einen Galvo-Diodenlaser",
+      "body": "399,99 $ für das Basic-Set im Oktober 2026, wobei Pro- und Pro-Max-Sets Zubehör hinzufügen."
+    }
+  ]
+}

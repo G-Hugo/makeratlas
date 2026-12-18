@@ -1,0 +1,84 @@
+{
+  "tagline": "Arbeitstier-CO₂ für Werkstätten, die 40 W entwachsen sind: große Fläche, echte Produktionsgeschwindigkeit",
+  "tldr": "Die 80-W-CO₂-Maschinen von OMTech (Tisch- und Standgerät) richten sich an Schilderwerkstätten und ernsthafte Maker, die schnellere Schnitte in dickem Acryl und Holz brauchen. Mehr Leistung, größere Arbeitsflächen und ein höherer Preis als in der K40-Klasse. Rechnen Sie mit Einrichtung, Belüftung und Wartung: kein Plug-and-play.",
+  "mainObjective": "Hochleistungs-CO₂-Produktion für Schilderwerkstätten, die täglich dickes Acryl und Holz schneiden",
+  "primaryUse": "CO₂-Produktionslaser für den Schilderbau und das Schneiden dicker Materialien in eigenen Werkstatträumen.",
+  "beginnerNotes": "Dieses Profil behandelt den OMTech 80W CO₂. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Installieren Sie früh ein Amperemeter und einen Wasserdurchflusssensor. Halten Sie Ersatzspiegel und eine Ersatzlinse bereit: Produktionsausfall kostet mehr als die Teile.",
+  "bestFor": [
+    "Schilderwerkstätten",
+    "Dickes Acryl",
+    "Produktionsschnitt",
+    "Umsteiger von K40/55 W"
+  ],
+  "pros": [
+    "Stark bei Acryl und Holz im Vergleich zu Diodenlasern derselben Preisklasse",
+    "Das integrierte Gehäuse hilft, den Strahl und den alltäglichen Rauch einzudämmen, anders als bei Diodenlasern mit offenem Rahmen",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Abfallmaterial"
+  ],
+  "cons": [
+    "Belüftung nach draußen ist für regelmäßiges Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer und Ersatzkosten der Laserröhre gehören zum echten Budget des Besitzes"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Gummi",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Acryl bis ~20 mm",
+      "Holz bis ~20 mm",
+      "Leder",
+      "Stoff"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Wartungsfreier Betrieb",
+      "Aufstellung auf einem kleinen Schreibtisch",
+      "Leiser Einsatz zu Hause"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was sollte ich vor dem Kauf eines gebrauchten OMTech 80W prüfen?",
+      "answer": "Beginnen Sie mit der Laserröhre: Fragen Sie nach Alter oder Betriebsstunden, achten Sie auf Risse, trübes Kühlmittel oder Kalk im Glas und sehen Sie sich einen Testschnitt bei mittlerer Leistung an. Eine abgenutzte Röhre schneidet selbst bei hohem Strom schwach, und eine neue 80-W-Röhre kostet im OMTech-Shop etwa 380–460 $ (Okt. 2026). Prüfen Sie als Nächstes die Kühlung: ein funktionierender Kühler oder eine Pumpe, saubere Schläuche und ein Wasserdurchflusssensor, der den Laser stoppt, wenn das Wasser ausbleibt. Feuern Sie einen Testimpuls auf jeden Spiegel ab, um die Justierung zu prüfen, und kontrollieren Sie Linse und Spiegel auf Brandspuren. Bestätigen Sie schließlich, dass die Steuerung startet und Dateien per USB oder Ethernet liest und dass der Verkäufer die Software RDWorks mitliefert oder dass die Platine von LightBurn unterstützt wird."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~4–6 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~1–3 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "OMTech 80W CO₂ Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech 80W CO₂ Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech 80W CO₂ Lasergravierer: OMTech"
+    },
+    {
+      "alt": "OMTech 80W CO₂ Lasergravierer: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der OMTech CO₂ ist für Acryl-Beschilderung, dickes Holz und die Werkstattproduktion gebaut, sobald die Abluft geklärt ist. 80 W bieten zusätzliche Reserven bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Nicht geeignet ohne Abluftleitung, nur für gelegentliche Geschenke, oder wenn das Budget Röhrenersatz, Strom und Stellfläche außer Acht lässt. Blankes Metall ohne IR-Zubehör bleibt außerhalb des Machbaren."
+  }
+}

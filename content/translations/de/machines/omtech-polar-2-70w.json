@@ -1,0 +1,122 @@
+{
+  "tagline": "CO₂-Tischlaser mit 28 × 14 in Arbeitsfläche, 70-W-Glasröhre und integrierter Wasserkühlung",
+  "tldr": "Der Polar 2 70W ersetzt den ursprünglichen Polar durch eine deutlich größere Arbeitsfläche von 710 × 360 mm, eine 70-W-CO₂-Glasröhre mit interner Wasserkühlung (4,3 L Kreislauf), eine 16-MP-Kamera für die gesamte Arbeitsfläche, Autofokus auf Knopfdruck und eine Drehachse im Karton. Er ist die schneidorientierte, günstigere Hälfte der Polar-2-Reihe; die 50-W-RF-Version graviert schneller und feiner. Noch kein unabhängiger Langzeittest.",
+  "mainObjective": "CO₂-Schneiden von Acryl und Holz auf dem Tisch mit größerer Arbeitsfläche, ohne externen Kühler",
+  "primaryUse": "70-W-Glasröhre · OMTech Polar 2",
+  "beginnerNotes": "Dieses Profil ist die Variante mit 70-W-Glasröhre des Polar 2. Vergleichen Sie sie mit dem 50W RF: Wählen Sie die 70 W, wenn Sie überwiegend Acryl und Holz schneiden und das Budget zählt. Beide teilen sich dasselbe Chassis, dieselbe Kamera und dieselbe Software.",
+  "proTips": "Prüfen Sie vor langen Schneidläufen Kühlmittelstand und Temperatur, auch bei internem Kreislauf. Nutzen Sie die Kamera zur Platzierung des Auftrags, prüfen Sie die Ausrichtung aber mit einer Testmarkierung. Leiten Sie die Abluft nach draußen: Der integrierte Ventilator befördert den Rauch, er filtert ihn nicht.",
+  "bestFor": [
+    "Acryl-Schilder",
+    "Dickeres Holz schneiden",
+    "Kleines Unternehmen",
+    "Umstieg vom Diodenlaser"
+  ],
+  "pros": [
+    "Arbeitsfläche von 710 × 360 mm: etwa 60 % mehr Fläche als beim ursprünglichen Polar, auf dem Schreibtisch",
+    "Interner geschlossener Wasserkreislauf mit 4,3 L: kein separater Kühler und kein Eimer anzuschließen",
+    "Komplettpaket: 16-MP-Kamera für die gesamte Arbeitsfläche, Autofokus, Air Assist, Abluftventilator, Drehachse und LightBurn-Schlüssel",
+    "Die höchste reine Schneidleistung fürs Geld in der Polar-2-Reihe"
+  ],
+  "cons": [
+    "Glasröhre mit einer Nennlebensdauer von etwa 10.000 Stunden gegenüber 30.000 bei der RF-Version: Planen Sie einen Ersatz ein",
+    "Kein Durchschub, lange Platten müssen also zuerst zugeschnitten werden",
+    "Brandneues Modell: noch kein unabhängiger Langzeittest, die Daten stammen von OMTech"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Stein & Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Transparentes und farbiges Acryl bis ~10 mm (Schätzung)",
+      "Sperrholz & Hartholz bis ~10 mm (Schätzung)",
+      "Leder",
+      "Stoff & Filz"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Platten, die länger sind als die Arbeitsfläche (kein Durchschub)",
+      "Einsatz ohne Rauchabsaugung nach draußen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "70-W-Glasröhre oder 50 W RF: Welchen Polar 2 sollte ich wählen?",
+      "answer": "Die 70-W-Glasröhre schneidet dickeres Material und kostet 1.300 $ weniger. Die 50-W-RF-Röhre graviert schneller (bis zu 2.000 mm/s), mit feinerem Spot und einer etwa dreimal so langen Nennlebensdauer, und braucht keinen Wasserkreislauf. Wer vor allem schneidet, tendiert zu 70 W; Foto- und Detailgravur sprechen für RF."
+    },
+    {
+      "question": "Braucht der Polar 2 70W einen Wasserkühler?",
+      "answer": "Keinen separaten: OMTech führt ein internes geschlossenes Wasserkühlsystem mit 4,3 L auf. Sie müssen aber weiterhin das Kühlmittel auffüllen und für eine vernünftige Raumtemperatur sorgen."
+    },
+    {
+      "question": "Ersetzt der Polar 2 den ursprünglichen Polar?",
+      "answer": "Ja. Der ursprüngliche Polar 50W (400 × 300 mm) wird von OMTech nicht mehr neu verkauft; der Polar 2 behält das Tischformat mit einer Arbeitsfläche von 710 × 360 mm."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~3–5 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~1–2 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Preis im OMTech-Shop (Okt. 2026), Listenpreis 5.199,99 $; das Paket enthält Drehachse, LightBurn-Schlüssel und Abluft-Set"
+  },
+  "images": [
+    {
+      "alt": "OMTech Polar 2 CO₂-Tischlaser: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 Vorderansicht: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 mit offenem Deckel, der das Portal zeigt: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 mit offenem Deckel, Vorderansicht: OMTech"
+    },
+    {
+      "alt": "OMTech Polar 2 Arbeitsfläche 28 × 14 in: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Polar 2 70W behebt die größte Einschränkung des ursprünglichen Polar, die kleine Arbeitsfläche, und behält dabei die Stellfläche eines Tischgeräts. Mit eingebautem Wasserkreislauf sowie Kamera, Autofokus, Drehachse und LightBurn im Lieferumfang ist er nahezu ein schlüsselfertiger CO₂-Laser für Acryl-Beschilderung, Holzkästchen und kleine Serien.",
+    "limitations": "Eine Glasröhre verschleißt schneller als eine RF-Quelle und ist bei feiner Gravur langsamer. Es gibt keinen Durchschub, die Maschine ist für einen Schreibtisch groß (etwa 1,2 m breit), und der Rauch muss nach draußen abgeleitet werden. Die Daten sind Herstellerangaben, bis unabhängige Tests vorliegen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Die meiste Schneidleistung der Polar-2-Reihe",
+      "body": "Die 70-W-Glasröhre schneidet Acryl und Sperrholz bis etwa 10 mm (unsere Schätzung) auf einer Arbeitsfläche von 710 × 360 mm, für 1.300 $ weniger als die RF-Version."
+    },
+    {
+      "title": "Wasserkühlung integriert",
+      "body": "Ein interner geschlossener Kreislauf mit 4,3 L ersetzt den externen Kühler oder Eimer, den die meisten CO₂-Laser mit Glasröhre brauchen. Prüfen Sie den Kühlmittelstand vor langen Schneidläufen."
+    }
+  ],
+  "accessories": [
+    {},
+    {
+      "note": "16-MP-Kamera für die gesamte Arbeitsfläche"
+    },
+    {},
+    {
+      "note": "Integrierter Abluftventilator und Rohr: nach draußen leiten"
+    },
+    {
+      "note": "Standard-Drehachse im Paket"
+    },
+    {
+      "note": "LightBurn-Schlüssel im OMTech-Paket"
+    }
+  ]
+}

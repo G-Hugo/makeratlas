@@ -1,0 +1,70 @@
+{
+  "tagline": "Desktop-CO₂-Schneider von Atomstack: 55-W-Röhre in einem modernen geschlossenen Gehäuse",
+  "tldr": "Der AtomStack Hurricane bringt das CO₂-Schneiden zu Atomstack-Käufern, die Dioden entwachsen sind. Er schneidet Acryl und Holz dicker als jeder Diodenlaser dieser Preisklasse. Er braucht Platz, Belüftung und Disziplin bei der Wasserkühlung: nichts für die Mietwohnung.",
+  "mainObjective": "Desktop-CO₂-Laser zum Schneiden von Acryl und für die Holzproduktion jenseits der Grenzen von Dioden",
+  "primaryUse": "Desktop-CO₂-Fertigung für Acrylgeschenke, Beschilderung und Holzschneiden.",
+  "beginnerNotes": "Dieses Profil behandelt den AtomStack Hurricane 55W. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Planen Sie Budget für Abluftschlauch und Kontrollen des Wasserkühlers ein. LightBurn ist die professionelle Wahl.",
+  "bestFor": [
+    "Acryl schneiden",
+    "Holzschilder",
+    "Fans der Marke Atomstack",
+    "CO₂-Einsteiger mit Platz"
+  ],
+  "pros": [
+    "Stark bei Acryl und Holz im Vergleich zu Dioden in derselben Preisklasse",
+    "Das integrierte Gehäuse hilft, Strahl und alltäglichen Rauch einzudämmen, anders als bei offenen Diodenlasern",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial"
+  ],
+  "cons": [
+    "Belüftung nach außen ist bei regelmäßigem Schneiden Pflicht, kein optionales Upgrade",
+    "Lebensdauer und Ersatzkosten der Röhre gehören zum echten Budget für den Besitz"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas (Oberfläche)",
+      "Gummi"
+    ],
+    "cut": [
+      "Acryl",
+      "Holz",
+      "Leder",
+      "Papier"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Große Industrieplatten",
+      "Wohnung ohne Belüftung"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–10 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Acryl ausschneiden",
+        "time": "~3–5 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Atomstack-Shop, Okt. 2026: 2.929 $ bis 3.699 $ je nach Bundle (Förderband, Luftreiniger, Erhöhung); derzeit ausverkauft"
+  },
+  "images": [
+    {
+      "alt": "AtomStack Hurricane 55W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack Hurricane 55W Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der AtomStack Hurricane ist für Acrylbeschilderung, dickes Holz und Werkstattproduktion gebaut, sobald die Abluft geklärt ist. 55 W bringen Reserve bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Meiden Sie ihn ohne Abluftführung, für nur gelegentliche Geschenke oder wenn Ihr Budget Röhrenersatz, Strom und Stellfläche ausblendet. Blankes Metall ohne IR-Zubehör bleibt außerhalb des Machbaren."
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "tagline": "Geschlossener CoreXY-Diodenlaser mit 48-W-Modul, das auch mit 24 W läuft: der P3 für dicke Schnitte",
+  "tldr": "Der P3 48W ist die Schneid-Version des geschlossenen Acmer P3: ein Gehäuse der Laserklasse 1 mit CoreXY-Portal, 800 mm/s, einer Kamera über den gesamten Arbeitstisch und Air Assist mit 30 L/min. Sein Modul schaltet zwischen 24 W und 48 W um, und Acmer gibt es für 18 mm Sperrholz und 18 mm schwarzes Acryl in einem Durchgang an. Mit 1.149 $ für das Basic Pack (Oktober 2026) unterbietet er das geschlossene 40-W-Gerät von xTool um etwa 550 $; die Kompromisse sind ein schwächerer mitgelieferter Abluftventilator und eine Software, die Tester als einfach bezeichnen.",
+  "mainObjective": "Schneiden von dickem Sperrholz und dunklem Acryl im geschlossenen Gehäuse, mit Kameraplatzierung für Serien",
+  "primaryUse": "48-W-Modul im geschlossenen Acmer P3: Schneiden von dickem Sperrholz und dunklem Acryl mit kameragestützten Serien",
+  "beginnerNotes": "Dieses Profil ist die 48-W-Variante des Acmer P3. Wählen Sie sie, wenn das Schneiden von Sperrholz, Boxen oder dunklem Acryl die Hauptaufgabe ist; vergleichen Sie über die Schaltflächen oben die anderen P3-Varianten, wenn Sie hauptsächlich gravieren oder Metall markieren müssen. Die Maschine kommt montiert an, und mit der Kamera platzieren Sie Motive direkt auf dem Material.",
+  "proTips": "Nutzen Sie die 48-W-Einstellung zum Schneiden und schalten Sie das Modul für Fotos und kleine Schrift auf 24 W zurück, wo der schmalere Strahl wichtiger ist als die Geschwindigkeit. Fahren Sie vor der Produktion in ACMER Studio eine Materialtestmatrix. Ergänzen Sie bei langen Schneidsitzungen einen Inline-Ventilator oder führen Sie den Abluftschlauch durch ein Fenster: Der Serienventilator kommt mit dem Rauch von dickem Sperrholz nicht zurecht.",
+  "bestFor": [
+    "Schnitte in dickem Sperrholz",
+    "Schilder & Boxen",
+    "Serien im Nebengewerbe",
+    "Dunkles Acryl"
+  ],
+  "pros": [
+    "Acmer gibt 18 mm Sperrholz und 18 mm schwarzes Acryl in einem Durchgang an, gegenüber 12 mm und 8 mm beim 24W",
+    "Dasselbe Modul schaltet für feinere Gravuren auf 24 W zurück, sodass ein Kopf Schneiden und Detailarbeit abdeckt",
+    "Basic Pack für 1.149 $ im Oktober 2026, rund 550 $ weniger als das geschlossene 40-W-S1 von xTool"
+  ],
+  "cons": [
+    "Breiterer Spot von 0,08 × 0,10 mm als beim 24-W-Modul: Feine Fotos wirken bei voller Leistung etwas weicher",
+    "Besitzer berichten, dass der mitgelieferte Abluftventilator bei langen Schnitten Rauch entweichen lässt: nach draußen führen",
+    "384 $ mehr als das 24-W-Basic-Pack für Käufer, die hauptsächlich gravieren"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Schiefer & Stein",
+      "Beschichtetes oder lackiertes Metall",
+      "Dunkles Glas & Keramik",
+      "Edelstahl (Oberflächenmarkierung)"
+    ],
+    "cut": [
+      "Sperrholz bis 18 mm in einem Durchgang (Angabe von Acmer)",
+      "Schwarzes Acryl bis 18 mm in einem Durchgang",
+      "MDF bis ~8 mm",
+      "Leder, Filz & Papier"
+    ],
+    "cannot": [
+      "Transparentes oder helles Acryl",
+      "Markieren von blankem Metall ohne das IR-Modul",
+      "Platten größer als 400 × 390 mm ohne das Förderband",
+      "Produktionsschneiden mit CO₂-Geschwindigkeit"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Acmer P3 48W schneiden?",
+      "answer": "Acmer gibt ihn für 18 mm Sperrholz und 18 mm schwarzes Acryl in einem einzigen Durchgang an, und für bis zu 30 mm Sperrholz, 45 mm schwarzes Acryl und 8 mm MDF in mehreren Durchgängen. Das sind Herstellerangaben mit Air Assist auf einer ebenen, trockenen Platte; dichte Harthölzer brauchen mehr Durchgänge."
+    },
+    {
+      "question": "P3 48W oder P3 24W?",
+      "answer": "Das 48-W-Basic-Pack kostet 1.149 $ (1.099 $ im Angebot im Dezember 2026), gegenüber 999 $ für das 24W, das im Oktober 765 $ kostete. Nehmen Sie das 48W, wenn Sie jede Woche Material ab 10 mm Stärke schneiden; das 24W reicht zum Gravieren mit gelegentlichen Schnitten bis etwa 12 mm, und sein schmalerer Spot ist für Fotos etwas besser."
+    },
+    {
+      "question": "Kann ich mit dem P3 48W Metall gravieren?",
+      "answer": "Nur beschichtetes oder lackiertes Metall und eine leichte Oberflächenmarkierung auf Edelstahl. Für blankes Metall und einige Kunststoffe verkauft Acmer ein 2-W-Infrarotmodul (1064 nm) für den P3 (429 $, im Oktober 2026 als Vorbestellung gelistet) oder die Maschinenvariante mit 10-W-Diode + 2-W-IR."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Lasermodule im selben P3-Gehäuse",
+    "description": "Der Acmer P3 wird mit einem 24-W-Diodenmodul, einem 48-W-Modul, das auch mit 24 W läuft, oder einem Dual-Laser-Kopf verkauft, der eine 10-W-Diode und eine 2-W-Infrarotquelle (1064 nm) vereint. Ein 2-W-Infrarotmodul wird auch einzeln verkauft. Die Module lassen sich im selben Gehäuse tauschen; nur der Dual-Laser-Kopf trägt zwei Quellen gleichzeitig.",
+    "options": [
+      {
+        "label": "24-W-Diode"
+      },
+      {
+        "label": "48-W-Diode (auf 24 W umschaltbar)"
+      },
+      {
+        "label": "10-W-Diode + 2-W-IR"
+      },
+      {
+        "label": "2-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–9 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~3–5 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Acmer-Shop, Okt. 2026: 1.149 $ Basic Pack, 1.321 $ Rotary Pack, 1.650 $ Rotary & Conveyor Pack, 2.069 $ All In One Pack (Listenpreise 2.299 $ bis 3.686 $)"
+  },
+  "images": [
+    {
+      "alt": "Acmer P3 48W, geschlossener Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer-P3-48W-Lasermodul und seine angegebenen maximalen Schnitte in Sperrholz und schwarzem Acryl: Acmer"
+    },
+    {
+      "alt": "CoreXY-Bewegungssystem des Acmer P3 im Vergleich zu einem Standard-Portal: Acmer"
+    },
+    {
+      "alt": "Panoramakamera-Vorschau und automatische Positionierung des Acmer P3: Acmer"
+    },
+    {
+      "alt": "Lieferumfang des Acmer P3 48W: Maschine, Air Assist, 48-W-Modul und Zubehör: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der P3 48W bringt echte Schneidleistung in ein geschlossenes Gehäuse, zu einem Preis unter den meisten geschlossenen Konkurrenten. Das CoreXY-Portal hält das Gravieren mit 800 mm/s schnell, die Kamera deckt den gesamten Arbeitstisch zur Serienplatzierung ab, und das optionale Förderband dehnt die Arbeitslänge für lange Schilder auf 4.000 mm. Da das Modul auch mit 24 W läuft, ist er der eine P3, der Sie nicht zwischen Schneidleistung und Detail wählen lässt.",
+    "limitations": "Es bleibt eine Diode: Transparentes Acryl und Produktion mit CO₂-Geschwindigkeit bleiben außer Reichweite. Besitzer erwähnen einen schwachen Serienventilator und eine Software, die brauchbar statt ausgereift ist, und das Support-Netz von Acmer ist kleiner als das von xTool. Die Arbeitsfläche sinkt mit diesem Modul auf 400 × 390 mm."
+  },
+  "standoutFeatures": [
+    {
+      "title": "18 mm Sperrholz in einem Durchgang",
+      "body": "Acmer gibt das 48-W-Modul für 18 mm Sperrholz und 18 mm schwarzes Acryl in einem einzigen Durchgang an, die tiefsten Schnitte der P3-Reihe."
+    },
+    {
+      "title": "48 W zum Schneiden, 24 W für Details",
+      "body": "Das Modul schaltet zwischen 24 W und 48 W um, sodass derselbe Kopf dicke Schnitte und feinere Gravuren bewältigt."
+    },
+    {
+      "title": "Bis 4.000 mm mit dem Förderband",
+      "body": "Das optionale Förderband führt Material durch das Gehäuse für Arbeiten bis 4.000 mm Länge, verkauft im Rotary & Conveyor Pack."
+    }
+  ]
+}

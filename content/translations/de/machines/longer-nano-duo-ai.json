@@ -1,0 +1,68 @@
+{
+  "tagline": "KI-unterstützter tragbarer Longer mit zwei Laserquellen",
+  "tldr": "Der Longer Nano Duo AI bietet Mobilität mit zwei Quellen und KI-Funktionen in der App für Layout und Material-Voreinstellungen. Nischengerät für Maker, die die Marke Longer wollen und mehr Flexibilität als bei den Nano-Modellen mit einem Strahl.",
+  "mainObjective": "Intelligentes tragbares Gravieren mit zwei Quellen für Reisen und kleine Gegenstände",
+  "primaryUse": "Tragbares Personalisieren mit zwei Quellen und KI-unterstützter Einrichtung.",
+  "beginnerNotes": "Der Nano Duo AI vereint einen 20-W-Diodenlaser und einen 2-W-Infrarotlaser in einer kleinen Maschine: Holz und Leder auf der einen Seite, Markieren von Metall und Kunststoff auf der anderen. Der Haken ist die Arbeitsfläche von 160 × 140 mm, klein für den Preis: Messen Sie Ihre üblichen Gegenstände vor dem Kauf aus. Das Schneiden bleibt auf dünnes Holz und Papier beschränkt. Prüfen Sie, ob Ihre gewohnte Software damit funktioniert: Longer führt seine eigene App Longer Laser auf.",
+  "proTips": "Machen Sie zuerst Tests an Abfallmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeaussagen.",
+  "bestFor": [
+    "Tragbar",
+    "KI-Voreinstellungen",
+    "Zwei Materialgruppen",
+    "Longer-Ökosystem"
+  ],
+  "pros": [
+    "2-W-Infrarotlaser neben der blauen 20-W-Diode: markiert Metall und Kunststoffe auf derselben Maschine",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Abfallmaterial"
+  ],
+  "cons": [
+    "Transparentes Gussacryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Wattzahl im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Einige Metalle",
+      "Kunststoff"
+    ],
+    "cut": [
+      "Dünnes Holz",
+      "Papier"
+    ],
+    "cannot": [
+      "Große Schilder",
+      "Produktion in der Werkstatt"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–12 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 1.519,99 $ bis 2.119,99 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "Longer Nano Duo AI Lasergravierer: Longer"
+    },
+    {
+      "alt": "Longer Nano Duo AI Lasergravierer: Longer"
+    },
+    {
+      "alt": "Longer Nano Duo AI Lasergravierer: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Longer Nano Duo AI (20-W-Diode + 2-W-IR) eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Nichts für Sie, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten. Nicht für Gussacryl oder blankes Metall ohne Spray."
+  }
+}

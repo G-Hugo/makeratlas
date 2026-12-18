@@ -1,0 +1,121 @@
+{
+  "tagline": "80-W-CO₂-Flaggschiff von 2025: ACS-Automatisierung, riesiger Arbeitstisch, optional IR für Metall",
+  "tldr": "Der xTool P3 (August 2025) löst P2/P2S als CO₂-Flaggschiff des Unternehmens ab: 80-W-Röhre, Arbeitstisch von 915×458 mm, integrierter Kühler, Brandunterdrückung und ACS™-Automatisierung (Kameras, LiDAR-Autofokus, KI-Nesting). Das optionale 5-W-IR-Modul ergänzt das Markieren von blankem Metall. Ab ~5.999 $: gebaut für Werkstätten, die Diodenlasern entwachsen.",
+  "mainObjective": "Automatisierte CO₂-Produktion mit 80 W für Schilderwerkstätten und ernsthafte kleine Unternehmen",
+  "primaryUse": "80-W-CO₂-Modul · xTool P3",
+  "beginnerNotes": "Dieses Profil beschreibt die 80-W-Variante des xTool P3. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Module über die Schaltflächen.",
+  "proTips": "Planen Sie die Abluft vor der Lieferung. Führen Sie Materialtests auf dem gesamten Arbeitstisch durch: Große Arbeitstische brauchen eine Fokuskalibrierung in den Ecken. Kalkulieren Sie das IR-Modul nur, wenn Metall eine regelmäßige Einnahmequelle ist.",
+  "bestFor": [
+    "Maximale Schnitte der Reihe",
+    "Hobby mit Fokus auf Geschwindigkeit",
+    "Dickes Weichholz",
+    "Wochen mit viel Schneiden"
+  ],
+  "pros": [
+    "Schneidet transparentes und farbiges Acryl, was keine Diodenmaschine kann",
+    "Großer Arbeitstisch von 915 × 458 mm für ganze Platten und Serienfertigung",
+    "Integrierter Kühler und Brandunterdrückung ersetzen Ausrüstung, die ein CO₂-Aufbau normalerweise separat braucht"
+  ],
+  "cons": [
+    "Grundgerät rund 6.999 $: eher eine Anschaffung für Unternehmen als fürs Hobby",
+    "Eine Abluftleitung nach außen ist für regelmäßiges Schneiden erforderlich",
+    "Die Glasröhre ist ein Verbrauchsteil: Planen Sie ihren Ersatz über die Jahre im Budget ein"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Stein",
+      "Gummi",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit optionalem IR-Modul)"
+    ],
+    "cut": [
+      "Acryl bis ~25 mm (laut Hersteller)",
+      "Lindenholz bis ~20 mm (laut Hersteller)",
+      "Leder",
+      "Stoff",
+      "Papier"
+    ],
+    "cannot": [
+      "Blankes Metall ohne IR-Zubehör",
+      "Wohnung ohne Möglichkeit zur Abluftführung",
+      "Reiner Hobbyeinsatz mit kleinem Budget"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der xTool P3 schneiden?",
+      "answer": "xTool gibt bis zu etwa 25 mm Acryl und 20 mm Lindenholz an, was am oberen Ende meist mehrere Durchgänge bedeutet. In unserem Benchmark dauerte ein Quadrat von 10 × 10 cm in 3 mm Acryl etwa 1–2 min, bei 20–50 mm/s. Anders als eine Diode schneidet die 80-W-CO₂-Röhre auch transparentes Acryl."
+    },
+    {
+      "question": "Was kostet der xTool P3?",
+      "answer": "Das Grundgerät war 2026 in den USA mit etwa 6.999 $ gelistet (Händler und der Test von Tom's Hardware). Bundles mit Förderband, AutoLift und dem IR-Modul erreichen etwa 10.459 $. Planen Sie zusätzlich Budget für die Abluftleitung nach außen und, über die Jahre, eine Ersatzröhre ein."
+    },
+    {
+      "question": "P3 allein oder mit dem 5-W-IR-Modul?",
+      "answer": "Nehmen Sie den P3 allein, wenn Ihre Arbeit aus Holz, Acryl, Leder und beschichtetem Metall besteht. Ergänzen Sie das IR-Modul nur, wenn das Markieren von blankem Edelstahl oder Aluminium regelmäßige bezahlte Arbeit ist: Die CO₂-Röhre kann blankes Metall nicht markieren, das IR-Modul schafft es auf demselben Arbeitstisch ohne zweite Maschine, für etwa 1.299 $ bis 1.899 $ je nach Bundle."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Optionales Infrarotmodul mit 5 W (1064 nm)",
+    "description": "Die Basismaschine ist ein 80-W-CO₂-Laser. Ergänzen Sie das IR-Modul zum Markieren von blankem Metall und Kunststoff ohne separaten Faser-Gravierer.",
+    "options": [
+      {
+        "label": "80-W-CO₂"
+      },
+      {
+        "label": "5 W IR"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~3–5 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~1–2 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Einzeln ab ~5.999 $; Bundles mit Förderband, AutoLift, IR-Modul gegen Aufpreis"
+  },
+  "images": [
+    {
+      "alt": "xTool P3 Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool P3 Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool P3 Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool P3 Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der xTool P3 ist für Acrylschilder, dickes Holz und die Produktion in der Werkstatt gebaut, sobald die Abluft geklärt ist. 80 W bringen Reserven bei Platten und Aufträgen mit mehreren Durchgängen.",
+    "limitations": "Verzichten Sie ohne Abluftleitung, nur für gelegentliche Geschenke oder wenn Ihr Budget Röhrenwechsel, Strom und Stellfläche ausblendet. Blankes Metall ohne IR-Zubehör bleibt außerhalb seines Einsatzbereichs."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Schneidet transparentes Acryl",
+      "body": "Die Wellenlänge des 80-W-CO₂-Lasers wird von transparentem Acryl absorbiert, sodass der P3 durchsichtige Platten mit polierten Kanten schneidet, eine Aufgabe, die Diodenlaser nicht erledigen können."
+    },
+    {
+      "title": "Kühler und Brandunterdrückung eingebaut",
+      "body": "Kühlung und Brandunterdrückung sind Teil der Maschine, sodass kein separater Wasserkühler gekauft und angeschlossen werden muss."
+    },
+    {
+      "title": "Arbeitstisch von 915 × 458 mm",
+      "body": "Der Arbeitstisch von 36 × 18 in nimmt große Platten und Serien kleiner Teile in einem Auftrag auf."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "tagline": "Angekündigter UV-Gravierer mit Gehäuse in 5-W- und 10-W-Version, mit Sensor-Autofokus für die Innengravur in Kristall",
+  "tldr": "Der U1 ist ein UV-Gravierer von LaserPecker, der im September 2026 auf der IFA in Berlin gezeigt wurde und noch nicht erhältlich ist. Er kommt als UV-Version mit 5 W und 10 W; laut LaserPecker schneidet die 10-W-Version Glas und graviert tiefer. Das Verkaufsargument ist die Automatisierung: ein sensorbasierter Autofokus, der Kristall für die Innengravur findet, Oberflächenscan für gekrümmte Gegenstände und eine einzige Linse für Innen- und Oberflächenarbeit, in einem Gehäuse der Laserklasse 1. LaserPecker plant den Verkauf auf der eigenen Website im Q4 2026. Preis, Arbeitsfläche, Wellenlänge und Geschwindigkeit sind noch nicht veröffentlicht, und bis zum Marktstart kann sich alles ändern.",
+  "mainObjective": "Brandfreies Markieren und Innengravieren von Glas und Kristall mit möglichst wenig manueller Einrichtung",
+  "primaryUse": "UV-Gravierer mit Gehäuse für Glas, Kristall und gekrümmte Gegenstände, mit automatischem Fokus",
+  "beginnerNotes": "Dieses Profil behandelt beide angekündigten Versionen des U1, 5 W und 10 W, weil LaserPecker nicht genug Details veröffentlicht hat, um sie über die Leistung hinaus zu unterscheiden. Wenn Sie jetzt einen UV-Laser brauchen, sind der xTool F2 Ultra UV und der Commarker Omni X UV bereits mit veröffentlichten Daten erhältlich.",
+  "proTips": "Warten Sie die Arbeitsfläche und den Preis jeder Version ab, bevor Sie sich entscheiden: Volumen der Innengravur und Schneidfähigkeit sind bei Kristallprodukten wichtiger als die Wattzahl. Bitten Sie um Mustergravuren auf Ihren eigenen Blöcken, sobald Vorführgeräte bei Händlern ankommen.",
+  "bestFor": [
+    "Geschenke aus Glas & Kristall",
+    "3D-Innengravur",
+    "Gekrümmte Gegenstände",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "Sensor-Autofokus, der Kristall für die Innengravur erkennt, mit wenig manueller Einrichtung",
+    "Der Oberflächenscan erfasst gekrümmte und unregelmäßige Gegenstände und stellt den Fokus für die 3D-Gravur nach",
+    "Eine Linse für Innen- und Oberflächenarbeit, mit automatischer Linsenerkennung, in einem Gehäuse der Laserklasse 1"
+  ],
+  "cons": [
+    "Noch nicht erhältlich: LaserPecker nennt nur das 4. Quartal 2026, ohne genaues Datum",
+    "Kein Preis, keine Arbeitsfläche, Wellenlänge oder Geschwindigkeit veröffentlicht",
+    "Kein unabhängiger Test; die einzigen Praxisberichte stammen von Messevorführungen"
+  ],
+  "materials": {
+    "engrave": [
+      "Glas & Kristall (Oberfläche und innen)",
+      "Gekrümmte und unregelmäßige Gegenstände",
+      "Wärmeempfindliche Materialien (kalte UV-Bearbeitung)"
+    ],
+    "cut": [
+      "Glas (10-W-Version laut LaserPecker; keine Stärke veröffentlicht)"
+    ],
+    "cannot": [
+      "Schneiden von Holz oder Acryl mit CO₂-Geschwindigkeit",
+      "Tiefes Gravieren von Metall",
+      "Große Platten (Arbeitsfläche nicht veröffentlicht)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wann ist der LaserPecker U1 erhältlich, und zu welchem Preis?",
+      "answer": "LaserPecker gibt an, dass der U1 im vierten Quartal 2026 über die offizielle Website in den Verkauf gehen soll, weitere Details folgen. Bis Oktober 2026 wurde kein Preis angekündigt. Daten, Versionen und Termin können sich vor dem Start ändern."
+    },
+    {
+      "question": "5 W oder 10 W?",
+      "answer": "LaserPecker beschreibt die 10-W-Version als leistungsstärker, in der Lage, Glas zu schneiden und tiefer zu gravieren, bei weiterhin kalter UV-Bearbeitung. Getrennte Arbeitsflächen, Geschwindigkeiten oder Preise wurden nicht veröffentlicht, daher können wir die beiden Versionen noch nicht genauer vergleichen."
+    },
+    {
+      "question": "Kann der U1 im Inneren von Kristall gravieren?",
+      "answer": "Ja, laut LaserPecker. Der sensorbasierte Autofokus erkennt den Kristall und stellt den Fokus für die Innengravur ein, und dieselbe Linse übernimmt Innen- und Oberflächenarbeit. Die Größe des Volumens für die Innengravur wurde nicht veröffentlicht."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Preis noch nicht angekündigt (Okt. 2026); Schätzung auf Basis von UV-Maschinen mit Gehäuse und 5 W (Creality Falcon T1 UV für 3.999 $, xTool F2 Ultra UV ab 4.299 $) und UV-Maschinen mit 10 W bei etwa 5.000 $."
+  },
+  "images": [
+    {
+      "alt": "LaserPecker U1 UV-Lasergravierer auf einer Werkbank neben gravierten Kristallblöcken: LaserPecker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "LaserPecker zielt mit dem U1 auf den schwierigsten Teil der UV-Arbeit an Glas: den Fokus auf transparentem Material und auf gekrümmten Oberflächen zu finden. Automatische Kristallerkennung, Oberflächenerfassung und Linsenerkennung könnten die Innengravur für Menschen zugänglich machen, die Parameter nicht von Hand abstimmen wollen, und das Gehäuse der Laserklasse 1 passt in eine Werkstatt oder ein Heimstudio.",
+    "limitations": "Fast nichts Messbares ist bisher öffentlich: kein Preis, keine Arbeitsfläche, Wellenlänge, Geschwindigkeit oder Volumen der Innengravur. Frühere Maschinen von LaserPecker waren kompakt und App-gesteuert; wie sich der U1 gegenüber etablierten UV-Galvos mit Gehäuse schlägt, wird sich erst nach Auslieferung und Test zeigen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Automatischer Fokus auf Kristall",
+      "body": "Ein sensorbasierter Autofokus erkennt den Kristallblock und stellt den Fokus für die Innengravur mit wenig manueller Einrichtung ein."
+    },
+    {
+      "title": "Erfassung gekrümmter Oberflächen",
+      "body": "Der U1 scannt unregelmäßige und gekrümmte Gegenstände, erfasst ihre Form und passt die Brennweite für die 3D-Gravur an."
+    }
+  ]
+}

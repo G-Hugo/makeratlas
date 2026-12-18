@@ -1,0 +1,101 @@
+{
+  "tagline": "30-W-Q-Switch-Faserlaser für Werkbank, Split-Betrieb oder Handbetrieb, für 1.799,99 $",
+  "tldr": "Der Q3 30W ist die Einstiegsversion des 3-in-1-Faserlaser-Markierers von OMTech, Ende Oktober 2026 im OMTech-Shop gelistet. Dieselbe Maschine arbeitet als Tischgerät mit Säule, als Split-Aufbau mit der Bearbeitungseinheit abseits des Fußes oder als Handmarkierer mit einem 3,2 kg schweren Schnellwechselkopf, der das Feld von 150 × 150 mm beibehält. OMTech gibt 3 mm tiefe Gravur, eine minimale Linienbreite von 0,06 mm, 10.000 mm/s und eine Bearbeitungshöhe von 170 mm an. Mit 1.799,99 $ (OMTech-Shop, Oktober 2026, regulärer Preis 3.599,99 $) kostet er etwa 200 $ mehr als ein fest montierter kompakter 30-W-Faserlaser; tiefe Gravur ist langsam, der Fokus ist manuell und der Laser gehört zur Laserklasse 4.",
+  "mainObjective": "Erschwingliches Metallmarkieren auf der Werkbank und an Teilen, die für eine Säule zu groß sind",
+  "primaryUse": "30-W-Version des OMTech Q3: erschwingliches Metallmarkieren auf der Werkbank, im Split- oder im Handbetrieb",
+  "beginnerNotes": "Dieses Profil ist die 30-W-Version des OMTech Q3. Sie eignet sich als erster Faserlaser für Anhänger, Typenschilder, Werkzeuge und Schmuck, mit dem Handkopf als Zugabe für große Teile. Vergleichen Sie die andere Q3-Version mit den Schaltflächen oben, wenn tiefe Gravur oder Volumen wichtig sind.",
+  "proTips": "Fahren Sie für tiefe Logos mehrere schnelle Durchgänge statt eines langsamen und prüfen Sie die Tiefe zwischendurch. Nutzen Sie den Split-Modus, um die Bearbeitungseinheit von einer kleinen Werkbank fernzuhalten, und lassen Sie Schutzhaube und Schutzbrille bei jedem Auftrag an, auch im Handbetrieb.",
+  "bestFor": [
+    "Metallanhänger & Typenschilder",
+    "Werkzeuge & Maschinenteile",
+    "Große oder fest montierte Werkstücke",
+    "Erster Faserlaser"
+  ],
+  "pros": [
+    "Tisch-, Split- und Schnellwechsel-Handbetrieb in einer Maschine, für Teile, die nicht unter eine Säule passen",
+    "1.799,99 $ im Oktober 2026: etwa 200 $ mehr als ein fest montierter Gweike G2 30W, für ein größeres Feld von 150 × 150 mm und den Handkopf",
+    "170 mm Bearbeitungshöhe und 0–30° Kopfneigung für hohe oder schräge Teile"
+  ],
+  "cons": [
+    "Tiefe Gravur ist langsam: Das eigene Beispiel von OMTech dauerte etwa 110 Minuten, fast doppelt so lang wie bei der leistungsstärkeren Version",
+    "Manueller Fokus: Prüfen Sie die Höhe bei jedem Teil mit anderer Dicke neu",
+    "Offener Laser der Laserklasse 4: Schutzbrille und ein kontrollierter Bereich sind Pflicht, anders als bei Maschinen mit Gehäuse der Laserklasse 1"
+  ],
+  "materials": {
+    "engrave": [
+      "Stahl & Edelstahl",
+      "Aluminium",
+      "Messing",
+      "Titan",
+      "Gold & Silber",
+      "Einige harte Kunststoffe und Stein (nach Test)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Holz und Papier (Warnung von OMTech)",
+      "PVC und PTFE",
+      "Farbmarkierung auf Edelstahl (braucht einen MOPA)",
+      "Schnelle tiefe Gravur"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was bedeutet 3-in-1 beim OMTech Q3 30W?",
+      "answer": "Die Maschine arbeitet als Tischmarkierer auf ihrer Säule, als Split-Aufbau, bei dem die Bearbeitungseinheit vom Fuß abgesetzt wird (Umbau in etwa 15 Minuten), oder als Handmarkierer, bei dem der 3,2 kg schwere Schnellwechselkopf flach auf das Teil gedrückt wird. Das Markierfeld bleibt in jedem Modus 150 × 150 mm groß."
+    },
+    {
+      "question": "Q3 30W oder 50W?",
+      "answer": "Gleiche Modi, gleiches Feld, gleiche Software und manueller Fokus; der Unterschied ist die Geschwindigkeit. Im Beispiel von OMTech für tiefe Gravur brauchte die 30-W-Version etwa 110 Minuten und die 50-W-Version etwa 60. Die 50 W kosten 900 $ mehr (2.699,99 $ gegenüber 1.799,99 $ im OMTech-Shop, Oktober 2026). Nehmen Sie die 30 W für flache Markierungen auf Anhängern und Werkzeugen, die 50 W, wenn sich tiefe Gravur oder Volumen lohnt."
+    },
+    {
+      "question": "Kann der Q3 30W Holz oder Kunststoffe markieren?",
+      "answer": "OMTech konzipiert ihn für Metalle: Stahl, Aluminium, Messing, Titan, Gold und Silber. Einige harte Kunststoffe und Stein funktionieren nach Tests möglicherweise, aber OMTech sagt, dass Holz, Papier, PVC und PTFE nicht bearbeitet werden sollen. Für Holz und Leder schauen Sie sich einen Diodenlaser oder einen Dual-Laser an."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf einer Edelstahlplatte",
+        "time": "~4–10 min"
+      },
+      "cutExample": {
+        "description": "Kein Schneiden mit dieser Maschine",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller OMTech-Shop, Okt. 2026: 1.799,99 $ (regulärer Preis 3.599,99 $)"
+  },
+  "images": [
+    {
+      "alt": "OMTech Q3 30W Faserlaser-Markierer im Tischmodus: OMTech"
+    },
+    {
+      "alt": "OMTech Q3 mit drei Arbeitsmodi: Tisch, Split und Hand: OMTech"
+    },
+    {
+      "alt": "OMTech Q3 Handkopf beim Markieren eines großen fest montierten Werkstücks: OMTech"
+    },
+    {
+      "alt": "OMTech Q3 im Split-Modus mit der Bearbeitungseinheit neben der Säule: OMTech"
+    },
+    {
+      "alt": "OMTech Q3 Leistungsvergleich: etwa 110 Minuten bei 30 W gegenüber 60 Minuten bei 50 W: OMTech"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Q3 30W ist ein sinnvoller erster Faserlaser zum Markieren von Metallanhängern, Typenschildern und Werkzeugen, mit einer Funktion, die fest montierte Tisch-Faserlaser in dieser Preisklasse nicht haben: ein Handkopf für Objekte, die nicht unter die Säule passen. Das Feld von 150 × 150 mm ist außerdem größer als bei den meisten kompakten 30-W-Markierern.",
+    "limitations": "Tiefe Gravur dauert bei 30 W lange, und der Fokus ist manuell, was gemischte Chargen bremst. Als Laser der Laserklasse 4 braucht er Schutzbrille und einen kontrollierten Bereich, und seine Q-Switch-Quelle kann auf Edelstahl keine Farben erzeugen. Es gibt noch keine Rückmeldungen von Besitzern."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Handkopf inklusive",
+      "body": "Der Schnellwechselkopf lässt sich von der Säule abnehmen und behält das Feld von 150 × 150 mm, zum Markieren von Schränken, Paneelen oder Teilen, die sich nicht zur Maschine bringen lassen."
+    },
+    {
+      "title": "3-in-1 für 1.799,99 $",
+      "body": "Für 1.799,99 $ im OMTech-Shop im Oktober 2026 kostet der Q3 30W kaum mehr als ein fest montierter kompakter 30-W-Faserlaser und bietet zusätzlich den Split- und den Handmodus."
+    }
+  ]
+}

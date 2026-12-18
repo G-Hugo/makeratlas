@@ -1,0 +1,106 @@
+{
+  "tagline": "Desktop-CO₂-Laser mit 45 W, Arbeitstisch von 400 × 300 mm und eingebauter Wasserkühlung",
+  "tldr": "Monports neue Generation des Reno 45, am 20. September 2026 gelistet, behält den Arbeitstisch von 400 × 300 mm und die 45-W-Glasröhre, verlegt aber die Wasserkühlung ins Innere (Tank mit 3 l) und ergänzt einen vorderen Durchlass von 470 × 7 mm, 100 mm Z-Hub und magnetisch unterstützten Fokus. Basic 1.149,99 $ (500 mm/s, USB), Pro 1.499,99 $ (600 mm/s, WLAN, Offline-Bedienfeld, kompatibel mit dem 1-W-IR-Modul), Vision 1.649,99 $ (8-MP-Kamera). Am 29. Oktober 2026 verkaufte Monports Shop den Pro ab Lager, führte den Vision noch mit Versand Ende Oktober und hatte den Basic auf Mitte Dezember verschoben. Er ersetzt den früheren Reno 45 Pro Vision.",
+  "mainObjective": "Ein günstiger erster CO₂-Laser für Acryl, Holz und Leder auf dem Schreibtisch",
+  "primaryUse": "45-W-Glasröhre · Monport Reno 45 (2026)",
+  "beginnerNotes": "Dieses Profil behandelt die Generation 2026 des Reno 45, nicht den früheren Reno 45 Pro Vision. Er eignet sich als erster CO₂-Laser für Geschenke, Schilder und Produkte für Handwerkermärkte. Wählen Sie den Pro oder Vision, wenn Sie WLAN und die IR-Option wollen; der Basic hat nur USB.",
+  "proTips": "Halten Sie die Routinearbeit unter etwa 70 % Röhrenleistung, um nahe an Monports längeren Lebensdauerangaben zu bleiben. Nutzen Sie den vorderen Durchlass für lange Streifen. Leiten Sie den Abluftanschluss von 100 mm nach draußen, auch bei kurzen Gravuraufträgen.",
+  "bestFor": [
+    "Umstieg vom Diodenlaser",
+    "Acrylschilder",
+    "Personalisierte Geschenke",
+    "Handwerkermärkte"
+  ],
+  "pros": [
+    "Eingebauter Wassertank mit 3 l ersetzt den externen Tank, den der vorherige Reno 45 brauchte",
+    "Niedriger Einstiegspreis: 1.149,99 $ für den Basic, 1.649,99 $ für den Vision mit Kamera (Monport, Okt. 2026)",
+    "Vorderer Durchlass von 470 × 7 mm und 100 mm Z-Hub für lange Streifen und höhere Objekte"
+  ],
+  "cons": [
+    "Ende Oktober 2026 war nur der Pro lieferbar; der Basic ist eine Vorbestellung mit Versand Mitte Dezember",
+    "Röhre mit 3.000 h unter 40 % Leistung, aber nur 900 h über 70 %, bei 6 Monaten Garantie auf die Röhre",
+    "Arbeitstisch von 400 × 300 mm: halb so groß wie beim Reno 65, der je nach Version 450 $ bis 1.100 $ mehr kostet"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Stein & Schiefer",
+      "Beschichtetes oder lackiertes Metall"
+    ],
+    "cut": [
+      "Acryl bis 15 mm (Angabe von Monport)",
+      "Sperrholz & Hartholz",
+      "Leder",
+      "Stoff & Filz",
+      "Papier & Karton"
+    ],
+    "cannot": [
+      "Blankes Metall (außer mit dem optionalen 1-W-IR-Modul beim Pro und Vision)",
+      "PVC und Vinyl (Chlordämpfe)",
+      "Betrieb ohne Ableitung des Rauchs nach draußen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was hat sich gegenüber dem vorherigen Reno 45 geändert?",
+      "answer": "Monports eigener Vergleich nennt drei Änderungen: Die Wasserkühlung wandert ins Innere der Maschine (Tank mit 3 l, kein externer Tank einzurichten), die Air-Assist-Pumpe steigt von 18 auf 20 l/min und läuft nur während der Aufträge, und der Pro und der Vision nehmen ein austauschbares 1-W-IR-Modul für blankes Metall auf. Der Arbeitstisch bleibt bei 400 × 300 mm. Der vorherige Reno 45 Pro Vision wird in Monports Shop nicht mehr verkauft."
+    },
+    {
+      "question": "Ist der neue Reno 45 jetzt erhältlich?",
+      "answer": "Teilweise. Am 29. Oktober 2026 führte Monports US-Shop den Pro ohne Vorbestelltermin (ab Lager), den Vision mit geschätztem Versand Ende Oktober und den Basic mit geschätztem Versand Mitte Dezember, später als das zuerst angekündigte Ende November."
+    },
+    {
+      "question": "Basic, Pro oder Vision?",
+      "answer": "Der Basic (1.149,99 $) hat nur USB, 500 mm/s, mit LightBurn oder LaserGRBL. Der Pro (1.499,99 $) ergänzt 600 mm/s, WLAN, USB-Stick, ein Offline-Bedienfeld, AutoLaser und die mobile App sowie die Kompatibilität mit dem IR-Modul. Der Vision (1.649,99 $) ergänzt die 8-MP-Kamera für die Platzierung, Konturerkennung und Serienlayouts in AutoLaser; für 150 $ mehr als der Pro ist er die Version, die die meisten Käufer zuerst ansehen sollten."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~6–10 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~2–4 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: Basic 1.149,99 $ (Vorbestellung, Versand Mitte Dezember), Pro 1.499,99 $ (lieferbar), Vision 1.649,99 $ (Versand Ende Oktober); das LightBurn-Bundle kostet 99,99 $ extra (Basic) oder 199,99 $ (Pro, Vision)"
+  },
+  "images": [
+    {
+      "alt": "Monport Reno 45, Desktop-CO₂-Laser (2026): Monport"
+    },
+    {
+      "alt": "Monport Reno 45 mit geöffnetem Deckel: Monport"
+    },
+    {
+      "alt": "Monport Reno 45 auf einem Schreibtisch mit Laptop und fertigen Stücken: Monport"
+    },
+    {
+      "alt": "Monport Reno 45 beim Gravieren einer Charge Untersetzer: Monport"
+    },
+    {
+      "alt": "Wabentisch des Monport Reno 45 von 400 × 300 mm: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Reno 45 von 2026 beseitigt den umständlichsten Einrichtungsschritt des alten Modells, den externen Wassertank, und senkt den Preis deutlich. Mit Durchlass, 100 mm Z-Hub und einem optionalen IR-Modul beim Pro und Vision deckt er das meiste ab, was ein Unternehmen zu Hause von einem ersten CO₂-Laser braucht.",
+    "limitations": "Die Auslieferung hat gerade erst begonnen, und es gibt noch keinen unabhängigen Test dieser Generation. Der Arbeitstisch ist bescheiden, der Fokus ist unterstützt statt automatisch, die Glasröhre ist ein Verbrauchsteil mit 6 Monaten Garantie, und der Rauch muss nach draußen abgeleitet werden."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Wasserkühlung jetzt eingebaut",
+      "body": "Der vorherige Reno 45 setzte auf einen externen Tank. Diese Generation trägt einen Tank mit 3 l und einen Kühler im Gehäuse, sodass Eimer, Pumpe und Schläuche vom Schreibtisch verschwinden."
+    },
+    {
+      "title": "Ein CO₂-Laser mit Kamera unter 1.700 $",
+      "body": "Die Vision-Version kombiniert eine 8-MP-Kamera über den ganzen Arbeitstisch mit der 45-W-Röhre für 1.649,99 $ in Monports Shop (Oktober 2026, Versand Ende Oktober)."
+    }
+  ]
+}

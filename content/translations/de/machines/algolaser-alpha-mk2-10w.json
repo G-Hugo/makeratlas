@@ -1,0 +1,106 @@
+{
+  "tagline": "10-W-Einstieg in den Alpha MK2: auf Geschwindigkeit ausgelegter Diodenlaser mit offenem Rahmen",
+  "tldr": "Der 10W Alpha MK2 (oft als DIY-Set oder als geschlossene 10-W-Variante verkauft) ist die Variante mit Gravur-Schwerpunkt. Steigen Sie auf 20 W oder 40 W um, wenn Sie schnellere Füllungen und tiefere Schnitte brauchen.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und leichtes Gewerbe, mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · Algolaser Alpha MK2",
+  "beginnerNotes": "Dieses Profil ist die 10-W-Variante des Algolaser Alpha MK2. Lesen Sie oben den Kurz-gesagt-Abschnitt und die Benchmarks und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Fahren Sie zuerst Materialtestraster mit Gravurgeschwindigkeiten. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie auf dieser Seite das Profil mit mehr Watt und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Schwerpunkt Gravur",
+    "Geschenke aus Leder & Holz",
+    "Einstieg in die Reihe",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Die 10-W-Einstellungen von Algolaser schneiden 3 mm Lindenholz-Sperrholz mit 500 mm/min und 6 mm mit 200 mm/min, jeweils in einem Durchgang",
+    "Feinster Spot der drei Varianten in unserem Profil (~0,05 mm): die erste Wahl für Fotos und kleine Schrift",
+    "Niedriger Einstiegspreis: Das DIY KIT MK2 10W kostete im Oktober 2026 nur als Maschine 289 $ im Shop von Algolaser"
+  ],
+  "cons": [
+    "8–10 mm Sperrholz braucht bei den eigenen Einstellungen von Algolaser 3 Durchgänge",
+    "Schwarzes Acryl ist langsam: 3,5 mm mit 100 mm/min, 6 mm in 3 Durchgängen",
+    "Algolaser verkauft diese Variante als DIY KIT MK2, einen eigenen Set-Rahmen, der sich vom Alpha MK2 mit mehr Watt unterscheidet: Vergleichen Sie vor der Bestellung Bundles und Montage"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz (bis 5 mm)",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Schilderproduktion mit CO₂",
+      "Dicke Acrylplatten"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was schneidet der 10W in einem Durchgang?",
+      "answer": "Die Materialeinstellungen von Algolaser für das DIY KIT MK2 10W nennen Lindenholz-Sperrholz mit 500 mm/min (3 mm) und 200 mm/min (5 und 6 mm), in einem Durchgang bei 100 % Leistung. 8 und 10 mm Sperrholz brauchen 3 Durchgänge. Schwarzes Acryl: 3,5 mm in einem Durchgang mit 100 mm/min, 6 mm in 3 Durchgängen."
+    },
+    {
+      "question": "Welches Produkt ist der 10W im Shop von Algolaser?",
+      "answer": "Algolaser verkauft seinen 10W als DIY KIT MK2: 289 $ nur als Maschine, 439–659 $ in Sets oder 599 $ mit dem Smart-Gehäuse (Oktober 2026). Der 20W und der 40W werden als Alpha MK2 verkauft. Prüfen Sie Arbeitsfläche und Zubehör in der genauen Auflistung, da der Set-Rahmen und der Alpha MK2 unterschiedliche Produkte sind."
+    },
+    {
+      "question": "Wer sollte den 10W dem 20W vorziehen?",
+      "answer": "Käufer, die weit mehr gravieren als schneiden. Die Gravur-Voreinstellung von Algolaser für den 10W beträgt 12.000 mm/min auf Lindenholz-Sperrholz (20.000 beim 20W), und unser Fototest von 10 × 10 cm dauert ~14–21 min gegenüber ~9–14 min. Wenn Sie regelmäßig 8 mm Material schneiden, schafft der 20W das in einem Durchgang statt in dreien."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~14–21 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~7–14 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Algolaser-Shop, Okt. 2026: verkauft als DIY KIT MK2 10W, 289 $ nur als Maschine, 439 $ bis 659 $ in Sets, 599 $ bis 889 $ mit Gehäuse"
+  },
+  "images": [
+    {
+      "alt": "Algolaser Alpha MK2 10W Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 10W Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 10W Lasergravierer: Algolaser"
+    },
+    {
+      "alt": "Algolaser Alpha MK2 10W Lasergravierer: Algolaser"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Algolaser Alpha MK2 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Angemessener Einstiegspreis für einen Laser mit offenem Rahmen.",
+    "limitations": "Verzichten Sie darauf, wenn Sie in der Produktion bereits Schnitte ab 5 mm anbieten: Siehe 20W oder 40W in der Reihe. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Feinster Spot der Reihe",
+      "body": "~0,05 mm Spot in unserem Profil, der kleinste der drei Varianten, was bei Fotos, kleinen Schriften und dichtem Dithering hilft."
+    },
+    {
+      "title": "6 mm Sperrholz in einem Durchgang",
+      "body": "Die eigenen Einstellungen von Algolaser schneiden 5–6 mm Lindenholz-Sperrholz in einem einzigen Durchgang mit 200 mm/min, genug für Ornamente, Boxen und kleine Schilder."
+    },
+    {
+      "title": "Günstige Set-Option",
+      "body": "289 $ nur als Maschine für das DIY KIT MK2 10W im Oktober 2026, der günstigste Einstieg in das Ökosystem von Algolaser."
+    }
+  ]
+}

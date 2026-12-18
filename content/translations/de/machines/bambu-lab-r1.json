@@ -1,0 +1,110 @@
+{
+  "tagline": "Der erste Laser von Bambu Lab: geschlossener 55-W-CO₂-Laser mit 600 × 300 mm Arbeitstisch, Kameraausrichtung und optionalem 3-m-Förderband",
+  "tldr": "Der R1 ist der erste eigenständige Laserschneider von Bambu Lab, am 22. September 2026 angekündigt und inzwischen im regulären Verkauf: Am 13. Dezember 2026 listete der EU-Shop von Bambu Lab ihn als lieferbar, ohne Hinweis auf Vorbestellung. Er ist ein geschlossener 55-W-CO₂-Laser mit 600 × 300 mm Arbeitstisch, bis zu 1.000 mm/s, einem Kamera- und Sensorsystem für Ausrichtung und Fokus sowie einem optionalen Förderband für Material bis 3 m Länge. Bambu Lab nennt 2.499 $ / 2.499 €. Unabhängige Tests wurden veröffentlicht (Tom's Hardware, TechRadar, Notebookcheck); wir haben ihn nicht selbst getestet.",
+  "mainObjective": "Geschlossenes Schneiden und Gravieren mit 55-W-CO₂-Laser für Maker, die bereits im Bambu-Lab-Ökosystem arbeiten",
+  "primaryUse": "Geschlossener 55-W-CO₂-Laser zum Schneiden und Gravieren von Holz, Acryl und Leder, mit Zuführung für lange Materialien",
+  "beginnerNotes": "Der R1 ist erst seit Ende 2026 im regulären Verkauf, daher gibt es noch wenige Langzeiterfahrungen. Wenn Sie einen CO₂-Laser mit längerer Bilanz wollen, vergleichen Sie ihn mit dem xTool P2S. Planen Sie die Belüftung ein: Der R1 braucht eine Abluft nach außen oder den separat erhältlichen Luftreiniger von Bambu Lab.",
+  "proTips": "Lesen Sie unabhängige Schneidtests, bevor Sie ein Geschäft darauf aufbauen. Wenn Sie lange Teile schneiden wollen, kalkulieren Sie Erhöhungsfuß und Förderband-Bundle von Anfang an ein und bedenken Sie, dass die Maschine damit nicht mehr Laserklasse 1 ist: Augenschutz wird Pflicht.",
+  "bestFor": [
+    "Umstieg von der Diode",
+    "Acryl & Holz schneiden",
+    "Bambu-Lab-Nutzer",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "Geschlossener CO₂-Arbeitstisch von 600 × 300 mm für 2.499 $, unter den meisten geschlossenen 55-W-Konkurrenten",
+    "Vogelperspektiv- und Werkzeugkopf-Kameras, Abstandslaser und XY-Encoder für Ausrichtung und Autofokus",
+    "Das optionale Förderband nimmt Material bis 3 m Länge auf, und der Erhöhungsfuß bewältigt höhere Objekte"
+  ],
+  "cons": [
+    "Neue Maschine: Die Auslieferung verschob sich von Oktober auf November 2026, und es gibt noch keine Langzeiterfahrungen",
+    "Zum Start nur Bambu Suite; LightBurn-Unterstützung ist ohne Termin versprochen",
+    "Laserklasse 1 geht verloren, sobald Erhöhungsfuß oder Förderband montiert sind, und Luftreiniger, Feuerlöscher und Encoder kosten extra"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Acryl",
+      "Leder",
+      "Papier & Stoff",
+      "Glas & Stein",
+      "Beschichtetes Metall"
+    ],
+    "cut": [
+      "Sperrholz bis 18 mm (Angabe von Bambu Lab)",
+      "Acryl bis 20 mm (Angabe von Bambu Lab)",
+      "Leder",
+      "Papier & Karton",
+      "Stoff"
+    ],
+    "cannot": [
+      "Markieren von blankem Metall",
+      "PVC und Vinyl (Chlordämpfe)",
+      "Betrieb ohne Abluft oder Luftreiniger"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ist der Bambu Lab R1 erhältlich, und was kostet er?",
+      "answer": "Die Vorbestellungen begannen am 22. September 2026 mit 2.499 $ in den USA und 2.499 € in Europa, und die Auslieferung verschob sich von Oktober auf November 2026. Am 13. Dezember 2026 listete der EU-Shop von Bambu Lab den R1 als lieferbar für 2.499 €, mit Bundles für 3.329 € und 3.559 € und ohne Hinweis auf Vorbestellung."
+    },
+    {
+      "question": "Was kann der R1 schneiden?",
+      "answer": "Bambu Lab nennt bis zu 18 mm Sperrholz und 20 mm Acryl sowie Leder, Papier und Stoff. Er graviert außerdem Glas, Stein und beschichtetes Metall. Das sind Herstellerangaben; Schneidgeschwindigkeiten und Materialstärken haben wir noch nicht gemessen."
+    },
+    {
+      "question": "R1 oder xTool P2S?",
+      "answer": "Beides sind geschlossene 55-W-CO₂-Maschinen mit einem Arbeitstisch von etwa 600 × 300 mm und Kamera-Positionierung. Der P2S ist länger im Verkauf und unterstützt LightBurn; der R1 kostet zum Start weniger und fügt sich in die Software von Bambu Lab und MakerWorld ein. Der P2S hat die längere Bilanz."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Bambu-Lab-Shop, 13. Dez. 2026: 2.499 € für den R1 allein im EU-Shop, lieferbar ohne Hinweis auf Vorbestellung; EU-Bundles für 3.329 € und 3.559 €, ebenfalls lieferbar. US-Preise wie zum Start gemeldet, im Dezember nicht erneut geprüft: 2.499 $ für den R1 allein, Bundles für 3.289 $ und 3.499 $."
+  },
+  "images": [
+    {
+      "alt": "Bambu Lab R1 CO₂-Laserschneider: Bambu Lab"
+    },
+    {
+      "alt": "Bambu Lab R1 auf einer Werkbank neben Material und fertigen Projekten: Bambu Lab"
+    },
+    {
+      "alt": "Bambu Lab R1 mit geöffnetem Deckel, das Kamerabild über dem Arbeitstisch zeigend: Bambu Lab"
+    },
+    {
+      "alt": "Bambu Lab R1 in einer Heimwerkstatt: Bambu Lab"
+    },
+    {
+      "alt": "Geschichtetes Acrylstück, das Bambu Lab zum Start des R1 zeigte: Bambu Lab"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Auf dem Papier bringt der R1 einen geschlossenen CO₂-Laser in voller Größe zu einem aggressiven Startpreis in das Ökosystem von Bambu Lab: ein Arbeitstisch von 600 × 300 mm, 1.000 mm/s, Kameras, Abstandsmessung und Encoder für automatische Ausrichtung und Fokus sowie ein Förderband für lange Teile. Maker, die bereits Bambu-Lab-Drucker und MakerWorld nutzen, bekommen ein Konto und eine Software für beides.",
+    "limitations": "Die Maschine ist neu: Die Auslieferung verschob sich zum Start einmal, und Langzeiterfahrungen fehlen. Die Software beschränkt sich auf Bambu Suite, bis die LightBurn-Unterstützung kommt, und das Gehäuse verliert mit Erhöhungsfuß oder Förderband seine Einstufung als Laserklasse 1. Belüftung, Brandschutz und der Präzisions-Encoder kosten extra, das echte Budget liegt also über 2.499 $."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Ausrichtung per Kamera und Sensoren",
+      "body": "Eine Vogelperspektiv-Kamera, Werkzeugkopf-Kameras, ein Abstandslaser für den Fokus und XY-Encoder platzieren Designs und stellen den Fokus automatisch ein."
+    },
+    {
+      "title": "Material bis 3 m Länge",
+      "body": "Mit dem optionalen Erhöhungsfuß und Förderband führt der R1 Material bis 3.000 mm Länge durch den Arbeitstisch von 600 × 300 mm."
+    },
+    {
+      "title": "Bambu-Lab-Ökosystem",
+      "body": "Der R1 nutzt dasselbe Bambu-Lab-Konto, dieselbe Bambu-Suite-Software und dieselbe MakerWorld-Projektbibliothek wie die 3D-Drucker der Marke."
+    }
+  ]
+}

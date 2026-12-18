@@ -1,0 +1,99 @@
+{
+  "tagline": "40-W-Diodenlaser im Großformat von Longer: größerer Arbeitstisch als der Ray5 für Projekte in Schildgröße",
+  "tldr": "Der Longer Laser B1 40W ist die 40-W-Variante der Longer-Laser-B1-Reihe. Der Großformat-Diodenlaser B1 20W von Longer: Dieses Profil betrifft nur die 20-W-Variante; Longer verkauft die B1-Maschinen mit 30 W und 40 W separat. Prüfen Sie die optische Leistung im Angebot: Gehen Sie nicht von addierten Watt-Angaben der Werbung aus.",
+  "mainObjective": "Höchste Schnittgeschwindigkeit und -tiefe der Serie: Das Gravieren bleibt bei abgestimmten Geschwindigkeiten stark",
+  "primaryUse": "40-W-Modul · Longer Laser B1",
+  "beginnerNotes": "Der B1 40W ist eine Schneidmaschine: Lindenholz bis 10 mm und dunkles Acryl bis 5 mm, auf einem Arbeitstisch, den Sie später erweitern können. Sein breiter Spot macht kleine Schrift und Porträts weicher: Für Detailarbeit ist ein 20W sinnvoller. Der Rahmen ist offen: Laserschutzbrille von Anfang an sowie eine Abluft mit Rohr oder das Clean Air Pack, denn lange Schnitte erzeugen viel Rauch. Vergleichen Sie das Basic-Set mit dem Pro-Max-Set: Der Unterschied beträgt etwa 400 $.",
+  "proTips": "Behandeln Sie Gravieren und Schneiden als getrennte Profile. Erhöhen Sie die Schnittgeschwindigkeit erst nach Testquadraten an Ihrem Material. Vergleichen Sie mit CO₂ erst, wenn transparentes Acryl oder ganztägige Produktion ins Spiel kommt.",
+  "bestFor": [
+    "Maximale Schnitte der Serie",
+    "Hobby mit Fokus auf Tempo",
+    "Dickes Weichholz",
+    "Wochen mit viel Schneiden"
+  ],
+  "pros": [
+    "Schneidet Quadrate aus 3 mm Lindenholz in unseren Benchmarks in ~6–10 min, der schnellste B1",
+    "Füllt mit ~80–180 mm/s für schnelle Serien auf dem großen Arbeitstisch",
+    "Die Bundles enthalten ein Clean Air Pack (1.209,99 $) für den Einsatz in Innenräumen"
+  ],
+  "cons": [
+    "Breiterer Spot von 0,1 × 0,15 mm: kleine Schrift und Porträts sind weicher",
+    "Mehr Rauch bei langen Schnittläufen: Planen Sie eine Abluft mit Rohr oder das Clean Air Pack ein",
+    "Basic-Set für 699,99 $ und 1.099,99 $ für das Pro-Max-Set"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz (bis 10 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "CO₂-Acrylproduktion",
+      "Geschlossene Sicherheit ohne Zusatzabdeckung"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was schneidet der B1 40W?",
+      "answer": "Das Datenblatt von Longer nennt 25 mm Lindenholz in einem Durchgang und höchstens 50 mm Acryl. In unseren Benchmarks dauert ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 6–10 min bei 5–14 mm/s, und Lindenholz bis etwa 10 mm ist in mehreren Durchgängen mit Air Assist realistisch. Transparentes Acryl bleibt außer Reichweite."
+    },
+    {
+      "question": "Verliert der 40W an Gravurdetails?",
+      "answer": "Ein wenig. Longer gibt für den 40W einen Spot von 0,1 × 0,15 mm an, gegenüber 0,08 × 0,1 mm bei 20W und 30W, daher wirken kleine Schrift und Porträts etwas weicher. Die Füllungen sind dafür deutlich schneller, in unseren Tests etwa 80–180 mm/s."
+    },
+    {
+      "question": "B1 40W oder B1 30W?",
+      "answer": "Im Shop von Longer kosteten die Basic-Sets im Oktober 2026 699,99 $ (40W) und 569,99 $ (30W), ein Abstand von 130 $. Nehmen Sie den 40W, wenn Sie jede Woche Material ab 6 mm schneiden; nehmen Sie den 30W, wenn Gravurdetails ebenso wichtig sind wie das Schneiden."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Optisches 40-W-Modul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "Longer Laser B1 40W Lasergravierer: Longer"
+    },
+    {
+      "alt": "Longer Laser B1 40W Lasergravierer: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Longer Laser B1 40W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als die schwächeren Varianten derselben Serie.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Sehr feine Fotoarbeiten können auf einer Variante mit Gravur-Schwerpunkt besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen bei Ihnen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Stärkster Schnitt der B1-Serie",
+      "body": "Longer gibt ihn für 25 mm Lindenholz in einem Durchgang an; unser Benchmark zeigt Quadrate von 3 mm in etwa 6–10 min."
+    },
+    {
+      "title": "Schnelle Füllungen im Großformat",
+      "body": "Etwa 80–180 mm/s in unseren Tests, nützlich auf dem Arbeitstisch von 450 × 440 mm."
+    },
+    {
+      "title": "Option Clean Air Pack",
+      "body": "Longer verkauft ein 40-W-Bundle mit Luftreiniger (1.209,99 $ im Oktober 2026) für Räume ohne Abluft."
+    }
+  ]
+}

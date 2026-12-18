@@ -1,0 +1,72 @@
+{
+  "tagline": "Die Extremklasse der Dioden bei Atomstack: gebündelter Strahl aus mehreren Kernen",
+  "tldr": "Der AtomStack X30 Pro richtet sich an Käufer, die in einem offenen Rahmen maximale Schneidleistung der Diodenklasse wollen. Die Werbung nutzt sehr hohe Wattangaben: Prüfen Sie die echte optische Ausgangsleistung und vergleichen Sie mit dem Longer B1 40W und ähnlichen Modellen, bevor Sie Geld ausgeben.",
+  "mainObjective": "Offener Atomstack mit maximaler Leistung für schneidintensive Werkstätten",
+  "primaryUse": "Leistungsstarker Atomstack für anspruchsvolles Schneiden und schnelles Gravieren.",
+  "beginnerNotes": "Dieses Profil behandelt den AtomStack X30 Pro. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Restmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Leistungssuchende",
+    "Dickes Holz schneiden",
+    "Hobby-Anwender mit Produktionsanspruch"
+  ],
+  "pros": [
+    "Größte Schneidreserve der Baureihe: in den Benchmarks etwa 8 mm Lindenholz-Material",
+    "33 W (verkauft als „160W“): der schneidstärkste Kopf der AtomStack-X30-Pro-Reihe",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Dickes Lindenholz (prüfen)",
+      "Acryl"
+    ],
+    "cannot": [
+      "Klarheit eines CO₂-Lasers",
+      "Tiefe eines Faserlasers in Metall",
+      "Käufer mit knappem Budget"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Nicht mehr neu erhältlich (Okt. 2026); zuletzt bekannter Preis"
+  },
+  "images": [
+    {
+      "alt": "AtomStack X30 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack X30 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack X30 Pro Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack X30 Pro Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der AtomStack X30 Pro 33W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als schwächere Varianten derselben Baureihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Sehr feine Fotoarbeiten können mit einer auf Gravur ausgelegten Variante besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen in Ihrer Verantwortung."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "tagline": "LaserPecker im Taschenformat: extrem tragbare 0,5 W für Stempel und winzige Geschenke",
+  "tldr": "Der LaserPecker LP1 Pro ist ein Gravierer im Taschenformat mit 0,5 W (405 nm) für maximale Mobilität. Ältere Serie im Vergleich zu LP4/LP5: auf dem Gebrauchtmarkt nur noch für Mikroprojekte relevant.",
+  "mainObjective": "Gravieren im Taschenformat für Stempel, Anhänger und Vorführungen unterwegs",
+  "primaryUse": "Mikrogravur im Taschenformat zum Personalisieren unterwegs.",
+  "beginnerNotes": "Dieses Profil behandelt den LaserPecker LP1 Pro. Lesen Sie vor dem Kauf das „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Der LP4 ist der bessere moderne tragbare Laser, wenn Sie neu bei LaserPecker kaufen.",
+  "bestFor": [
+    "Maximale Mobilität",
+    "Mikrogeschenke",
+    "Stempel",
+    "Vorführungen unterwegs"
+  ],
+  "pros": [
+    "0,5 W (405 nm) beim LaserPecker LP1 Pro: langsame Oberflächengravur (1–20 mm/s) auf Holz, Leder und Papier",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow vor der Produktion an Abfallmaterial"
+  ],
+  "cons": [
+    "Transparentes Gussacryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht für Diodenleistung allein",
+    "Prüfen Sie vor dem Kauf die optische Wattzahl im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier",
+      "Kunststoff"
+    ],
+    "cut": [
+      "Papier"
+    ],
+    "cannot": [
+      "Jede Art von Produktion",
+      "Dicke Schnitte",
+      "Metall ohne neuere LP-Modelle"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Schneiden",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller LaserPecker-US-Shop, Okt. 2026: 299 $ bis 319 $ je nach Bundle; derzeit ausverkauft"
+  },
+  "images": [
+    {
+      "alt": "LaserPecker LP1 Pro Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker LP1 Pro Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker LP1 Pro Lasergravierer: LaserPecker"
+    },
+    {
+      "alt": "LaserPecker LP1 Pro Lasergravierer: LaserPecker"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der LaserPecker LP1 Pro (0,5 W) eignet sich für Maker, die unterwegs per Smartphone-App kleine Geschenke, Stempel und Anhänger personalisieren.",
+    "limitations": "Er schneidet nicht: 0,5 W reichen nur für Oberflächenmarkierungen, und das langsam. Nicht für Acryl, blankes Metall ohne Spray oder die Produktion."
+  }
+}

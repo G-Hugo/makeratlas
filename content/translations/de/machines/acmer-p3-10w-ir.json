@@ -1,0 +1,128 @@
+{
+  "tagline": "Geschlossener P3 mit Dual-Laser-Kopf: 10-W-Diode für Holz, 2-W-Infrarot für blankes Metall",
+  "tldr": "Der P3 2IN1 ist die Version des geschlossenen Acmer P3 mit Dual-Laser-Kopf: eine blaue 10-W-Diode für Holz, Leder und Schiefer und eine 2-W-Infrarotquelle (1064 nm) für blankes Metall und dunkle Kunststoffe, umgeschaltet per Tastendruck. Er behält das Gehäuse der Laserklasse 1, das CoreXY-Portal mit 800 mm/s, die Kamera über den gesamten Arbeitstisch und die Arbeitsfläche von 400 × 390 mm. Das Basic Pack kostete im Oktober 2026 999 $; ein reiner Infrarot-P3 ohne Luftpumpe kostete 799 $. Er ist in erster Linie ein Gravierer: Acmer gibt 10 mm Sperrholz als maximalen Schnitt an.",
+  "mainObjective": "Gravieren von Holz und blankem Metall in derselben geschlossenen Maschine ohne Faserlaser",
+  "primaryUse": "Dual-Laser-Modul (10-W-Diode + 2-W-IR) im geschlossenen Acmer P3, zum Personalisieren von Holz und blankem Metall",
+  "beginnerNotes": "Dieses Profil ist die Dual-Laser-Variante des Acmer P3. Wählen Sie sie, wenn das Gravieren von Metall (Anhänger, Trinkbecher, Werkzeuge, Schmuck) ebenso wichtig ist wie Holz; vergleichen Sie über die Schaltflächen oben die anderen P3-Varianten, wenn das Schneiden Ihre Priorität ist. Nutzen Sie die Diode für Holz, Leder und Schiefer und die Infrarotquelle für blankes Metall und dunkle Kunststoffe: Es läuft immer nur eine Quelle.",
+  "proTips": "Auf Edelstahl ergeben mehrere schnelle Infrarot-Durchgänge eine sauberere, dunklere Markierung als ein langsamer Durchgang. Reinigen Sie das Teil vorher mit Alkohol: Fingerabdrücke zeichnen sich in IR-Markierungen ab. Lassen Sie Air Assist bei Holz mit der Diode eingeschaltet und fokussieren Sie bei der Infrarotquelle sorgfältig, deren kleiner Spot Höhenfehler weniger verzeiht.",
+  "bestFor": [
+    "Metallanhänger & Schmuck",
+    "Gemischte Geschenke aus Holz und Metall",
+    "Personalisierungs-Werkstätten",
+    "Detailreiche Gravur"
+  ],
+  "pros": [
+    "Ein Kopf graviert Holz mit der Diode und blankes Metall mit dem 2-W-Infrarot, umgeschaltet per Tastendruck",
+    "Infrarot-Spot von 0,02 × 0,02 mm laut Acmer für sehr feine Markierungen auf Anhängern, Schmuck und Werkzeugen",
+    "Gleiches geschlossenes Gehäuse, gleiche Kamera und gleicher Arbeitstisch von 400 × 390 mm wie bei den Schneid-Varianten"
+  ],
+  "cons": [
+    "Das Schneiden ist begrenzt: 10 mm Sperrholz ist das Maximum von Acmer, und 3 mm Lindenholz sind langsam",
+    "234 $ mehr als das 24-W-Basic-Pack für Käufer, die kein Metall brauchen",
+    "Infrarot-Markierungen auf Metall bleiben an der Oberfläche, weit langsamer als bei einem Faser-Galvo"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz (Diode)",
+      "Leder & Schiefer (Diode)",
+      "Edelstahl, Aluminium, Messing & Silber (IR)",
+      "Dunkle Kunststoffe wie ABS und PC (IR)",
+      "Undurchsichtiges Acryl",
+      "Beschichtetes oder lackiertes Metall"
+    ],
+    "cut": [
+      "Sperrholz bis 10 mm, mehrere Durchgänge (Angabe von Acmer)",
+      "Schwarzes Acryl bis 8 mm",
+      "MDF bis ~3 mm",
+      "Papier, Filz & dünnes Leder"
+    ],
+    "cannot": [
+      "Dickes oder schnelles Schneiden",
+      "Transparentes Acryl",
+      "Tiefe Metallgravur oder Schneiden von Metall",
+      "Markiergeschwindigkeit eines Faser-Galvos"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann der Infrarotlaser des P3 gravieren?",
+      "answer": "Acmer nennt Gold, Silber, Kupfer, Aluminium, Eisen und Edelstahl, dazu dunkle Kunststoffe wie ABS und PC, undurchsichtiges Acryl, Leder und Stein. Die Markierungen sind Oberflächenmarkierungen: gut für Logos, Seriennummern und Text, nicht für tiefe Gravuren."
+    },
+    {
+      "question": "2IN1 oder reiner Infrarot-P3?",
+      "answer": "Der reine Infrarot-P3 kostete im Oktober 2026 im Shop von Acmer 799 $ ohne Luftpumpe, gegenüber 999 $ für das 2IN1 Basic Pack. Die reine Infrarot-Version kann Holz nicht gut schneiden oder gravieren, daher ist der 2IN1 sinnvoller, außer Sie markieren nur Metalle und Kunststoffe."
+    },
+    {
+      "question": "Kann der P3 2IN1 Holz schneiden?",
+      "answer": "Leicht. Acmer nennt 10 mm Sperrholz, 8 mm schwarzes Acryl und 3 mm MDF als Maximalstärken bei mehreren Durchgängen. Für regelmäßiges Schneiden spart ein stärkeres Diodenmodul im selben Gehäuse oder die auf das Schneiden ausgelegten P3-Varianten viel Zeit."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Lasermodule im selben P3-Gehäuse",
+    "description": "Der Acmer P3 wird mit einem 24-W-Diodenmodul, einem 48-W-Modul, das auch mit 24 W läuft, oder einem Dual-Laser-Kopf verkauft, der eine 10-W-Diode und eine 2-W-Infrarotquelle (1064 nm) vereint. Ein 2-W-Infrarotmodul wird auch einzeln verkauft. Die Module lassen sich im selben Gehäuse tauschen; nur der Dual-Laser-Kopf trägt zwei Quellen gleichzeitig.",
+    "options": [
+      {
+        "label": "24-W-Diode"
+      },
+      {
+        "label": "48-W-Diode (auf 24 W umschaltbar)"
+      },
+      {
+        "label": "10-W-Diode + 2-W-IR"
+      },
+      {
+        "label": "2-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~7–12 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Acmer-Shop, Okt. 2026: 999 $ Basic Pack, 1.171 $ Rotary Pack, 1.500 $ Rotary & Conveyor Pack, 2.189 $ All In One Pack (Listenpreise 1.999 $ bis 3.626 $); reiner Infrarot-P3 ohne Luftpumpe 799 $"
+  },
+  "images": [
+    {
+      "alt": "Geschlossener Acmer P3 mit Dual-Laser, 10-W-Diode und 2-W-Infrarot, Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P3 2IN1 im Überblick: Dual-Laser-Kopf, Kamera und CoreXY-Aufbau: Acmer"
+    },
+    {
+      "alt": "Detail der Gravur mit dem Dual-Laser-Kopf des Acmer P3: Acmer"
+    },
+    {
+      "alt": "Mit den Dioden- und Infrarotlasern des Acmer P3 gravierte Materialien: Acmer"
+    },
+    {
+      "alt": "Lieferumfang des Acmer P3 2IN1: Maschine, Air Assist, Dual-Laser-Modul und Zubehör: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Dual-Laser-P3 ist die seltene Portalmaschine, die Holz und blankes Metall mit einem Kopf graviert, in einem Gehäuse der Laserklasse 1 mit Kamera über den gesamten Arbeitstisch. Für ein Personalisierungsgeschäft, das Holzboxen, Lederpatches und Edelstahlanhänger oder Trinkbecher mischt, erspart er den Kauf eines separaten Faser-Galvos, und der große Arbeitstisch erlaubt es, eine ganze Serie von Metallanhängern auf einmal anzuordnen.",
+    "limitations": "Die 10-W-Diode ist der schwächste Schneidlaser der P3-Reihe, daher sind Schnitte in Sperrholz und Acryl langsam und begrenzt. Die 2-W-Infrarotquelle markiert Metalloberflächen, graviert oder schneidet sie aber nicht tief, und ein Faser-Galvo markiert viel schneller. Besitzer erwähnen eine einfache Software und einen schwachen Serienventilator; besonders Kunststoffdämpfe müssen über eine Leitung nach draußen geführt werden."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Diode und Infrarot in einem Kopf",
+      "body": "Eine 10-W-Diode und eine 2-W-Infrarotquelle (1064 nm) teilen sich denselben Kopf und werden per Tastendruck umgeschaltet, sodass Aufträge für Holz und blankes Metall auf derselben Maschine laufen."
+    },
+    {
+      "title": "Infrarot-Spot von 0,02 mm",
+      "body": "Acmer nennt für die Infrarotquelle einen Spot von 0,02 × 0,02 mm, fein genug für kleine Schrift auf Anhängern, Ringen und Werkzeugen."
+    },
+    {
+      "title": "Großer Arbeitstisch für Metallserien",
+      "body": "Die Arbeitsfläche von 400 × 390 mm und die Kamera über den gesamten Arbeitstisch erlauben es, Dutzende Metallanhänger oder Karten in einem Auftrag anzuordnen."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "tagline": "Geschlossener Atezr-Diodenlaser mit Air Assist: Sicherheit im mittleren Budget",
+  "tldr": "Der Atezr P2 konkurriert im Segment der geschlossenen Diodenlaser mit dem Acmer P3 und dem xTool S1. Ordentliches Gravieren, mäßiges Schneiden. Weniger Community-Dokumentation als bei xTool: Prüfen Sie den Support in Ihrer Region.",
+  "mainObjective": "Geschlossener Diodenlaser im mittleren Budget für sichereres Gravieren zu Hause",
+  "primaryUse": "Geschlossener 20-W-Diodenlaser für wohnungstaugliches Gravieren und leichtes Schneiden.",
+  "beginnerNotes": "Dieses Profil behandelt den Atezr P2. Lesen Sie vor dem Kauf den Kurz-gesagt-Abschnitt und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Fahren Sie zuerst Tests an Reststücken. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Geschlossen mit kleinem Budget",
+    "Homeoffice",
+    "Air Assist inklusive",
+    "Geschenkgravur"
+  ],
+  "pros": [
+    "Alltägliche Mischung aus Gravieren und leichtem Schneiden: typisch 5 mm Lindenholz in mehreren Durchgängen",
+    "Das integrierte Gehäuse hilft, den Strahl und den alltäglichen Rauch einzudämmen, im Vergleich zu Dioden mit offenem Rahmen",
+    "Software im Profil: Testen Sie Ihren Workflow an Reststücken, bevor Sie in Produktion gehen"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dicke Produktionsschnitte sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Leistung in der Auflistung, bevor Sie kaufen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Lindenholz 3–5 mm",
+      "Schwarzes Acryl (dünn)",
+      "Papier"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Produktion mit CO₂",
+      "Blankes Metall"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–12 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–8 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Atezr P2 Lasergravierer: Atezr"
+    },
+    {
+      "alt": "Atezr P2 Lasergravierer: Atezr"
+    },
+    {
+      "alt": "Atezr P2 Lasergravierer: Atezr"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Atezr P2 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder bei schwerer Produktion in dickem Material."
+  }
+}

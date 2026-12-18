@@ -1,0 +1,112 @@
+{
+  "tagline": "40-W-WaveSync-Diodenmodul: schnellere Galvo-Schnitte auf dem T1-Chassis",
+  "tldr": "Der 40-W-Diodenkopf ist das auf Schneiden ausgelegte Modul der Falcon-T1-Galvo-Plattform von Creality. Dasselbe Gehäuse der Laserklasse 1 wie beim Einsteiger-Diodenmodul, aber mit mehr Tiefe in Holz und schnelleren Flächenfüllungen für Werkstätten, denen die Einstiegsleistung nicht mehr genügt.",
+  "mainObjective": "Schnelleres Gravieren organischer Materialien und leichtes Schneiden mit dem modularen T1-Galvo",
+  "primaryUse": "Hochleistungs-Diodenmodul zum Schneiden und Gravieren im Galvo-Gehäuse auf dem Falcon-T1-Chassis.",
+  "beginnerNotes": "Dieses Profil beschreibt die 40-W-Variante des Creality Falcon T1 Diode. Lesen Sie oben „Kurz gesagt“ und die Benchmarks, und vergleichen Sie vor dem Kauf über die Schaltflächen weitere Module.",
+  "proTips": "Kalkulieren Sie die gesamte Modul-Roadmap, bevor Sie sich festlegen: 40 W plus ein späterer Faserlaser können mehr kosten als ein einzelnes F2-Ultra-Bundle.",
+  "bestFor": [
+    "Maximale Schnittleistung",
+    "Geschwindigkeitsorientiertes Hobby",
+    "Dicke Weichhölzer",
+    "Wochen mit viel Schneiden"
+  ],
+  "pros": [
+    "Höchste Schneidleistung des T1: 12 mm Lindenholz und 10 mm opakes Acryl (Creality-Angabe)",
+    "Schnelle Galvo-Flächenfüllungen: etwa 2–4 min für ein Logo von 10 × 10 cm auf Sperrholz in unserem Benchmark",
+    "Dasselbe Gehäuse der Laserklasse 1, dieselben Sensoren und dieselbe Software wie bei den anderen T1-Modulen"
+  ],
+  "cons": [
+    "500 $ mehr als das Einsteiger-T1-Bundle im Creality-Shop (Oktober 2026)",
+    "Dicke Schnitte erzeugen viel Rauch: Planen Sie eine Abluft oder einen Luftreiniger ein",
+    "Transparentes Acryl lässt sich mit einer Diode nicht schneiden"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Dunkles Acryl",
+      "Stein (hell)",
+      "Beschichtete Metalle (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz (bis ~8 mm laut Hersteller)",
+      "Papier",
+      "Dünnes Leder"
+    ],
+    "cannot": [
+      "Serienfertigung auf blankem Edelstahl",
+      "Großformatige CO₂-Beschilderung",
+      "Alle Module gleichzeitig installiert"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der Falcon T1 40W schneiden?",
+      "answer": "Creality gibt für die 40-W-Diode 12 mm Lindenholz und 10 mm opakes Acryl an (berichtet von Igor's Lab und Händlern); die Ergebnisse hängen von Holzqualität, Fokus und Zahl der Durchgänge ab. Unsere Materialliste bleibt bei etwa 8 mm für saubere Schnitte."
+    },
+    {
+      "question": "T1-40W-Bundle oder das 20W-Bundle und das 40W-Modul später?",
+      "answer": "Das 40-W-Bundle kostete im Creality-Shop im Oktober 2026 2.999 $ gegenüber 2.499 $ für das 20-W-Bundle. Das 40-W-Modul allein kostet 1.399 $; wenn Sie also schon wissen, dass Sie schneiden werden, sparen Sie mit dem sofortigen Kauf der 40-W-Variante etwa 900 $."
+    },
+    {
+      "question": "Eignet sich die 40W-Diode auch zum Gravieren?",
+      "answer": "Für die Geschwindigkeit ja: In unserem Benchmark füllte sie ein Logo von 10 × 10 cm auf Sperrholz in etwa 2–4 min. Für feinste Foto-Details auf Holz testen Sie zuerst niedrigere Leistungseinstellungen; für blankes Metall ist das Fasermodul das richtige Werkzeug, nicht die Diode."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Wechselbare WaveSync-Galvo-Module",
+    "description": "Ein geschlossenes T1-Chassis nimmt Creality-Module als Diode (20 W/40 W), Faser (20 W), MOPA (60 W) und UV (5 W) auf: Es wird immer nur ein Kopf installiert.",
+    "options": [
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "40-W-Diode"
+      },
+      {
+        "label": "20-W-Faser"
+      },
+      {
+        "label": "60-W-MOPA"
+      },
+      {
+        "label": "5-W-UV"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Birkensperrholz",
+        "time": "~2–4 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Creality-Shop, Okt. 2026: 2.999 $, komplette Maschine"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon T1 40-W-Diodenmodul"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 40-W-Diodenmodul bringt auf demselben T1-Chassis Galvo-Geschwindigkeit mit Schwerpunkt Schneiden: dickeres Lindenholz und schnellere Flächenfüllungen als beim Einsteiger-Diodenkopf, bei gleichem Workflow im Gehäuse der Laserklasse 1.",
+    "limitations": "Trotzdem kein CO₂-Laser für die Serienfertigung in gegossenem Acryl. Die Modulkosten kommen zum Chassis hinzu. Vergleichen Sie Bundles mit fest verbautem Galvo, wenn Sie von Anfang an nur eine 40-W-Diode brauchen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Das Schneidmodul des T1",
+      "body": "Creality gibt für die 40-W-Diode 12 mm Lindenholz und 10 mm opakes Acryl an, das Meiste aller T1-Köpfe."
+    },
+    {
+      "title": "Galvo-Füllgeschwindigkeit",
+      "body": "In unserem Benchmark dauerte ein Logo von 10 × 10 cm auf Sperrholz etwa 2–4 min, mehrfach schneller als bei einer Portal-Diode."
+    }
+  ]
+}

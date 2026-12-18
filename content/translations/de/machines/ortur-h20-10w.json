@@ -1,0 +1,118 @@
+{
+  "tagline": "Einsteiger-Chassis H20 mit integriertem Design und Workflow über die Ortur-App",
+  "tldr": "Der Ortur H20 10W ist die Basisstufe des Diodenlasers auf dem H20-Rahmen: schnellere Verfahrwege als der LM3, mit stärker geschlossener Integration. Gut zum Gravieren und für leichte Schnitte; steigen Sie für dickeres Holz auf 20 W oder 40 W um.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und kleines Gewerbe, mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · Ortur H20",
+  "beginnerNotes": "Dieses Profil ist die Variante mit 10 W des Ortur H20. Lesen Sie oben „Kurz gesagt“ und die Benchmarks und vergleichen Sie vor dem Kauf über die Schaltflächen die anderen Module.",
+  "proTips": "Fahren Sie zuerst Materialtestraster mit Gravurgeschwindigkeiten. Ergänzen Sie Air Assist für leichte Schnitte in Lindenholz. Wenn Schneidaufträge mehr als etwa 30 % Ihrer Woche ausmachen, vergleichen Sie die Profile der Module mit 20 W oder 40 W, bevor Sie aufrüsten.",
+  "bestFor": [
+    "Auf Gravur ausgerichtete Werkstätten",
+    "Geschenke aus Leder & Holz",
+    "Die Reihe kennenlernen",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Gehäuse der Laserklasse 1 mit Deckelverriegelung, Abluftventilator und Not-Aus",
+    "Motorisierte Hubplattform nimmt Objekte bis 98 mm Höhe auf",
+    "Feiner Spot von etwa 0,08 × 0,09 mm für detailreiche Gravuren"
+  ],
+  "cons": [
+    "Langsames Schneiden: ~14–24 min für ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in unseren Benchmarks",
+    "Manueller Fokus bei diesem Modul; Ortur fokussiert nur beim obersten Modul automatisch",
+    "Hoher Preis für die Laserleistung: Der größte Teil der Kosten entfällt auf das Gehäuse"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Dunkles Acryl",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Lindenholz (bis 5 mm)",
+      "Papier",
+      "Dünnes Leder"
+    ],
+    "cannot": [
+      "Produktion in dickem Hartholz",
+      "Transparentes Acryl",
+      "Vollwertige Metallwerkstatt"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Warum über 1.100 $ für eine geschlossene Maschine mit 10 W zahlen?",
+      "answer": "Sie zahlen für das Gehäuse, nicht für die Schneidleistung: Ortur führt ein Gehäuse der Laserklasse 1 mit lichtblockierender Sichtabdeckung, Abluftventilator, Deckel-Sicherheitsverriegelung, Not-Aus und einer motorisierten Hubplattform für Objekte bis 98 mm Höhe auf. Der Ortur-Shop führte die 10 W im Oktober 2026 mit 1.109 $ auf, aber nicht lieferbar."
+    },
+    {
+      "question": "Was kann der H20 10W schneiden?",
+      "answer": "In unseren Benchmarks braucht ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 14–24 min bei 2–3 mm/s. Lindenholz bis etwa 5 mm und dünnes Leder sind in mehreren Durchgängen möglich. Ortur beschreibt dieses Modul als geeignet für leichtes Schneiden, ohne Angaben zur Dicke."
+    },
+    {
+      "question": "Mit den 10 W starten und das Modul später aufrüsten?",
+      "answer": "Der H20 nimmt austauschbare Module auf, es ist also möglich. Vergleichen Sie vorher: Im Oktober 2026 führte Ortur die Version mit 20 W für 1.379 $ mit kostenloser Luftpumpe auf und die mit 40 W für 1.909 $. Wenn Sie wöchentlich schneiden wollen, ist der Aufpreis für das Bundle möglicherweise günstiger als ein zweites Modul später."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Dioden- & IR-Module",
+    "description": "Der H20 wird als Chassis mit austauschbaren Diodenmodulen mit 10 W, 20 W oder 40 W und optionalen 2-W-IR-Köpfen zum Metallmarkieren geliefert: Prüfen Sie, welches Modul im Karton liegt.",
+    "options": [
+      {
+        "label": "10-W-Diodenlaser"
+      },
+      {
+        "label": "20-W-Diodenlaser"
+      },
+      {
+        "label": "40-W-Diodenlaser"
+      },
+      {
+        "label": "2-W-IR (optional)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~28–43 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~14–24 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Ortur H20 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur H20 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur H20 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur H20 10W Lasergravierer: Ortur"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 10-W-Diodenmodul des Ortur H20 ist richtig, wenn Sie überwiegend Holz, Leder und Schiefer gravieren und nicht für Schneidleistung zahlen wollen, die Sie nicht wöchentlich nutzen. Dasselbe Chassis, später ein Weg zum Aufrüsten.",
+    "limitations": "Verzichten Sie auf dieses Modul, wenn Sie täglich Material ab 5 mm schneiden: Öffnen Sie das Profil mit 20 W oder 40 W. Gegossenes Acryl und blankes Metall ohne Spray bleiben mit Diodenlasern frustrierend."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Gehäuse der Laserklasse 1",
+      "body": "Deckel-Sicherheitsverriegelung, Not-Aus, Abluftventilator und eine lichtblockierende Sichtabdeckung: in einem gemeinsam genutzten Raum verwendbar."
+    },
+    {
+      "title": "Motorisierte Hubplattform",
+      "body": "Der Tisch senkt sich für Objekte bis 98 mm Höhe, praktisch für Boxen und dicke Rohlinge."
+    },
+    {
+      "title": "Infrarot-Kombination erhältlich",
+      "body": "Ortur verkauft eine Version mit 10 W + 2 W IR (1.748 $ im Oktober 2026) zum Markieren von Metall und Kunststoffen."
+    }
+  ]
+}

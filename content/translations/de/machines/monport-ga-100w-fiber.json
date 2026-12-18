@@ -1,0 +1,64 @@
+{
+  "tagline": "Monport GA 100W MOPA: tiefe Metallgravur und Farbeffekte",
+  "tldr": "Der Monport GA 100W MOPA richtet sich an ernsthafte Metallgravurbetriebe, die tiefe Markierungen und Farbe auf Edelstahl brauchen. Industrielle Preisklasse und Stellfläche: kein Desktop-Galvo der B4-Klasse.",
+  "mainObjective": "Leistungsstarker MOPA-Faserlaser für tiefe Gravur und farbige Metallarbeiten",
+  "primaryUse": "MOPA-Faserlaser für die Fertigung: tiefe und farbige Metallgravur.",
+  "beginnerNotes": "Dies ist eine Produktionsmaschine für Metall: tiefe Gravur, Relief und Farben auf Edelstahl dank der MOPA-Quelle. Sie geht weit über den Bedarf von Hobby oder gelegentlichem Markieren hinaus: Ein Faserlaser mit 20 W oder 30 W erledigt Namen und Logos für einen Bruchteil des Preises. 100 W tragen Metall schnell ab, beginnen Sie daher bei jedem neuen Material mit niedriger Leistung an Reststücken und tragen Sie eine Schutzbrille für 1064 nm. Planen Sie eine Rauch- und Staubabsaugung ein: Tiefe Gravur setzt Metallpartikel frei.",
+  "proTips": "Testen Sie zuerst an Reststücken. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Tiefe Metallgravur",
+    "MOPA-Farbe",
+    "Markieren in der Fertigung",
+    "Industrie-Hobbyisten"
+  ],
+  "pros": [
+    "Der Faserlaser markiert Metall: er schneidet weder Holz noch Acryl",
+    "Im Profil aufgeführte Software: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Reststücken",
+    "Arbeitsfläche 175 × 175 mm (6,9 × 6,9 in): Prüfen Sie, ob Ihre üblichen Auftragsgrößen in das Feld passen"
+  ],
+  "cons": [
+    "Schneidet weder Holz noch Leder oder Acryl: nur Abläufe zum Markieren von Metall",
+    "Rauchabsaugung bleibt wichtig bei beschichteten Metallen und Markiersprays"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl (Farbe)",
+      "Stahl",
+      "Aluminium",
+      "Metalle für tiefes Relief"
+    ],
+    "cut": [],
+    "cannot": [
+      "Holz",
+      "Schneiden von Acryl",
+      "Schmuck nur für den Schreibtisch mit kleinem Budget"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~2–5 min"
+      },
+      "cutExample": {
+        "description": "Laserschneiden",
+        "time": "Kein Schneidlaser"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 5.000 $ bis 5.200 $ je nach Bundle (Vorbestellung, Versand Ende Nov.)"
+  },
+  "images": [
+    {
+      "alt": "Monport GA 100W MOPA-Faserlasergravierer: Monport"
+    },
+    {
+      "alt": "Monport GA 100W MOPA-Faserlasergravierer: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Monport GA MOPA Faserlaser 100W passt zu Betrieben, die täglich Edelstahl, Aluminium und Werkzeuge markieren, ohne eine CO₂-Station zu haben. Eine solide Tischlösung für Schmuck, Anhänger und Kleinserien.",
+    "limitations": "Lassen Sie ihn aus, wenn Holz, Leder oder gegossenes Acryl Ihr Geld verdienen. Tiefes Schneiden von Metall und große Industrieplatten brauchen oft mehr Faserlaser-Reserve oder eine andere Maschinenklasse."
+  }
+}

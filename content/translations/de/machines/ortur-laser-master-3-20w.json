@@ -1,0 +1,114 @@
+{
+  "tagline": "Community-Liebling mit offenem Rahmen: die beste Preis-Leistung beim LM3",
+  "tldr": "Der LM3 mit 20 W ist die Konfiguration, die die meisten Käufer meinen, wenn sie „Laser Master 3“ sagen. Starke Gravur, leichtes Schneiden, riesige Community: Achten Sie darauf, nicht versehentlich die Variante mit 10 W zu bestellen.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · Ortur Laser Master 3",
+  "beginnerNotes": "Der LM3 mit 20 W kann beides: detaillierte Fotogravur dank seines kleinen quadratischen Spots und Schnitte in Lindenholz bis etwa 8 mm, mit der im Basis-Set enthaltenen Luftpumpe. Prüfen Sie beim Bestellen, dass Sie das 20-W-Modul kaufen und nicht die 10 W, die denselben Namen und denselben Rahmen teilen. Leiten Sie die Abluft nach draußen, bevor Sie den ersten langen Schnitt fahren: Ein offener Rahmen füllt den Raum mit Rauch. Die nutzbare Fläche schrumpft leicht unter 400 × 400 mm, sobald der Höhenversteller montiert ist.",
+  "proTips": "Nutzen Sie Air Assist zum Schneiden und eine niedrigere Scangeschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mäßiger Geschwindigkeit sind besser als ein einziger aggressiver Durchgang. Sehen Sie sich den Schneid-Benchmark der Spitzenvariante an, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gemischtes Gravieren & Schneiden",
+    "Hobby-Nebengewerbe",
+    "Schilder & Boxen",
+    "Geschenke in Kleinserien"
+  ],
+  "pros": [
+    "Kostenlose Air Pump 1.0 im Basis-Set von Ortur (Oktober 2026)",
+    "Quadratischer Spot von 0,08 × 0,08 mm, der laut Ortur 256 Graustufen ermöglicht",
+    "Füllungen mit ~70–150 mm/s: ein Foto von 10 × 10 cm in ~10–15 min"
+  ],
+  "cons": [
+    "Die Arbeitsfläche schrumpft auf 400 × 380 mm (400 × 355 mm mit dem Höhenversteller)",
+    "Basis-Set für 639,99 $: mehr als das Doppelte des Einstiegs-LM3",
+    "Lange Schneidläufe füllen den Raum mit Rauch, sofern die Abluft nicht nach draußen geleitet wird"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Dickes Hartholz zuverlässig",
+      "Blankes Metall ohne Spray",
+      "Große Produktionsserien (Grenzen der Einschaltdauer)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was schneidet der LM3 20W laut Ortur in einem Durchgang?",
+      "answer": "Die Seite von Ortur zeigt Demo-Schnitte mit einem Durchgang in 15 mm Kiefer, 10 mm Sperrholz und 8 mm schwarzem Acryl. Das sind Demos, keine garantierten Höchstwerte. In unseren Benchmarks braucht ein Quadrat von 10 × 10 cm in 3 mm Lindenholz etwa 5–8 min bei 3–10 mm/s, und etwa 8 mm Lindenholz sind eine realistische Alltagsgrenze."
+    },
+    {
+      "question": "Welches Set des LM3 20W sollte ich kaufen?",
+      "answer": "Im Oktober 2026 führte Ortur das Basis-Set mit 20 W für 639,99 $ auf (mit kostenloser Air Pump 1.0), das Pro-Set für 719,98 $, das Rotary-Set für 839,97 $, das Extended-Set für 929,96 $ und das All-in-1-Set für 1.399,99 $. Das Extended-Set erhöht laut Ortur die Arbeitslänge auf etwa 850 mm."
+    },
+    {
+      "question": "Sind die 20 W den doppelten Preis des LM3 10W wert?",
+      "answer": "Wenn Sie schneiden, ja: Für etwa 340 $ mehr schneidet er unser Quadrat von 3 mm in rund einem Drittel weniger Zeit (5–8 min gegenüber 8–12 min) und füllt mit ~70–150 mm/s statt 20–42 mm/s. Ortur bewirbt mit diesem Modul außerdem Farbmarkierung auf Edelstahl. Für reine Gravurarbeiten auf Holz und Leder reichen die 10 W."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~10–15 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~5–8 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "20-W-Modul: die häufigste Variante"
+  },
+  "images": [
+    {
+      "alt": "Ortur Laser Master 3 20W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master 3 20W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master 3 20W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur Laser Master 3 20W Lasergravierer: Ortur"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ortur Laser Master 3 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Schutzbrille und Abluft sind Pflicht. Kein CO₂-Ersatz für transparentes Acryl oder die Produktion in dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Schneid-Demos mit einem Durchgang",
+      "body": "Ortur zeigt mit diesem Modul 10 mm Sperrholz und 8 mm schwarzes Acryl in einem einzigen Durchgang."
+    },
+    {
+      "title": "Luftpumpe inklusive",
+      "body": "Das Basis-Set wird mit der Air Pump 1.0 von Ortur geliefert, die laut Hersteller Brandspuren etwa halbiert."
+    },
+    {
+      "title": "Quadratischer Spot für Fotos",
+      "body": "Ein quadratischer Spot von 0,08 × 0,08 mm, den Ortur für 256 Graustufen bei Fotogravuren ansetzt."
+    }
+  ],
+  "accessories": [
+    {
+      "note": "450-nm-Diode: OD beim Verkäufer erfragen"
+    },
+    {},
+    {},
+    {}
+  ]
+}

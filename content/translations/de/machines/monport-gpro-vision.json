@@ -1,0 +1,99 @@
+{
+  "tagline": "Getrennt aufgebauter Faserlaser mit 16-MP-Kamera und Autofokus: 50 W Standard oder 60 W, 100 W und 200 W MOPA",
+  "tldr": "Monports GPro Vision, im Juni 2026 erschienen, ist ein getrennt aufgebauter Faserlaser (offener Galvo) mit 16-MP-Positionierkamera und Autofokus. Vier Quellen: 50 W Standard (4.249 $, Feld von 200 × 200 mm), 60 W MOPA (5.299 $), 100 W MOPA (6.919,99 $) und 200 W MOPA (8.599 $, 22.000 mm/s), die MOPA-Varianten mit einem Feld von 175 × 175 mm. Öffnen Sie eine Variante für genaue Daten.",
+  "mainObjective": "Per Kamera ausgerichtetes Markieren von Metall, Farbmarkierung und Gravur",
+  "primaryUse": "Getrennt aufgebauter Faserlaser mit Platzierung per Kamera zum Markieren und Gravieren von Metall.",
+  "beginnerNotes": "Diese Übersicht deckt die gesamte GPro-Vision-Reihe ab. Wählen Sie den 50W zum Markieren von blankem Metall ohne Farbe, den 60W MOPA für Farbe und feine Arbeiten und den 100W oder 200W MOPA, wenn Tiefe und Durchsatz Ihr Geld verdienen.",
+  "proTips": "Kalibrieren Sie die Kamera vor Serienarbeiten mit den mitgelieferten Blättern und bestätigen Sie sie mit einer Testmarkierung. Planen Sie ein Gehäuse und eine Rauchabsaugung ein, bevor die Maschine ankommt.",
+  "bestFor": [
+    "Metallmarkierung",
+    "Farbmarkierung",
+    "Serien-Gravur",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "16-MP-Kamera für die visuelle Platzierung und Serienlayouts bei jeder Variante, dazu Autofokus",
+    "Auswahl an Quellen vom 50-W-Standard-Faserlaser bis zum 200-W-MOPA, bei gleicher Gehäusekonstruktion",
+    "Unterstützung für LightBurn und SapphireMark unter Windows und macOS"
+  ],
+  "cons": [
+    "Offener, getrennt aufgebauter Galvo mit Strahl der Laserklasse 4: Ein Gehäuse oder strenger Augenschutz ist erforderlich",
+    "Kostet bei jeder vergleichbaren Leistung mehr als Monports GT-Serie ohne Kamera",
+    "Im Juni 2026 erschienen: noch kein unabhängiger Test"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium (blank und eloxiert)",
+      "Messing & Kupfer",
+      "Titan",
+      "Gold & Silber",
+      "Kunststoffe",
+      "Stein & Leder"
+    ],
+    "cut": [
+      "Dünnes Messing-, Kupfer- und Stahlblech (viele Durchgänge)"
+    ],
+    "cannot": [
+      "Serienfertigung mit Holz und Acryl",
+      "Markieren von transparentem Glas oder Acryl (braucht UV oder CO₂)",
+      "Teile, die größer sind als das Galvo-Feld, ohne Umsetzen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welche Varianten des GPro Vision können Farbmarkierung?",
+      "answer": "Die Varianten 60W, 100W und 200W nutzen MOPA-Quellen, deren einstellbare Pulsbreite kontrollierte Oxidfarben auf Edelstahl und Titan erzeugt. Monports Ankündigung zum Marktstart beschreibt den 50W als Standard-Faserlaser, er ist also die Variante für schwarze, weiße und tiefe Markierungen statt für Farbe."
+    },
+    {
+      "question": "Worin unterscheidet sich der GPro Vision von Monports GT-Serie?",
+      "answer": "Beide sind getrennt aufgebaute Faserlaser mit Autofokus. Der GPro Vision ergänzt eine 16-MP-Kamera für die visuelle Platzierung, Serienlayouts und Monports Förderband-Zubehör und kostet bei jeder vergleichbaren Leistung einige hundert Dollar mehr."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~1–8 min"
+      },
+      "cutExample": {
+        "description": "Kein Blechschneider: nur dünnes Metall, in vielen Durchgängen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 50W 4.249 $, 60W MOPA 5.299 $, 100W MOPA 6.919,99 $, 200W MOPA 8.599 $; das LightBurn-Pro-Bundle kostet 200 $ extra"
+  },
+  "images": [
+    {
+      "alt": "Monport GPro Vision, getrennt aufgebauter Faserlaser: Monport"
+    },
+    {
+      "alt": "Quellengehäuse und Galvo-Kopf des Monport GPro Vision: Monport"
+    },
+    {
+      "alt": "Quellengehäuse des Monport GPro Vision, Vorderansicht: Monport"
+    },
+    {
+      "alt": "Monport GPro Vision auf einer Werkbank mit Laptop und markierten Teilen: Monport"
+    },
+    {
+      "alt": "Rückwand und Faserkabel des Monport GPro Vision: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der GPro Vision bringt die Platzierung per Kamera, die man sonst von geschlossenen Desktop-Galvos kennt, in Monports Format mit getrenntem Faserlaser, mit Autofokus und einer Quellenauswahl, die breit genug ist, um Geschenkshops und kleine Produktionslinien gleichermaßen abzudecken.",
+    "limitations": "Jede Variante kostet mehr als ihr GT-Pendant ohne Kamera, die offene Bauweise braucht ein Gehäuse oder strengen Augenschutz, und die Daten stammen von Monport, bis unabhängige Tests erscheinen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Kamera an einem getrennt aufgebauten Faserlaser",
+      "body": "Eine 16-MP-Kamera zeigt das Teil auf dem Bildschirm, sodass Motive direkt darauf platziert werden können; die meisten getrennt aufgebauten Faserlaser in dieser Preisklasse überlassen das dem Ausrichten per Rotpunkt."
+    },
+    {
+      "title": "Vier Quellen, ein Aufbau",
+      "body": "Vom 50-W-Standard-Faserlaser für Anhänger und Werkzeuge bis zum 200-W-MOPA für Gravur in der Fertigung, alle mit derselben Kamera und demselben Autofokus."
+    }
+  ]
+}

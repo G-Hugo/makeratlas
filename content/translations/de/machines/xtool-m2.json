@@ -1,0 +1,104 @@
+{
+  "tagline": "Geschlossener Einstiegslaser mit CMYK-Farbdruck: die Bastelmaschine von xTool für den Massenmarkt 2026",
+  "tldr": "Der im Mai 2026 vorgestellte M2 vereint Lasergravur, Schneiden und integrierten Tintenstrahl-Farbdruck in einem geschlossenen Desktop-Gerät für 599 $. Gebaut für Alltags-Bastler und Etsy-Verkäufer, die Farbe + Laser ohne das Budget eines professionellen CO₂-Lasers wollen: kein Gerät zum Markieren von Metall und kein Schneidgerät für die Produktion.",
+  "mainObjective": "Erschwinglicher Laser mit Gehäuse + Farbdruck für Bastler zu Hause und kleine Werkstätten",
+  "primaryUse": "Einstiegs-Bastelsystem mit Gehäuse von 2026, das Diodenlaser-Arbeit mit integriertem Farbdruck für Geschenke und kleine Unternehmen verbindet.",
+  "beginnerNotes": "Der M2 verbindet einen Laser mit Farbdruck auf Karton: Er eignet sich für Karten, Papierbasteleien und kleine Holzgegenstände. Wählen Sie die Leistung vor der Bestellung: Das später gekaufte 40-W-Modul kostet 899 $, sodass ein Upgrade eines 10W am Ende etwa 100 $ mehr kostet als der Kauf der 40-W-Version von Anfang an. Er läuft nur in xTool Creative Space, nicht in LightBurn: Probieren Sie die kostenlose App vor dem Kauf aus. Der 10W schneidet 3 mm Lindenholz; für dickere Schnitte nehmen Sie den 20W oder 40W.",
+  "proTips": "Planen Sie Budget für Tintenpatronen und lasersichere Materialien ein, die für beide Verfahren geeignet sind. Testen Sie die Ausrichtung von Farbe + Laser an Resten, bevor Sie für Kunden arbeiten.",
+  "bestFor": [
+    "Bastler zu Hause",
+    "Farbige Geschenke und Karten",
+    "Etsy-Nebengewerbe",
+    "Erster Laser mit Gehäuse"
+  ],
+  "pros": [
+    "10 W beim xTool M2 Color Craft Laser: Gravurschwerpunkt: Fotofüllungen und Leder bei mäßiger Geschwindigkeit",
+    "Das integrierte Gehäuse hilft, den Strahl und den alltäglichen Rauch einzugrenzen, im Vergleich zu Diodenlasern mit offenem Rahmen",
+    "Upgrade-Weg am selben Gehäuse: xTool verkauft Diodenmodule mit 20 W (599 $) und seit Ende Oktober 2026 mit 40 W (899 $); xTool gibt das 40-W-Modul für 15 mm Lindenholz und 11 mm schwarzes Acryl an"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie die optische Wattzahl im Angebot, bevor Sie kaufen",
+    "Das 40-W-Modul kostet einzeln 899 $, sodass ein Upgrade eines 10-W-M2 am Ende etwa 100 $ teurer wird als der Kauf der 40-W-Konfiguration (1.299 $) von Anfang an"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier",
+      "Beschichtetes Metall (eingeschränkt)",
+      "Bedruckbarer Karton (Tintenstrahl)"
+    ],
+    "cut": [
+      "3 mm Lindenholz",
+      "Papier",
+      "Dünnes Leder"
+    ],
+    "cannot": [
+      "Markieren von blankem Metall",
+      "Acrylproduktion in dicken Stärken",
+      "Schnitttiefe der CO₂-Klasse",
+      "LightBurn-Workflow (zum Marktstart nur die xTool-App)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "xTool M2 10W oder 20W: Welchen sollte ich kaufen?",
+      "answer": "Beide Versionen drucken in Farbe und gravieren dieselben Materialien; der Unterschied liegt im Schneiden. Der 10W (499 $ nur die Maschine, Oktober 2026) ist laut xTool für 8 mm Lindenholz-Sperrholz und 3 mm schwarzes Acryl ausgelegt, was Karten, Anhänger und dünnes Bastelholz abdeckt. Der 20W (899 $) schneidet dasselbe Material in weniger Durchgängen. Den 20W direkt zu kaufen kostet außerdem weniger als ein 10W plus später das 20-W-Modul für 599 $. Wenn das Schneiden von dickem Holz oder Acryl die Hauptaufgabe ist, sehen Sie sich den 40W (1.299 $) an, ausgelegt für 15 mm Lindenholz-Sperrholz und 11 mm schwarzes Acryl."
+    },
+    {
+      "question": "Lässt sich der xTool M2 auf 40 W aufrüsten?",
+      "answer": "Ja. Seit dem 21. Oktober 2026 verkauft xTool ein 40-W-Diodenmodul mit 455 nm für den M2 für 899 $. Es wird auf demselben Multifunktionshalter montiert wie der serienmäßige 10-W-Kopf; laut xTool passen seine Module nur in den M2. Das 20-W-Modul (599 $) und das Infrarotmodul mit 3 W und 1064 nm (499 $) nutzen denselben Halter."
+    },
+    {
+      "question": "Was ändert das 40-W-Modul beim M2?",
+      "answer": "Vor allem das Schneiden. Die M2-FAQ von xTool gibt das 40-W-Modul für 15 mm Lindenholz-Sperrholz und 11 mm schwarzes Acryl an, gegenüber 8 mm und 3 mm beim 10W, und empfiehlt 10 mm/s statt 4 mm/s bei 3 mm schwarzem Acryl. Die Bearbeitungsfläche schrumpft mit diesem Modul leicht auf 426 × 312 mm statt 426 × 320 mm, und der Spot ist größer (0,08 × 0,1 mm)."
+    },
+    {
+      "question": "Den M2 gleich mit 40 W kaufen oder später einen 10W aufrüsten?",
+      "answer": "Wenn Sie schon wissen, dass Sie dickes Holz oder Acryl schneiden werden, kostet die 40-W-Konfiguration (1.299 $ nur die Maschine, Oktober 2026) weniger als ein 10-W-M2 (499 $) plus das Modul für 899 $. Das Modul ist sinnvoll für Besitzer, die mit dem 10W begonnen haben und nun mehr Schnitttiefe brauchen."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Lasermodule am selben M2-Gehäuse",
+    "description": "Der M2 wird mit einem blauen Diodenmodul mit 10 W, 20 W oder 40 W verkauft, und jedes Modul gibt es auch einzeln: 20 W für 599 $ und 40 W für 899 $ (im Shop von xTool gelistet ab dem 21. Oktober 2026). Ein Infrarotmodul mit 3 W und 1064 nm (499 $) ergänzt das Markieren von Metall und Kunststoff, und das CMYK-Tintenstrahlmodul übernimmt den Farbdruck. Die Module werden auf demselben Multifunktionshalter getauscht; laut xTool passen sie nur in den M2.",
+    "options": [
+      {
+        "label": "10-W-Diode (serienmäßiges Modul)"
+      },
+      {
+        "label": "20-W-Diodenmodul"
+      },
+      {
+        "label": "40-W-Diodenmodul (Oktober 2026)"
+      },
+      {
+        "label": "3-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~10–14 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–9 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller xTool-Shop, Okt. 2026: 10 W ab 499 $, 20 W ab 899 $, 40 W ab 1.299 $ nur die Maschine, bis zu 1.849 $ für das 40-W-All-in-One-Bundle; das 40-W-Diodenmodul mit 455 nm allein kostet 899 $ (gelistet ab dem 21. Okt. 2026)"
+  },
+  "images": [
+    {
+      "alt": "xTool M2 Color Craft Laser Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der xTool M2 Color Craft Laser 10W eignet sich für Maker, die eher Markierungen, Fotos und Geschenke verkaufen als täglich Platten zu schneiden. Das geschlossene Format ist zu Hause leichter zu handhaben.",
+    "limitations": "Nichts für Sie, wenn Sie bereits Schnitte ab 3 mm in der Produktion anbieten. Nicht geeignet für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

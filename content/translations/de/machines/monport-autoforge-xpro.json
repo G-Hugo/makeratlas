@@ -1,0 +1,111 @@
+{
+  "tagline": "Geschlossener Galvo-Gravierer mit 30-W-Faserlaser und 20-W-Diodenlaser, 230 × 230 mm Feld, 8-MP-Kamera und Autofokus",
+  "tldr": "Der Autoforge XPro ist Monports geschlossener Galvo-Gravierer mit zwei Lasern: eine 30-W-Faserquelle (1064 nm) für Metall und eine blaue 20-W-Diode (450 nm) für Holz, Leder und Acryl, in einem Gehäuse von 18 kg. Monport nennt eine Gravurfläche von 230 × 230 mm, bis zu 30.000 mm/s, einen Spot von 0,03–0,1 mm, Ein-Tasten-Autofokus, eine 8-MP-Kamera zur Platzierung, einen Touchscreen und Offline-Gravur. Gesteuert wird er über Monports MDH-Software per WLAN oder USB. Am 13. Dezember 2026 führte Monports Shop ihn lieferbar für 3.499,99 $. Drehachse, Förderband und automatische Zuführung sind angekündigt, aber noch nicht erhältlich, und einen unabhängigen Test gibt es nicht.",
+  "mainObjective": "Metall und organische Materialien in einer geschlossenen Desktop-Maschine gravieren, ohne einen Faserlaser und einen Diodenlaser besitzen zu müssen",
+  "primaryUse": "Geschlossener Galvo-Gravierer mit zwei Lasern für Metallanhänger, Trinkbecher, Holzschilder und Acrylgeschenke",
+  "beginnerNotes": "Der Autoforge XPro ist geschlossen, fokussiert selbst und zeigt die Arbeitsfläche über seine Kamera, daher ist die erste Gravur einfach. Sie arbeiten in Monports MDH-Software, nicht in LightBurn. Wählen Sie die Quelle nach dem Material: Faserlaser für blankes Metall, Diode für Holz, Leder und dunkles Acryl.",
+  "proTips": "Wenn Sie ihn für Trinkbecher oder Serienläufe kaufen wollten, prüfen Sie zuerst, ob die Drehachse und die Zuführung erhältlich sind: Im Dezember 2026 führt Monport sie noch als demnächst erhältlich. Der Preis schwankt von Woche zu Woche im Monport-Shop (3.041,99 $ am 9. Dezember, 3.499,99 $ am 13. Dezember 2026). Den Listenpreis sollten Sie deshalb nur als Marketingzahl zum Vergleich heranziehen.",
+  "bestFor": [
+    "Produkte aus Metall & Nichtmetall",
+    "Etsy- und Geschenkshops",
+    "Personalisierung in Kleinserien",
+    "Anhänger, Trinkbecher & Schmuck"
+  ],
+  "pros": [
+    "Faserlaser und Diode in einem geschlossenen Gehäuse: Metall, Holz, Leder und Acryl, ohne die Maschine zu wechseln",
+    "Feld von 230 × 230 mm, das Monport als 120 % größer als ein Feld von 150 × 150 mm beziffert",
+    "8-MP-Kamera, Ein-Tasten-Autofokus, Touchscreen und Offline-Gravur",
+    "Schiebetür mit Türerkennung, die den Auftrag beim Öffnen pausiert"
+  ],
+  "cons": [
+    "MDH ist die einzige von Monport genannte Software: kein LightBurn",
+    "Drehachse, Förderband und automatische Zuführung werden separat verkauft und sind noch als demnächst erhältlich geführt (Dez. 2026)",
+    "Die 30-W-Faserquelle ist kein MOPA, daher keine Farbmarkierung auf Edelstahl",
+    "Noch kein unabhängiger Test, und Monport nennt keine Schneidstärke für die Diode"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl, Aluminium & Messing (Faserlaser)",
+      "Zink und beschichtete Metalle (Faserlaser)",
+      "Holz & Leder (Diode)",
+      "Schiefer (Diode)",
+      "Opakes Acryl (Diode)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Transparentes Acryl",
+      "Objekte, die größer sind als das Feld von 230 × 230 mm",
+      "Farbmarkierung auf Stahl (die Faserquelle ist kein MOPA)",
+      "PVC und Vinyl (Chlordämpfe)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kostet der Monport Autoforge XPro?",
+      "answer": "Am 13. Dezember 2026 führte Monports Shop eine einzige Konfiguration für 3.499,99 $, lieferbar, gegenüber einem Listenpreis von 5.699,99 $. Derselbe Shop zeigte am 9. Dezember 3.041,99 $, der Preis folgt also Monports Aktionen. Drehachse, Förderband und automatische Zuführung sind nicht enthalten."
+    },
+    {
+      "question": "Funktioniert der Autoforge XPro mit LightBurn?",
+      "answer": "Monport nennt als kompatibel nur die eigene MDH-Software, per WLAN oder USB, dazu Offline-Gravur über den Touchscreen. LightBurn wird auf der Produktseite nicht erwähnt (Dezember 2026)."
+    },
+    {
+      "question": "Autoforge XPro oder OMTech Solis Duo?",
+      "answer": "Beide vereinen eine Faserquelle und eine Diode in einem geschlossenen Gehäuse. Der Autoforge XPro hat einen 30-W-Faserlaser und eine 20-W-Diode über einem Feld von 230 × 230 mm, für 3.499,99 $ (Monport, 13. Dezember 2026). Der Solis Duo 60W MOPA hat eine 60-W-MOPA-Quelle, die zusätzlich Farbmarkierung auf Edelstahl erlaubt, und eine 40-W-Diode, für 4.709,99 $ als Vorbestellung (OMTech, Dezember 2026)."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Doppellaser in einem Gehäuse (Faserlaser + Diode)",
+    "description": "Der Autoforge XPro trägt eine 30-W-Faserquelle für Metall und eine blaue 20-W-Diode für Holz, Leder und andere organische Materialien. Beide sind fest verbaut; Sie wählen pro Auftrag eine Quelle, es sind keine austauschbaren Module.",
+    "options": [
+      {
+        "label": "30 W Faserlaser"
+      },
+      {
+        "label": "20 W Diode"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, 13. Dez. 2026: 3.499,99 $, eine Konfiguration, lieferbar (Listenpreis 5.699,99 $); derselbe Shop zeigte am 9. Dezember 3.041,99 $"
+  },
+  "images": [
+    {
+      "alt": "Monport Autoforge XPro, Gravierer mit zwei Lasern, Dreiviertelansicht: Monport"
+    },
+    {
+      "alt": "Monport Autoforge XPro von vorn: Monport"
+    },
+    {
+      "alt": "Monport Autoforge XPro, Schnittbild der Faser- und Diodenquellen: Monport"
+    },
+    {
+      "alt": "Monport Autoforge XPro, Arbeitstisch von 230 × 230 mm: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Ein geschlossenes Gehäuse deckt die beiden Materialfamilien ab, denen eine Personalisierungswerkstatt am häufigsten begegnet: blankes Metall mit der Faserquelle sowie Holz, Leder oder dunkles Acryl mit der Diode. Das Feld von 230 × 230 mm ist größer als die 150 × 150 mm vieler Desktop-Faserlaser zum Markieren, und Kamera, Autofokus und Touchscreen halten die Einrichtung kurz.",
+    "limitations": "Die Software ist ausschließlich Monports MDH, die Faserquelle ist ein einfacher 30-W-Laser (keine MOPA-Farbmarkierung), und das Zubehör, das aus ihm eine Produktionsmaschine macht (Drehachse, Förderband, automatische Zuführung), ist noch nicht erhältlich. Alle Angaben stammen von Monport, ohne unabhängigen Test, und der Shop-Preis hat sich innerhalb einer Woche um mehrere hundert Dollar bewegt."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Zwei Laser, ein Feld",
+      "body": "Eine Faserquelle mit 1064 nm für Metall und eine Diode mit 450 nm für organische Materialien teilen sich dasselbe Galvo-Feld von 230 × 230 mm, sodass ein gemischter Auftrag keine zwei Maschinen braucht."
+    },
+    {
+      "title": "Platzierung per Kamera und Serienbefüllung",
+      "body": "Die 8-MP-Kamera zeigt den Arbeitstisch in der Software, und Monports Serienbefüllung per Klick wiederholt ein Motiv auf jedem Rohling, den sie erkennt."
+    }
+  ]
+}

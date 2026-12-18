@@ -1,0 +1,68 @@
+{
+  "tagline": "Stärkerer A24 mit mehr Diodenleistung und verfeinertem Hybrid-Workflow",
+  "tldr": "Der AtomStack A24 Ultra ist die höhere Ausbaustufe des A24 mit mehr Diodenleistung und überarbeitetem Hybrid-Aufbau. Gleicher Einsatzzweck wie der A24 Pro: Metallmarkierung plus organische Materialien in einem kompakten Gerät, mit mehr Reserve zum Schneiden.",
+  "mainObjective": "Kompakter Premium-Hybrid von Atomstack für Werkstätten mit Metall und Holz",
+  "primaryUse": "Kompakte Hybrid-Fertigung für die Personalisierung gemischter Materialien.",
+  "beginnerNotes": "Dieses Profil behandelt den AtomStack A24 Ultra. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Machen Sie zuerst Tests an Restmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Hybrid-Power-Anwender",
+    "Schmuck",
+    "Kleine Unternehmen mit gemischten Materialien"
+  ],
+  "pros": [
+    "Größte Schneidreserve der Baureihe: in den Benchmarks etwa 5 mm Lindenholz-Material",
+    "24 W: der schneidstärkste Kopf der AtomStack-A24-Ultra-Reihe",
+    "Software im Profil aufgeführt: Testen Sie Ihren Workflow (LightBurn oder Maker-App) zuerst an Restmaterial"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Edelstahl",
+      "Kunststoffe"
+    ],
+    "cut": [
+      "5 mm Lindenholz",
+      "Dünnes Acryl"
+    ],
+    "cannot": [
+      "Große CO₂-Platten",
+      "Durchsatz eines Open-Frame-Lasers in voller Größe"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~8–12 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~4–7 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "AtomStack A24 Ultra Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A24 Ultra Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A24 Ultra Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "AtomStack A24 Ultra Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der AtomStack A24 Ultra 24W zielt auf Wochen mit gemischtem Gravieren und Holzschneiden: weniger Durchgänge bei Lindenholz und dunklem Acryl als schwächere Varianten derselben Baureihe.",
+    "limitations": "Die falsche Wahl, wenn Sie nie gravieren und nur den niedrigsten Preis wollten. Sehr feine Fotoarbeiten können mit einer auf Gravur ausgelegten Variante besser aussehen. Offener Rahmen: Sicherheit und Rauch liegen in Ihrer Verantwortung."
+  }
+}

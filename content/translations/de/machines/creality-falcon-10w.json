@@ -1,0 +1,69 @@
+{
+  "tagline": "Einsteiger-Creality-CR-Falcon: offener 10-W-Laser für den ersten Laser",
+  "tldr": "Der Creality Falcon 10W (CR-Laser) ist der günstige Einstieg mit offenem Rahmen in der Laser-Reihe von Creality: unterhalb von Falcon 2 und den geschlossenen A1-Modellen. Gut zum Lernen; der Upgrade-Weg führt zum Falcon 2 22W oder zum A1.",
+  "mainObjective": "Günstigster Creality-Laser für einfache Graviertests",
+  "primaryUse": "Creality-Diodenlaser für den Einstieg in die Hobbygravur.",
+  "beginnerNotes": "Dieses Profil behandelt den Creality Falcon 10W. Lesen Sie vor dem Kauf „Kurz gesagt“ und die Benchmarks und vergleichen Sie dann ähnliche Modelle auf der Vergleichsseite.",
+  "proTips": "Oft im Angebot zusammen mit Creality-Druckern: Prüfen Sie den Gesamtwert.",
+  "bestFor": [
+    "Besitzer von Creality-3D-Druckern",
+    "Knappes Budget",
+    "Lernen"
+  ],
+  "pros": [
+    "10 W beim Creality Falcon: Schwerpunkt Gravur: Fotofüllungen und Leder bei mäßigen Geschwindigkeiten",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow vor der Produktion an Restmaterial"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier"
+    ],
+    "cut": [
+      "3 mm Lindenholz"
+    ],
+    "cannot": [
+      "Dicke Produktion",
+      "Sicherheit eines Gehäuses ohne Eigenbau"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Creality-Falcon-Shop, Okt. 2026: 205 $ bis 389 $ je nach Bundle"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon 10W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon 10W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon 10W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon 10W Lasergravierer: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Creality Falcon 10W passt zu Makern, die Markierungen, Fotos und Geschenke verkaufen und weniger täglich Platten schneiden. Angemessener Einstiegspreis für einen offenen Rahmen.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 3 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

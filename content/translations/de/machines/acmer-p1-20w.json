@@ -1,0 +1,97 @@
+{
+  "tagline": "Aufgestiegener Acmer P1 mit 20-W-Modul für schnellere Schnitte",
+  "tldr": "Der Acmer P1 20W bietet gegenüber dem P1 10W im selben Rahmen mehr Reserven beim Schneiden. Weiterhin eine Budget-Marke: Prüfen Sie die optische Leistung und rechnen Sie mit weniger Feinschliff als bei Sculpfun oder Ortur.",
+  "mainObjective": "Alltägliches Gravieren plus zuverlässiges leichtes Schneiden von Holz, Leder und dunklem Acryl",
+  "primaryUse": "20-W-Modul · Acmer P1",
+  "beginnerNotes": "Der P1 20W wird inzwischen meist als Modul oder generalüberholt verkauft: Prüfen Sie vor der Bestellung Lagerbestand und Garantiebedingungen. Er schneidet Lindenholz bis 8 mm; schwarzes Acryl braucht ab 2 bis 3 mm mehrere Durchgänge. Ergänzen Sie Air Assist und eine Abluft: Bei 20 W entsteht beim Schneiden Rauch, und die Kanten verbrennen ohne Luft. Der Rahmen ist offen: Tragen Sie von Anfang an eine Laserschutzbrille.",
+  "proTips": "Nutzen Sie Air Assist zum Schneiden und eine niedrigere Scangeschwindigkeit für Fotogravuren. Mehrere Durchgänge bei mittlerer Geschwindigkeit sind besser als ein aggressiver Durchgang. Prüfen Sie den Schneid-Benchmark der Spitzenvariante, wenn Sie Kunden Produktionszeiten nennen.",
+  "bestFor": [
+    "Gravieren & Schneiden gemischt",
+    "Nebengewerbe als Hobby",
+    "Schilder & Boxen",
+    "Geschenke in kleinen Serien"
+  ],
+  "pros": [
+    "Die 20-W-Tabelle von Acmer schneidet 5 mm Platte in einem Durchgang mit 300 mm/min und 8 mm mit 120 mm/min, mit Air Assist",
+    "Schnellere Füllungen: ~12–18 min für unseren Fototest von 10 × 10 cm auf Birkensperrholz",
+    "Gleicher Rahmen von 400 × 400 mm für rund 70 $ mehr als der 10W (329–399 $)"
+  ],
+  "cons": [
+    "Schwarzes Acryl braucht ab 2–3 mm mehrere Durchgänge: Acmer nennt 4 mm in 3 Durchgängen und 30 mm in 30 Durchgängen",
+    "Breiterer Spot (~0,08 mm) und mehr Rauch als beim 10W: Für saubere Kanten sind Air Assist und eine Abluft nötig",
+    "Der P1 wird inzwischen meist als Modul oder generalüberholt verkauft: Prüfen Sie vor der Bestellung Lagerbestand und Garantiebedingungen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl (dunkel)"
+    ],
+    "cut": [
+      "Lindenholz (bis 8 mm)",
+      "Dunkles Acryl (bis 5 mm)"
+    ],
+    "cannot": [
+      "Metall in der Produktion",
+      "Premium-Erwartungen an die Zuverlässigkeit"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kann der Acmer P1 20W in einem Durchgang schneiden?",
+      "answer": "Laut 20-W-Parametertabelle von Acmer, mit Air Assist: 2 mm Platte mit 700 mm/min, 4 mm mit 350 mm/min, 5 mm mit 300 mm/min und 8 mm mit 120 mm/min, jeweils in einem einzigen Durchgang. Undurchsichtiges schwarzes Acryl ist langsamer: 4 mm brauchen 3 Durchgänge mit 300 mm/min. Acmer nennt 20 mm helles Holz, aber mit 8 Durchgängen."
+    },
+    {
+      "question": "Wie viel schneller ist er in der Praxis als der 10W?",
+      "answer": "Bei den eigenen Voreinstellungen von Acmer läuft 5–6 mm Platte beim 20W mit 300 mm/min, gegenüber 150 mm/min (6 mm) beim 10W, also etwa die doppelte Schneidgeschwindigkeit. In unserem Benchmark sinkt die Zeit für ein Quadrat von 10 × 10 cm in 3 mm Lindenholz von ~9–15 min auf ~6–10 min und die für ein gefülltes Foto von ~18–28 min auf ~12–18 min."
+    },
+    {
+      "question": "Lohnen sich die zusätzlichen 70 $ für einen kleinen Onlineshop?",
+      "answer": "Wenn mehrere Bestellungen pro Woche geschnittene Formen enthalten (Ornamente, Untersetzer, Schilder mit geschnittenen Konturen), ja: Die halbierte Schneidzeit gleicht die Differenz schnell aus. Wenn Sie nur gravierte Artikel verkaufen, erledigt der 10W die Arbeit und hat einen etwas feineren Spot."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Acmer P1 20W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P1 20W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P1 20W Lasergravierer: Acmer"
+    },
+    {
+      "alt": "Acmer P1 20W Lasergravierer: Acmer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Acmer P1 20W ist die vielseitige Variante für Hobby und Nebengewerbe: saubere Gravur und leichte Schnitte in Holz oder Leder, mit vergleichbaren Benchmarks auf Maker Atlas.",
+    "limitations": "Offener Rahmen: Laserschutzbrille und Abluft sind Pflicht. Kein Ersatz für einen CO₂-Laser bei transparentem Acryl oder bei schwerer Produktion in dickem Material."
+  },
+  "standoutFeatures": [
+    {
+      "title": "8 mm Platte in einem Durchgang",
+      "body": "Die 20-W-Parametertabelle von Acmer nennt 8 mm Platte mit 120 mm/min in einem einzigen Durchgang mit Air Assist und 5 mm mit 300 mm/min."
+    },
+    {
+      "title": "Schnellere Fotofüllungen",
+      "body": "~12–18 min für ein gefülltes Foto von 10 × 10 cm in unserem Benchmark, rund ein Drittel weniger als beim 10W im selben Rahmen."
+    },
+    {
+      "title": "Undurchsichtiges Acryl in Reichweite",
+      "body": "Schwarzes Acryl bis ~5 mm ist praxistauglich (Acmer: 4 mm in 3 Durchgängen). Transparentes Acryl erfordert weiterhin einen CO₂-Laser."
+    }
+  ]
+}

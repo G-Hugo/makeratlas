@@ -1,0 +1,110 @@
+{
+  "tagline": "Desktop-CO₂-Laser mit 65 W, Arbeitstisch von 600 × 400 mm und eingebauter Wasserkühlung",
+  "tldr": "Der Reno 65 kam im September 2026 neu auf den Markt, mit eingebautem Wassertank von 3 l, einem Arbeitstisch von 600 × 400 mm, einem vorderen Durchlass von 640 × 7 mm, 100 mm Z-Hub und magnetisch unterstütztem Fokus. Eine 65-W-Glasröhre, drei Versionen: Basic (1.599,99 $, 500 mm/s, nur USB und LightBurn), Pro (2.249,99 $, 800 mm/s, WLAN, Offline-Bedienfeld, kompatibel mit dem 1-W-IR-Modul) und Vision (8-MP-Kamera, 2.749,99 $). Im Oktober 2026 war der Pro mit Versand Anfang Oktober und der Basic mit Versand Ende November gelistet, beide sind also faktisch Vorbestellungen; nur der Vision wurde lieferbar angezeigt. Noch kein unabhängiger Test dieser Generation.",
+  "mainObjective": "Acryl und Holz auf einem Arbeitstisch von 600 × 400 mm schneiden, zum Preis eines Desktop-CO₂-Lasers",
+  "primaryUse": "65-W-Glasröhre · Monport Reno 65 (2026)",
+  "beginnerNotes": "Dieses Profil behandelt die Generation 2026 des Reno 65. Wenn Sie überwiegend Acryl und Holz schneiden und auf WLAN verzichten können, ist der Basic die Preis-Leistungs-Wahl; den Pro kaufen Sie für 800 mm/s Verfahrgeschwindigkeit, das Offline-Bedienfeld und die IR-Option. Planen Sie vor der Lieferung eine Abluft nach draußen ein.",
+  "proTips": "Halten Sie die Röhrenleistung bei Routineschnitten unter etwa 70 %: Monports eigene Lebensdauerangaben fallen darüber von 4.500 h auf 1.300 h. Prüfen Sie den Kühlmittelstand und geben Sie Frostschutz zu, wenn der Raum unter 5 °C fällt. Nutzen Sie den vorderen Durchlass für lange Streifen und setzen Sie danach mit dem roten Punkt neu auf Null.",
+  "bestFor": [
+    "Acrylschilder",
+    "Schneiden von dickem Holz",
+    "Kleines Unternehmen",
+    "Umstieg vom Diodenlaser"
+  ],
+  "pros": [
+    "Arbeitstisch von 600 × 400 mm und ein vorderer Durchlass von 640 × 7 mm an einer Maschine von etwa 1 m Länge",
+    "Eingebauter Wassertank von 3 l: kein separater Kühler und kein Eimer, ein Kostenpunkt, den die meisten CO₂-Maschinen mit Glasröhre zusätzlich haben",
+    "Basic-Version für 1.599,99 $ (Monport, Okt. 2026): der günstigste CO₂-Laser mit über 60 W und eingebauter Wasserkühlung in unserem Katalog"
+  ],
+  "cons": [
+    "Magnetisch unterstützter Fokus, kein echter Autofokus: Sie stellen die Höhe für jedes Material weiter selbst ein",
+    "Glasröhre mit 4.500 h unter 40 % Leistung, aber nur 1.300 h über 70 %, bei 6 Monaten Garantie auf die Röhre",
+    "Basic und Pro im Oktober 2026 auf Vorbestellung, und noch kein unabhängiger Test dieser Generation"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Stein & Schiefer",
+      "Beschichtetes oder lackiertes Metall"
+    ],
+    "cut": [
+      "Acryl bis 20 mm in einem Durchgang (Angabe von Monport)",
+      "Sperrholz & Hartholz",
+      "Leder",
+      "Stoff & Filz",
+      "Papier & Karton"
+    ],
+    "cannot": [
+      "Blankes Metall (außer mit dem optionalen 1-W-IR-Modul beim Pro und Vision)",
+      "PVC und Vinyl (Chlordämpfe)",
+      "Betrieb ohne Ableitung des Rauchs nach draußen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Basic, Pro oder Vision: Was ändert sich beim Reno 65?",
+      "answer": "Alle drei teilen sich die 65-W-Röhre, den Arbeitstisch von 600 × 400 mm, die eingebaute Wasserkühlung und den magnetisch unterstützten Fokus. Der Basic (1.599,99 $) erreicht höchstens 500 mm/s, verbindet sich nur per USB und läuft mit LightBurn oder LaserGRBL. Der Pro (2.249,99 $) erreicht 800 mm/s, ergänzt WLAN, USB-Stick, ein Offline-Bedienfeld, Monports Software AutoLaser und die mobile App und nimmt das optionale 1-W-IR-Modul zum Markieren von Metall auf. Der Vision (2.749,99 $) ergänzt eine 8-MP-Kamera für die Platzierung und Serienlayouts."
+    },
+    {
+      "question": "Ist der neue Reno 65 jetzt erhältlich?",
+      "answer": "Teilweise. In Monports US-Shop trug im Oktober 2026 der Pro ein geschätztes Versanddatum Anfang Oktober und der Basic Mitte Dezember (verschoben von Ende November), was sie zu Vorbestellungen macht; der Vision wurde lieferbar angezeigt, mit einem Stück übrig. Prüfen Sie vor der Bestellung das Versanddatum neben jeder Version."
+    },
+    {
+      "question": "Wie dick kann der Reno 65 schneiden?",
+      "answer": "Monport nennt 20 mm Acryl in einem Durchgang und zeigt 18 mm mehrlagiges Sperrholz. Betrachten Sie das als Bestwerte bei sauberer Optik und Air Assist. Für den Alltag rechnen Sie mit etwa 8–10 mm Acryl oder Sperrholz in einem Durchgang und mehreren Durchgängen darüber hinaus (unsere Schätzung). Bedenken Sie, dass die Lebensdauer der Röhre über 70 % Leistung stark sinkt."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~4–7 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Acryl",
+        "time": "~1–2 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: Basic 1.599,99 $, Pro 2.249,99 $, Vision 2.749,99 $; das LightBurn-Bundle kostet 99,99 $ extra (Basic) oder 199,99 $ (Pro, Vision)"
+  },
+  "images": [
+    {
+      "alt": "Monport Reno 65, Desktop-CO₂-Laser (2026): Monport"
+    },
+    {
+      "alt": "Monport Reno 65 mit geöffnetem Deckel über dem Portal: Monport"
+    },
+    {
+      "alt": "Monport Reno 65 von vorn: Monport"
+    },
+    {
+      "alt": "Monport Reno 65 auf einem Schreibtisch mit Laptop und fertigen Stücken: Monport"
+    },
+    {
+      "alt": "Wabentisch des Monport Reno 65 von 600 × 400 mm: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Reno 65 von 2026 bringt einen großen Arbeitstisch, eine 65-W-Röhre und Wasserkühlung in einem einzigen Desktop-Gehäuse zu einem Preis unter den meisten CO₂-Maschinen der 60-W-Klasse. Für Schildermacher und kleine Werkstätten, die Acryl und Sperrholz schneiden, ergänzt die Pro-Version die Verfahrgeschwindigkeit und Konnektivität, die Serienarbeit praktikabel machen.",
+    "limitations": "Der Fokus ist unterstützt, nicht automatisch, und nur der Vision hat eine Kamera. Eine Glasröhre ist ein Verbrauchsteil mit kurzer Garantie. Die Maschine wiegt 40 kg und braucht einen stabilen Tisch und eine Abluft nach draußen. Die Angaben stammen von Monport, bis unabhängige Tests dieser Generation erscheinen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Wasserkühlung im Gehäuse",
+      "body": "Ein Tank von 3 l und ein Kühler sitzen in der Maschine, es gibt also keinen externen Kühler und keinen Eimer anzuschließen. Monport verlangt Frostschutz unter 5 °C."
+    },
+    {
+      "title": "Großer Arbeitstisch mit vorderem Durchlass",
+      "body": "600 × 400 mm Gravurfläche, ein Wabentisch von 640 × 440 mm und ein vorderer Schlitz von 640 × 7 mm für lange, dünne Platten, in einem Gehäuse von 1000 × 690 × 285 mm."
+    },
+    {
+      "title": "Optionales 1-W-IR-Modul",
+      "body": "Der Pro und Vision nehmen ein austauschbares 1-W-Infrarotmodul auf, separat erhältlich, zum Markieren von blankem Metall, das ein CO₂-Strahl nicht markieren kann."
+    }
+  ]
+}

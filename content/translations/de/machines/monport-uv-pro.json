@@ -1,0 +1,100 @@
+{
+  "tagline": "UV-Galvo für 3D-Gravur in Kristall und Glas: 6 W oder 10 W, Kühler inklusive",
+  "tldr": "Der UV Pro von Monport, im September 2026 gelistet, ist ein 355-nm-UV-Galvo für die 3D-Gravur im Inneren von Kristall und Glas, mit einer 3D-Linse von 70 × 70 mm, einer elektrischen Z-Hubachse und einem separaten Wasserkühler im Lieferumfang. Zwei Quellen: 6 W (3.190 $, 10.000 mm/s, lieferbar) und 10 W (4.990 $, 15.000 mm/s, seit November 2026 lieferbar). Öffnen Sie eine Leistungsvariante für die genauen Daten.",
+  "mainObjective": "3D-Kristallgravur und saubere UV-Markierung auf Glas und Kunststoffen",
+  "primaryUse": "UV-Galvo für 3D-Kristallgravur und feine Markierungen auf Glas und Kunststoffen.",
+  "beginnerNotes": "Diese Übersicht deckt die gesamte UV-Pro-Reihe ab. Wählen Sie die 6 W für den Einstieg mit 3D-Fotokristallen und feinen Markierungen, die 10 W für Serienfertigung.",
+  "proTips": "Halten Sie den Kühler stets gefüllt und tragen Sie die mitgelieferte Schutzbrille OD5: Der UV-Strahl ist unsichtbar und der Galvo ist offen.",
+  "bestFor": [
+    "3D-Kristallgeschenke",
+    "Glas & Acryl",
+    "Kunststoffe markieren",
+    "Kleines Unternehmen"
+  ],
+  "pros": [
+    "3D-Innengravur in Kristall und Glas, mit 3D-Linse und einem Testkristall im Karton",
+    "Wasserkühler bei beiden Leistungsvarianten inklusive",
+    "Kaltmarkierung bei 355 nm: saubere, unverbrannte Markierungen auf Kunststoffen, Glas und hitzeempfindlichen Teilen"
+  ],
+  "cons": [
+    "Manueller Fokus und keine Kamera",
+    "Offener Galvo mit UV-Strahl der Laserklasse 4: Schutzbrillen sind dabei, ein Gehäuse nicht",
+    "Im September 2026 erschienen: noch kein unabhängiger Test"
+  ],
+  "materials": {
+    "engrave": [
+      "Kristall & Glas (im Inneren und auf der Oberfläche)",
+      "Acryl",
+      "Kunststoffe & Silikon",
+      "Keramik",
+      "Holz & Leder",
+      "Metalle (Oberflächenmarkierung)"
+    ],
+    "cut": [
+      "Papier & Folie",
+      "Dünne Kunststoffe (PE, PP, PET)",
+      "Dünnes opakes Acryl"
+    ],
+    "cannot": [
+      "Vollständig transparentes Acryl schneiden",
+      "Tiefe Metallgravur (Terrain des Faserlasers)",
+      "Dickes Holz oder Acryl schneiden"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was ist der Unterschied zwischen dem UV Pro und dem 2D-UV-Gravierer von Monport?",
+      "answer": "Der UV Pro bringt die Hardware für die 3D-Innengravur mit. Monport verkauft separat einen reinen 2D-UV-Galvo (2.719,99 $ für 6 W und 4.369,99 $ für 10 W im Oktober 2026) sowie ein 700-$-Set, das sein 2D-Modell mit 10 W auf 3D umrüstet. Wenn Sie nur Oberflächen oder flache Motive im Inneren von Glas markieren, ist das 2D-Modell günstiger."
+    },
+    {
+      "question": "Welche Leistungsvariante des UV Pro sollte ich wählen?",
+      "answer": "Die 6 W (3.190 $) für Geschenke und kleine Serien; die 10 W (4.990 $, seit November 2026 lieferbar), wenn 3D-Kristalle oder UV-Markierung zur täglichen Produktion gehören, da sie mit 15.000 mm/s statt 10.000 mm/s scannt."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "3D-Foto, im Inneren eines K9-Kristallblocks graviert",
+        "time": "~12–40 min"
+      },
+      "cutExample": {
+        "description": "Kein Schneidlaser: nur Papier, Folie und dünne Kunststoffe",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 6 W 3.190 $, 10 W 4.990 $ (seit November lieferbar), Wasserkühler inklusive; das LightBurn-Bundle kostet 200 $ extra"
+  },
+  "images": [
+    {
+      "alt": "Monport UV Pro, UV-Galvo-Laser: Monport"
+    },
+    {
+      "alt": "Monport UV Pro, Seitenansicht mit Kabel: Monport"
+    },
+    {
+      "alt": "Monport UV Pro, Rückansicht mit Bedienfeld: Monport"
+    },
+    {
+      "alt": "3D-Gravuren in Kristall und Glas, hergestellt mit dem Monport UV Pro: Monport"
+    },
+    {
+      "alt": "Galvo-Kopf und Säule des Monport UV Pro: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der UV Pro bündelt alles, was die 3D-Kristallgravur braucht: Linse, Z-Hubachse, Kühler und Software, zu einem Preis, der sich gut mit Geräten mit Gehäuse vergleichen lässt, die für dieselbe Arbeit Zubehör benötigen.",
+    "limitations": "Es ist ein offener Galvo der Laserklasse 4 mit manuellem Fokus und ohne Kamera, SapphireMark läuft nur unter Windows, und die Daten stammen von Monport, bis unabhängige Tests vorliegen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Gebaut für 3D-Kristalle",
+      "body": "Eine 70-×-70-mm-Linse, eine elektrische Z-Hubachse und die 3D-Dateiunterstützung von SapphireMark (STL, OBJ, GLB) zielen auf Fotokristalle und gravierte Glasblöcke."
+    },
+    {
+      "title": "Kühler im Lieferumfang",
+      "body": "Beide Leistungsvarianten werden mit einem separaten Wasserkühler geliefert, der die UV-Quelle bei langen Aufträgen stabil hält."
+    }
+  ]
+}

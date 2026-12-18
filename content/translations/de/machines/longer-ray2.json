@@ -1,0 +1,87 @@
+{
+  "tagline": "Kompakter Diodenlaser mit Gehäuse der Laserklasse 1 von Longer, in den Versionen 7,5 W und 15 W ab 239,99 $",
+  "tldr": "Der Ray2 ist der kleine geschlossene Laser von Longer, vorgestellt am 21. Oktober 2026: eine vormontierte Box der Laserklasse 1 mit bernsteinfarbenem Deckel, Flammen- und Neigungsalarm, Not-Aus und einer Arbeitsfläche von 130 × 110 mm. Longer verkauft ihn im Basic-Set mit einer 7,5-W-Diode (239,99 $) oder einer 15-W-Diode (319,99 $) (Longer-US-Shop, Oktober 2026). Beide haben dieselbe Box, denselben Arbeitstisch und dieselbe Höchstgeschwindigkeit von 12.000 mm/min; die 15 W bieten einen feineren Spot und schneiden 10 mm Lindenholz in einem Durchgang statt 6 mm. Öffnen Sie eine Version für genaue Daten und Benchmarks.",
+  "mainObjective": "Ein preiswerter geschlossener Laser für kleine Geschenke, Anhänger und Untersetzer zu Hause",
+  "primaryUse": "Kompakte Serie von Diodenlasern mit Gehäuse für kleine Gravuren und leichtes Schneiden zu Hause",
+  "beginnerNotes": "Diese Übersicht behandelt die gesamte Longer-Ray2-Serie. Nehmen Sie den 7.5W, wenn Sie hauptsächlich kleine Gegenstände aus Holz, Leder und Papier gravieren, den 15W, wenn Sie auch dünnes Holz schneiden wollen. Beide Versionen haben dieselbe geschlossene Box, denselben Arbeitstisch und dieselbe Software; vergleichen Sie sie über die Schaltflächen oben.",
+  "proTips": "Messen Sie Ihre üblichen Rohlinge vor dem Kauf aus: Der Arbeitstisch von 130 × 110 mm schließt die meisten Schneidebretter und Schilder aus. Planen Sie auch bei geschlossenem Deckel eine Belüftung ein, denn die Box hält den Strahl zurück, nicht den Rauch.",
+  "bestFor": [
+    "Erster Laser zu Hause",
+    "Kleine Geschenke & Anhänger",
+    "Familien mit Kindern in der Nähe",
+    "Knappe Budgets"
+  ],
+  "pros": [
+    "Gehäuse der Laserklasse 1 mit Flammen- und Neigungsalarm und Not-Aus, ab 239,99 $",
+    "Kommt vormontiert: kein Rahmen aufzubauen oder auszurichten",
+    "Funktioniert mit LightBurn und LaserGRBL sowie mit dem eigenen LaserBurn von Longer"
+  ],
+  "cons": [
+    "Arbeitstisch von 130 × 110 mm: nur Untersetzer, Anhänger und kleine Schilder",
+    "Keine Kamera, und Longer führt keinen Rauchfilter auf",
+    "Zu neu für Berichte von Besitzern oder unabhängige Tests"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Leder",
+      "Papier & Karton",
+      "Stoff",
+      "Edelstahl (Oberflächenmarkierung, laut Longer)"
+    ],
+    "cut": [
+      "Lindenholz bis 10 mm in einem Durchgang (15W)",
+      "Dünnes Sperrholz",
+      "Leder, Filz & Papier"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Alles, was größer als 130 × 110 mm ist",
+      "Tiefes Gravieren von blankem Metall",
+      "Dickes Hartholz"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Welchen Longer Ray2 sollte ich kaufen?",
+      "answer": "Den 7.5W (239,99 $), wenn Sie hauptsächlich kleine Gegenstände gravieren; den 15W (319,99 $), wenn Sie auch Lindenholz oder Sperrholz bis etwa 10 mm schneiden wollen. Die 80 $ Unterschied kaufen Schnitttiefe und einen feineren Spot, keinen größeren Arbeitstisch. Die Preise gelten für Basic-Sets im US-Shop von Longer im Oktober 2026."
+    },
+    {
+      "question": "Wie groß können meine Projekte auf dem Ray2 sein?",
+      "answer": "Longer nennt für beide Versionen eine Arbeitsfläche von 130 × 110 mm. Das deckt Untersetzer, Schlüsselanhänger, Anhänger, kleine Schilder und Geldbörsen ab, aber keine Schneidebretter, große Schilder oder A4-Bögen."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~9–17 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~3–8 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Longer-Shop, Okt. 2026: 7,5 W Basic-Set 239,99 $, 15 W Basic-Set 319,99 $"
+  },
+  "images": [
+    {
+      "alt": "Longer Ray2 Lasergravierer mit Gehäuse: Longer"
+    },
+    {
+      "alt": "Longer Ray2 mit gravierten Mustern aus Holz, Leder und Lampen: Longer"
+    },
+    {
+      "alt": "Funktionsübersicht des Longer Ray2 mit den Optionen 7,5 W und 15 W: Longer"
+    },
+    {
+      "alt": "Sicherheitsfunktionen der Laserklasse 1 beim Longer Ray2: Flammenalarm, Deckelstopp und Not-Aus-Taster: Longer"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Ray2 bringt ein Gehäuse der Laserklasse 1 auf den Preis eines Einsteigerlasers mit offenem Rahmen. Als erste Maschine zu Hause, mit Kindern oder Haustieren in der Nähe, nehmen die geschlossene Box, die Alarme und die vormontierte Bauweise die meisten Sorgen um Einrichtung und Sicherheit ab.",
+    "limitations": "Der Preis dafür ist die Größe: 130 × 110 mm beschränken ihn auf kleine Gegenstände, und beide Versionen sind Diodenlaser mit niedriger Leistung, die weder transparentes Acryl noch dickes Holz schneiden können. Die Serie ist brandneu, daher gibt es noch keine Berichte von Besitzern zur Zuverlässigkeit."
+  }
+}

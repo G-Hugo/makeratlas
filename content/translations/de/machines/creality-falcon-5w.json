@@ -1,0 +1,71 @@
+{
+  "tagline": "Crealitys 5-W-CR-Laser Falcon: offener Einsteiger-Gravierer",
+  "tldr": "Der Creality Falcon 5W ist die 5-W-Version des CR-Laser Falcon: derselbe offene Rahmen mit 400 × 415 mm wie beim Falcon 10W, mit halber Laserleistung. Gut zum Gravieren und für dünne Bastelarbeiten zu einem sehr niedrigen Preis; das Schneiden ist langsam.",
+  "mainObjective": "Gravierer von Creality für den Einstieg bei kleinen Projekten",
+  "primaryUse": "Gravur von Creality im Kleinformat.",
+  "beginnerNotes": "Für etwa 119 $ ist der Falcon 5W einer der günstigsten Wege herauszufinden, ob Lasergravieren etwas für Sie ist. Er graviert Holz, Leder und Papier gut auf einem großen Arbeitstisch von 400 × 415 mm; das Schneiden beschränkt sich auf dünnes Holz und Pappe. Wenn Sie schon wissen, dass Sie schneiden wollen, ersparen Ihnen ein 10W oder 20W einen Doppelkauf. Der Rahmen ist offen: Laserschutzbrille und Abluft von Anfang an.",
+  "proTips": "Machen Sie zuerst Tests an Restmaterial. Nutzen Sie die Referenzzeiten dieses Profils für Angebote, nicht die Werbeversprechen.",
+  "bestFor": [
+    "Creality-Fans",
+    "Kleine Geschenke",
+    "Gravur am Schreibtisch"
+  ],
+  "pros": [
+    "5 W beim Creality Falcon: Schwerpunkt Gravur: Fotofüllungen und Leder bei mäßigen Geschwindigkeiten",
+    "Offener Rahmen: Planen Sie Laserschutzbrille, Abluft und Regeln für den Arbeitsplatz von Anfang an ein",
+    "Software im Profil: Testen Sie Ihren Workflow vor der Produktion an Restmaterial"
+  ],
+  "cons": [
+    "Transparentes gegossenes Acryl und dickes Schneiden in der Produktion sprechen weiterhin für CO₂, nicht allein für Diodenleistung",
+    "Prüfen Sie vor dem Kauf die optische Leistung im Angebot"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier"
+    ],
+    "cut": [
+      "Dünnes Holz",
+      "Pappe"
+    ],
+    "cannot": [
+      "Große Platten",
+      "Tiefes Schneiden",
+      "Metall"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Creality-Falcon-Shop, Okt. 2026: 119 $ (nur die Maschine; ein Upgrade-Paket wird separat für 169 $ geführt)"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon 5W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon 5W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon 5W Lasergravierer: Creality"
+    },
+    {
+      "alt": "Creality Falcon 5W Lasergravierer: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Creality Falcon 5W passt zu Makern, die Markierungen, Fotos und Geschenke verkaufen und weniger täglich Platten schneiden. Angemessener Einstiegspreis für einen offenen Rahmen.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 4 mm anbieten. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  }
+}

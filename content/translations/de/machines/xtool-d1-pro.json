@@ -1,0 +1,89 @@
+{
+  "tagline": "Der beliebteste Diodenlaser mit offenem Rahmen für Maker, die Einstiegsmaschinen entwachsen",
+  "tldr": "Ein solide gebauter Diodenlaser mit offenem Rahmen, erhältlich bis 20 W. Hervorragend zum Gravieren von Holz, Leder und Schiefer. Er kann dünne Materialien schneiden, erwarten Sie aber kein Schneiden auf CO₂-Niveau. Der ideale Punkt für Hobby-Anwender, die Zuverlässigkeit ohne die Kosten eines CO₂-Lasers wollen.",
+  "mainObjective": "Hobbygravur auf Holz, Leder und beschichtetem Metall mit leichtem Schneiden",
+  "primaryUse": "Universelle Hobbygravur auf Holz, Leder und beschichteten Metallen, mit leichtem Schneiden von dünnem Holz und dunklem Acryl.",
+  "beginnerNotes": "Die 10-W-Version genügt den meisten Einsteigern, die gravieren und leicht schneiden. Wählen Sie 20 W, wenn Sie regelmäßig Lindenholz schneiden wollen. Kaufen Sie immer eine passende Laserschutzbrille, die für Ihre Wellenlänge (~455 nm) ausgelegt ist.",
+  "proTips": "Nutzen Sie Air Assist und einen Wabentisch für sauberere Schnitte. Für das Markieren von Metall verwenden Sie LaserBond- oder Brilliance-Spray: Die Ergebnisse hängen von der Beschichtung ab. Rüsten Sie auf Erhöhungsfüße aus Stahlrädern auf, wenn Sie Becher oder zylindrische Objekte gravieren.",
+  "bestFor": [
+    "Hobby-Anwender",
+    "Gravur auf Holz und Leder",
+    "Laser kennenlernen",
+    "Personalisierte Geschenke"
+  ],
+  "pros": [
+    "Große Arbeitsfläche für den Preis",
+    "Modulare Leistungs-Upgrades (Start mit 10 W, Wechsel auf 20 W)",
+    "Starke Software-Unterstützung und Community-Tutorials",
+    "Gute Verarbeitungsqualität im Vergleich zu billigeren chinesischen Diodenlasern",
+    "LightBurn-kompatibel für fortgeschrittene Anwender"
+  ],
+  "cons": [
+    "Offener Rahmen: Sie müssen eine Laserschutzbrille tragen und den Betrieb beaufsichtigen",
+    "20 W können bei Acryl und dicken Schnitten nicht mit CO₂ mithalten",
+    "Bei großflächigen Füllgravuren langsamer als CO₂",
+    "Air Assist und Gehäuse werden separat verkauft",
+    "Die Spotgröße des Diodenlasers begrenzt ultrafeine Details im Vergleich zu Faser/UV"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Beschichtungsspray)",
+      "Keramik"
+    ],
+    "cut": [
+      "Lindenholz (3–8 mm je nach Leistung)",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff",
+      "Filz"
+    ],
+    "cannot": [
+      "Schneiden von transparentem Acryl (das Diodenlicht geht hindurch)",
+      "Dickes Hartholz in einem Durchgang",
+      "Blankes Metall ohne Markierspray",
+      "Glas (Gravur nur mit speziellen Verfahren)"
+    ]
+  },
+  "moduleSystem": {
+    "headline": "Austauschbare Diodenmodule auf dem D1-Pro-Rahmen",
+    "description": "Der xTool D1 Pro nutzt steckbare Diodenmodule (5 W bis 40 W je nach Baujahr und Angebot). Kaufen Sie die Modulleistung, die Sie brauchen: gleiche Schiene und gleiche Software wie bei den anderen D1-Pro-Köpfen.",
+    "options": [
+      {
+        "label": "5-W-Diode"
+      },
+      {
+        "label": "10-W-Diode"
+      },
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "40-W-Modul"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Der Preis hängt vom Leistungsmodul ab (5 W, 10 W, 20 W)"
+  },
+  "images": [
+    {
+      "alt": "xTool D1 Pro Lasergravierer: xTool"
+    }
+  ]
+}

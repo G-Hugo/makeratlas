@@ -1,0 +1,103 @@
+{
+  "tagline": "Integrierter 50-W-Faserlaser mit Autofokus: tiefere Metallgravur zum günstigen Preis",
+  "tldr": "Der GM Pro 50W setzt eine 50-W-MAX-Quelle in Monports integriertes Faserlaser-Gehäuse, mit Ein-Tasten-Autofokus, elektrischer Höhenverstellung und einem Feld von 150 × 150 mm. Monport nennt 1,1 mJ Pulsenergie und 0,10 mm maximale Markiertiefe, genug für tiefe Logos, 3D-Relief in mehreren Durchgängen und Ausschnitte in dünnem Blech. 2.498 $ in Monports Shop im Oktober 2026, etwa 700 $ weniger als der getrennt aufgebaute GT 50W (3.199 $).",
+  "mainObjective": "Tiefe Metallgravur und schnelleres Markieren mit einem kompakten Tisch-Faserlaser",
+  "primaryUse": "50-W-Faserlaser · Monport GM Pro",
+  "beginnerNotes": "Dieses Profil beschreibt die 50-W-Variante des GM Pro, die richtige Wahl, wenn die Gravurtiefe zählt. Vergleichen Sie die anderen Varianten über die Schaltflächen.",
+  "proTips": "Wechseln Sie bei tiefem Relief zwischen den Durchgängen den Schraffurwinkel und fokussieren Sie alle paar Durchgänge mit dem Autofokus nach, während die Oberfläche absinkt. Lassen Sie die Rauchabsaugung laufen: Tiefe Gravur erzeugt weit mehr Metallstaub als Markieren.",
+  "bestFor": [
+    "Tiefe Gravur",
+    "3D-Relief",
+    "Messer & Waffenteile",
+    "Serienmarkierung"
+  ],
+  "pros": [
+    "1,1 mJ Pulsenergie und 0,10 mm angegebene Tiefe: spürbar schneller bei tiefen Logos und Relief",
+    "Etwa 700 $ weniger als Monports getrennt aufgebauter GT 50W (3.199 $), bei erhaltenem Autofokus und elektrischer Höhenverstellung (Monport-Shop, Okt. 2026)",
+    "Leichteste Variante der Reihe mit 15,6 kg, leicht zwischen Werkbänken zu bewegen"
+  ],
+  "cons": [
+    "Dasselbe Feld von 150 × 150 mm wie bei der günstigeren Variante: Die zusätzliche Leistung bringt Tiefe, keine Fläche",
+    "MAX-Quelle mit festem Puls: keine kontrollierte Farbmarkierung",
+    "Monports Vergleichstabelle scheint die Puls- und Frequenzwerte dieser Variante falsch zu beschriften, prüfen Sie sie daher mit dem Support"
+  ],
+  "materials": {
+    "engrave": [
+      "Edelstahl",
+      "Aluminium (blank und eloxiert)",
+      "Messing & Kupfer",
+      "Titan",
+      "Gold & Silber",
+      "Harte Kunststoffe",
+      "Stein"
+    ],
+    "cut": [
+      "Dünnes Metallblech (viele Durchgänge)"
+    ],
+    "cannot": [
+      "Serienfertigung mit Holz und Acryl",
+      "Markieren von transparentem Glas oder Acryl (braucht UV oder CO₂)",
+      "Teile, die größer sind als das Feld von 150 × 150 mm, ohne Umsetzen"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was bietet der GM Pro 50W mehr als der 30W?",
+      "answer": "Pulsenergie (1,1 mJ gegenüber 0,78 mJ) und angegebene Markiertiefe (0,10 mm gegenüber 0,08 mm), für 498 $ mehr im Oktober 2026. Feld, Autofokus, Gehäuse und Software sind gleich, der 50W ist also sinnvoll, wenn tiefe Gravur, Relief oder Ausschnitte in dünnem Metall zum Alltag gehören."
+    },
+    {
+      "question": "GM Pro 50W oder Gweike G2 50W?",
+      "answer": "Beide sind integrierte 50-W-Faserlaser für etwa 2.500 $. Der GM Pro 50W bringt Ein-Tasten-Autofokus und Monports US-Support mit; vergleichen Sie vor der Wahl Feldoptionen, Software (der GM Pro läuft mit BslAppSimple und LightBurn) und aktuelle Bundles."
+    },
+    {
+      "question": "Kann der GM Pro 50W Metall schneiden?",
+      "answer": "Nur dünnes Blech, in vielen Durchgängen: Monport zeigt das Schneiden von dünnem Blech unter seinen Anwendungen, doch bleibt er ein Markierlaser mit einem Feld von 150 × 150 mm und kein Blechschneider."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Logo auf Edelstahlplatte",
+        "time": "~3–8 min"
+      },
+      "cutExample": {
+        "description": "Kein Blechschneider: nur dünnes Metall, in vielen Durchgängen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, Okt. 2026: 2.498 $ nur Maschine, 2.648 $ mit Drehachse, 2.698 $ mit LightBurn Pro"
+  },
+  "images": [
+    {
+      "alt": "Monport GM Pro 50W, integrierter Faserlaser: Monport"
+    },
+    {
+      "alt": "Monport GM Pro, integrierter Faserlaser, Dreiviertelansicht: Monport"
+    },
+    {
+      "alt": "Komponenten des Monport GM Pro: Galvo, F-Theta-Linse, Z-Achse und Bedienfeld: Monport"
+    },
+    {
+      "alt": "Anwendungen des Monport GM Pro: tiefe Gravur, 3D-Relief und Schneiden von dünnem Blech: Monport"
+    },
+    {
+      "alt": "Monport GM Pro beim Markieren eines Teils auf einer Werkbank: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der GM Pro 50W ist die Preis-Leistungs-Wahl der Reihe: tiefere Gravur und kürzere Aufträge für einen mäßigen Aufpreis, in einem kompakten Gehäuse, das den Autofokus behält.",
+    "limitations": "Das Feld bleibt bei 150 × 150 mm, es gibt keine Farbmarkierung, und der offene Galvo braucht ein Gehäuse oder strengen Augenschutz. Die Daten stammen von Monport, bis unabhängige Tests vorliegen."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Tiefe für das Geld",
+      "body": "1,1 mJ Pulsenergie und 0,10 mm angegebene Tiefe für 2.498 $: tiefe Logos, Waffen- und Messerteile und 3D-Relief rücken in Reichweite, ohne die Preise getrennt aufgebauter Faserlaser zu zahlen."
+    },
+    {
+      "title": "Kompakt und leicht",
+      "body": "15,6 kg auf einem Sockel von 40 × 33 cm, mit Autofokus und elektrischer Höhenverstellung: eine Maschine, die ohne Transportwagen zum Marktstand oder an eine zweite Werkbank zieht."
+    }
+  ]
+}

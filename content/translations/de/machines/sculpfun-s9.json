@@ -1,0 +1,80 @@
+{
+  "tagline": "Sculpfuns bewährte Budget-Reihe: bei preisbewussten Makern weiterhin beliebt",
+  "tldr": "Vor dem S30 Ultra war der S9 das Arbeitspferd von Sculpfun. Er wird weiterhin verkauft und ist in Community-Anleitungen breit dokumentiert. Weniger Leistung als die aktuellen Flaggschiffe, aber ausgezeichnetes Preis-Leistung-Verhältnis für gravurorientierte Hobby-Anwender, die kein Schneiden mit 20 W brauchen.",
+  "mainObjective": "Günstiger Sculpfun für zuverlässiges Gravieren von Holz, bevor Sie auf die S30-Klasse umsteigen",
+  "primaryUse": "Günstiger Sculpfun mit offenem Rahmen zum Gravieren von Holz und Leder und zum leichten Schneiden von dünnem Holz.",
+  "beginnerNotes": "Kaufen Sie den S9 nur mit deutlichem Preisnachlass gegenüber dem S30 Ultra. Der Unterschied von ~100–150 $ bringt in der Regel spürbar schnellere Aufträge und besseres Schneiden.",
+  "proTips": "Community-Mods für den S9 (Air Assist, verlängerte Füße) sind gut dokumentiert: Suchen Sie in den Facebook-Gruppen von Sculpfun, bevor Sie Ihr erstes großes Projekt starten.",
+  "bestFor": [
+    "Knappes Budget",
+    "Hobby mit Gravurschwerpunkt",
+    "Einstieg ins Sculpfun-Ökosystem",
+    "LightBurn lernen"
+  ],
+  "pros": [
+    "Riesige Wissensbasis in der Community",
+    "Arbeitstisch in voller Größe zum Budgetpreis",
+    "LightBurn-Unterstützung",
+    "Upgrade-Weg zu S30-Modulen",
+    "Bewährte Zuverlässigkeit von Sculpfun"
+  ],
+  "cons": [
+    "Langsamer als der S30 Ultra bei denselben Aufträgen",
+    "10 W begrenzen die Schnitttiefe",
+    "Sicherheit bei offenem Rahmen",
+    "Neukäufer sind mit Angeboten für den S30 Ultra oft besser bedient",
+    "Air Assist für saubere Schnitte empfohlen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Dünnes Lindenholz 2–5 mm",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Dickes Hartholz",
+      "Transparentes Acryl",
+      "Blankes Metall",
+      "Serienfertigung in großen Stückzahlen"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~14–22 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~8–12 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Übliche Konfiguration S9 Pro 10W"
+  },
+  "images": [
+    {
+      "alt": "Sculpfun S9 Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S9 Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S9 Lasergravierer: Sculpfun"
+    },
+    {
+      "alt": "Sculpfun S9 Lasergravierer: Sculpfun"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der S9 bleibt eine der Maschinen mit dem besten Verhältnis von Gravurleistung zu Preis in der Klasse der offenen Rahmen. Die Community hat über Jahre LightBurn-Rezepte, Mod-Anleitungen und Fehlerbehebungs-Threads gesammelt, was beim Lernen wichtiger ist als die reine Wattzahl. Arbeitstisch in voller Größe, ehrliche 5-W-/10-W-Optionen und ein klarer Upgrade-Weg zur S30-Hardware halten die langfristigen Kosten überschaubar.",
+    "limitations": "Das Schneiden ist langsam und flach im Vergleich zu Konkurrenten mit 20 W oder CO₂. Sicherheit und Belüftung bei offenem Rahmen liegen vollständig bei Ihnen. Neukäufer finden S30-Ultra-Bundles oft nur geringfügig teurer, mit deutlich besserem Durchsatz. Kaufen Sie den S9, wenn der Preis fällt oder wenn Sie wirklich nur gravieren und nicht in der Produktion schneiden wollen."
+  }
+}

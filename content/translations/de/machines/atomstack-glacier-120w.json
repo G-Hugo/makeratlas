@@ -1,0 +1,103 @@
+{
+  "tagline": "Wassergekühlter 120-W-Diodenlaser auf offenem Rahmen mit 800 × 800 mm, mit Kompressor-Kühler und Autofokus per Tastendruck",
+  "tldr": "Der Glacier ist der wassergekühlte Diodenlaser von AtomStack, seit Oktober 2025 im Shop. Ein Kompressor-Kühler hält das versiegelte Lasermodul kühl, was laut AtomStack Dauerbetrieb über 24 Stunden ohne Leistungsverlust und eine bis zu fünfmal längere Lebensdauer des Moduls gegenüber einem luftgekühlten Kopf ermöglicht. Die 120-W-Version (erreicht im Turbo-Modus, den AtomStack mit 40 % mehr Schneidleistung angibt) arbeitet auf einem offenen Rahmen von 800 × 800 mm und soll 30 mm Paulownia- oder Lindenholz-Sperrholz in einem Durchgang schneiden. Er hat Autofokus per Tastendruck, einen Offline-Steuerbildschirm und arbeitet mit AtomStack Studio, LightBurn und LaserGRBL. Im Dezember 2026 kostet der 120W im Shop von AtomStack 2.629 $ nur die Maschine; eine 90-W-Version gibt es für 2.309 $, sie war in den USA aber ausverkauft. Hier wird kein unabhängiger Test angeführt.",
+  "mainObjective": "Dickes Holz auf einem großen offenen Arbeitstisch schneiden, mit einem Diodenlaser, der stundenlang ohne Überhitzung laufen kann",
+  "primaryUse": "Großformatiger wassergekühlter Diodenlaser für lange Schneidläufe in dickem Holz",
+  "beginnerNotes": "Der Glacier ist eine Werkstattmaschine, kein erster Laser: Der Rahmen ist offen, der Strahl sehr stark und ein Kühler steht daneben. Wenn Sie ihn doch kaufen, nehmen Sie das Bundle mit Gehäuse oder planen Sie einen geschlossenen, belüfteten Raum und zertifizierte Schutzbrillen für alle Anwesenden.",
+  "proTips": "Reservieren Sie den Turbo-Modus für dicke Schnitte und nutzen Sie zum Gravieren den Standardmodus. Für die Metallgravur brauchen Sie das optionale 4-W-Infrarotmodul, das nur zum Glacier passt. Vergleichen Sie vor der Bestellung die Gesamtkosten mit einer geschlossenen CO₂-Maschine: Der Glacier gewinnt bei der Arbeitstischgröße, ein CO₂-Laser bei transparentem Acryl.",
+  "bestFor": [
+    "Schneiden von dickem Holz",
+    "Große Schilder & Platten",
+    "Lange Produktionsläufe",
+    "CO₂-Alternative"
+  ],
+  "pros": [
+    "Wasserkühlung mit Kompressor-Kühler: AtomStack kündigt Dauerbetrieb über 24 Stunden ohne Leistungsverlust an",
+    "Offener Arbeitstisch von 800 × 800 mm für ganze Platten und große Schilder",
+    "Soll 30 mm Paulownia- oder Lindenholz-Sperrholz in einem Durchgang schneiden (Angabe von AtomStack)",
+    "Autofokus per Tastendruck, versiegeltes Lasermodul sowie Überwachung von Wasserdurchfluss und Temperatur"
+  ],
+  "cons": [
+    "Offener Rahmen: ein 120-W-Strahl ohne Gehäuse, es sei denn, Sie kaufen das Bundle mit B4-Gehäuse (3.099 $)",
+    "Ein Kühler, Schläuche und ein Steuergerät, die neben einem ohnehin großen Rahmen Platz brauchen",
+    "Die 120 W werden im Turbo-Modus erreicht, den AtomStack als Übertakten beschreibt",
+    "Für 2.629 $ kostet er so viel wie eine geschlossene 55-W-CO₂-Maschine"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Acryl (dunkel)",
+      "Beschichtetes oder lackiertes Metall",
+      "Blankes Metall mit dem optionalen 4-W-Infrarotmodul"
+    ],
+    "cut": [
+      "Paulownia bis 30 mm in einem Durchgang (Angabe von AtomStack)",
+      "Lindenholz-Sperrholz bis 30 mm in einem Durchgang (Angabe von AtomStack)",
+      "MDF",
+      "Acryl (dunkel)"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Betrieb ohne Augenschutz oder Gehäuse (offener Rahmen)",
+      "PVC und Vinyl (Chlordämpfe)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kostet der AtomStack Glacier?",
+      "answer": "Im Dezember 2026 listet der Shop von AtomStack den 120W für 2.629 $ nur die Maschine (US-Stecker, Listenpreis 2.899 $), 3.029 $ mit dem 4-W-Infrarotmodul, 3.099 $ mit dem B4-Gehäuse und bis zu 4.129 $ für das All-in-One-Bundle. Die 90-W-Version ist mit 2.309 $ gelistet, war am 13. Dezember 2026 in den USA aber ausverkauft."
+    },
+    {
+      "question": "Warum ist der Glacier wassergekühlt?",
+      "answer": "Leistungsstarke Diodenmodule verlieren beim Erhitzen an Leistung. AtomStack kühlt das versiegelte Modul des Glacier mit Wasser und einem Kompressor-Kühler und gibt an, dass dies einen 24-Stunden-Betrieb ohne Leistungsverlust und eine bis zu fünfmal längere Lebensdauer des Moduls gegenüber einem luftgekühlten Kopf ermöglicht. Das sind Angaben von AtomStack."
+    },
+    {
+      "question": "AtomStack Glacier oder A70 Max?",
+      "answer": "Der A70 Max ist die luftgekühlte 70-W-Maschine von AtomStack mit einem Arbeitstisch von 850 × 800 mm, ab 1.639 $ (AtomStack, Oktober 2026). Der Glacier kostet etwa 1.000 $ mehr (2.629 $ im Dezember 2026) für ein wassergekühltes 120-W-Modul, das für Schnitte von 30 mm in einem Durchgang und für Dauerbetrieb ausgelegt ist."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller AtomStack-Shop, Dez. 2026: 2.629 $ nur die Maschine (120 W, US-Stecker; Listenpreis 2.899 $), 3.029 $ mit dem 4-W-Infrarotmodul, 3.099 $ mit dem B4-Gehäuse, 3.669 $ Pro-Bundle, 4.129 $ All-in-One-Bundle; die 90-W-Version ist mit 2.309 $ gelistet, war am 13. Dezember in den USA aber ausverkauft"
+  },
+  "images": [
+    {
+      "alt": "AtomStack Glacier 120W wassergekühlter Diodenlaser mit Kühler: AtomStack"
+    },
+    {
+      "alt": "AtomStack Glacier Kompressor-Wasserkühler: AtomStack"
+    },
+    {
+      "alt": "AtomStack Glacier beim Schneiden von 30 mm Paulownia und Lindenholz-Sperrholz: AtomStack"
+    },
+    {
+      "alt": "AtomStack Glacier 120W Rahmen, Kühler und Steuergerät: AtomStack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Glacier führt den Diodenlaser dorthin, wo er sonst ermüdet: zu langem, schwerem Schneiden. Die Wasserkühlung hält das Modul auf konstanter Temperatur, der Arbeitstisch von 800 × 800 mm nimmt ganze Platten auf, und ein angegebener Schnitt von 30 mm in einem Durchgang in Weichholz ist CO₂-Gebiet. Autofokus und LightBurn-Unterstützung halten den Workflow vertraut.",
+    "limitations": "Es ist eine offene 120-W-Maschine mit Kühler, Schläuchen und Steuergerät drumherum, sie braucht also Platz, ein Gehäuse oder einen eigenen Raum und strikten Augenschutz. Die 120 W gehören zu einem Turbo-Modus, den AtomStack selbst Übertakten nennt, und wie jede blaue Diode kann er kein transparentes Acryl schneiden. Alle Angaben stammen von AtomStack."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Ein Kühler für einen Diodenlaser",
+      "body": "Das Lasermodul ist versiegelt und wird mit Wasser aus einem Kompressor-Kühler gekühlt, sodass lange Schneidaufträge nicht pausieren müssen, damit der Kopf abkühlt."
+    },
+    {
+      "title": "30 mm Holz in einem Durchgang",
+      "body": "Im Turbo-Modus gibt AtomStack den Glacier für 30 mm Paulownia- oder Lindenholz-Sperrholz in einem einzigen Durchgang an, auf einem Arbeitstisch von 800 × 800 mm."
+    }
+  ]
+}

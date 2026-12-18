@@ -1,0 +1,65 @@
+{
+  "tagline": "Die günstige Ortur-LM2-S2-Reihe: Gravierer mit offenem Rahmen und 5 W oder 10 W",
+  "tldr": "Der Ortur LM2 S2 ist der Nachfolger des klassischen LM2 Pro: schnellere Bewegung und aktualisierte Elektronik bei demselben günstigen Konzept mit offenem Rahmen. Für die meisten Käufer vom LM3/H20 abgelöst, gebraucht aber weiterhin verbreitet.",
+  "mainObjective": "Einstiegs-Ortur zum Gravieren mit knappem Budget",
+  "primaryUse": "Günstiges Hobby-Gravieren und leichtes Schneiden.",
+  "beginnerNotes": "Vergleichen Sie vor dem Kauf den Gebrauchtpreis mit einem neuen Ortur H20 oder LM3.",
+  "proTips": "Firmware- und Rahmenversteifungs-Mods sind in Foren gut dokumentiert.",
+  "bestFor": [
+    "Erster Laser",
+    "LightBurn lernen",
+    "Kleine Geschenke"
+  ],
+  "pros": [
+    "Niedriger Preis",
+    "Große Community",
+    "Mit LightBurn kompatibel"
+  ],
+  "cons": [
+    "Offener Rahmen",
+    "Älter als LM3/H20",
+    "Begrenzter Neubestand beim Hersteller"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Papier",
+      "Dunkles Acryl"
+    ],
+    "cut": [
+      "Lindenholz 2–3 mm (10 W)"
+    ],
+    "cannot": [
+      "Metallschneiden",
+      "Schnelle Produktion",
+      "Sicherheit durch ein Gehäuse"
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "images": [
+    {
+      "alt": "Ortur LM2 S2 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur LM2 S2 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur LM2 S2 10W Lasergravierer: Ortur"
+    },
+    {
+      "alt": "Ortur LM2 S2 10W Lasergravierer: Ortur"
+    }
+  ]
+}

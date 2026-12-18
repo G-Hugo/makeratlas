@@ -1,0 +1,97 @@
+{
+  "tagline": "Diodenlaser mit Gehäuse: sicherer und sauberer als Alternativen mit offenem Rahmen",
+  "tldr": "Der xTool S1 ist eine Diodenplattform der Laserklasse 1 mit Gehäuse und austauschbaren Köpfen mit 10 W, 20 W und 40 W (plus optional 2-W-IR für Metall). Diese Übersichtsseite ist veraltet: Öffnen Sie eine bestimmte Leistungsstufe für genaue Daten.",
+  "mainObjective": "Sichereres Gravieren zu Hause im Gehäuse mit besserer Rauchkontrolle",
+  "primaryUse": "Diodenlaser mit Gehäuse für Hobby und kleines Unternehmen, für sichereres Gravieren zu Hause und mäßiges Schneiden.",
+  "beginnerNotes": "Wählen Sie den S1 statt des D1 Pro, wenn Sicherheit und Rauchkontrolle wichtiger sind als Geld zu sparen: besonders mit Kindern, Haustieren oder Nachbarn. Verzichten Sie, wenn Sie CO₂-Schneiden brauchen; er ersetzt keinen P2.",
+  "proTips": "Leiten Sie die Abluft beim intensiven Schneiden auch mit Filtern zum Fenster hinaus: Filter verringern den Geruch, sind aber kein Wundermittel. Nutzen Sie die Kamera für die Ausrichtung in Serien bei wiederkehrenden Produkten. Kombinieren Sie ihn mit der xTool-Erhöhung für Becher.",
+  "bestFor": [
+    "Heimwerkstätten",
+    "Familien mit Kindern in der Nähe",
+    "Einsatz in der Wohnung",
+    "Saubereres Gravieren"
+  ],
+  "pros": [
+    "Vollständig geschlossen: deutlich mehr Sicherheit und weniger Rauch als mit offenem Rahmen",
+    "Eingebaute Abluftfilter-Option für den Einsatz in der Wohnung",
+    "Arbeitsfläche nahe an der des D1 Pro, in einem sichereren Gehäuse",
+    "LightBurn-kompatibel",
+    "Kameraausrichtung bei einigen Konfigurationen verfügbar"
+  ],
+  "cons": [
+    "Premium-Preis gegenüber dem D1 Pro mit offenem Rahmen bei ähnlicher Diodenleistung",
+    "Weiterhin ein Diodenlaser: dieselben Materialgrenzen wie beim D1 Pro",
+    "Das Gehäuse macht das Gerät sperriger",
+    "Filterkartuschen müssen mit der Zeit ersetzt werden",
+    "Marketing mit 40-W-Diode: Prüfen Sie die optische Leistung Ihrer Variante"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz bis ~8 mm (40 W)",
+      "Schwarzes Acryl (dünn)",
+      "Papier",
+      "Stoff"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Acrylproduktion auf CO₂-Niveau",
+      "Blankes Metall ohne Spray",
+      "Dickes Hartholz in einem Durchgang"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Ist der xTool S1 sicherer als ein Laser mit offenem Rahmen?",
+      "answer": "Ja. Das Gehäuse blockiert die direkte Strahlenexposition und hält den Rauch zurück. Sie befolgen weiterhin die Sicherheitsregeln, aber das Risiko einer versehentlichen Exposition ist deutlich geringer als bei Diodenlasern mit offenem Rahmen."
+    },
+    {
+      "question": "Kann der S1 einen CO₂-Laser ersetzen?",
+      "answer": "Nein. Er ist weiterhin ein Diodenlaser mit denselben Grenzen bei Acryl und beim Schneiden. Kaufen Sie CO₂ (wie den xTool P2), wenn transparentes Acryl und das Schneiden von dickem Holz Ihre Hauptarbeit sind."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Laserköpfe am selben S1-Gehäuse",
+    "description": "Der xTool S1 wird mit verschiedenen Diodenmodulen (10 W, 20 W oder 40 W) oder als reines Gehäuse verkauft: Die Köpfe werden mit zwei Schrauben und einem Stecker getauscht. Ein optionales Infrarotmodul mit 2 W und 1064 nm ergänzt das Markieren von Metall ohne vollständigen Faser-Galvo. Das ist keine „Hybrid“-Maschine: Sie ersetzen jeweils einen Kopf.",
+    "options": [
+      {
+        "label": "10-W-Diode"
+      },
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "40-W-Diode"
+      },
+      {
+        "label": "2-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~12–18 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~6–10 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Varianten mit Gehäuse mit 20 W und 40 W: Prüfen Sie bei xTool die aktuellen Bundles und Luftreiniger-Zusätze"
+  },
+  "images": [
+    {
+      "alt": "xTool S1 20W Lasergravierer: xTool"
+    }
+  ]
+}

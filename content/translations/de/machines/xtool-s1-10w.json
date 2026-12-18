@@ -1,0 +1,117 @@
+{
+  "tagline": "S1 als Einstieg mit Gehäuse: Gravurschwerpunkt mit austauschbarem Kopf-Ökosystem",
+  "tldr": "Der S1 10W ist das Einstiegs-Bundle von xTool mit Gehäuse: dasselbe Gehäuse der Laserklasse 1 wie bei 20 W/40 W, aber das eingebaute Diodenmodul begrenzt die Schnitttiefe. Sie können später durch Tausch des Laserkopfs aufrüsten: Prüfen Sie, dass Sie die 10-W-Variante kaufen und keine reine Maschine ohne Modul.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und kleines Unternehmen, mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · xTool S1",
+  "beginnerNotes": "Der S1 wird im US-Shop von xTool nicht mehr neu verkauft: Suchen Sie ihn gebraucht oder generalüberholt. Er ist eine geschlossene Maschine, was zu Hause mit Kindern oder Haustieren beruhigend ist. Der 10W ist die langsame Version: etwa 3 mm Lindenholz pro Durchgang und lange Fotofüllungen, zahlen Sie also einen Gebrauchtpreis, keinen Neupreis. Wenn Sie viel schneiden wollen, suchen Sie stattdessen einen gebrauchten S1 20W oder 40W.",
+  "proTips": "Führen Sie zuerst Materialtest-Raster mit Gravurgeschwindigkeiten durch. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie das Profil mit mehr Watt auf dieser Seite und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Gravurschwerpunkt",
+    "Geschenke aus Leder und Holz",
+    "Die Reihe kennenlernen",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Feinster Spot der S1-Reihe (0,06 × 0,04 mm laut xTool): der beste Kopf hier für Strichzeichnungen und Foto-Details",
+    "Der geringere Wärmeeintrag eignet sich für Leder, Papier und dünnes Furnier mit weniger Verkohlung an den Kanten",
+    "Dasselbe Gehäuse der Laserklasse 1, dieselbe Flammenerkennung und dasselbe Schlüsselschloss wie bei den Köpfen mit mehr Leistung"
+  ],
+  "cons": [
+    "Das Schneiden endet bei etwa 3 mm Lindenholz-Sperrholz in einem Durchgang (xTool-Angabe); dickeres Material bedeutet langsame Aufträge mit mehreren Durchgängen",
+    "Langsame Füllungen: etwa 14–21 min für ein Foto von 10 × 10 cm in unserem Benchmark",
+    "Im Oktober 2026 in den USA schwer neu zu finden: Vergleichen Sie seinen Preis mit den aktuellen Bundles"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium",
+      "Edelstahl (mit Spray)"
+    ],
+    "cut": [
+      "Lindenholz (bis 5 mm)",
+      "Papier",
+      "Stoff",
+      "Dünnes Leder"
+    ],
+    "cannot": [
+      "Transparentes Acryl",
+      "Acrylproduktion auf CO₂-Niveau",
+      "Blankes Metall ohne Spray",
+      "Dickes Hartholz in einem Durchgang"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie dick kann der xTool S1 10W schneiden?",
+      "answer": "xTool gibt den 10-W-Kopf für 3 mm Lindenholz-Sperrholz in einem Durchgang an, mit etwa 5 mm/s bei 3 mm Material. Unsere Materialliste setzt die praktische Obergrenze bei etwa 5 mm Lindenholz in mehreren Durchgängen. Dunkles Acryl und Hartholz über 3 mm sind so langsam, dass ein Kopf mit mehr Leistung das bessere Werkzeug ist."
+    },
+    {
+      "question": "Warum den 10W wählen, wenn der 20W dasselbe Gehäuse nutzt?",
+      "answer": "Wegen der Details. xTool nennt für den 10W einen Spot von 0,06 × 0,04 mm, den kleinsten der S1-Reihe (0,08 × 0,06 mm beim 20W), was feinen Strichzeichnungen und Fotogravuren auf Holz, Leder und Schiefer hilft. Der Preis dafür ist die Zeit: Ein gefülltes Foto von 10 × 10 cm dauert in unserem Benchmark etwa 14–21 min, gegenüber 9–14 min beim 20W."
+    },
+    {
+      "question": "Wird der S1 10W noch neu verkauft?",
+      "answer": "Im Oktober 2026 führt der US-Shop von xTool den S1 nur mit den Bundles 20W (1.299 $ Basic) und 40W (1.699 $ Basic). Ein S1 10W ist meist als Altbestand oder gebraucht zu finden. Zum Preis eines neuen 20W Basic ergibt er wenig Sinn; gebraucht mit deutlichem Preisnachlass ist er eine sinnvolle Maschine mit Gravurschwerpunkt, und das Gehäuse nimmt später die Köpfe mit mehr Leistung auf."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Austauschbare Laserköpfe am selben S1-Gehäuse",
+    "description": "Der xTool S1 wird mit verschiedenen Diodenmodulen (10 W, 20 W oder 40 W) oder als reines Gehäuse verkauft: Die Köpfe werden mit zwei Schrauben und einem Stecker getauscht. Ein optionales Infrarotmodul mit 2 W und 1064 nm ergänzt das Markieren von Metall ohne vollständigen Faser-Galvo. Das ist keine „Hybrid“-Maschine: Sie ersetzen jeweils einen Kopf.",
+    "options": [
+      {
+        "label": "10-W-Diode"
+      },
+      {
+        "label": "20-W-Diode"
+      },
+      {
+        "label": "40-W-Diode"
+      },
+      {
+        "label": "2-W-IR-Modul (Zubehör)"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~14–21 min"
+      },
+      "cutExample": {
+        "description": "Einfacher quadratischer Ausschnitt aus 3 mm Lindenholz",
+        "time": "~7–12 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Seit Oktober 2026 nicht mehr im US-Shop von xTool gelistet; letzte Neupreise 999 $ bis 3.049 $"
+  },
+  "images": [
+    {
+      "alt": "xTool S1 10W Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool S1 10W Lasergravierer: xTool"
+    },
+    {
+      "alt": "xTool S1 10W Lasergravierer: xTool"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Das 10-W-Diodenmodul des xTool S1 ist richtig, wenn Sie überwiegend Holz, Leder und Schiefer gravieren und nicht für Schneidleistung zahlen sollten, die Sie nicht wöchentlich nutzen. Gleiches Chassis, später Upgrade möglich.",
+    "limitations": "Verzichten Sie auf dieses Modul, wenn Sie täglich Material ab 5 mm schneiden: Öffnen Sie das Profil 20W oder 40W. Gegossenes Acryl und blankes Metall ohne Spray bleiben mit Dioden frustrierend."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Kleinster Spot der S1-Reihe",
+      "body": "xTool nennt für den 10-W-Kopf einen Spot von 0,06 × 0,04 mm. Feine Schraffuren, kleine Schrift und Foto-Rasterung halten besser zusammen als mit den breiteren Strahlen bei hoher Leistung."
+    },
+    {
+      "title": "Geringe Leistung in einer Box der Laserklasse 1",
+      "body": "Der 10-W-Kopf arbeitet im selben Gehäuse mit Deckelverriegelung, Flammenerkennung in fünf Richtungen und Schlüsselschloss, eine vernünftige Wahl für ein Klassenzimmer oder einen gemeinsam genutzten Raum."
+    }
+  ]
+}

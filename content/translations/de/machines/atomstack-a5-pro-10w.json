@@ -1,0 +1,100 @@
+{
+  "tagline": "10-W-Diodenlaser der Ultra-Budget-Klasse: der minimal sinnvolle Einstieg",
+  "tldr": "Der Atomstack A5 Pro 10W ist die 10-W-Variante der Atomstack-A5-Pro-Reihe. Eine der günstigsten Möglichkeiten, das Lasergravieren auszuprobieren. Prüfen Sie die optische Leistung im Angebot: Verlassen Sie sich nicht auf Werbung mit kombinierten Watt.",
+  "mainObjective": "Hochwertiges Gravieren für Hobby und leichtes Gewerbe mit leichtem, langsamem Schneiden",
+  "primaryUse": "10-W-Modul · Atomstack A5 Pro",
+  "beginnerNotes": "Dieses Profil ist die 10-W-Variante des Atomstack A5 Pro. Lesen Sie „Kurz gesagt“ und die Benchmarks oben und vergleichen Sie vor dem Kauf die anderen Leistungsvarianten über die Schaltflächen.",
+  "proTips": "Führen Sie zuerst Materialtestraster mit Gravurgeschwindigkeiten durch. Ergänzen Sie Air Assist für leichte Schnitte. Wenn Schneidaufträge mehr als ~30 % Ihrer Woche ausmachen, öffnen Sie das Profil der stärkeren Variante auf dieser Website und vergleichen Sie die Zeiten.",
+  "bestFor": [
+    "Werkstätten mit Schwerpunkt Gravur",
+    "Geschenke aus Leder & Holz",
+    "Die Reihe kennenlernen",
+    "Detailreiche Arbeiten"
+  ],
+  "pros": [
+    "Schneidet in unserem Benchmark ein Quadrat von 10 × 10 cm in 3 mm Lindenholz in ~9–15 min, gegenüber ~14–24 min beim 5W",
+    "Lindenholz bis 5 mm in unserem Profil, genug für Anhänger und kleine Boxen",
+    "Preisspanne 249–349 $, etwa 50 $ über dem 5W für rund 35 % kürzere Fotofüllungen"
+  ],
+  "cons": [
+    "Eingestellt: Ersatzmodule und Support hängen vom Verkäufer ab",
+    "Breiterer Spot als beim 5W in unserem Profil (~0,09 mm gegenüber ~0,08 mm): Fotos sind etwas weicher",
+    "Schwarzes Acryl und Holz über 5 mm sind praktisch nicht machbar"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz",
+      "Leder",
+      "Schiefer",
+      "Eloxiertes Aluminium (leicht)"
+    ],
+    "cut": [
+      "Lindenholz (bis 5 mm)",
+      "Papier",
+      "Dünner Stoff"
+    ],
+    "cannot": [
+      "Zuverlässige dicke Schnitte",
+      "Metall ohne Spray",
+      "Transparentes Acryl",
+      "Produktionsarbeit"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie viel schneller ist der A5 Pro 10W als der 5W?",
+      "answer": "In unserem Benchmark sinkt die Zeit für ein gefülltes Foto von 10 × 10 cm auf Birkensperrholz von ~28–43 min auf ~18–28 min und die für ein Quadrat von 10 × 10 cm in 3 mm Lindenholz von ~14–24 min auf ~9–15 min. Für die meisten Käufer ist diese Zeitersparnis den Aufpreis von ~50 $ wert (249–349 $ gegenüber 199–299 $)."
+    },
+    {
+      "question": "Kann der A5 Pro 10W 5 mm Holz schneiden?",
+      "answer": "Lindenholz bis 5 mm ja, in mehreren langsamen Durchgängen mit Air Assist; unser Profil endet dort. Unsere gemessene Schneidgeschwindigkeit liegt bei 2–3 mm/s auf 2–3 mm Holz. Sperrholz mit Leimschichten ist schwieriger als Lindenholz, testen Sie also, bevor Sie sich auf eine Serie festlegen."
+    },
+    {
+      "question": "Ist ein gebrauchter A5 Pro 10W ein guter erster Laser?",
+      "answer": "Das kann er zu einem niedrigen Preis sein. Der A5 Pro ist eingestellt, bevorzugen Sie also ein Gerät mit Originalnetzteil und funktionierendem Modul und rechnen Sie nicht mit einer Werksgarantie. Wenn Sie sich die 20-W-Variante leisten können, sinkt die Schneidzeit noch einmal um etwa ein Drittel."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Gefülltes Foto oder Logo auf Birkensperrholz",
+        "time": "~18–28 min"
+      },
+      "cutExample": {
+        "description": "Einfaches Quadrat aus 3 mm Lindenholz ausschneiden",
+        "time": "~9–15 min"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "10-W-Optikmodul: Prüfen Sie die Variante vor dem Kauf"
+  },
+  "images": [
+    {
+      "alt": "Atomstack A5 Pro 10W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A5 Pro 10W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A5 Pro 10W Lasergravierer: Atomstack"
+    },
+    {
+      "alt": "Atomstack A5 Pro 10W Lasergravierer: Atomstack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der Atomstack A5 Pro 10W passt zu Makern, die Markierungen, Fotos und Geschenke verkaufen und weniger täglich Platten schneiden. Angemessener Einstiegspreis für einen offenen Rahmen.",
+    "limitations": "Nicht geeignet, wenn Sie in der Produktion bereits Schnitte ab 5 mm anbieten: Sehen Sie sich den 20W der Reihe an. Nicht für gegossenes Acryl oder blankes Metall ohne Spray."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Die praktische mittlere Variante",
+      "body": "Rund 35 % kürzere Foto- und Schneidzeiten als beim 5W in unserem Benchmark, für etwa 50 $ mehr."
+    },
+    {
+      "title": "Lindenholz bis 5 mm",
+      "body": "Genug für Anhänger, Puzzles und kleine Boxen in unserem Profil, mit Air Assist und einigen Durchgängen."
+    }
+  ]
+}
