@@ -23,7 +23,8 @@ const SCULPFUN: StoreProgram = { network: "awin", merchantId: 48841, approved: t
 // Approved 18 Dec 2026. www. and eu.atomstack.com both redirect to atomstack.com, which runs Awin's Shopify app for 42586.
 const ATOMSTACK: StoreProgram = { network: "awin", merchantId: 42586, approved: true };
 const LASERPECKER: StoreProgram = { network: "awin", merchantId: 59557, approved: false };
-const TWOTREES: StoreProgram = { network: "awin", merchantId: 97837, approved: false };
+// Joined 16 Dec 2026 (status checked 18 Dec). The EU store runs Awin's Shopify app for 97837; the programme is registered on www.
+const TWOTREES: StoreProgram = { network: "awin", merchantId: 97837, approved: true };
 const CREALITY: StoreProgram = { network: "awin", merchantId: 69964, approved: false };
 // AlgoLaser's Awin link status was "Offline" when we applied (15 Dec 2026): check it is back online before approving.
 const ALGOLASER: StoreProgram = { network: "awin", merchantId: 108286, approved: false };
