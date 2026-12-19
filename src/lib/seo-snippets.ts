@@ -17,7 +17,8 @@ function clip(text: string, max = DESCRIPTION_MAX): string {
 }
 
 function workArea(machine: Machine): string {
-  return machine.specs.workArea.replace(/\s*\(.*?\)\s*/g, "").trim();
+  // Drop the inch conversion "(3.9 × 3.9 in)" but keep the space before any text after it.
+  return machine.specs.workArea.replace(/\s*\([^)]*\)/g, "").replace(/\s{2,}/g, " ").trim();
 }
 
 function startingPrice(machine: Machine, locale: Locale): string {

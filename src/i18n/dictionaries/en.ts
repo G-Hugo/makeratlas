@@ -448,7 +448,7 @@ export const en: Dictionary = {
       "{cheap} lists lower starting prices ({cheapFrom}) than {other} ({otherFrom}). Check specific models — each brand has budget and premium tiers.",
     faqDifferenceBrandQ: "What is the main difference between {a} and {b}?",
     faqDifferenceBrandA:
-      "{a} is known for {aKnown} and focuses on {aTypes}. {b} is known for {bKnown} and covers {bTypes}. That positioning matters more than a single spec sheet.",
+      "{a} is known for {aKnown}, and focuses on {aTypes} lasers. {b} is known for {bKnown}, and covers {bTypes} lasers. That positioning matters more than a single spec sheet.",
     faqFlagshipQ: "Which machines should I compare from {a} and {b}?",
     faqFlagshipA:
       "Start with {aModel} ({a}) and {bModel} ({b}) — the representative pairing on this page. Open the full spec comparison for wattage, work area, and real-world scores.",
