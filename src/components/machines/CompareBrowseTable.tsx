@@ -9,7 +9,7 @@ import { machineMatchesLaserType } from "@/lib/laser-capabilities";
 import { CompareBrowseTray } from "@/components/compare/CompareBrowseTray";
 import { ComparePriceCell } from "@/components/pricing/MachinePrice";
 import { MAX_COMPARE_MACHINES } from "@/lib/machine-compare";
-import { formatMoney, usdToEur } from "@/lib/pricing";
+import { formatMoney } from "@/lib/pricing";
 import type { Machine, LaserType } from "@/types/machine";
 import { useMemo, useState } from "react";
 import { formatScore } from "@/lib/utils";
@@ -151,7 +151,7 @@ export function CompareBrowseTable({
               <option key={o.value} value={o.value}>
                 {pick(locale, {
                   en: `≤ $${o.usd}`,
-                  fr: `≤ ${formatMoney(usdToEur(o.usd), "EUR")}`,
+                  fr: `≤ ${formatMoney(o.usd, "EUR")}`,
                   de: `≤ ${formatMoney(o.usd, "EUR", locale)}`,
                 })}
               </option>

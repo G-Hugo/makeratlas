@@ -23,7 +23,8 @@ function workArea(machine: Machine, locale: Locale): string {
     const area = machine.specs.workArea.split(" (")[0].trim();
     return /\d/.test(area) ? area : "";
   }
-  return machine.specs.workArea.replace(/\s*\(.*?\)\s*/g, "").trim();
+  // Drop the inch conversion "(3.9 × 3.9 in)" but keep the space before any text after it.
+  return machine.specs.workArea.replace(/\s*\([^)]*\)/g, "").replace(/\s{2,}/g, " ").trim();
 }
 
 function startingPrice(machine: Machine, locale: Locale): string {

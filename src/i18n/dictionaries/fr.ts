@@ -452,7 +452,7 @@ export const fr: Dictionary = {
       "{cheap} affiche des prix de départ plus bas ({cheapFrom}) que {other} ({otherFrom}). Vérifiez les modèles précis — chaque marque a des entrées de gamme et du haut de gamme.",
     faqDifferenceBrandQ: "Quelle est la principale différence entre {a} et {b} ?",
     faqDifferenceBrandA:
-      "{a} est connue pour {aKnown} et couvre surtout {aTypes}. {b} est connue pour {bKnown} et propose {bTypes}. Ce positionnement compte plus qu'une fiche technique isolée.",
+      "Ce qui distingue {a} : {aKnown}. La marque couvre surtout les lasers {aTypes}. Ce qui distingue {b} : {bKnown}. Elle propose des lasers {bTypes}. Ce positionnement compte plus qu'une fiche technique isolée.",
     faqFlagshipQ: "Quelles machines comparer entre {a} et {b} ?",
     faqFlagshipA:
       "Commencez par {aModel} ({a}) et {bModel} ({b}) — le duo représentatif de cette page. Ouvrez le comparatif complet pour la puissance, la surface de travail et les notes réelles.",
