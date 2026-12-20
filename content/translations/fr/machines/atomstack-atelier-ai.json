@@ -1,0 +1,116 @@
+{
+  "tagline": "Graveuse galvo portable de classe 1 avec une diode de 12 W, une caméra intégrée et un champ de 120 × 120 mm, à partir de 599 $",
+  "tldr": "L’Atelier AI est la petite graveuse galvo fermée d’AtomStack, présente sur sa boutique depuis septembre 2025. Elle arrive montée, pèse 3,5 kg et se porte par sa poignée. AtomStack annonce une diode bleue de 12 W (deux diodes de 7 W réunies), une surface de travail de 120 × 120 mm, une gravure jusqu’à 4 000 mm/s, une précision de positionnement de 0,01 mm et une caméra HD intégrée qui place les motifs à 1 mm près environ et les répète sur une série. Le caisson est de classe 1, avec coupure à l’ouverture de la porte, détection d’inclinaison et clé USB de sécurité. La mise au point est manuelle. Elle fonctionne avec AtomStack Studio (Windows, macOS, Android, iOS) en Wi-Fi ou en USB ; AtomStack dit LightBurn compatible, mais non officiel. Le 20 décembre 2026, la boutique AtomStack l’affichait à 599 $ machine seule. Aucun test indépendant n’est cité ici.",
+  "mainObjective": "Personnaliser de petits objets vite et en sécurité, à la maison, en boutique ou sur un stand de marché",
+  "primaryUse": "Graveuse galvo à diode, fermée et portable, pour les petits objets personnalisés",
+  "beginnerNotes": "L’Atelier AI arrive montée et fermée : branchez-la, insérez la clé USB, ouvrez AtomStack Studio et placez votre motif sur l’image de la caméra. La mise au point se fait à la main : vérifiez-la chaque fois que la hauteur de l’objet change. Faites sortir le tuyau d’évacuation dehors ou ajoutez le purificateur d’air, même pour de courts travaux.",
+  "proTips": "Servez-vous du mode série de la caméra pour les lots de pièces identiques, et n’ouvrez que la porte entre deux pièces : la mise au point reste réglée. Pour les tasses et les stylos, le kit rotatif coûte 150 $ de plus en pack ; pour les longues plaques et les panneaux, prenez le pack convoyeur à 649 $ (20 décembre 2026).",
+  "bestFor": [
+    "Petits cadeaux personnalisés",
+    "Stands de marché et événements",
+    "Plaques, dessous de verre et porte-clés",
+    "Premier laser fermé"
+  ],
+  "pros": [
+    "Caisson fermé de classe 1 avec coupure à l’ouverture de la porte, détection d’inclinaison et clé USB de sécurité",
+    "Caméra HD intégrée : placement à 1 mm près environ et gravure en série, selon AtomStack",
+    "Vitesse galvo : jusqu’à 4 000 mm/s, contre quelques centaines de mm/s pour une diode à portique de ce prix",
+    "3,5 kg, livrée montée, avec une poignée ; AtomStack indique qu’elle peut fonctionner sur une batterie externe"
+  ],
+  "cons": [
+    "Mise au point manuelle : pas d’autofocus",
+    "Champ de 120 × 120 mm, et le convoyeur qui le porte à 120 × 350 mm est en option",
+    "LightBurn est indiqué compatible mais non officiel ; la caméra et les outils de série sont dans AtomStack Studio",
+    "Aucun test indépendant cité, et le tableau de caractéristiques d’AtomStack donne les vitesses en mm/min quand le reste de la page dit mm/s"
+  ],
+  "materials": {
+    "engrave": [
+      "Bois et bambou",
+      "Cuir",
+      "Papier, carton et liège",
+      "Ardoise",
+      "Acrylique sombre ou opaque",
+      "Métaux revêtus"
+    ],
+    "cut": [
+      "Bois jusqu’à 6 mm (chiffre AtomStack)",
+      "Papier et carton",
+      "Cuir et feutre"
+    ],
+    "cannot": [
+      "Marquage du métal nu (ni source infrarouge ni source fibre)",
+      "Acrylique transparent",
+      "Objets plus grands que 120 × 120 mm sans le convoyeur",
+      "PVC et vinyle (fumées chlorées)"
+    ]
+  },
+  "priceRange": {
+    "note": "Boutique officielle AtomStack, 20 déc. 2026 : 599 $ machine seule (prise US ; prix barré 899 $), 649 $ avec le convoyeur R4, 699 $ avec le purificateur d’air D3, 749 $ avec le kit rotatif, 949 $ le pack tout-en-un"
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Pas encore mesuré"
+      },
+      "cutExample": {
+        "description": "Pas encore mesuré"
+      }
+    }
+  },
+  "faq": [
+    {
+      "question": "Combien coûte l’AtomStack Atelier AI ?",
+      "answer": "Le 20 décembre 2026, la boutique AtomStack affichait l’Atelier AI à 599 $ machine seule avec une prise US (prix barré 899 $), 649 $ avec le convoyeur R4, 699 $ avec le purificateur d’air D3, 749 $ avec le kit rotatif et 949 $ pour le pack tout-en-un. Le pack avec batterie externe était en rupture ce jour-là."
+    },
+    {
+      "question": "Peut-on utiliser l’Atelier AI sans lunettes ?",
+      "answer": "AtomStack classe l’Atelier comme produit laser de classe 1 (IEC 60825-1) : le faisceau reste dans un caisson fermé, derrière une fenêtre filtrante. Ouvrir la porte arrête le laser, incliner la machine de plus de 15° l’arrête aussi, et il faut une clé USB pour lancer un travail. Des lunettes de protection sont tout de même fournies."
+    },
+    {
+      "question": "L’Atelier AI grave-t-elle le métal ?",
+      "answer": "AtomStack cite les métaux revêtus parmi les matériaux compatibles, pas le métal nu. L’Atelier n’a qu’une diode bleue de 12 W : marquer l’acier ou l’aluminium nus demande une source infrarouge ou fibre, comme sur l’Acmer GE1 ou la xTool F1."
+    },
+    {
+      "question": "L’Atelier AI fonctionne-t-elle avec LightBurn ?",
+      "answer": "Le logiciel officiel est AtomStack Studio, sous Windows, macOS, Android et iOS. Le tableau de caractéristiques d’AtomStack indique LightBurn comme compatible mais non officiel, avec une licence à part (décembre 2026). Le placement à la caméra et les outils de série ne sont décrits que dans AtomStack Studio."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "atelier-class1-camera",
+      "title": "Classe 1 avec caméra",
+      "body": "Un caisson fermé de classe 1 et une caméra HD intégrée qui affiche le plateau dans AtomStack Studio, place un motif à 1 mm près environ et le répète sur chaque pièce visible."
+    },
+    {
+      "id": "atelier-galvo-speed",
+      "title": "La vitesse galvo dans 3,5 kg",
+      "body": "Des miroirs déplacent le faisceau à la place d’un portique : AtomStack annonce jusqu’à 4 000 mm/s en gravure et un aperçu du contour à 15 000 mm/s, dans une machine livrée montée, avec une poignée."
+    },
+    {
+      "id": "atelier-expansion",
+      "title": "Convoyeur, rotatif et purificateur",
+      "body": "Un convoyeur en option porte le champ de 120 × 120 mm à 120 × 350 mm, le mandrin et le rouleau rotatifs acceptent les cylindres de 1 à 80 mm, et AtomStack Studio reconnaît chaque accessoire dès qu’il est branché."
+    }
+  ],
+  "images": [
+    {
+      "alt": "Graveuse laser galvo fermée AtomStack Atelier AI, vue de trois quarts : AtomStack"
+    },
+    {
+      "alt": "AtomStack Atelier AI vue de face, avec sa fenêtre orange : AtomStack"
+    },
+    {
+      "alt": "AtomStack Atelier AI sur un bureau, observée par sa fenêtre pendant un travail : AtomStack"
+    },
+    {
+      "alt": "AtomStack Atelier AI avec le convoyeur R4 en option : AtomStack"
+    },
+    {
+      "alt": "AtomStack Atelier AI avec le kit rotatif R8 Pro en option : AtomStack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Pour 599 $, l’Atelier AI réunit trois choses rarement ensemble à ce prix : un caisson fermé de classe 1, la vitesse d’une galvo et une caméra pour le placement et les séries. Elle est assez petite et légère pour partir sur un marché, arrive montée, et ses options convoyeur et rotatif couvrent les longues plaques et les gobelets.",
+    "limitations": "Le champ fait 120 × 120 mm, la mise au point est manuelle et la seule diode bleue ne marque pas le métal nu ni ne découpe l’acrylique transparent. La caméra et les outils de série sont dans AtomStack Studio, LightBurn n’étant que non officiel. Tous les chiffres sont ceux d’AtomStack, son tableau de caractéristiques contredit le reste de la page sur l’unité de vitesse, et aucun test indépendant n’est cité ici."
+  }
+}

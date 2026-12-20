@@ -1,0 +1,118 @@
+{
+  "tagline": "En précommande : graveuse galvo compacte de classe 1 avec une diode de 15 W et un laser infrarouge de 5,5 W sur un champ de 120 × 120 mm",
+  "tldr": "La Falcon T1C est la graveuse galvo compacte à deux lasers de Creality, annoncée le 17 novembre 2026 : une diode bleue de 15 W pour le bois, le bambou, le cuir et l’acrylique foncé, et un laser infrarouge de 5,5 W pour marquer le métal, dans un même caisson de classe 1. Creality annonce une zone de travail de 120 × 120 mm (120 × 480 mm avec un plateau d’extension en option), des vitesses de balayage jusqu’à 6 500 mm/s dans certains modes d’image, des points de 0,06 × 0,05 mm (diode) et 0,03 × 0,03 mm (infrarouge), une mise au point automatique et un placement par caméra. Elle fonctionne avec le logiciel Falcon Design Space de Creality. Le 20 décembre 2026, elle est encore en précommande sur la boutique américaine de Creality : prix catalogue de 1 699 $, ou 1 199 $ avec un acompte de 50 $ jusqu’au 14 janvier 2027, pour une arrivée prévue en janvier 2027. Aucune machine n’a été livrée et aucun test indépendant n’existe.",
+  "mainObjective": "Personnaliser de petits objets en bois, en cuir et en métal avec une seule machine fermée et compacte",
+  "primaryUse": "Graveuse galvo fermée et compacte à deux lasers pour personnaliser de petits objets en bois, en cuir et en métal",
+  "beginnerNotes": "La T1C n’est pas encore livrée : la boutique Creality annonce une arrivée en janvier 2027. C’est une graveuse pour petits objets, pas une découpeuse : le champ fait 120 × 120 mm et Creality ne publie aucune épaisseur de découpe. Si vous avez besoin tout de suite d’une galvo compacte à deux lasers, la xTool F1 est la machine la plus proche déjà en vente. Si vous précommandez, lisez les conditions de l’acompte : le solde est prélevé à l’expédition.",
+  "proTips": "Préparez chaque travail par matériau : la diode traite le bois, le bambou et le cuir, le laser infrarouge marque le métal et les plastiques foncés, et Falcon Design Space peut attribuer les deux aux calques d’un même fichier. Pour des séries de médailles ou des objets longs, comptez le plateau d’extension avec la machine : c’est lui qui fait passer le champ de 120 × 120 mm à 120 × 480 mm.",
+  "bestFor": [
+    "Personnalisation en petites séries",
+    "Boutiques Etsy et de cadeaux",
+    "Marchés et stands éphémères",
+    "Médailles, gobelets et bijoux"
+  ],
+  "pros": [
+    "Deux lasers dans un caisson de classe 1 : une diode de 15 W pour le bois et le cuir, un laser infrarouge de 5,5 W pour le métal, utilisés dans le même travail sans changer de module",
+    "Des points très fins selon Creality : 0,06 × 0,05 mm pour la diode et 0,03 × 0,03 mm pour le laser infrarouge",
+    "Machine galvo compacte avec mise au point automatique et placement par caméra, à un prix catalogue de 1 699 $"
+  ],
+  "cons": [
+    "En précommande seulement le 20 décembre 2026 : le lancement a glissé de la mi-décembre 2026 au 15 janvier 2027, sans livraison ni test indépendant pour l’instant",
+    "Petite zone de travail de 120 × 120 mm ; le plateau d’extension qui la porte à 120 × 480 mm est en option",
+    "Creality ne cite que son logiciel Falcon Design Space, et ne publie ni épaisseur de découpe, ni poids, ni dimensions sur la page de sa boutique"
+  ],
+  "materials": {
+    "engrave": [
+      "Bois et bambou (diode)",
+      "Cuir (diode)",
+      "Acrylique foncé (diode ou infrarouge)",
+      "Marquage du métal (infrarouge)",
+      "Certains matériaux synthétiques (infrarouge)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Acrylique transparent",
+      "Objets de plus de 120 × 120 mm sans le plateau d’extension",
+      "Découpe de bois épais : aucune épaisseur de découpe n’est publiée",
+      "PVC et vinyle (fumées chlorées)"
+    ]
+  },
+  "priceRange": {
+    "note": "Boutique officielle Creality, 20 déc. 2026 : précommande, prix catalogue de 1 699 $ pour la machine et de 1 859 $ pour le pack Pro avec le purificateur d’air AP1S ; prix de lancement de 1 199 $ et 1 259 $ avec un acompte de 50 $ ou 60 $ jusqu’au 14 janvier 2027 ; arrivée prévue en janvier 2027"
+  },
+  "specs": {
+    "power": "Diode 15 W + infrarouge 5,5 W",
+    "workArea": "120 × 120 mm ; 120 × 480 mm avec le plateau d’extension",
+    "performance": {
+      "engraveExample": {
+        "description": "Pas encore mesuré"
+      },
+      "cutExample": {
+        "description": "Pas encore mesuré"
+      },
+      "technical": {
+        "spotSize": "0,06 × 0,05 mm (diode), 0,03 × 0,03 mm (infrarouge)",
+        "maxSpeed": "6 500 mm/s (galvo, modes d’image)"
+      }
+    }
+  },
+  "editorialDepth": {
+    "advantages": "Sur le papier, la T1C reprend l’idée du double laser de la xTool F1 dans un boîtier plus petit et moins cher que la Falcon T1 de Creality : une seule machine fermée de classe 1 qui grave un porte-clés en bois et marque une médaille en acier dans le même travail. Les points annoncés par Creality sont assez fins pour les petits textes et les photos, et la mise au point automatique comme la caméra raccourcissent la préparation sur un stand de marché ou dans une petite boutique.",
+    "limitations": "C’est encore une précommande, et la date a déjà bougé une fois. La zone de travail est petite, la découpe n’est pas documentée, et tous les chiffres viennent de Creality : il n’existe ni test indépendant ni retour de propriétaire. La page de la boutique ne donne ni poids, ni dimensions, ni connectique, et seul le logiciel de Creality est cité."
+  },
+  "faq": [
+    {
+      "question": "Quand la Falcon T1C est-elle expédiée, et combien coûte-t-elle ?",
+      "answer": "Le 20 décembre 2026, la boutique américaine de Creality vend la T1C en précommande : prix catalogue de 1 699 $, ou 1 199 $ en la réservant avec un acompte de 50 $ avant le 14 janvier 2027. Le pack Pro avec le purificateur d’air AP1S est à 1 859 $, ou 1 259 $ avec un acompte de 60 $. La page de Creality donne le 15 janvier 2027 pour le lancement mondial et le paiement du solde, et une arrivée prévue en janvier 2027. Le communiqué de novembre annonçait le lancement pour la mi-décembre 2026 : la date a donc déjà glissé une fois."
+    },
+    {
+      "question": "Quelle est la zone de travail de la Falcon T1C ?",
+      "answer": "Creality donne une zone de travail standard de 120 × 120 mm, qu’un plateau d’extension en option porte à 120 × 480 mm pour les objets longs. C’est proche des 115 × 115 mm de la xTool F1, et plus petit que le champ de 220 × 220 mm de la Falcon T1."
+    },
+    {
+      "question": "Falcon T1C ou Falcon T1 ?",
+      "answer": "La Falcon T1 est une machine plus grande, à modules interchangeables (diode, fibre, MOPA, UV), avec un champ de 220 × 220 mm, à partir de 2 499 $ sur la boutique Creality en octobre 2026. La T1C est une machine à deux lasers fixes, diode de 15 W et infrarouge de 5,5 W, sur 120 × 120 mm, à un prix catalogue de 1 699 $. Prenez la T1C pour de petits objets personnalisés dans peu de place, la T1 si vous voulez une source fibre ou UV plus tard."
+    },
+    {
+      "question": "La Falcon T1C peut-elle découper le bois ?",
+      "answer": "Creality présente la T1C comme une graveuse et ne publie aucune épaisseur de découpe. Une diode de 15 W peut en principe découper du bois fin, mais tant que Creality ou un test indépendant ne donne pas de chiffres, ne l’achetez pas pour découper."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "title": "Deux lasers dans le même travail",
+      "body": "Une diode bleue de 15 W et un laser infrarouge de 5,5 W partagent la même tête : Falcon Design Space attribue chacun à un calque, et les pièces en bois et en métal se font sans changer de module."
+    },
+    {
+      "title": "Point infrarouge de 0,03 mm",
+      "body": "Creality annonce des points de 0,03 × 0,03 mm pour le laser infrarouge et de 0,06 × 0,05 mm pour la diode, pour les petits textes et les textures fines."
+    },
+    {
+      "title": "120 × 480 mm avec le plateau d’extension",
+      "body": "Le champ standard fait 120 × 120 mm ; un plateau d’extension en option déplace la pièce sous la tête pour atteindre 120 × 480 mm."
+    }
+  ],
+  "images": [
+    {
+      "alt": "Graveuse fermée et compacte à deux lasers Creality Falcon T1C : Creality"
+    },
+    {
+      "alt": "Creality Falcon T1C avec son laser infrarouge et sa diode bleue : Creality"
+    },
+    {
+      "alt": "Gravure en relief d’un lion réalisée avec la Creality Falcon T1C : Creality"
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Deux lasers dans une même tête (diode + infrarouge)",
+    "description": "La Falcon T1C embarque une diode bleue de 15 W pour le bois, le bambou, le cuir et l’acrylique foncé, et un laser infrarouge de 5,5 W pour le marquage du métal. Les deux sont intégrés ; ce ne sont pas des modules interchangeables.",
+    "options": [
+      {
+        "label": "Diode 15 W"
+      },
+      {
+        "label": "Infrarouge 5,5 W"
+      }
+    ]
+  }
+}

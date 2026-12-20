@@ -1,0 +1,196 @@
+{
+  "id": "creality-falcon-t1c",
+  "slug": "creality-falcon-t1c",
+  "name": "Creality Falcon T1C",
+  "brand": "Creality",
+  "category": "laser-engraver",
+  "laserType": "hybrid",
+  "image": "/machines/creality-falcon-t1c/01.webp",
+  "tagline": "Pre-order: compact Class 1 galvo engraver with a 15W diode and a 5.5W infrared laser over a 120 × 120 mm field",
+  "tldr": "The Falcon T1C is Creality's compact dual-laser galvo engraver, announced on November 17, 2026: a 15W blue diode for wood, bamboo, leather and dark acrylic, and a 5.5W infrared laser for marking metal, in one Class 1 enclosure. Creality lists a 120 × 120 mm working area (120 × 480 mm with an optional extension bed), scan speeds up to 6,500 mm/s in some image modes, spots down to 0.06 × 0.05 mm (diode) and 0.03 × 0.03 mm (infrared), one-touch autofocus and camera positioning. It runs on Creality's Falcon Design Space software. On December 20, 2026 it is still a pre-order on Creality's US store: list price $1,699, or $1,199 with a $50 deposit until January 14, 2027, with arrival expected in January 2027. No machine has been delivered and no independent test exists.",
+  "mainObjective": "Personalizing small wood, leather and metal items from one compact enclosed machine",
+  "bestFor": [
+    "Small-batch personalization",
+    "Etsy and gift shops",
+    "Markets & pop-up stands",
+    "Tags, tumblers & jewelry"
+  ],
+  "priceRange": {
+    "min": 1699,
+    "max": 1859,
+    "currency": "USD",
+    "note": "Official Creality store, Dec 20, 2026: pre-order, list price $1,699 machine and $1,859 Pro Bundle with the AP1S air purifier; early-bird price $1,199 and $1,259 with a $50 or $60 deposit until January 14, 2027; arrival expected in January 2027"
+  },
+  "specs": {
+    "power": "15W diode + 5.5W IR",
+    "workArea": "120 × 120 mm (4.7 × 4.7 in); 120 × 480 mm with extension bed",
+    "software": [
+      "Falcon Design Space"
+    ],
+    "performance": {
+      "precision": "—",
+      "engraveExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "technical": {
+        "spotSize": "0.06 × 0.05 mm (diode), 0.03 × 0.03 mm (IR)",
+        "maxSpeed": "6,500 mm/s (galvo, image modes)",
+        "avgEngraveSpeed": "—",
+        "avgCutSpeed": "—"
+      }
+    }
+  },
+  "materials": {
+    "engrave": [
+      "Wood & bamboo (diode)",
+      "Leather (diode)",
+      "Dark acrylic (diode or infrared)",
+      "Metal marking (infrared)",
+      "Some synthetic materials (infrared)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Clear acrylic",
+      "Objects larger than 120 × 120 mm without the extension bed",
+      "Thick wood cutting: no cutting depth is published",
+      "PVC and vinyl (chlorine fumes)"
+    ]
+  },
+  "pros": [
+    "Two lasers in one Class 1 enclosure: a 15W diode for wood and leather and a 5.5W infrared laser for metal, used in the same job without swapping a module",
+    "Very fine spots according to Creality: 0.06 × 0.05 mm for the diode and 0.03 × 0.03 mm for the infrared laser",
+    "Compact galvo machine with one-touch autofocus and camera positioning, at a list price of $1,699"
+  ],
+  "cons": [
+    "Pre-order only on December 20, 2026: the launch slipped from mid-December 2026 to January 15, 2027, with no deliveries or independent tests yet",
+    "Small 120 × 120 mm working area; the extension bed that brings it to 120 × 480 mm is optional",
+    "Creality only names its own Falcon Design Space software, and publishes no cutting depth, weight or dimensions on its store page"
+  ],
+  "beginnerNotes": "The T1C is not delivered yet: Creality's store announces arrival in January 2027. It is an engraver for small items, not a cutter: the field is 120 × 120 mm and Creality publishes no cutting depth. If you need a compact dual-laser galvo now, the xTool F1 is the closest machine already on sale. If you pre-order, read the deposit terms: the balance is charged when the machine ships.",
+  "proTips": "Plan each job by material: the diode handles wood, bamboo and leather, the infrared laser marks metal and dark plastics, and Falcon Design Space can assign both to layers of the same file. For batches of tags or long items, price the extension bed with the machine: it is what takes the field from 120 × 120 mm to 120 × 480 mm.",
+  "primaryUse": "Compact enclosed dual-laser galvo engraver for personalizing small wood, leather and metal items",
+  "rating": {
+    "overall": 7.9,
+    "value": 7.8,
+    "easeOfUse": 8.6,
+    "capability": 7.6,
+    "buildQuality": 8.2
+  },
+  "accessories": [
+    {
+      "id": "enclosure",
+      "availability": "included"
+    },
+    {
+      "id": "camera",
+      "availability": "included"
+    },
+    {
+      "id": "extension-rail",
+      "availability": "optional"
+    },
+    {
+      "id": "smoke-filter",
+      "availability": "optional"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "On paper, the T1C brings the dual-laser idea of the xTool F1 into a smaller, cheaper box than Creality's own Falcon T1: one enclosed Class 1 machine that engraves a wooden keyring and marks a steel tag in the same job. The spots Creality lists are fine enough for small text and photos, and autofocus plus a camera keep setup short for a market stand or a small shop.",
+    "limitations": "It is still a pre-order, and the date has already moved once. The working area is small, cutting is not documented, and every figure comes from Creality: no independent test or owner report exists. Creality's store page gives no weight, dimensions or connectivity, and only its own software is named."
+  },
+  "similarModels": [
+    "xtool-f1",
+    "creality-falcon-t1",
+    "xtool-f1-ultra"
+  ],
+  "faq": [
+    {
+      "question": "When does the Falcon T1C ship, and what does it cost?",
+      "answer": "On December 20, 2026, Creality's US store sells the T1C as a pre-order: list price $1,699, or $1,199 if you reserve with a $50 deposit before January 14, 2027. The Pro Bundle with the AP1S air purifier is $1,859, or $1,259 with a $60 deposit. Creality's page gives January 15, 2027 for the global launch and the balance payment, and \"Expected Arrival: Jan 2027\". The November press release announced the launch for mid-December 2026, so the date has already slipped once."
+    },
+    {
+      "question": "What is the working area of the Falcon T1C?",
+      "answer": "Creality gives a standard working area of 120 × 120 mm, which an optional extension bed expands to 120 × 480 mm for longer items. That is close to the 115 × 115 mm of the xTool F1, and smaller than the 220 × 220 mm field of the Falcon T1."
+    },
+    {
+      "question": "Falcon T1C or Falcon T1?",
+      "answer": "The Falcon T1 is a larger machine with swappable modules (diode, fiber, MOPA, UV) and a 220 × 220 mm field, from $2,499 on Creality's store in October 2026. The T1C is a fixed dual-laser machine, 15W diode plus 5.5W infrared, over 120 × 120 mm, at a list price of $1,699. Take the T1C for small personalized items in a tight space, the T1 if you want a fiber or UV source later."
+    },
+    {
+      "question": "Can the Falcon T1C cut wood?",
+      "answer": "Creality presents the T1C as an engraver and publishes no cutting depth for it. A 15W diode can cut thin wood in principle, but until Creality or an independent test gives figures, do not buy it for cutting."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "t1c-dual-laser",
+      "title": "Two lasers in one job",
+      "body": "A 15W blue diode and a 5.5W infrared laser sit in the same head: Falcon Design Space assigns each to a layer, so wood and metal parts are done without swapping a module."
+    },
+    {
+      "id": "t1c-fine-spot",
+      "title": "0.03 mm infrared spot",
+      "body": "Creality lists spots down to 0.03 × 0.03 mm for the infrared laser and 0.06 × 0.05 mm for the diode, for small text and fine textures."
+    },
+    {
+      "id": "t1c-extension-bed",
+      "title": "120 × 480 mm with the extension bed",
+      "body": "The standard field is 120 × 120 mm; an optional extension bed moves the part under the head to reach 120 × 480 mm."
+    }
+  ],
+  "status": "published",
+  "lastUpdated": "2026-12-20",
+  "images": [
+    {
+      "src": "/machines/creality-falcon-t1c/01.webp",
+      "alt": "Creality Falcon T1C compact enclosed dual-laser engraver: Creality"
+    },
+    {
+      "src": "/machines/creality-falcon-t1c/02.webp",
+      "alt": "Creality Falcon T1C with its infrared laser and its blue diode laser: Creality"
+    },
+    {
+      "src": "/machines/creality-falcon-t1c/03.webp",
+      "alt": "Relief engraving of a lion made with the Creality Falcon T1C: Creality"
+    }
+  ],
+  "powerRating": "15W",
+  "moduleSystem": {
+    "style": "dual-laser",
+    "headline": "Dual laser in one head (diode + infrared)",
+    "description": "The Falcon T1C carries a 15W blue diode for wood, bamboo, leather and dark acrylic, and a 5.5W infrared laser for metal marking. Both are built in; they are not swappable modules.",
+    "options": [
+      {
+        "power": "15W",
+        "laserKind": "diode",
+        "label": "15W diode"
+      },
+      {
+        "power": "5.5W",
+        "laserKind": "infrared",
+        "label": "5.5W infrared"
+      }
+    ]
+  },
+  "laserCapabilities": [
+    "infrared",
+    "diode"
+  ],
+  "capabilityTags": [
+    "infrared",
+    "diode"
+  ],
+  "releaseDate": "2027-01",
+  "tierEditorialOverride": true,
+  "enclosed": true,
+  "announced": {
+    "expected": "2027-01"
+  }
+}

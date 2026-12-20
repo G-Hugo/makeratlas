@@ -1,6 +1,6 @@
 {
-  "tagline": "La Ray7S la moins chère : une graveuse fermée classe 1 avec une diode fine de 7,5 W pour moins de 300 $",
-  "tldr": "La Ray7S 7,5 W est la version d’entrée de la nouvelle graveuse fermée de Longer : 279,99 $ en lot de base sur la boutique Longer en octobre 2026. Elle place une diode de 0,06 × 0,06 mm dans un caisson classe 1 avec firmware Klipper, déplacements à 600 mm/s, Wi-Fi et une surface de 305 × 310 mm. C’est deux fois la surface des petites graveuses fermées à ce prix, mais la découpe reste limitée au bois fin et au carton.",
+  "tagline": "La Ray7S la moins chère : une graveuse fermée classe 1 avec une diode fine de 7,5 W pour 319,99 $",
+  "tldr": "La Ray7S 7,5 W est la version d’entrée de la nouvelle graveuse fermée de Longer : 319,99 $ en lot de base sur la boutique Longer en décembre 2026 (279,99 $ en octobre). Elle place une diode de 0,06 × 0,06 mm dans un caisson classe 1 avec firmware Klipper, déplacements à 600 mm/s, Wi-Fi et une surface de 305 × 310 mm. C’est deux fois la surface des petites graveuses fermées à ce prix, mais la découpe reste limitée au bois fin et au carton.",
   "mainObjective": "Graver le détail en sécurité à la maison ou dans une pièce partagée, avec un petit budget",
   "primaryUse": "Module 7,5 W · Longer Ray7S",
   "beginnerNotes": "Cette fiche décrit la version 7,5 W de la Longer Ray7S. Prenez-la si vous voulez un laser fermé classe 1 pour graver des cadeaux, des étiquettes et des photos à la maison, avec très peu de découpe. Comparez les autres versions de la Ray7S avec les pastilles ci-dessus si la découpe compte : le caisson, la surface et le firmware Klipper sont les mêmes, seul le module change. Aucun test indépendant n’est encore disponible.",
@@ -12,7 +12,7 @@
     "Petit budget"
   ],
   "pros": [
-    "Caisson classe 1 pour 279,99 $ (octobre 2026), avec une surface de 305 × 310 mm bien plus grande que celle des mini graveuses fermées",
+    "Caisson classe 1 pour 319,99 $ (décembre 2026), avec une surface de 305 × 310 mm bien plus grande que celle des mini graveuses fermées",
     "Point le plus fin de la gamme, 0,06 × 0,06 mm selon Longer, aidé par la compensation des vibrations de Klipper pour des détails nets",
     "La faible puissance permet de graver papier, carton et cuir fin sans les percer"
   ],
@@ -43,7 +43,7 @@
     ]
   },
   "priceRange": {
-    "note": "Boutique officielle Longer, oct. 2026 : 279,99 $ en lot de base (prix barré 399,99 $)"
+    "note": "Boutique officielle Longer, déc. 2026 : 319,99 $ en lot de base (279,99 $ en octobre)"
   },
   "specs": {
     "performance": {
@@ -66,7 +66,7 @@
     },
     {
       "question": "Ray7S 7,5 W ou Ray7S 15 W ?",
-      "answer": "La 15 W coûte 369,99 $ contre 279,99 $ pour le lot de base 7,5 W (boutique Longer, octobre 2026). Les 90 $ d’écart doublent à peu près la capacité de découpe ; restez sur la 7,5 W si vous gravez presque exclusivement."
+      "answer": "La 15 W coûte 459,99 $ contre 319,99 $ pour le lot de base 7,5 W (boutique Longer, décembre 2026). Les 140 $ d’écart doublent à peu près la capacité de découpe ; restez sur la 7,5 W si vous gravez presque exclusivement."
     },
     {
       "question": "Que découpe la Ray7S 7,5 W ?",
@@ -75,8 +75,8 @@
   ],
   "standoutFeatures": [
     {
-      "title": "Classe 1 sous 300 $",
-      "body": "Un caisson fermé classe 1 avec une surface de 305 × 310 mm pour 279,99 $ en octobre 2026."
+      "title": "Classe 1 pour 319,99 $",
+      "body": "Un caisson fermé classe 1 avec une surface de 305 × 310 mm pour 319,99 $ en décembre 2026."
     },
     {
       "title": "Point de 0,06 × 0,06 mm",

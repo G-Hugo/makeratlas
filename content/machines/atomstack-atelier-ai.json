@@ -1,0 +1,217 @@
+{
+  "id": "atomstack-atelier-ai",
+  "slug": "atomstack-atelier-ai",
+  "name": "AtomStack Atelier AI",
+  "brand": "Atomstack",
+  "category": "laser-engraver",
+  "laserType": "diode",
+  "tagline": "Portable Class 1 galvo engraver with a 12W diode, a built-in camera and a 120 × 120 mm field, from $599",
+  "tldr": "The Atelier AI is AtomStack's small enclosed galvo engraver, on its store since September 2025. It arrives assembled, weighs 3.5 kg and has a carry handle. AtomStack lists a 12W blue diode (two 7W diodes combined), a 120 × 120 mm working area, engraving up to 4,000 mm/s, 0.01 mm positioning accuracy and a built-in HD camera that places designs within about 1 mm and repeats them over a batch. The cabinet is rated Class 1, with a door interlock, tilt detection and a USB safety key. Focus is manual. It runs on AtomStack Studio (Windows, macOS, Android, iOS) over Wi-Fi or USB; AtomStack calls LightBurn compatible but unofficial. On December 20, 2026, AtomStack's store listed it at $599 machine only. No independent test is cited here.",
+  "mainObjective": "Personalizing small items quickly and safely at home, in a shop or on a market stall",
+  "bestFor": [
+    "Personalized small gifts",
+    "Market stalls & events",
+    "Tags, coasters & keychains",
+    "First enclosed laser"
+  ],
+  "priceRange": {
+    "min": 599,
+    "max": 949,
+    "currency": "USD",
+    "note": "Official AtomStack store, Dec 20, 2026: $599 machine only (US plug; list price $899), $649 with the R4 conveyor, $699 with the D3 air purifier, $749 with the rotary set, $949 All-In-One bundle"
+  },
+  "specs": {
+    "power": "12W diode (galvo)",
+    "workArea": "120 × 120 mm (4.7 × 4.7 in)",
+    "dimensions": "196 × 201 × 350 mm",
+    "weight": "3.5 kg",
+    "software": [
+      "AtomStack Studio",
+      "LightBurn"
+    ],
+    "connectivity": [
+      "Wi-Fi",
+      "USB",
+      "App"
+    ],
+    "performance": {
+      "precision": "0.01 mm",
+      "engraveExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "technical": {
+        "spotSize": "—",
+        "maxSpeed": "4,000 mm/s",
+        "avgEngraveSpeed": "—",
+        "avgCutSpeed": "—"
+      }
+    }
+  },
+  "materials": {
+    "engrave": [
+      "Wood & bamboo",
+      "Leather",
+      "Paper, cardboard & cork",
+      "Slate",
+      "Dark or opaque acrylic",
+      "Coated metals"
+    ],
+    "cut": [
+      "Wood up to 6 mm (AtomStack figure)",
+      "Paper & cardboard",
+      "Leather & felt"
+    ],
+    "cannot": [
+      "Bare metal marking (no infrared or fiber source)",
+      "Clear acrylic",
+      "Objects larger than 120 × 120 mm without the conveyor",
+      "PVC and vinyl (chlorine fumes)"
+    ]
+  },
+  "pros": [
+    "Class 1 enclosed cabinet with door interlock, tilt detection and a USB safety key",
+    "Built-in HD camera: placement within about 1 mm and batch engraving, per AtomStack",
+    "Galvo speed: up to 4,000 mm/s, against a few hundred mm/s for a gantry diode of this price",
+    "3.5 kg, preassembled, with a carry handle; AtomStack says it can run from a power bank"
+  ],
+  "cons": [
+    "Manual focus: no autofocus",
+    "120 × 120 mm field, and the conveyor that extends it to 120 × 350 mm is an extra",
+    "LightBurn is listed as compatible but unofficial; the camera and batch tools are in AtomStack Studio",
+    "No independent test cited, and AtomStack's own spec table gives the speeds in mm/min where the rest of the page says mm/s"
+  ],
+  "beginnerNotes": "The Atelier AI arrives assembled and closed: plug it in, insert the USB key, open AtomStack Studio and place your design on the camera view. You set the focus by hand, so check it each time the height of the object changes. Vent the exhaust hose outside or add the air purifier, even for short jobs.",
+  "proTips": "Use the camera's batch mode for runs of identical blanks, and open only the door between pieces: the focus stays set. For mugs and pens, the rotary set costs $150 more in a bundle; for long tags and panels, take the conveyor bundle at $649 (December 20, 2026).",
+  "primaryUse": "Portable enclosed galvo diode engraver for small personalized items",
+  "rating": {
+    "overall": 7.7,
+    "value": 7.3,
+    "easeOfUse": 8.5,
+    "capability": 7.1,
+    "buildQuality": 7.8
+  },
+  "similarModels": [
+    "longer-nano-pro-12w",
+    "acmer-ge1",
+    "xtool-f1"
+  ],
+  "faq": [
+    {
+      "question": "How much does the AtomStack Atelier AI cost?",
+      "answer": "On December 20, 2026, AtomStack's store listed the Atelier AI at $599 machine only with a US plug (list price $899), $649 with the R4 conveyor, $699 with the D3 air purifier, $749 with the rotary set and $949 for the All-In-One bundle. The Power Bank bundle was sold out that day."
+    },
+    {
+      "question": "Is the Atelier AI safe to use without glasses?",
+      "answer": "AtomStack rates the Atelier as a Class 1 laser product (IEC 60825-1): the beam stays inside a closed cabinet with a filtering window. Opening the door stops the laser, tilting the machine more than 15° stops it too, and a USB key is needed to start a job. Safety goggles are still in the box."
+    },
+    {
+      "question": "Can the Atelier AI engrave metal?",
+      "answer": "AtomStack lists coated metals among the compatible materials, not bare metal. The Atelier has a single 12W blue diode: marking bare steel or aluminum takes an infrared or fiber source, as on the Acmer GE1 or the xTool F1."
+    },
+    {
+      "question": "Does the Atelier AI work with LightBurn?",
+      "answer": "AtomStack's official software is AtomStack Studio, on Windows, macOS, Android and iOS. Its specification table lists LightBurn as compatible but unofficial, with a separate license (December 2026). The camera placement and batch tools are described in AtomStack Studio only."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "atelier-class1-camera",
+      "title": "Class 1 with a camera",
+      "body": "A closed cabinet rated Class 1 and a built-in HD camera that shows the bed in AtomStack Studio, places a design within about 1 mm and repeats it on every blank in view."
+    },
+    {
+      "id": "atelier-galvo-speed",
+      "title": "Galvo speed in a 3.5 kg box",
+      "body": "Mirrors move the beam instead of a gantry: AtomStack gives up to 4,000 mm/s in engraving and a 15,000 mm/s outline preview, in a preassembled machine with a carry handle."
+    },
+    {
+      "id": "atelier-expansion",
+      "title": "Conveyor, rotary and purifier",
+      "body": "An optional conveyor extends the field from 120 × 120 mm to 120 × 350 mm, the rotary chuck and roller take cylinders from 1 to 80 mm, and AtomStack Studio detects each accessory when it is plugged in."
+    }
+  ],
+  "accessories": [
+    {
+      "id": "enclosure",
+      "availability": "included"
+    },
+    {
+      "id": "safety-glasses",
+      "availability": "included"
+    },
+    {
+      "id": "exhaust-vent",
+      "availability": "included"
+    },
+    {
+      "id": "camera",
+      "availability": "included"
+    },
+    {
+      "id": "smoke-filter",
+      "availability": "optional"
+    },
+    {
+      "id": "rotary-roller",
+      "availability": "optional"
+    },
+    {
+      "id": "rotary-chuck",
+      "availability": "optional"
+    },
+    {
+      "id": "extension-rail",
+      "availability": "optional"
+    },
+    {
+      "id": "lightburn",
+      "availability": "optional"
+    }
+  ],
+  "status": "published",
+  "lastUpdated": "2026-12-20",
+  "image": "/machines/atomstack-atelier-ai/01.webp",
+  "images": [
+    {
+      "src": "/machines/atomstack-atelier-ai/01.webp",
+      "alt": "AtomStack Atelier AI enclosed galvo laser engraver, three-quarter view: AtomStack"
+    },
+    {
+      "src": "/machines/atomstack-atelier-ai/02.webp",
+      "alt": "AtomStack Atelier AI seen from the front, with its orange viewing window: AtomStack"
+    },
+    {
+      "src": "/machines/atomstack-atelier-ai/03.webp",
+      "alt": "AtomStack Atelier AI on a desk, watched through its window during a job: AtomStack"
+    },
+    {
+      "src": "/machines/atomstack-atelier-ai/04.webp",
+      "alt": "AtomStack Atelier AI with the optional R4 conveyor: AtomStack"
+    },
+    {
+      "src": "/machines/atomstack-atelier-ai/05.webp",
+      "alt": "AtomStack Atelier AI with the optional R8 Pro rotary set: AtomStack"
+    }
+  ],
+  "powerRating": "12W",
+  "releaseDate": "2025-09",
+  "laserCapabilities": [
+    "diode"
+  ],
+  "capabilityTags": [
+    "diode"
+  ],
+  "enclosed": true,
+  "tierEditorialOverride": true,
+  "editorialDepth": {
+    "advantages": "For $599, the Atelier AI combines three things that rarely come together at this price: a Class 1 closed cabinet, galvo speed and a camera for placement and batches. It is small and light enough to carry to a market, arrives assembled, and its conveyor and rotary options cover long tags and cups.",
+    "limitations": "The field is 120 × 120 mm, focus is manual and the single blue diode does not mark bare metal or cut clear acrylic. The camera and batch tools live in AtomStack Studio, with LightBurn only unofficial. All figures are AtomStack's, its spec table disagrees with the rest of the page on the speed unit, and no independent test is cited here."
+  }
+}

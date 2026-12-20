@@ -6,8 +6,8 @@
   "category": "laser-engraver",
   "laserType": "hybrid",
   "image": "/machines/omtech-solis-duo-60w-mopa/01.webp",
-  "tagline": "Enclosed 60W MOPA fiber + 40W diode with autofocus and a 48MP camera, on preorder at $4,709.99",
-  "tldr": "The Solis Duo 60W MOPA is the new top version of OMTech's enclosed dual-laser line, listed in October 2026 and still on preorder, with shipping now announced for December 22, 2026 (first announced for November 16). It pairs a 60W MOPA fiber (2–500 ns pulse width, 100+ colors on compatible metals, up to 0.5 mm deep on aluminum) with a 40W diode that cuts basswood up to 22 mm, in a Class 1 cabinet with autofocus, a 48MP camera and a touchscreen. OMTech lists 250 × 250 mm and 150 × 150 mm processing areas, 10,000 mm/s and 0.002 mm accuracy. Preorder price: $4,709.99, or $4,959.99 with a 250 × 900 mm conveyor (OMTech store, December 2026). No machine has been delivered and no independent test exists yet.",
+  "tagline": "Enclosed 60W MOPA fiber + 40W diode with autofocus and a 48MP camera, in stock at $4,699.99",
+  "tldr": "The Solis Duo 60W MOPA is the top version of OMTech's enclosed dual-laser line. Listed in October 2026 and sold on preorder until mid-December, it is shown in stock on OMTech's store on December 20, 2026 (\"ships in 1 business day\"). It pairs a 60W MOPA fiber (2–500 ns pulse width, 100+ colors on compatible metals, up to 0.5 mm deep on aluminum) with a 40W diode that cuts basswood up to 22 mm, in a Class 1 cabinet with autofocus, a 48MP camera and a touchscreen. OMTech lists 250 × 250 mm and 150 × 150 mm processing areas, 10,000 mm/s and 0.002 mm accuracy. Price: $4,699.99, or $4,949.99 with a 250 × 900 mm conveyor that OMTech announces for February 10, 2027 (OMTech store, December 20, 2026). Deliveries are only starting: OMTech's page has no customer review and no independent test exists yet.",
   "mainObjective": "Color metal marking and wood or leather work from one enclosed desktop machine",
   "bestFor": [
     "Metal & non-metal products",
@@ -16,10 +16,10 @@
     "Small-batch personalization"
   ],
   "priceRange": {
-    "min": 4709.99,
-    "max": 4959.99,
+    "min": 4699.99,
+    "max": 4949.99,
     "currency": "USD",
-    "note": "Official OMTech store, Dec 2026: preorder $4,709.99 machine (shipping announced for December 22, 2026), $4,959.99 with 250 × 900 mm conveyor (February 10, 2027); October preorder prices were $4,999.99 and $5,249.99"
+    "note": "Official OMTech store, Dec 20, 2026: $4,699.99 machine, in stock (\"ships in 1 business day\"), $4,949.99 with 250 × 900 mm conveyor (conveyor announced for February 10, 2027); list price $7,399.99; preorder prices were $4,709.99 earlier in December and $4,999.99 in October"
   },
   "specs": {
     "power": "60W MOPA fiber + 40W diode",
@@ -79,11 +79,11 @@
     "Class 1 enclosure, autofocus, 48MP camera and a 250 × 250 mm area, larger than the xTool F2 Ultra's 220 × 220 mm"
   ],
   "cons": [
-    "Preorder only: shipping pushed from November 16 to December 22, 2026, with no deliveries or independent tests yet",
+    "Only just shipping: sold on preorder until mid-December 2026, after the date slipped from November 16 to December 22, with no customer review or independent test yet",
     "Camera placement works only in OMTech's software, not in LightBurn",
     "The fiber source is covered for one year, against two years for the rest of the machine"
   ],
-  "beginnerNotes": "The 60W MOPA version is not shipping yet: OMTech now announces December 22, 2026. If you need a dual laser now, the xTool F2 Ultra pairs the same 60W MOPA and 40W diode and is already delivered. Take the Solis Duo 60W MOPA if color marking on metal is part of your products; for simple black marks, a Q-switched fiber costs far less.",
+  "beginnerNotes": "The 60W MOPA version has only just left preorder: on December 20, 2026, OMTech's store shows it in stock, but no owner feedback exists yet. If you want a dual laser with a track record, the xTool F2 Ultra pairs the same 60W MOPA and 40W diode and has been delivered for longer. Take the Solis Duo 60W MOPA if color marking on metal is part of your products; for simple black marks, a Q-switched fiber costs far less.",
   "proTips": "Keep separate settings libraries for the MOPA and the diode, and record pulse width with each color recipe: results change with the metal, finish and focus. Use OMTech Mark when you need camera placement, and LightBurn for the rest of your workflow if you already own a license.",
   "primaryUse": "Enclosed dual-laser desktop machine for color metal marking plus wood, leather and paper work",
   "rating": {
@@ -112,8 +112,8 @@
     }
   ],
   "editorialDepth": {
-    "advantages": "On paper, the Solis Duo 60W MOPA matches xTool's F2 Ultra source for source, with a larger 250 × 250 mm area and a slightly lower preorder price. For a shop selling color metal cards and tags alongside leather patches and wood gifts, one enclosed machine with autofocus and a camera replaces two.",
-    "limitations": "It is a preorder: nothing has shipped, and OMTech's dual-laser line has a shorter track record than xTool's. Camera placement is tied to OMTech's software, the fiber source warranty is one year, and at about $5,000 it only makes sense if metal color marking earns money."
+    "advantages": "On paper, the Solis Duo 60W MOPA matches xTool's F2 Ultra source for source, with a larger 250 × 250 mm area and a lower price. For a shop selling color metal cards and tags alongside leather patches and wood gifts, one enclosed machine with autofocus and a camera replaces two.",
+    "limitations": "It has only just started shipping: there are no owner reports or independent tests yet, and OMTech's dual-laser line has a shorter track record than xTool's. Camera placement is tied to OMTech's software, the fiber source warranty is one year, and at about $5,000 it only makes sense if metal color marking earns money."
   },
   "similarModels": [
     "xtool-f2-ultra",
@@ -122,12 +122,12 @@
   ],
   "faq": [
     {
-      "question": "When does the Solis Duo 60W MOPA ship?",
-      "answer": "In December 2026, OMTech's store shows both packages on preorder: $4,709.99 for the machine (\"Ships Dec. 22\") and $4,959.99 with the 250 × 900 mm conveyor (\"Ships Feb. 10\"). In October the preorder prices were $4,999.99 and $5,249.99 with shipping on November 16. Until machines reach buyers, dates and specs may still change."
+      "question": "Is the Solis Duo 60W MOPA shipping?",
+      "answer": "On December 20, 2026, OMTech's store lists the machine at $4,699.99 with the note \"Order today, ships in 1 business day\", and the bundle with the 250 × 900 mm conveyor at $4,949.99; the conveyor sold on its own is marked \"Ships Feb. 10\". The machine was on preorder from October, first with shipping on November 16, then on December 22. OMTech's page shows no customer review yet, so read the shipping note again before you pay."
     },
     {
       "question": "Solis Duo 60W MOPA or xTool F2 Ultra?",
-      "answer": "Both pair a 60W MOPA fiber with a 40W diode in an enclosed cabinet. The Solis Duo lists a larger 250 × 250 mm area and costs $4,709.99 on preorder (December 2026), against $5,299 for the dual-laser F2 Ultra on xTool's store in October 2026. The F2 Ultra has two 48MP cameras instead of one, and it is already shipping with owner feedback; the Solis Duo is not."
+      "answer": "Both pair a 60W MOPA fiber with a 40W diode in an enclosed cabinet. The Solis Duo lists a larger 250 × 250 mm area and costs $4,699.99 (December 2026), against $5,299 for the dual-laser F2 Ultra on xTool's store in October 2026. The F2 Ultra has two 48MP cameras instead of one and a longer record of owner feedback; the Solis Duo has only just started shipping."
     },
     {
       "question": "Which working area does the Solis Duo use?",
@@ -148,11 +148,11 @@
     {
       "id": "solis-duo-conveyor",
       "title": "Conveyor up to 900 mm",
-      "body": "An optional 250 × 900 mm conveyor, sold in a $4,959.99 bundle or separately, extends the enclosed machine to long panels and batches of tags."
+      "body": "An optional 250 × 900 mm conveyor, sold in a $4,949.99 bundle or separately, extends the enclosed machine to long panels and batches of tags."
     }
   ],
   "status": "published",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-20",
   "images": [
     {
       "src": "/machines/omtech-solis-duo-60w-mopa/01.webp",
@@ -203,8 +203,5 @@
   ],
   "releaseDate": "2026-10",
   "tierEditorialOverride": true,
-  "enclosed": true,
-  "announced": {
-    "expected": "2026-12"
-  }
+  "enclosed": true
 }

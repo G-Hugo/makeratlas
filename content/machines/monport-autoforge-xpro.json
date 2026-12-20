@@ -107,7 +107,7 @@
     },
     {
       "question": "Autoforge XPro or OMTech Solis Duo?",
-      "answer": "Both put a fiber source and a diode in one enclosed cabinet. The Autoforge XPro has a 30W fiber and a 20W diode over a 230 × 230 mm field, at $3,499.99 (Monport, December 13, 2026). The Solis Duo 60W MOPA has a 60W MOPA source, which adds color marking on stainless steel, and a 40W diode, for $4,709.99 in pre-order (OMTech, December 2026)."
+      "answer": "Both put a fiber source and a diode in one enclosed cabinet. The Autoforge XPro has a 30W fiber and a 20W diode over a 230 × 230 mm field, at $3,499.99 (Monport, December 13, 2026). The Solis Duo 60W MOPA has a 60W MOPA source, which adds color marking on stainless steel, and a 40W diode, for $4,699.99 (OMTech, December 20, 2026)."
     }
   ],
   "standoutFeatures": [
@@ -158,7 +158,7 @@
     ]
   },
   "status": "published",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-20",
   "image": "/machines/monport-autoforge-xpro/01.webp",
   "images": [
     {
