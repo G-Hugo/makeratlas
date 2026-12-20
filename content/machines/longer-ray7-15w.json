@@ -5,8 +5,8 @@
   "brand": "Longer",
   "category": "laser-engraver",
   "laserType": "diode",
-  "tagline": "The value Ray7: a 15W diode that engraves sharply and cuts thin plywood, for under $300",
-  "tldr": "The Ray7 15W sits one step above the entry model at $299.99 on Longer's store (October 2026). It keeps a fine 0.06 × 0.08 mm spot for detail while cutting 3 mm basswood in a single pass by our estimate, on the same 405 × 410 mm open frame with Wi-Fi and 600 mm/s motion. For hobbyists who engrave most of the time and cut boxes or ornaments now and then, it is the best-balanced price in the range.",
+  "tagline": "The value Ray7: a 15W diode that engraves sharply and cuts thin plywood, for $349.99",
+  "tldr": "The Ray7 15W sits one step above the entry model at $349.99 on Longer's store (December 2026; $299.99 in October). It keeps a fine 0.06 × 0.08 mm spot for detail while cutting 3 mm basswood in a single pass by our estimate, on the same 405 × 410 mm open frame with Wi-Fi and 600 mm/s motion. For hobbyists who engrave most of the time and cut boxes or ornaments now and then, it is the best-balanced price in the range.",
   "mainObjective": "Everyday engraving with light cutting of 3–5 mm wood, at a hobby budget",
   "bestFor": [
     "Hobby engraving",
@@ -15,10 +15,10 @@
     "Leather & wood gifts"
   ],
   "priceRange": {
-    "min": 299.99,
-    "max": 299.99,
+    "min": 349.99,
+    "max": 349.99,
     "currency": "USD",
-    "note": "Official Longer store, Oct 2026: $299.99 (list price $399.99)"
+    "note": "Official Longer store, Dec 2026: $349.99 ($299.99 in October)"
   },
   "specs": {
     "power": "15W diode",
@@ -76,7 +76,7 @@
   "pros": [
     "Still a fine 0.06 × 0.08 mm spot according to Longer, close to the entry module for photos",
     "Cuts 3 mm basswood in one pass and about 5 mm with air assist by our estimate",
-    "$299.99 in October 2026, only $70 more than the entry Ray7 for roughly twice the cutting capacity"
+    "$349.99 in December 2026, only $60 more than the entry Ray7 for roughly twice the cutting capacity"
   ],
   "cons": [
     "Plywood beyond about 6 mm needs several slow passes",
@@ -88,7 +88,7 @@
   "primaryUse": "15W module · Longer Ray7",
   "rating": {
     "overall": 7.7,
-    "value": 8.7,
+    "value": 8.6,
     "easeOfUse": 8.3,
     "capability": 7.2,
     "buildQuality": 7.4
@@ -120,7 +120,7 @@
     }
   ],
   "editorialDepth": {
-    "advantages": "The 15W is the sweet spot of the Ray7 range on price: it keeps a fine spot for detailed engraving and cuts the 3 mm stock most hobby projects use, for a little under $300 with a full-size bed and Wi-Fi.",
+    "advantages": "The 15W is the sweet spot of the Ray7 range on price: it keeps a fine spot for detailed engraving and cuts the 3 mm stock most hobby projects use, for about $350 with a full-size bed and Wi-Fi.",
     "limitations": "Thicker plywood and dark acrylic need many passes; buyers who cut every week will outgrow it. Open frame: safety glasses and smoke extraction are required. No independent tests of the Ray7 yet, so speed and reliability figures rest on Longer's data and our estimates."
   },
   "similarModels": [
@@ -135,7 +135,7 @@
     },
     {
       "question": "Ray7 15W or Ray7 20W?",
-      "answer": "The 20W costs $429.99 against $299.99 for the 15W (Longer store, October 2026). The $130 step buys faster cuts and better results on 5–8 mm wood; if you mostly engrave, the 15W keeps a finer spot and the savings can pay for the air pump."
+      "answer": "The 20W costs $459.99 against $349.99 for the 15W (Longer store, December 2026). The $110 step buys faster cuts and better results on 5–8 mm wood; if you mostly engrave, the 15W keeps a finer spot and the savings can pay for the air pump."
     },
     {
       "question": "Is an air pump needed on the Ray7 15W?",
@@ -150,12 +150,12 @@
     },
     {
       "id": "ray7-15w-price-step",
-      "title": "$70 above the entry model",
-      "body": "At $299.99 in October 2026, the 15W adds real cutting ability for a small price step."
+      "title": "$60 above the entry model",
+      "body": "At $349.99 in December 2026, the 15W adds real cutting ability for a small price step."
     }
   ],
   "status": "published",
-  "lastUpdated": "2026-10-29",
+  "lastUpdated": "2026-12-20",
   "image": "/machines/longer-ray7-15w/01.webp",
   "images": [
     {

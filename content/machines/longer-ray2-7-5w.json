@@ -6,8 +6,8 @@
   "category": "laser-engraver",
   "laserType": "diode",
   "image": "/machines/longer-ray2-7-5w/01.webp",
-  "tagline": "Longer's cheapest Class 1 laser: a 7.5W diode in a closed box for $239.99",
-  "tldr": "The Ray2 7.5W is the entry version of Longer's enclosed Ray2, launched on October 21, 2026: a preassembled Class 1 box with an amber lid, flame and tilt alarms, an emergency stop and a 130 × 110 mm working area. Longer rates the 7.5W diode for 6 mm basswood in one pass, with a 0.08 × 0.08 mm spot and a 12,000 mm/min top speed. At $239.99 for the Basic Set (Longer US store, October 2026) it is one of the cheapest enclosed lasers we list, but the small bed limits it to coasters, tags and small gifts, and there are no owner reviews yet.",
+  "tagline": "Longer's cheapest Class 1 laser: a 7.5W diode in a closed box for $329.99",
+  "tldr": "The Ray2 7.5W is the entry version of Longer's enclosed Ray2, launched on October 21, 2026: a preassembled Class 1 box with an amber lid, flame and tilt alarms, an emergency stop and a 130 × 110 mm working area. Longer rates the 7.5W diode for 6 mm basswood in one pass, with a 0.08 × 0.08 mm spot and a 12,000 mm/min top speed. At $329.99 for the Basic Set (Longer US store, December 2026; $239.99 at launch in October) it remains one of the cheapest enclosed lasers we list, but the small bed limits it to coasters, tags and small gifts, and there are no owner reviews yet.",
   "mainObjective": "Safe, low-cost engraving of small items at home",
   "bestFor": [
     "First laser at home",
@@ -16,10 +16,10 @@
     "Tight budgets"
   ],
   "priceRange": {
-    "min": 239.99,
-    "max": 239.99,
+    "min": 329.99,
+    "max": 329.99,
     "currency": "USD",
-    "note": "Official Longer store, Oct 2026: $239.99 Basic Set"
+    "note": "Official Longer store, Dec 2026: $329.99 Basic Set ($239.99 in October)"
   },
   "specs": {
     "power": "7.5W diode (enclosed)",
@@ -70,7 +70,7 @@
     ]
   },
   "pros": [
-    "$239.99 for a Class 1 enclosed laser, about the price of an open-frame starter diode",
+    "$329.99 for a Class 1 enclosed laser in December 2026, one of the lowest prices among the enclosed machines we list",
     "Flame and tilt alarms, lid stop and emergency button shown on Longer's safety sheet",
     "Preassembled, with LightBurn and LaserGRBL support besides Longer's LaserBurn"
   ],
@@ -84,7 +84,7 @@
   "primaryUse": "7.5W version of the enclosed Longer Ray2: low-cost engraving of small items at home",
   "rating": {
     "overall": 7.6,
-    "value": 8.7,
+    "value": 8.6,
     "easeOfUse": 8.5,
     "capability": 6.7,
     "buildQuality": 7.5
@@ -115,7 +115,7 @@
     },
     {
       "question": "Ray2 7.5W or 15W?",
-      "answer": "The 15W costs $80 more ($319.99 against $239.99 on Longer's US store, October 2026), cuts 10 mm basswood in one pass instead of 6 mm and has a finer 0.06 mm spot. The box, bed and speed are the same. Take the 7.5W if you mainly engrave, the 15W if you plan to cut."
+      "answer": "The 15W costs $70 more ($399.99 against $329.99 on Longer's US store, December 2026), cuts 10 mm basswood in one pass instead of 6 mm and has a finer 0.06 mm spot. The box, bed and speed are the same. Take the 7.5W if you mainly engrave, the 15W if you plan to cut."
     },
     {
       "question": "Is the Ray2 safe to use indoors?",
@@ -125,8 +125,8 @@
   "standoutFeatures": [
     {
       "id": "ray2-7w-entry-price",
-      "title": "Enclosed for $239.99",
-      "body": "The Basic Set was $239.99 on Longer's US store in October 2026, one of the lowest prices we have seen for a Class 1 enclosed diode laser."
+      "title": "Enclosed for $329.99",
+      "body": "The Basic Set is $329.99 on Longer's US store in December 2026, up from $239.99 at launch in October. It is still one of the lowest prices we list for a Class 1 enclosed diode laser."
     },
     {
       "id": "ray2-7w-ready",
@@ -135,7 +135,7 @@
     }
   ],
   "status": "published",
-  "lastUpdated": "2026-10-29",
+  "lastUpdated": "2026-12-20",
   "images": [
     {
       "src": "/machines/longer-ray2-7-5w/01.webp",

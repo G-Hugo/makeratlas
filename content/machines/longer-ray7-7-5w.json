@@ -5,8 +5,8 @@
   "brand": "Longer",
   "category": "laser-engraver",
   "laserType": "diode",
-  "tagline": "The entry Ray7: a fine 7.5W diode on a 405 × 410 mm open frame for detailed engraving under $250",
-  "tldr": "The Ray7 7.5W is the cheapest version of Longer's new open-frame engraver: $249.99 on Longer's store in December 2026. It keeps the Ray7 frame, 600 mm/s motion, Wi-Fi and 405 × 410 mm bed, with the finest spot of the range at 0.06 × 0.06 mm. It is an engraver first: cutting stops at thin wood, card and felt, and takes several passes.",
+  "tagline": "The entry Ray7: a fine 7.5W diode on a 405 × 410 mm open frame for detailed engraving under $300",
+  "tldr": "The Ray7 7.5W is the cheapest version of Longer's new open-frame engraver: $289.99 on Longer's store on December 20, 2026. It keeps the Ray7 frame, 600 mm/s motion, Wi-Fi and 405 × 410 mm bed, with the finest spot of the range at 0.06 × 0.06 mm. It is an engraver first: cutting stops at thin wood, card and felt, and takes several passes.",
   "mainObjective": "Detailed engraving on wood, leather and slate on a full-size bed at the lowest price",
   "bestFor": [
     "Photo & text engraving",
@@ -15,10 +15,10 @@
     "Personalized gifts"
   ],
   "priceRange": {
-    "min": 249.99,
-    "max": 249.99,
+    "min": 289.99,
+    "max": 289.99,
     "currency": "USD",
-    "note": "Official Longer store, Dec 2026: $249.99 ($229.99 in October)"
+    "note": "Official Longer store, Dec 20, 2026: $289.99 ($249.99 earlier in December, $229.99 in October)"
   },
   "specs": {
     "power": "7.5W diode",
@@ -75,13 +75,13 @@
   },
   "pros": [
     "Finest beam of the Ray7 range at 0.06 × 0.06 mm according to Longer, well suited to photos and small text",
-    "$249.99 for a 405 × 410 mm bed with Wi-Fi and 600 mm/s motion (Longer store, December 2026)",
+    "$289.99 for a 405 × 410 mm bed with Wi-Fi and 600 mm/s motion (Longer store, December 2026)",
     "Low-power module is easier to tune on leather, paper and card without burning through"
   ],
   "cons": [
     "Cutting is limited to thin material: about 2–3 mm basswood per pass by our estimate",
     "Photo fills take roughly 24–36 min for 10 × 10 cm by our estimate, the slowest of the range",
-    "Air pump, autofocus and camera are all extras on top of the $249.99 price"
+    "Air pump, autofocus and camera are all extras on top of the $289.99 price"
   ],
   "beginnerNotes": "This profile is the 7.5W version of the Longer Ray7. Take it if you mostly engrave gifts, signs and photos and rarely cut. Compare the other Ray7 versions with the chips above if cutting plywood matters: the frame, bed and software stay the same, only the laser module changes. It is a new machine with no independent reviews yet.",
   "proTips": "Work at high power and moderate speed for dark, even photo engraving, and save cutting for paper, card, felt and 2–3 mm basswood in two passes. Use the 50 mm focal distance carefully: without the optional autofocus, refocus each time the material thickness changes.",
@@ -135,7 +135,7 @@
     },
     {
       "question": "Ray7 7.5W or Ray7 15W?",
-      "answer": "The 15W costs $299.99 against $249.99 for the 7.5W (Longer store, December 2026). For $50 more it roughly doubles cutting capacity and speeds up fills; keep the 7.5W only if you engrave almost exclusively and value the finest spot."
+      "answer": "The 15W costs $349.99 against $289.99 for the 7.5W (Longer store, December 2026). For $60 more it roughly doubles cutting capacity and speeds up fills; keep the 7.5W only if you engrave almost exclusively and value the finest spot."
     },
     {
       "question": "Is the Ray7 7.5W a good first laser?",
@@ -150,12 +150,12 @@
     },
     {
       "id": "ray7-7-5w-price",
-      "title": "Full-size bed at $249.99",
+      "title": "Full-size bed at $289.99",
       "body": "The same 405 × 410 mm working area as the bigger modules for the lowest Ray7 price in December 2026."
     }
   ],
   "status": "published",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-20",
   "image": "/machines/longer-ray7-7-5w/01.webp",
   "images": [
     {

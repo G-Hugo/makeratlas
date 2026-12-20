@@ -6,7 +6,7 @@
   "category": "laser-engraver",
   "laserType": "diode",
   "tagline": "The all-round Ray7S: a 20W diode in a Class 1 cabinet for engraving and regular plywood cuts",
-  "tldr": "The Ray7S 20W is the mixed-use version of Longer's enclosed laser: $529.99 for the Basic Set on Longer's store in October 2026, about $770 less than xTool's enclosed S1 20W. It cuts 6–8 mm basswood in one pass with air assist by our estimate, engraves at up to 600 mm/s with Klipper vibration compensation, and keeps the beam inside a Class 1 cabinet. The bed is 305 × 305 mm and the air pump is still an option at this power.",
+  "tldr": "The Ray7S 20W is the mixed-use version of Longer's enclosed laser: $589.99 for the Basic Set on Longer's store in December 2026 ($529.99 in October), about $710 less than xTool's enclosed S1 20W cost in October 2026. It cuts 6–8 mm basswood in one pass with air assist by our estimate, engraves at up to 600 mm/s with Klipper vibration compensation, and keeps the beam inside a Class 1 cabinet. The bed is 305 × 305 mm and the air pump is still an option at this power.",
   "mainObjective": "Enclosed engraving and regular plywood cutting for a home side business",
   "bestFor": [
     "Mixed engrave & cut",
@@ -15,10 +15,10 @@
     "Signs & boxes"
   ],
   "priceRange": {
-    "min": 529.99,
-    "max": 529.99,
+    "min": 589.99,
+    "max": 589.99,
     "currency": "USD",
-    "note": "Official Longer store, Oct 2026: $529.99 Basic Set (list price $699.99)"
+    "note": "Official Longer store, Dec 2026: $589.99 Basic Set ($529.99 in October)"
   },
   "specs": {
     "power": "20W diode",
@@ -76,11 +76,11 @@
   },
   "pros": [
     "Cuts 6–8 mm basswood in one pass with air assist by our estimate, enough for most enclosed box and sign work",
-    "$529.99 in October 2026, about $770 less than xTool's enclosed S1 20W",
+    "$589.99 in December 2026, about $710 less than xTool's enclosed S1 20W cost in October 2026",
     "Klipper vibration compensation and 600 mm/s motion for faster, cleaner fills on larger engravings"
   ],
   "cons": [
-    "Air pump still optional at $529.99, although cutting is a main use at this power",
+    "Air pump still optional at $589.99, although cutting is a main use at this power",
     "Bed shrinks to 305 × 305 mm with this module, against 498 × 319 mm on the xTool S1",
     "Wider 0.08 × 0.10 mm spot than the smaller Ray7S modules for fine photos"
   ],
@@ -89,7 +89,7 @@
   "primaryUse": "20W module · Longer Ray7S",
   "rating": {
     "overall": 7.9,
-    "value": 8.2,
+    "value": 8,
     "easeOfUse": 8.7,
     "capability": 7.5,
     "buildQuality": 7.8
@@ -132,11 +132,11 @@
     },
     {
       "question": "Ray7S 20W or xTool S1 20W?",
-      "answer": "The Ray7S 20W costs $529.99 against about $1,299 for the xTool S1 20W (October 2026). The S1 has a larger 498 × 319 mm bed, a mature software ecosystem and years of reviews; the Ray7S is far cheaper but new."
+      "answer": "The Ray7S 20W costs $589.99 (December 2026) against about $1,299 for the xTool S1 20W (October 2026). The S1 has a larger 498 × 319 mm bed, a mature software ecosystem and years of reviews; the Ray7S is far cheaper but new."
     },
     {
       "question": "Ray7S 20W or Ray7S 40W?",
-      "answer": "The 40W costs $849.99, $320 more, and includes the air pump (October 2026). It roughly halves cut times and opens up 10 mm and thicker wood. Take the 20W if cutting is regular but not the main job."
+      "answer": "The 40W costs $849.99, $260 more, and includes the air pump (December 2026). It roughly halves cut times and opens up 10 mm and thicker wood. Take the 20W if cutting is regular but not the main job."
     }
   ],
   "standoutFeatures": [
@@ -147,12 +147,12 @@
     },
     {
       "id": "ray7s-20w-price",
-      "title": "About $770 under the xTool S1 20W",
-      "body": "$529.99 in October 2026, against about $1,299 for xTool's enclosed 20W."
+      "title": "About $710 under the xTool S1 20W",
+      "body": "$589.99 in December 2026, against about $1,299 for xTool's enclosed 20W in October 2026."
     }
   ],
   "status": "published",
-  "lastUpdated": "2026-10-29",
+  "lastUpdated": "2026-12-20",
   "image": "/machines/longer-ray7s-20w/01.webp",
   "images": [
     {

@@ -1,0 +1,196 @@
+{
+  "id": "monport-megas-70w",
+  "slug": "monport-megas-70w",
+  "name": "Monport MEGAS 70W",
+  "brand": "Monport",
+  "category": "laser-engraver",
+  "laserType": "co2",
+  "tagline": "Enclosed 70W CO₂ desktop laser with a 700 × 350 mm bed, built-in water cooling, an 8MP camera and autofocus",
+  "tldr": "The MEGAS is Monport's enclosed 70W CO₂ desktop laser, on its store since January 2026. Monport lists a 700 × 350 mm working area (690 × 350 mm recommended), 600 mm/s top speed with best results at 300 mm/s or less, a 0.03–0.08 mm spot, autofocus, an 8MP camera, a touchscreen and built-in water cooling, in a 60 kg Class 1 cabinet. It is rated to cut 20 mm acrylic and 18 mm basswood, and works with Monport's M-Design Hub or LightBurn. On December 20, 2026, Monport's store listed the machine in stock at $2,978.70; the conveyor and rotary bundles ship in mid-February 2027. All figures are Monport's, and we cite no independent test.",
+  "mainObjective": "Cutting and engraving wood and acrylic in small batches on a large enclosed desktop CO₂ laser",
+  "bestFor": [
+    "Small business",
+    "Acrylic signs",
+    "Wood crafts",
+    "Batch engraving"
+  ],
+  "priceRange": {
+    "min": 2978.7,
+    "max": 3478.69,
+    "currency": "USD",
+    "note": "Official Monport store, Dec 20, 2026: $2,978.70 machine, in stock (list price $4,299.99), $3,078.69 with LightBurn Core, $3,293.69 with rotary axis and $3,478.69 with conveyor (both ship in mid-February 2027); the same machine was $2,999.99 on December 13; a separate MEGAS Basic listing is $2,340.40"
+  },
+  "specs": {
+    "power": "70W CO₂ laser tube, built-in water cooling",
+    "workArea": "700 × 350 mm (27.6 × 13.8 in)",
+    "dimensions": "1120 × 670 × 330 mm",
+    "weight": "60 kg",
+    "software": [
+      "M-Design Hub (Monport)",
+      "LightBurn"
+    ],
+    "connectivity": [
+      "Wi-Fi",
+      "Touch screen"
+    ],
+    "performance": {
+      "precision": "—",
+      "engraveExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Not measured yet",
+        "size": "—",
+        "time": "—"
+      },
+      "technical": {
+        "spotSize": "0.03–0.08 mm",
+        "maxSpeed": "600 mm/s",
+        "avgEngraveSpeed": "—",
+        "avgCutSpeed": "—"
+      }
+    }
+  },
+  "materials": {
+    "engrave": [
+      "Wood & plywood",
+      "Acrylic",
+      "Leather",
+      "Glass",
+      "Stone",
+      "Anodized aluminum"
+    ],
+    "cut": [
+      "Acrylic up to 20 mm (Monport figure)",
+      "Basswood up to 18 mm (Monport figure)",
+      "Plywood, bamboo & cork",
+      "Leather & cardboard"
+    ],
+    "cannot": [
+      "Bare metal",
+      "Use without venting smoke outside",
+      "PVC and vinyl (chlorine fumes)"
+    ]
+  },
+  "pros": [
+    "700 × 350 mm working area in a Class 1 cabinet, larger than the 600 × 308 mm of an xTool P2S",
+    "70W tube rated by Monport for 20 mm acrylic and 18 mm basswood",
+    "Built-in water cooling, 8MP camera, autofocus and touchscreen: no separate chiller to plumb",
+    "Works with LightBurn as well as Monport's free M-Design Hub"
+  ],
+  "cons": [
+    "60 kg and 1120 × 670 mm: it needs a sturdy bench and two people to move",
+    "Monport says results are best at 300 mm/s or less, half the 600 mm/s headline speed",
+    "Conveyor and rotary bundles do not ship before mid-February 2027",
+    "The two-year warranty excludes the laser tube, and the store price changes from week to week"
+  ],
+  "beginnerNotes": "The MEGAS is closed, focuses itself and shows the bed through its camera, so the first jobs are simple in M-Design Hub. It is still a 60 kg CO₂ machine: plan a solid bench, an exhaust hose to a window or a fume extractor, and coolant for the water circuit. Raising the machine to engrave tall objects opens the bottom, and Monport notes that it is then a Class 4 laser: wear CO₂ safety glasses in that setup.",
+  "proTips": "Monport's 600 mm/s is a maximum: it recommends 300 mm/s or less for the best engraving. The built-in air assist gives 50 kPa; Monport sells an external pump ($129.99 in December 2026) that raises it to 300 kPa for thick cuts. Before paying, compare the MEGAS with Monport's cheaper MEGAS Basic listing and ask Monport what differs, because the two pages show the same bed and the same power.",
+  "primaryUse": "Enclosed 70W CO₂ desktop laser for cutting and engraving wood, acrylic and leather in small batches",
+  "rating": {
+    "overall": 8.2,
+    "value": 7.6,
+    "easeOfUse": 8.2,
+    "capability": 8.5,
+    "buildQuality": 8
+  },
+  "similarModels": [
+    "omtech-polar-2-70w",
+    "xtool-p2s",
+    "omtech-polar-s-55w"
+  ],
+  "faq": [
+    {
+      "question": "How much does the Monport MEGAS 70W cost?",
+      "answer": "On December 20, 2026, Monport's store listed the machine at $2,978.70, in stock, against a list price of $4,299.99. With LightBurn Core it was $3,078.69, with the rotary axis $3,293.69 and with the conveyor $3,478.69; the last two were marked as shipping in mid-February 2027. The same machine was $2,999.99 on December 13, so the price follows Monport's promotions."
+    },
+    {
+      "question": "What is the difference between the MEGAS and the MEGAS Basic?",
+      "answer": "Monport does not explain it. On December 20, 2026, its store had two MEGAS Basic pages at $2,340.40, with the same 70W power, the same 700 × 350 mm working area, the same 8MP camera and autofocus, and a water cooler according to their FAQ. The Basic pages give a weight of 70 kg against 60 kg for the MEGAS. This profile describes the MEGAS; ask Monport for the exact differences before choosing the cheaper listing."
+    },
+    {
+      "question": "Does the MEGAS work with LightBurn?",
+      "answer": "Yes. Monport lists M-Design Hub, its own free software, and LightBurn, and says LightBurn can use the autofocus, the camera and the wireless connection. A bundle with a LightBurn Core license cost $100 more than the machine alone on December 20, 2026."
+    },
+    {
+      "question": "Monport MEGAS 70W or OMTech Polar 2 70W?",
+      "answer": "Both are enclosed 70W CO₂ desktop lasers with a bed of about 700 × 350 mm. The MEGAS was $2,978.70 on Monport's store on December 20, 2026, with built-in water cooling, an 8MP camera and autofocus. The Polar 2 70W starts at $3,699.99 on OMTech's store. Compare the current prices and the warranty on the laser tube before deciding."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "megas-bed-70w",
+      "title": "70W over 700 × 350 mm",
+      "body": "Monport pairs a 70W CO₂ tube with a 700 × 350 mm working area in a desktop cabinet, and rates it for 20 mm acrylic and 18 mm basswood."
+    },
+    {
+      "id": "megas-open-bottom",
+      "title": "Open bottom for tall objects",
+      "body": "The machine can be raised on supports to engrave objects taller than its 90 mm processing height. Monport notes that this setup changes the laser class to Class 4."
+    },
+    {
+      "id": "megas-batch",
+      "title": "Camera batch fill and conveyor",
+      "body": "The 8MP camera recognizes blanks on the bed and M-Design Hub repeats a design on each of them; an optional conveyor feeds long boards through the machine."
+    }
+  ],
+  "accessories": [
+    {
+      "id": "enclosure",
+      "availability": "included"
+    },
+    {
+      "id": "camera",
+      "availability": "included"
+    },
+    {
+      "id": "air-assist",
+      "availability": "included"
+    },
+    {
+      "id": "exhaust-vent",
+      "availability": "included"
+    },
+    {
+      "id": "rotary-roller",
+      "availability": "optional"
+    },
+    {
+      "id": "lightburn",
+      "availability": "optional"
+    }
+  ],
+  "status": "published",
+  "lastUpdated": "2026-12-20",
+  "image": "/machines/monport-megas-70w/01.webp",
+  "images": [
+    {
+      "src": "/machines/monport-megas-70w/01.webp",
+      "alt": "Monport MEGAS 70W enclosed CO₂ desktop laser, three-quarter view: Monport"
+    },
+    {
+      "src": "/machines/monport-megas-70w/02.webp",
+      "alt": "Monport MEGAS 70W dimensions and weight: Monport"
+    },
+    {
+      "src": "/machines/monport-megas-70w/03.webp",
+      "alt": "Monport MEGAS 70W with the lid open, batch engraving on the bed: Monport"
+    }
+  ],
+  "powerRating": "70W",
+  "releaseDate": "2026-01",
+  "laserCapabilities": [
+    "co2"
+  ],
+  "capabilityTags": [
+    "co2"
+  ],
+  "enclosed": true,
+  "tierEditorialOverride": true,
+  "editorialDepth": {
+    "advantages": "The MEGAS gives a small shop a lot of CO₂ for a desktop: 70W, a 700 × 350 mm bed, water cooling inside the cabinet, a camera, autofocus and LightBurn support. At under $3,000 in December 2026 it costs less than OMTech's Polar 2 70W and about as much as a 55W xTool P2S, with a larger working area than the P2S.",
+    "limitations": "It is heavy (60 kg), Monport itself recommends half the headline speed for the best results, and the accessories that make it a production machine (conveyor, rotary) ship in mid-February 2027. The warranty does not cover the laser tube, Monport's store price moves every week, and the cheaper MEGAS Basic listing is not explained. All figures are Monport's."
+  }
+}

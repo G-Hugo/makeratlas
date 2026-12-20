@@ -5,8 +5,8 @@
   "brand": "Longer",
   "category": "laser-engraver",
   "laserType": "diode",
-  "tagline": "The cheapest Ray7S: a Class 1 enclosed engraver with a fine 7.5W diode for under $300",
-  "tldr": "The Ray7S 7.5W is the entry version of Longer's new enclosed laser: $279.99 for the Basic Set on Longer's store in October 2026. It puts a 0.06 × 0.06 mm diode inside a Class 1 cabinet with Klipper firmware, 600 mm/s motion, Wi-Fi and a 305 × 310 mm bed. That is twice the bed of the small enclosed lasers at this price, but cutting stays limited to thin wood and card.",
+  "tagline": "The cheapest Ray7S: a Class 1 enclosed engraver with a fine 7.5W diode for $319.99",
+  "tldr": "The Ray7S 7.5W is the entry version of Longer's new enclosed laser: $319.99 for the Basic Set on Longer's store in December 2026 ($279.99 in October). It puts a 0.06 × 0.06 mm diode inside a Class 1 cabinet with Klipper firmware, 600 mm/s motion, Wi-Fi and a 305 × 310 mm bed. That is twice the bed of the small enclosed lasers at this price, but cutting stays limited to thin wood and card.",
   "mainObjective": "Safe, detailed engraving at home or in a shared room, on a small budget",
   "bestFor": [
     "Enclosed home engraving",
@@ -15,10 +15,10 @@
     "Tight budget"
   ],
   "priceRange": {
-    "min": 279.99,
-    "max": 279.99,
+    "min": 319.99,
+    "max": 319.99,
     "currency": "USD",
-    "note": "Official Longer store, Oct 2026: $279.99 Basic Set (list price $399.99)"
+    "note": "Official Longer store, Dec 2026: $319.99 Basic Set ($279.99 in October)"
   },
   "specs": {
     "power": "7.5W diode",
@@ -74,7 +74,7 @@
     ]
   },
   "pros": [
-    "Class 1 enclosure for $279.99 (October 2026), with a 305 × 310 mm bed far larger than the mini enclosed lasers",
+    "Class 1 enclosure for $319.99 (December 2026), with a 305 × 310 mm bed far larger than the mini enclosed lasers",
     "Finest spot of the range at 0.06 × 0.06 mm according to Longer, helped by Klipper vibration compensation for sharp details",
     "Low power keeps paper, card and thin leather easy to engrave without burning through"
   ],
@@ -131,7 +131,7 @@
     },
     {
       "question": "Ray7S 7.5W or Ray7S 15W?",
-      "answer": "The 15W costs $369.99 against $279.99 for the 7.5W Basic Set (Longer store, October 2026). The $90 step roughly doubles cutting capacity; stay with the 7.5W if you engrave almost exclusively."
+      "answer": "The 15W costs $459.99 against $319.99 for the 7.5W Basic Set (Longer store, December 2026). The $140 step roughly doubles cutting capacity; stay with the 7.5W if you engrave almost exclusively."
     },
     {
       "question": "What can the Ray7S 7.5W cut?",
@@ -141,8 +141,8 @@
   "standoutFeatures": [
     {
       "id": "ray7s-7-5w-class1-price",
-      "title": "Class 1 under $300",
-      "body": "A closed, Class 1 cabinet with a 305 × 310 mm bed for $279.99 in October 2026."
+      "title": "Class 1 for $319.99",
+      "body": "A closed, Class 1 cabinet with a 305 × 310 mm bed for $319.99 in December 2026."
     },
     {
       "id": "ray7s-7-5w-fine-spot",
@@ -151,7 +151,7 @@
     }
   ],
   "status": "published",
-  "lastUpdated": "2026-10-29",
+  "lastUpdated": "2026-12-20",
   "image": "/machines/longer-ray7s-7-5w/01.webp",
   "images": [
     {

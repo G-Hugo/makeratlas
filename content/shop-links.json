@@ -73,6 +73,10 @@
     "us": "https://www.atomstack.com/products/atomstack-a70-max",
     "eu": "https://eu.atomstack.com/products/atomstack-a70-max"
   },
+  "atomstack-atelier-ai": {
+    "us": "https://www.atomstack.com/products/atelier",
+    "eu": "https://eu.atomstack.com/products/atelier"
+  },
   "atomstack-glacier-120w": {
     "us": "https://www.atomstack.com/products/atomstack-glacier-water-cooled-diode-laser-engraver",
     "eu": "https://eu.atomstack.com/products/atomstack-glacier-water-cooled-diode-laser-engraver"
@@ -133,6 +137,9 @@
   "creality-falcon-t1-60w-mopa": {
     "us": "https://www.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver",
     "eu": "https://eu.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver"
+  },
+  "creality-falcon-t1c": {
+    "us": "https://www.crealityfalcon.com/products/creality-falcon-t1c-5-5w-ir-15w-diode-compact-dual-laser"
   },
   "creality-falcon-t1": {
     "us": "https://www.crealityfalcon.com/products/creality-falcon-t1-5-in-1-laser-engraver",
@@ -313,6 +320,9 @@
   "monport-gt-60w-fiber": {
     "us": "https://monportlaser.com/products/gt-60w-mopa-laser-engraver-color-marking-autofocus-on-metal",
     "eu": "https://monportlaser.de/products/monport-gt-60w-getrennte-mopa-faserlaser-gravier-und-farbmarkiermaschine-mit-autofokus-gerat"
+  },
+  "monport-megas-70w": {
+    "us": "https://monportlaser.com/products/monport-70w-megas-desktop-co2-laser-engraver-cutter"
   },
   "monport-reno-45-2026": {
     "us": "https://monportlaser.com/products/reno-45w-desktop-co2-laser",

@@ -1,6 +1,6 @@
 {
-  "tagline": "Diode de 15 W dans le petit caisson classe 1 de Longer : 10 mm de tilleul en une passe pour 319,99 $",
-  "tldr": "La Ray2 15 W place une diode de 15 W dans le caisson fermé de la Ray2, lancée par Longer le 21 octobre 2026 : caisson classe 1 livré monté, alarmes de flamme et de basculement, arrêt d’urgence et surface de travail de 130 × 110 mm. Longer l’annonce à 10 mm de tilleul en une passe, avec un point de 0,06 × 0,06 mm et une vitesse maximale de 12 000 mm/min. À 319,99 $ en pack de base (boutique Longer États-Unis, octobre 2026), c’est la version à prendre pour découper autant que graver ; le petit plateau et l’absence d’avis de propriétaires sont les principales réserves.",
+  "tagline": "Diode de 15 W dans le petit caisson classe 1 de Longer : 10 mm de tilleul en une passe pour 399,99 $",
+  "tldr": "La Ray2 15 W place une diode de 15 W dans le caisson fermé de la Ray2, lancée par Longer le 21 octobre 2026 : caisson classe 1 livré monté, alarmes de flamme et de basculement, arrêt d’urgence et surface de travail de 130 × 110 mm. Longer l’annonce à 10 mm de tilleul en une passe, avec un point de 0,06 × 0,06 mm et une vitesse maximale de 12 000 mm/min. À 399,99 $ en pack de base (boutique Longer États-Unis, décembre 2026 ; 319,99 $ au lancement en octobre), c’est la version à prendre pour découper autant que graver ; le petit plateau et l’absence d’avis de propriétaires sont les principales réserves.",
   "mainObjective": "Graver en caisson fermé et vraiment découper du bois fin, pour de petits projets à la maison",
   "primaryUse": "Version 15 W de la Longer Ray2 fermée : gravure et découpe de bois fin pour de petits projets à la maison",
   "beginnerNotes": "Cette fiche décrit la version 15 W de la Longer Ray2. Préférez-la à la version d’entrée si vous voulez découper du bois fin pour des décorations, des puzzles ou de petites boîtes, et pas seulement graver. Comparez les deux versions de la Ray2 avec les pastilles ci-dessus : caisson, plateau et logiciel sont identiques.",
@@ -14,7 +14,7 @@
   "pros": [
     "10 mm de tilleul en une passe (donnée Longer), assez pour des décorations, des puzzles et de petites boîtes",
     "Point plus fin de 0,06 × 0,06 mm : petits textes et photos restent nets",
-    "Caisson classe 1, alarmes et arrêt d’urgence pour 319,99 $, livrée montée"
+    "Caisson classe 1, alarmes et arrêt d’urgence pour 399,99 $ (décembre 2026), livrée montée"
   ],
   "cons": [
     "Le plateau reste à 130 × 110 mm : plus de puissance ne veut pas dire des projets plus grands",
@@ -42,7 +42,7 @@
     ]
   },
   "priceRange": {
-    "note": "Boutique officielle Longer, oct. 2026 : 319,99 $ en pack de base"
+    "note": "Boutique officielle Longer, déc. 2026 : 399,99 $ en pack de base (319,99 $ en octobre)"
   },
   "specs": {
     "performance": {
@@ -64,8 +64,8 @@
       "answer": "Longer l’annonce à 10 mm de tilleul en une passe. Cela couvre les décorations, les puzzles, les petites boîtes et le contreplaqué de 3 à 6 mm ; le bois dur dense demande plusieurs passes, et l’acrylique transparent reste hors de portée, comme avec toute diode. Les pièces doivent tenir dans le plateau de 130 × 110 mm."
     },
     {
-      "question": "La 15 W vaut-elle 80 $ de plus que la Ray2 d’entrée ?",
-      "answer": "Si vous comptez découper, oui : elle passe de 6 mm à 10 mm de tilleul en une passe et découpe les matières fines nettement plus vite. Si vous ne gravez que de petits objets, la version moins chère fait le même travail sur le même plateau. Prix sur la boutique Longer États-Unis en octobre 2026 : 319,99 $ et 239,99 $."
+      "question": "La 15 W vaut-elle 70 $ de plus que la Ray2 d’entrée ?",
+      "answer": "Si vous comptez découper, oui : elle passe de 6 mm à 10 mm de tilleul en une passe et découpe les matières fines nettement plus vite. Si vous ne gravez que de petits objets, la version moins chère fait le même travail sur le même plateau. Prix sur la boutique Longer États-Unis en décembre 2026 : 399,99 $ et 329,99 $."
     },
     {
       "question": "La Ray2 15 W a-t-elle une caméra ?",
@@ -75,7 +75,7 @@
   "standoutFeatures": [
     {
       "title": "10 mm de tilleul en une passe",
-      "body": "Longer annonce 10 mm de tilleul en une seule passe pour la Ray2 15 W, une profondeur de découpe rare parmi les diodes fermées compactes autour de 300 $."
+      "body": "Longer annonce 10 mm de tilleul en une seule passe pour la Ray2 15 W, une profondeur de découpe rare parmi les diodes fermées compactes autour de 400 $."
     },
     {
       "title": "Point plus fin de 0,06 mm",

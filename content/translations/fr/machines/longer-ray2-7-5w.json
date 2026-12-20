@@ -1,6 +1,6 @@
 {
-  "tagline": "Le laser classe 1 le moins cher de Longer : une diode de 7,5 W dans un caisson fermé pour 239,99 $",
-  "tldr": "La Ray2 7,5 W est la version d’entrée de la Ray2 fermée de Longer, lancée le 21 octobre 2026 : un caisson classe 1 livré monté, avec capot ambré, alarmes de flamme et de basculement, arrêt d’urgence et une surface de travail de 130 × 110 mm. Longer annonce 6 mm de tilleul en une passe pour la diode de 7,5 W, avec un point de 0,08 × 0,08 mm et une vitesse maximale de 12 000 mm/min. À 239,99 $ en pack de base (boutique Longer États-Unis, octobre 2026), c’est l’un des lasers fermés les moins chers de notre catalogue, mais le petit plateau la limite aux dessous de verre, médailles et petits cadeaux, et aucun avis de propriétaire n’existe encore.",
+  "tagline": "Le laser classe 1 le moins cher de Longer : une diode de 7,5 W dans un caisson fermé pour 329,99 $",
+  "tldr": "La Ray2 7,5 W est la version d’entrée de la Ray2 fermée de Longer, lancée le 21 octobre 2026 : un caisson classe 1 livré monté, avec capot ambré, alarmes de flamme et de basculement, arrêt d’urgence et une surface de travail de 130 × 110 mm. Longer annonce 6 mm de tilleul en une passe pour la diode de 7,5 W, avec un point de 0,08 × 0,08 mm et une vitesse maximale de 12 000 mm/min. À 329,99 $ en pack de base (boutique Longer États-Unis, décembre 2026 ; 239,99 $ au lancement en octobre), elle reste l’un des lasers fermés les moins chers de notre catalogue, mais le petit plateau la limite aux dessous de verre, médailles et petits cadeaux, et aucun avis de propriétaire n’existe encore.",
   "mainObjective": "Graver de petits objets à la maison, en sécurité et à petit prix",
   "primaryUse": "Version 7,5 W de la Longer Ray2 fermée : gravure de petits objets à petit prix à la maison",
   "beginnerNotes": "Cette fiche décrit la version 7,5 W de la Longer Ray2. Elle convient comme premier laser pour graver des prénoms, des photos et des logos sur de petits objets en bois, en cuir et en papier, avec quelques découpes fines. Comparez avec l’autre version de la Ray2 grâce aux pastilles ci-dessus si la découpe compte pour vous.",
@@ -12,7 +12,7 @@
     "Petits budgets"
   ],
   "pros": [
-    "239,99 $ pour un laser fermé classe 1, à peu près le prix d’une diode d’initiation à structure ouverte",
+    "329,99 $ pour un laser fermé classe 1 en décembre 2026, l’un des prix les plus bas parmi les machines fermées de notre catalogue",
     "Alarmes de flamme et de basculement, arrêt à l’ouverture du capot et bouton d’urgence, d’après la fiche sécurité de Longer",
     "Livrée montée, compatible avec LightBurn et LaserGRBL en plus du logiciel LaserBurn de Longer"
   ],
@@ -42,7 +42,7 @@
     ]
   },
   "priceRange": {
-    "note": "Boutique officielle Longer, oct. 2026 : 239,99 $ en pack de base"
+    "note": "Boutique officielle Longer, déc. 2026 : 329,99 $ en pack de base (239,99 $ en octobre)"
   },
   "specs": {
     "performance": {
@@ -65,7 +65,7 @@
     },
     {
       "question": "Ray2 7,5 W ou 15 W ?",
-      "answer": "La 15 W coûte 80 $ de plus (319,99 $ contre 239,99 $ sur la boutique Longer États-Unis, octobre 2026), découpe 10 mm de tilleul en une passe au lieu de 6 mm et a un point plus fin de 0,06 mm. Le caisson, le plateau et la vitesse sont identiques. Prenez la 7,5 W si vous gravez surtout, la 15 W si vous comptez découper."
+      "answer": "La 15 W coûte 70 $ de plus (399,99 $ contre 329,99 $ sur la boutique Longer États-Unis, décembre 2026), découpe 10 mm de tilleul en une passe au lieu de 6 mm et a un point plus fin de 0,06 mm. Le caisson, le plateau et la vitesse sont identiques. Prenez la 7,5 W si vous gravez surtout, la 15 W si vous comptez découper."
     },
     {
       "question": "La Ray2 s’utilise-t-elle sans risque en intérieur ?",
@@ -74,8 +74,8 @@
   ],
   "standoutFeatures": [
     {
-      "title": "Fermée pour 239,99 $",
-      "body": "Le pack de base coûtait 239,99 $ sur la boutique Longer États-Unis en octobre 2026, l’un des prix les plus bas que nous ayons vus pour une diode fermée classe 1."
+      "title": "Fermée pour 329,99 $",
+      "body": "Le pack de base coûte 329,99 $ sur la boutique Longer États-Unis en décembre 2026, contre 239,99 $ au lancement en octobre. Cela reste l’un des prix les plus bas de notre catalogue pour une diode fermée classe 1."
     },
     {
       "title": "Prête à l’emploi",

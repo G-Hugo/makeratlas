@@ -1,0 +1,111 @@
+{
+  "tagline": "Laser CO₂ de bureau fermé de 70 W avec un plateau de 700 × 350 mm, un refroidissement à eau intégré, une caméra 8 Mpx et un autofocus",
+  "tldr": "La MEGAS est le laser CO₂ de bureau fermé de 70 W de Monport, présent sur sa boutique depuis janvier 2026. Monport annonce une surface de travail de 700 × 350 mm (690 × 350 mm conseillés), 600 mm/s en pointe avec les meilleurs résultats à 300 mm/s ou moins, un spot de 0,03 à 0,08 mm, un autofocus, une caméra de 8 Mpx, un écran tactile et un refroidissement à eau intégré, dans un caisson de classe 1 de 60 kg. Elle est donnée pour découper 20 mm d’acrylique et 18 mm de tilleul, et fonctionne avec M-Design Hub de Monport ou avec LightBurn. Le 20 décembre 2026, la boutique Monport affichait la machine en stock à 2 978,70 $ ; les packs avec convoyeur et module rotatif partent à la mi-février 2027. Tous les chiffres sont ceux de Monport, et nous ne citons aucun test indépendant.",
+  "mainObjective": "Découper et graver le bois et l’acrylique en petites séries sur un grand laser CO₂ de bureau fermé",
+  "primaryUse": "Laser CO₂ de bureau fermé de 70 W pour découper et graver le bois, l’acrylique et le cuir en petites séries",
+  "beginnerNotes": "La MEGAS est fermée, fait la mise au point seule et montre le plateau grâce à sa caméra : les premiers travaux sont simples dans M-Design Hub. Elle reste une machine CO₂ de 60 kg : prévoyez un établi solide, un tuyau d’évacuation vers une fenêtre ou un extracteur de fumées, et du liquide de refroidissement pour le circuit d’eau. Surélever la machine pour graver des objets hauts ouvre le dessous, et Monport précise qu’elle devient alors un laser de classe 4 : portez des lunettes de protection CO₂ dans cette configuration.",
+  "proTips": "Les 600 mm/s de Monport sont un maximum : la marque conseille 300 mm/s ou moins pour la meilleure gravure. L’assistance d’air intégrée donne 50 kPa ; Monport vend une pompe externe (129,99 $ en décembre 2026) qui la porte à 300 kPa pour les découpes épaisses. Avant de payer, comparez la MEGAS avec la MEGAS Basic, moins chère, et demandez à Monport ce qui change : les deux pages affichent le même plateau et la même puissance.",
+  "bestFor": [
+    "Petite entreprise",
+    "Enseignes en acrylique",
+    "Objets en bois",
+    "Gravure en série"
+  ],
+  "pros": [
+    "Surface de travail de 700 × 350 mm dans un caisson de classe 1, plus grande que les 600 × 308 mm d’une xTool P2S",
+    "Tube de 70 W donné par Monport pour 20 mm d’acrylique et 18 mm de tilleul",
+    "Refroidissement à eau intégré, caméra de 8 Mpx, autofocus et écran tactile : pas de refroidisseur séparé à raccorder",
+    "Fonctionne avec LightBurn comme avec M-Design Hub, le logiciel gratuit de Monport"
+  ],
+  "cons": [
+    "60 kg et 1120 × 670 mm : il lui faut un établi solide et deux personnes pour la déplacer",
+    "Monport indique les meilleurs résultats à 300 mm/s ou moins, la moitié des 600 mm/s mis en avant",
+    "Les packs avec convoyeur et module rotatif ne partent pas avant la mi-février 2027",
+    "La garantie de deux ans exclut le tube laser, et le prix de la boutique change d’une semaine à l’autre"
+  ],
+  "materials": {
+    "engrave": [
+      "Bois et contreplaqué",
+      "Acrylique",
+      "Cuir",
+      "Verre",
+      "Pierre",
+      "Aluminium anodisé"
+    ],
+    "cut": [
+      "Acrylique jusqu’à 20 mm (chiffre Monport)",
+      "Tilleul jusqu’à 18 mm (chiffre Monport)",
+      "Contreplaqué, bambou et liège",
+      "Cuir et carton"
+    ],
+    "cannot": [
+      "Métal nu",
+      "Usage sans évacuation des fumées vers l’extérieur",
+      "PVC et vinyle (fumées chlorées)"
+    ]
+  },
+  "priceRange": {
+    "note": "Boutique officielle Monport, 20 déc. 2026 : 2 978,70 $ la machine, en stock (prix barré 4 299,99 $), 3 078,69 $ avec LightBurn Core, 3 293,69 $ avec le module rotatif et 3 478,69 $ avec le convoyeur (ces deux packs partent à la mi-février 2027) ; la même machine était à 2 999,99 $ le 13 décembre ; une page MEGAS Basic à part est à 2 340,40 $"
+  },
+  "specs": {
+    "power": "Tube laser CO₂ de 70 W, refroidissement à eau intégré",
+    "performance": {
+      "engraveExample": {
+        "description": "Pas encore mesuré"
+      },
+      "cutExample": {
+        "description": "Pas encore mesuré"
+      }
+    }
+  },
+  "faq": [
+    {
+      "question": "Combien coûte la Monport MEGAS 70W ?",
+      "answer": "Le 20 décembre 2026, la boutique Monport affichait la machine à 2 978,70 $, en stock, pour un prix barré de 4 299,99 $. Avec LightBurn Core, elle était à 3 078,69 $, avec le module rotatif à 3 293,69 $ et avec le convoyeur à 3 478,69 $ ; ces deux derniers packs étaient annoncés pour la mi-février 2027. La même machine était à 2 999,99 $ le 13 décembre : le prix suit les promotions de Monport."
+    },
+    {
+      "question": "Quelle différence entre la MEGAS et la MEGAS Basic ?",
+      "answer": "Monport ne l’explique pas. Le 20 décembre 2026, sa boutique avait deux pages MEGAS Basic à 2 340,40 $, avec la même puissance de 70 W, la même surface de travail de 700 × 350 mm, la même caméra de 8 Mpx et le même autofocus, et un refroidisseur à eau d’après leur foire aux questions. Les pages Basic donnent un poids de 70 kg, contre 60 kg pour la MEGAS. Cette fiche décrit la MEGAS ; demandez à Monport les différences exactes avant de choisir la page la moins chère."
+    },
+    {
+      "question": "La MEGAS fonctionne-t-elle avec LightBurn ?",
+      "answer": "Oui. Monport indique M-Design Hub, son logiciel gratuit, et LightBurn, et précise que LightBurn peut utiliser l’autofocus, la caméra et la connexion sans fil. Un pack avec une licence LightBurn Core coûtait 100 $ de plus que la machine seule le 20 décembre 2026."
+    },
+    {
+      "question": "Monport MEGAS 70W ou OMTech Polar 2 70W ?",
+      "answer": "Les deux sont des lasers CO₂ de bureau fermés de 70 W avec un plateau d’environ 700 × 350 mm. La MEGAS était à 2 978,70 $ sur la boutique Monport le 20 décembre 2026, avec un refroidissement à eau intégré, une caméra de 8 Mpx et un autofocus. La Polar 2 70W commence à 3 699,99 $ sur la boutique OMTech. Comparez les prix du moment et la garantie du tube laser avant de décider."
+    }
+  ],
+  "standoutFeatures": [
+    {
+      "id": "megas-bed-70w",
+      "title": "70 W sur 700 × 350 mm",
+      "body": "Monport associe un tube CO₂ de 70 W à une surface de travail de 700 × 350 mm dans un caisson de bureau, et le donne pour 20 mm d’acrylique et 18 mm de tilleul."
+    },
+    {
+      "id": "megas-open-bottom",
+      "title": "Dessous ouvert pour les objets hauts",
+      "body": "La machine peut être surélevée sur des cales pour graver des objets plus hauts que ses 90 mm de hauteur utile. Monport précise que cette configuration fait passer le laser en classe 4."
+    },
+    {
+      "id": "megas-batch",
+      "title": "Remplissage en série à la caméra et convoyeur",
+      "body": "La caméra de 8 Mpx reconnaît les pièces posées sur le plateau et M-Design Hub répète un motif sur chacune ; un convoyeur en option fait défiler les longues planches dans la machine."
+    }
+  ],
+  "images": [
+    {
+      "alt": "Laser CO₂ de bureau fermé Monport MEGAS 70W, vue de trois quarts : Monport"
+    },
+    {
+      "alt": "Dimensions et poids de la Monport MEGAS 70W : Monport"
+    },
+    {
+      "alt": "Monport MEGAS 70W capot ouvert, gravure en série sur le plateau : Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "La MEGAS apporte beaucoup de CO₂ à un petit atelier pour une machine de bureau : 70 W, un plateau de 700 × 350 mm, un refroidissement à eau logé dans le caisson, une caméra, un autofocus et la prise en charge de LightBurn. À moins de 3 000 $ en décembre 2026, elle coûte moins cher que la Polar 2 70W d’OMTech et à peu près autant qu’une xTool P2S de 55 W, avec une surface de travail plus grande que celle de la P2S.",
+    "limitations": "Elle est lourde (60 kg), Monport conseille lui-même la moitié de la vitesse mise en avant pour les meilleurs résultats, et les accessoires qui en font une machine de production (convoyeur, module rotatif) partent à la mi-février 2027. La garantie ne couvre pas le tube laser, le prix de la boutique Monport change chaque semaine, et la MEGAS Basic, moins chère, n’est pas expliquée. Tous les chiffres sont ceux de Monport."
+  }
+}
