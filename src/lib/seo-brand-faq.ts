@@ -15,7 +15,25 @@ function priceRange(brand: BrandProfile, locale: Locale): string {
   );
 }
 
-function laserTypesLabel(brand: BrandProfile, dict: Dictionary): string {
+/** Capitalised words that are names, not sentence starts: they keep their capital mid-sentence. */
+const PROPER_STARTS = new Set(["North", "South", "European", "American", "Chinese"]);
+
+/**
+ * Brand blurbs ("Known for" text) are written to stand alone: capital letter, full stop.
+ * Inside a FAQ sentence they need to read as a clause instead.
+ */
+function asClause(text: string, names: string[]): string {
+  const trimmed = text.trim().replace(/\.\s*$/, "");
+  const firstWord = trimmed.split(/[\s,]/)[0] ?? "";
+  const plainWord = /^\p{Lu}[\p{Ll}'’-]*$/u.test(firstWord);
+  const isName =
+    PROPER_STARTS.has(firstWord) ||
+    names.some((name) => firstWord.replace(/['’]s$/, "") === name);
+  if (!plainWord || isName) return trimmed;
+  return trimmed.charAt(0).toLocaleLowerCase() + trimmed.slice(1);
+}
+
+function laserTypesLabel(brand: BrandProfile, dict: Dictionary, locale: Locale): string {
   const labels = dict.laserTypes;
   const map: Record<string, string> = {
     diode: labels.diode,
@@ -24,7 +42,8 @@ function laserTypesLabel(brand: BrandProfile, dict: Dictionary): string {
     uv: labels.uv,
     hybrid: labels.hybrid,
   };
-  return brand.laserTypes.map((t) => map[t] ?? t).join(", ");
+  const types = brand.laserTypes.map((t) => asClause(map[t] ?? t, []));
+  return new Intl.ListFormat(locale, { type: "conjunction" }).format(types);
 }
 
 /** Data-driven FAQ for brand-vs-brand pages. */
@@ -73,11 +92,11 @@ export function buildBrandDuelFaq(
     question: interpolate(c.faqDifferenceBrandQ, names),
     answer: interpolate(c.faqDifferenceBrandA, {
       a: a.name,
-      aKnown: a.knownFor,
+      aKnown: asClause(a.knownFor, [a.name, b.name]),
       b: b.name,
-      bKnown: b.knownFor,
-      aTypes: laserTypesLabel(a, dict),
-      bTypes: laserTypesLabel(b, dict),
+      bKnown: asClause(b.knownFor, [a.name, b.name]),
+      aTypes: laserTypesLabel(a, dict, locale),
+      bTypes: laserTypesLabel(b, dict, locale),
     }),
   });
 
