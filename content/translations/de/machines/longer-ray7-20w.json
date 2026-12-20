@@ -1,6 +1,6 @@
 {
   "tagline": "Der Allrounder Ray7: ein 20-W-Diodenlaser zum Gravieren und für regelmäßige Schnitte in 5–8 mm Holz",
-  "tldr": "Der Ray7 20W ist die Version für gemischten Einsatz des neuen offenen Rahmens von Longer: 429,99 $ im Shop von Longer im Oktober 2026, 70 $ mehr als das ältere Ray5-20W-Basic-Set (359,99 $ im Angebot Ende Oktober). Der Spot von 0,08 × 0,10 mm ist breiter als bei den kleineren Modulen, aber nach unserer Schätzung schneidet er 3 mm Lindenholz in etwa 8–13 min für ein Quadrat von 10 × 10 cm und bewältigt 5–8 mm Holz mit Air Assist. Die Bewegung mit 600 mm/s ist dreimal so schnell wie die Höchstgeschwindigkeit des Ray5 20W.",
+  "tldr": "Der Ray7 20W ist die Version für gemischten Einsatz des neuen offenen Rahmens von Longer: 459,99 $ im Shop von Longer im Dezember 2026 (429,99 $ im Oktober), 100 $ mehr als das ältere Ray5-20W-Basic-Set (359,99 $). Der Spot von 0,08 × 0,10 mm ist breiter als bei den kleineren Modulen, aber nach unserer Schätzung schneidet er 3 mm Lindenholz in etwa 8–13 min für ein Quadrat von 10 × 10 cm und bewältigt 5–8 mm Holz mit Air Assist. Die Bewegung mit 600 mm/s ist dreimal so schnell wie die Höchstgeschwindigkeit des Ray5 20W.",
   "mainObjective": "Gemischtes Gravieren und regelmäßiges Schneiden von Sperrholz, Schildern und Boxen für Hobby oder Nebengewerbe",
   "primaryUse": "20-W-Modul · Longer Ray7",
   "beginnerNotes": "Dieses Profil ist die 20-W-Version des Longer Ray7. Sie ist die richtige Wahl, wenn Sie in etwa gleichen Teilen gravieren und schneiden: Boxen, Untersetzer, Schilder, Puzzles aus 3–6 mm Sperrholz. Vergleichen Sie die anderen Ray7-Versionen über die Schaltflächen oben, wenn Sie meistens gravieren oder täglich dickes Material schneiden. Planen Sie die optionale Luftpumpe von Anfang an ein.",
@@ -14,12 +14,12 @@
   "pros": [
     "Schneidet nach unserer Schätzung 6–8 mm Lindenholz in einem Durchgang mit Air Assist, genug für die meisten Box- und Schilderprojekte",
     "Höchstgeschwindigkeit von 600 mm/s, dreimal so viel wie die 200 mm/s des Ray5 20W, für schnellere Füllungen bei großen Gravuren",
-    "240 $ weniger als der Ray7 40W für Käufer, deren Schnitte unter etwa 8 mm bleiben"
+    "210 $ weniger als der Ray7 40W für Käufer, deren Schnitte unter etwa 8 mm bleiben"
   ],
   "cons": [
     "Breiterer Spot von 0,08 × 0,10 mm als bei den kleineren Ray7-Modulen: feine Fotos verlieren etwas an Schärfe",
     "Die Arbeitsfläche schrumpft mit diesem Modul laut Longer leicht auf 405 × 405 mm",
-    "130 $ mehr als der 15W für Käufer, die hauptsächlich gravieren"
+    "110 $ mehr als der 15W für Käufer, die hauptsächlich gravieren"
   ],
   "materials": {
     "engrave": [
@@ -50,11 +50,11 @@
     },
     {
       "question": "Ray7 20W oder Ray5 20W?",
-      "answer": "Der Ray7 20W kostet 429,99 $ gegenüber 359,99 $ für das Basic-Set des Ray5 20W (Angebotspreise im Shop von Longer, Ende Oktober 2026). Für 70 $ mehr erhalten Sie Bewegung mit 600 mm/s statt 200 mm/s, eine X-Achse mit Doppelwelle und Metallrollen sowie WLAN. Der Ray5 behält einen Touchscreen und eine bewährte Erfolgsbilanz."
+      "answer": "Der Ray7 20W kostet 459,99 $ gegenüber 359,99 $ für das Basic-Set des Ray5 20W (Shop von Longer, Dezember 2026). Für 100 $ mehr erhalten Sie Bewegung mit 600 mm/s statt 200 mm/s, eine X-Achse mit Doppelwelle und Metallrollen sowie WLAN. Der Ray5 behält einen Touchscreen und eine bewährte Erfolgsbilanz."
     },
     {
       "question": "Ray7 20W oder Ray7 40W?",
-      "answer": "Der 40W kostet 669,99 $, also 240 $ mehr (Oktober 2026). Er halbiert die Schnittzeiten etwa und erschließt Holz ab 10 mm und dicker. Nehmen Sie den 20W, wenn Schneiden regelmäßig, aber nicht die Hauptaufgabe ist."
+      "answer": "Der 40W kostet 669,99 $, also 210 $ mehr (Dezember 2026). Er halbiert die Schnittzeiten etwa und erschließt Holz ab 10 mm und dicker. Nehmen Sie den 20W, wenn Schneiden regelmäßig, aber nicht die Hauptaufgabe ist."
     }
   ],
   "specs": {
@@ -70,7 +70,7 @@
     }
   },
   "priceRange": {
-    "note": "Offizieller Longer-Shop, Okt. 2026: 429,99 $ (Listenpreis 569,99 $)"
+    "note": "Offizieller Longer-Shop, Dez. 2026: 459,99 $ (429,99 $ im Oktober)"
   },
   "images": [
     {

@@ -1,6 +1,6 @@
 {
   "tagline": "Der Ray7S mit gutem Preis-Leistungs-Verhältnis: ein 15-W-Diodenlaser in einem Gehäuse der Laserklasse 1, der fein graviert und 3 mm Holz schneidet",
-  "tldr": "Der Ray7S 15W kostet 429,99 $ für das Basic-Set im Shop von Longer (Dezember 2026). Im selben Gehäuse der Laserklasse 1 mit Klipper-Firmware und einem Arbeitstisch von 305 × 310 mm bleibt seine Diode mit 0,06 × 0,08 mm fein genug für Fotos und schneidet nach unserer Schätzung 3 mm Lindenholz in einem Durchgang. Er unterbietet den günstigsten xTool S1 mit Gehäuse um mehr als 600 $, mit kleinerem Arbeitstisch und noch ohne Tests.",
+  "tldr": "Der Ray7S 15W kostet 459,99 $ für das Basic-Set im Shop von Longer (20. Dezember 2026). Im selben Gehäuse der Laserklasse 1 mit Klipper-Firmware und einem Arbeitstisch von 305 × 310 mm bleibt seine Diode mit 0,06 × 0,08 mm fein genug für Fotos und schneidet nach unserer Schätzung 3 mm Lindenholz in einem Durchgang. Er kostet etwa 540 $ weniger als der günstigste xTool S1 mit Gehäuse, als dieser zuletzt neu verkauft wurde (999 $ im Oktober 2026), mit kleinerem Arbeitstisch und noch ohne Tests.",
   "mainObjective": "Gravieren mit Gehäuse und leichtes Schneiden von 3–5 mm Holz für die Werkstatt zu Hause",
   "primaryUse": "15-W-Modul · Longer Ray7S",
   "beginnerNotes": "Dieses Profil ist die 15-W-Version des Longer Ray7S. Sie eignet sich für Heimanwender, die einen geschlossenen Laser zum Gravieren mit gelegentlichen Schnitten in 3 mm Holz wollen: Anhänger, Untersetzer, kleine Boxen. Vergleichen Sie die anderen Ray7S-Versionen über die Schaltflächen oben, wenn Sie häufig dickeres Sperrholz schneiden wollen. Ergänzen Sie die optionale Luftpumpe, wenn Sie schneiden.",
@@ -14,7 +14,7 @@
   "pros": [
     "Schneidet nach unserer Schätzung 3 mm Lindenholz in einem Durchgang und etwa 5 mm mit Air Assist, in einem Gehäuse der Laserklasse 1",
     "Behält laut Longer einen feinen Spot von 0,06 × 0,08 mm, nah am Einstiegsmodul beim Gravieren",
-    "429,99 $ im Dezember 2026, mehr als 600 $ unter dem günstigsten xTool S1 mit Gehäuse"
+    "459,99 $ im Dezember 2026, etwa 540 $ unter dem letzten Neupreis des günstigsten xTool S1 mit Gehäuse (999 $ im Oktober 2026)"
   ],
   "cons": [
     "Luftpumpe bei dieser Leistung nicht enthalten: Für saubere Schnitte brauchen Sie die optionale Pumpe",
@@ -49,11 +49,11 @@
     },
     {
       "question": "Ray7S 15W oder Ray7S 20W?",
-      "answer": "Der 20W kostet 529,99 $ gegenüber 429,99 $ für das Basic-Set des 15W (Longer-Shop, Dezember 2026). Die 100 $ Aufpreis kaufen schnellere Schnitte in 5–8 mm Holz; zum Gravieren mit leichten Schnitten genügt der 15W und lässt Budget für die Luftpumpe."
+      "answer": "Der 20W kostet 589,99 $ gegenüber 459,99 $ für das Basic-Set des 15W (Longer-Shop, Dezember 2026). Die 130 $ Aufpreis kaufen schnellere Schnitte in 5–8 mm Holz; zum Gravieren mit leichten Schnitten genügt der 15W und lässt Budget für die Luftpumpe."
     },
     {
       "question": "Ray7S 15W oder Ray7 15W mit offenem Rahmen?",
-      "answer": "Der Ray7 15W mit offenem Rahmen kostet 299,99 $, also 130 $ weniger, mit einem größeren Arbeitstisch von 405 × 410 mm. Der Ray7S ergänzt das Gehäuse der Laserklasse 1 und die Klipper-Firmware: lohnend, wenn der Laser einen Raum mit Familie oder Haustieren teilt."
+      "answer": "Der Ray7 15W mit offenem Rahmen kostet 349,99 $ (Dezember 2026), also 110 $ weniger, mit einem größeren Arbeitstisch von 405 × 410 mm. Der Ray7S ergänzt das Gehäuse der Laserklasse 1 und die Klipper-Firmware: lohnend, wenn der Laser einen Raum mit Familie oder Haustieren teilt."
     }
   ],
   "specs": {
@@ -69,7 +69,7 @@
     }
   },
   "priceRange": {
-    "note": "Offizieller Longer-Shop, Dez. 2026: 429,99 $ Basic-Set (369,99 $ im Oktober)"
+    "note": "Offizieller Longer-Shop, 20. Dez. 2026: 459,99 $ Basic-Set (429,99 $ Anfang Dezember, 369,99 $ im Oktober)"
   },
   "images": [
     {
@@ -89,7 +89,7 @@
     }
   ],
   "editorialDepth": {
-    "advantages": "Der Ray7S 15W balanciert Preis und Leistungsfähigkeit: ein Gehäuse der Laserklasse 1, Klipper-Firmware und WLAN, ein feiner Spot zum Gravieren und genug Leistung für Hobbyschnitte in 3 mm, für unter 450 $.",
+    "advantages": "Der Ray7S 15W balanciert Preis und Leistungsfähigkeit: ein Gehäuse der Laserklasse 1, Klipper-Firmware und WLAN, ein feiner Spot zum Gravieren und genug Leistung für Hobbyschnitte in 3 mm, für etwa 460 $.",
     "limitations": "Dickeres Sperrholz braucht mehrere Durchgänge, und der Arbeitstisch von 305 × 310 mm ist bescheiden. Die Luftpumpe kostet extra. Abdichtung und Absaugung des Gehäuses sind von unabhängigen Testern bisher nicht geprüft."
   },
   "standoutFeatures": [
@@ -99,7 +99,7 @@
     },
     {
       "title": "Weit unter dem xTool S1",
-      "body": "429,99 $ im Dezember 2026, mehr als 600 $ weniger als der günstigste xTool S1 mit Gehäuse, mit kleinerem Arbeitstisch."
+      "body": "459,99 $ im Dezember 2026, etwa 540 $ weniger als der letzte Neupreis des günstigsten xTool S1 mit Gehäuse (999 $ im Oktober 2026), mit kleinerem Arbeitstisch."
     }
   ]
 }

@@ -1,0 +1,114 @@
+{
+  "tagline": "Vorbestellung: kompakter Galvo-Gravierer der Laserklasse 1 mit 15-W-Diode und 5,5-W-Infrarotlaser auf einem Feld von 120 × 120 mm",
+  "tldr": "Der Falcon T1C ist Crealitys kompakter Galvo-Gravierer mit zwei Lasern, angekündigt am 17. November 2026: eine blaue 15-W-Diode für Holz, Bambus, Leder und dunkles Acryl und ein 5,5-W-Infrarotlaser zum Markieren von Metall, in einem gemeinsamen Gehäuse der Laserklasse 1. Creality gibt eine Arbeitsfläche von 120 × 120 mm an (120 × 480 mm mit optionalem Verlängerungstisch), Scangeschwindigkeiten bis 6.500 mm/s in einigen Bildmodi, Spots bis hinunter zu 0,06 × 0,05 mm (Diode) und 0,03 × 0,03 mm (Infrarot), Autofokus per Knopfdruck und Positionierung per Kamera. Er läuft mit Crealitys Software Falcon Design Space. Am 20. Dezember 2026 ist er im US-Shop von Creality weiterhin nur vorbestellbar: Listenpreis 1.699 $ oder 1.199 $ mit einer Anzahlung von 50 $ bis zum 14. Januar 2027, die Lieferung wird für Januar 2027 erwartet. Noch keine Maschine wurde ausgeliefert, und es gibt keinen unabhängigen Test.",
+  "mainObjective": "Kleine Gegenstände aus Holz, Leder und Metall mit einer einzigen kompakten, geschlossenen Maschine personalisieren",
+  "primaryUse": "Kompakter, geschlossener Galvo-Gravierer mit zwei Lasern zum Personalisieren kleiner Gegenstände aus Holz, Leder und Metall",
+  "beginnerNotes": "Der T1C ist noch nicht lieferbar: Der Shop von Creality kündigt die Lieferung für Januar 2027 an. Er ist ein Gravierer für kleine Gegenstände, kein Schneidlaser: Das Feld misst 120 × 120 mm, und Creality nennt keine Schneidtiefe. Wenn Sie jetzt einen kompakten Galvo-Laser mit zwei Quellen brauchen, ist der xTool F1 die ähnlichste Maschine, die bereits verkauft wird. Wenn Sie vorbestellen, lesen Sie die Bedingungen der Anzahlung: Der Restbetrag wird beim Versand der Maschine abgebucht.",
+  "proTips": "Planen Sie jeden Auftrag nach Material: Die Diode übernimmt Holz, Bambus und Leder, der Infrarotlaser markiert Metall und dunkle Kunststoffe, und Falcon Design Space kann beide den Ebenen derselben Datei zuweisen. Für Serien von Anhängern oder lange Gegenstände sollten Sie den Verlängerungstisch gleich mit einplanen: Erst er erweitert das Feld von 120 × 120 mm auf 120 × 480 mm.",
+  "bestFor": [
+    "Personalisierung in Kleinserien",
+    "Etsy- und Geschenkeläden",
+    "Märkte & Pop-up-Stände",
+    "Anhänger, Becher & Schmuck"
+  ],
+  "pros": [
+    "Zwei Laser in einem Gehäuse der Laserklasse 1: eine 15-W-Diode für Holz und Leder und ein 5,5-W-Infrarotlaser für Metall, im selben Auftrag nutzbar, ohne ein Modul zu wechseln",
+    "Laut Creality sehr feine Spots: 0,06 × 0,05 mm bei der Diode und 0,03 × 0,03 mm beim Infrarotlaser",
+    "Kompakte Galvo-Maschine mit Autofokus per Knopfdruck und Positionierung per Kamera, zum Listenpreis von 1.699 $"
+  ],
+  "cons": [
+    "Am 20. Dezember 2026 nur vorbestellbar: Der Start hat sich von Mitte Dezember 2026 auf den 15. Januar 2027 verschoben, bisher ohne Auslieferungen oder unabhängige Tests",
+    "Kleine Arbeitsfläche von 120 × 120 mm; der Verlängerungstisch, der sie auf 120 × 480 mm bringt, ist optional",
+    "Creality nennt nur die eigene Software Falcon Design Space und veröffentlicht auf der Shopseite weder Schneidtiefe noch Gewicht oder Abmessungen"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Bambus (Diode)",
+      "Leder (Diode)",
+      "Dunkles Acryl (Diode oder Infrarot)",
+      "Metallmarkierung (Infrarot)",
+      "Einige synthetische Materialien (Infrarot)"
+    ],
+    "cut": [],
+    "cannot": [
+      "Transparentes Acryl",
+      "Gegenstände über 120 × 120 mm ohne Verlängerungstisch",
+      "Schneiden von dickem Holz: keine Schneidtiefe veröffentlicht",
+      "PVC und Vinyl (Chlordämpfe)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wann wird der Falcon T1C ausgeliefert, und was kostet er?",
+      "answer": "Am 20. Dezember 2026 verkauft der US-Shop von Creality den T1C als Vorbestellung: Listenpreis 1.699 $ oder 1.199 $, wenn Sie vor dem 14. Januar 2027 mit einer Anzahlung von 50 $ reservieren. Das Pro Bundle mit dem Luftreiniger AP1S kostet 1.859 $ oder 1.259 $ mit einer Anzahlung von 60 $. Die Seite von Creality nennt den 15. Januar 2027 für den weltweiten Start und die Zahlung des Restbetrags sowie „voraussichtliche Lieferung: Januar 2027“. Die Pressemitteilung vom November hatte den Start für Mitte Dezember 2026 angekündigt, der Termin hat sich also schon einmal verschoben."
+    },
+    {
+      "question": "Wie groß ist die Arbeitsfläche des Falcon T1C?",
+      "answer": "Creality gibt eine Standard-Arbeitsfläche von 120 × 120 mm an, die ein optionaler Verlängerungstisch für längere Gegenstände auf 120 × 480 mm erweitert. Das liegt nahe an den 115 × 115 mm des xTool F1 und ist kleiner als das Feld von 220 × 220 mm des Falcon T1."
+    },
+    {
+      "question": "Falcon T1C oder Falcon T1?",
+      "answer": "Der Falcon T1 ist eine größere Maschine mit wechselbaren Modulen (Diode, Faser, MOPA, UV) und einem Feld von 220 × 220 mm, ab 2.499 $ im Shop von Creality im Oktober 2026. Der T1C ist eine feste Maschine mit zwei Lasern, 15-W-Diode plus 5,5-W-Infrarot, auf 120 × 120 mm, zum Listenpreis von 1.699 $. Nehmen Sie den T1C für kleine personalisierte Gegenstände auf engem Raum, den T1, wenn Sie später eine Faser- oder UV-Quelle möchten."
+    },
+    {
+      "question": "Kann der Falcon T1C Holz schneiden?",
+      "answer": "Creality präsentiert den T1C als Gravierer und veröffentlicht keine Schneidtiefe. Eine 15-W-Diode kann grundsätzlich dünnes Holz schneiden, aber solange Creality oder ein unabhängiger Test keine Zahlen liefert, sollten Sie ihn nicht zum Schneiden kaufen."
+    }
+  ],
+  "moduleSystem": {
+    "headline": "Zwei Laser in einem Kopf (Diode + Infrarot)",
+    "description": "Der Falcon T1C trägt eine blaue 15-W-Diode für Holz, Bambus, Leder und dunkles Acryl und einen 5,5-W-Infrarotlaser zum Markieren von Metall. Beide sind fest eingebaut; es sind keine wechselbaren Module.",
+    "options": [
+      {
+        "label": "15-W-Diode"
+      },
+      {
+        "label": "5,5-W-Infrarot"
+      }
+    ]
+  },
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Creality-Shop, 20. Dez. 2026: Vorbestellung, Listenpreis 1.699 $ für die Maschine und 1.859 $ für das Pro Bundle mit dem Luftreiniger AP1S; Frühbucherpreis 1.199 $ bzw. 1.259 $ mit einer Anzahlung von 50 $ bzw. 60 $ bis zum 14. Januar 2027; Lieferung für Januar 2027 erwartet"
+  },
+  "images": [
+    {
+      "alt": "Creality Falcon T1C, kompakter geschlossener Lasergravierer mit zwei Lasern: Creality"
+    },
+    {
+      "alt": "Creality Falcon T1C mit seinem Infrarotlaser und seinem blauen Diodenlaser: Creality"
+    },
+    {
+      "alt": "Reliefgravur eines Löwen, hergestellt mit dem Creality Falcon T1C: Creality"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Auf dem Papier bringt der T1C die Doppellaser-Idee des xTool F1 in ein kleineres, günstigeres Gehäuse als Crealitys eigener Falcon T1: eine geschlossene Maschine der Laserklasse 1, die im selben Auftrag einen Schlüsselanhänger aus Holz graviert und ein Stahlschild markiert. Die von Creality angegebenen Spots sind fein genug für kleine Schrift und Fotos, und Autofokus plus Kamera halten die Einrichtung an einem Marktstand oder in einem kleinen Laden kurz.",
+    "limitations": "Er ist weiterhin nur vorbestellbar, und der Termin hat sich bereits einmal verschoben. Die Arbeitsfläche ist klein, das Schneiden ist nicht dokumentiert, und alle Zahlen stammen von Creality: Es gibt weder einen unabhängigen Test noch Erfahrungsberichte von Besitzern. Die Shopseite von Creality nennt weder Gewicht noch Abmessungen oder Anschlüsse, und nur die eigene Software wird genannt."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Zwei Laser in einem Auftrag",
+      "body": "Eine blaue 15-W-Diode und ein 5,5-W-Infrarotlaser sitzen im selben Kopf: Falcon Design Space weist jeden einer Ebene zu, sodass Holz- und Metallteile ohne Modulwechsel fertig werden."
+    },
+    {
+      "title": "Infrarot-Spot von 0,03 mm",
+      "body": "Creality gibt Spots bis hinunter zu 0,03 × 0,03 mm für den Infrarotlaser und 0,06 × 0,05 mm für die Diode an, für kleine Schrift und feine Texturen."
+    },
+    {
+      "title": "120 × 480 mm mit Verlängerungstisch",
+      "body": "Das Standardfeld misst 120 × 120 mm; ein optionaler Verlängerungstisch bewegt das Werkstück unter dem Kopf hindurch und erreicht so 120 × 480 mm."
+    }
+  ]
+}

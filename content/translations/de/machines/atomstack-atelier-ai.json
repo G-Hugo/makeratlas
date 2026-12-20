@@ -1,0 +1,115 @@
+{
+  "tagline": "Tragbarer Galvo-Gravierer der Laserklasse 1 mit 12-W-Diode, integrierter Kamera und einem Feld von 120 × 120 mm, ab 599 $",
+  "tldr": "Der Atelier AI ist AtomStacks kleiner, geschlossener Galvo-Gravierer, seit September 2025 im Shop. Er wird montiert geliefert, wiegt 3,5 kg und hat einen Tragegriff. AtomStack gibt eine blaue 12-W-Diode an (zwei kombinierte 7-W-Dioden), eine Arbeitsfläche von 120 × 120 mm, Gravur bis 4.000 mm/s, eine Positioniergenauigkeit von 0,01 mm und eine integrierte HD-Kamera, die Motive auf etwa 1 mm genau platziert und über eine Serie wiederholt. Das Gehäuse ist in Laserklasse 1 eingestuft, mit Türverriegelung, Kippsensor und USB-Sicherheitsschlüssel. Der Fokus wird von Hand eingestellt. Er läuft mit AtomStack Studio (Windows, macOS, Android, iOS) über WLAN oder USB; AtomStack bezeichnet LightBurn als kompatibel, aber nicht offiziell. Am 20. Dezember 2026 führte der AtomStack-Shop ihn für 599 $ ohne Zubehör. Hier wird kein unabhängiger Test zitiert.",
+  "mainObjective": "Kleine Gegenstände schnell und sicher personalisieren, zu Hause, im Laden oder am Marktstand",
+  "primaryUse": "Tragbarer, geschlossener Galvo-Diodengravierer für kleine personalisierte Gegenstände",
+  "beginnerNotes": "Der Atelier AI kommt montiert und geschlossen: Schließen Sie ihn an, stecken Sie den USB-Schlüssel ein, öffnen Sie AtomStack Studio und platzieren Sie Ihr Motiv auf dem Kamerabild. Den Fokus stellen Sie von Hand ein, prüfen Sie ihn also jedes Mal, wenn sich die Höhe des Gegenstands ändert. Führen Sie den Abluftschlauch nach draußen oder ergänzen Sie den Luftreiniger, auch bei kurzen Aufträgen.",
+  "proTips": "Nutzen Sie den Serienmodus der Kamera für Reihen gleicher Rohlinge, und öffnen Sie zwischen den Teilen nur die Tür: Der Fokus bleibt eingestellt. Für Tassen und Stifte kostet das Rotationsset im Bundle 150 $ mehr; für lange Anhänger und Platten nehmen Sie das Bundle mit Förderband für 649 $ (20. Dezember 2026).",
+  "bestFor": [
+    "Kleine personalisierte Geschenke",
+    "Marktstände & Veranstaltungen",
+    "Anhänger, Untersetzer & Schlüsselanhänger",
+    "Erster geschlossener Laser"
+  ],
+  "pros": [
+    "Geschlossenes Gehäuse der Laserklasse 1 mit Türverriegelung, Kippsensor und USB-Sicherheitsschlüssel",
+    "Integrierte HD-Kamera: Platzierung auf etwa 1 mm genau und Seriengravur, laut AtomStack",
+    "Galvo-Geschwindigkeit: bis 4.000 mm/s, gegenüber einigen hundert mm/s bei einem Portal-Diodenlaser dieser Preisklasse",
+    "3,5 kg, vormontiert, mit Tragegriff; laut AtomStack kann er an einer Powerbank laufen"
+  ],
+  "cons": [
+    "Manueller Fokus: kein Autofokus",
+    "Feld von 120 × 120 mm, und das Förderband, das es auf 120 × 350 mm erweitert, kostet extra",
+    "LightBurn wird als kompatibel, aber nicht offiziell geführt; Kamera- und Serienfunktionen gibt es in AtomStack Studio",
+    "Kein unabhängiger Test zitiert, und AtomStacks eigene Datentabelle gibt die Geschwindigkeiten in mm/min an, während der Rest der Seite mm/s nennt"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Bambus",
+      "Leder",
+      "Papier, Karton & Kork",
+      "Schiefer",
+      "Dunkles oder undurchsichtiges Acryl",
+      "Beschichtete Metalle"
+    ],
+    "cut": [
+      "Holz bis 6 mm (Angabe von AtomStack)",
+      "Papier & Karton",
+      "Leder & Filz"
+    ],
+    "cannot": [
+      "Markieren von blankem Metall (keine Infrarot- oder Faserquelle)",
+      "Transparentes Acryl",
+      "Gegenstände über 120 × 120 mm ohne Förderband",
+      "PVC und Vinyl (Chlordämpfe)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Was kostet der AtomStack Atelier AI?",
+      "answer": "Am 20. Dezember 2026 führte der AtomStack-Shop den Atelier AI für 599 $ ohne Zubehör mit US-Stecker (Listenpreis 899 $), 649 $ mit dem Förderband R4, 699 $ mit dem Luftreiniger D3, 749 $ mit dem Rotationsset und 949 $ für das All-In-One-Bundle. Das Bundle mit Powerbank war an diesem Tag ausverkauft."
+    },
+    {
+      "question": "Kann man den Atelier AI ohne Schutzbrille benutzen?",
+      "answer": "AtomStack stuft den Atelier als Laserprodukt der Klasse 1 ein (IEC 60825-1): Der Strahl bleibt in einem geschlossenen Gehäuse mit Filterfenster. Das Öffnen der Tür stoppt den Laser, ein Kippen der Maschine um mehr als 15° ebenfalls, und zum Starten eines Auftrags ist ein USB-Schlüssel nötig. Eine Schutzbrille liegt trotzdem bei."
+    },
+    {
+      "question": "Kann der Atelier AI Metall gravieren?",
+      "answer": "AtomStack nennt beschichtete Metalle unter den kompatiblen Materialien, kein blankes Metall. Der Atelier hat eine einzige blaue 12-W-Diode: Zum Markieren von blankem Stahl oder Aluminium braucht es eine Infrarot- oder Faserquelle, wie beim Acmer GE1 oder beim xTool F1."
+    },
+    {
+      "question": "Funktioniert der Atelier AI mit LightBurn?",
+      "answer": "Die offizielle Software von AtomStack ist AtomStack Studio, für Windows, macOS, Android und iOS. Ihre Datentabelle führt LightBurn als kompatibel, aber nicht offiziell, mit separater Lizenz (Dezember 2026). Die Kameraplatzierung und die Serienfunktionen werden nur für AtomStack Studio beschrieben."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller AtomStack-Shop, 20. Dez. 2026: 599 $ ohne Zubehör (US-Stecker; Listenpreis 899 $), 649 $ mit Förderband R4, 699 $ mit Luftreiniger D3, 749 $ mit Rotationsset, 949 $ für das All-In-One-Bundle"
+  },
+  "images": [
+    {
+      "alt": "AtomStack Atelier AI, geschlossener Galvo-Lasergravierer, Dreiviertelansicht: AtomStack"
+    },
+    {
+      "alt": "AtomStack Atelier AI von vorn, mit seinem orangefarbenen Sichtfenster: AtomStack"
+    },
+    {
+      "alt": "AtomStack Atelier AI auf einem Schreibtisch, während eines Auftrags durch das Fenster beobachtet: AtomStack"
+    },
+    {
+      "alt": "AtomStack Atelier AI mit dem optionalen Förderband R4: AtomStack"
+    },
+    {
+      "alt": "AtomStack Atelier AI mit dem optionalen Rotationsset R8 Pro: AtomStack"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Für 599 $ vereint der Atelier AI drei Dinge, die es in dieser Preisklasse selten zusammen gibt: ein geschlossenes Gehäuse der Laserklasse 1, Galvo-Geschwindigkeit und eine Kamera für Platzierung und Serien. Er ist klein und leicht genug, um ihn zu einem Markt mitzunehmen, kommt montiert, und seine Optionen Förderband und Drehachse decken lange Anhänger und Becher ab.",
+    "limitations": "Das Feld misst 120 × 120 mm, der Fokus ist manuell, und die einzelne blaue Diode markiert kein blankes Metall und schneidet kein transparentes Acryl. Kamera- und Serienfunktionen gibt es in AtomStack Studio, LightBurn nur inoffiziell. Alle Zahlen stammen von AtomStack, die Datentabelle widerspricht beim Geschwindigkeitsmaß dem Rest der Seite, und hier wird kein unabhängiger Test zitiert."
+  },
+  "standoutFeatures": [
+    {
+      "title": "Laserklasse 1 mit Kamera",
+      "body": "Ein geschlossenes Gehäuse der Laserklasse 1 und eine integrierte HD-Kamera, die den Arbeitstisch in AtomStack Studio zeigt, ein Motiv auf etwa 1 mm genau platziert und auf jedem sichtbaren Rohling wiederholt."
+    },
+    {
+      "title": "Galvo-Geschwindigkeit in einer 3,5-kg-Box",
+      "body": "Spiegel bewegen den Strahl statt eines Portals: AtomStack nennt bis 4.000 mm/s beim Gravieren und eine Konturvorschau mit 15.000 mm/s, in einer vormontierten Maschine mit Tragegriff."
+    },
+    {
+      "title": "Förderband, Drehachse und Luftreiniger",
+      "body": "Ein optionales Förderband erweitert das Feld von 120 × 120 mm auf 120 × 350 mm, Rotationsfutter und Rollen nehmen Zylinder von 1 bis 80 mm auf, und AtomStack Studio erkennt jedes Zubehör beim Einstecken."
+    }
+  ]
+}

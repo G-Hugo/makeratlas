@@ -1,6 +1,6 @@
 {
-  "tagline": "Der günstigste Laser der Laserklasse 1 von Longer: eine 7,5-W-Diode in einer geschlossenen Box für 239,99 $",
-  "tldr": "Der Ray2 7.5W ist die Einstiegsversion des geschlossenen Ray2 von Longer, vorgestellt am 21. Oktober 2026: eine vormontierte Box der Laserklasse 1 mit bernsteinfarbenem Deckel, Flammen- und Neigungsalarm, Not-Aus und einer Arbeitsfläche von 130 × 110 mm. Longer gibt die 7,5-W-Diode für 6 mm Lindenholz in einem Durchgang an, mit einem Spot von 0,08 × 0,08 mm und einer Höchstgeschwindigkeit von 12.000 mm/min. Mit 239,99 $ für das Basic-Set (Longer-US-Shop, Oktober 2026) ist er einer der günstigsten Laser mit Gehäuse, die wir führen, doch der kleine Arbeitstisch beschränkt ihn auf Untersetzer, Anhänger und kleine Geschenke, und es gibt noch keine Berichte von Besitzern.",
+  "tagline": "Der günstigste Laser der Laserklasse 1 von Longer: eine 7,5-W-Diode in einer geschlossenen Box für 329,99 $",
+  "tldr": "Der Ray2 7.5W ist die Einstiegsversion des geschlossenen Ray2 von Longer, vorgestellt am 21. Oktober 2026: eine vormontierte Box der Laserklasse 1 mit bernsteinfarbenem Deckel, Flammen- und Neigungsalarm, Not-Aus und einer Arbeitsfläche von 130 × 110 mm. Longer gibt die 7,5-W-Diode für 6 mm Lindenholz in einem Durchgang an, mit einem Spot von 0,08 × 0,08 mm und einer Höchstgeschwindigkeit von 12.000 mm/min. Mit 329,99 $ für das Basic-Set (Longer-US-Shop, Dezember 2026; 239,99 $ zum Start im Oktober) bleibt er einer der günstigsten Laser mit Gehäuse, die wir führen, doch der kleine Arbeitstisch beschränkt ihn auf Untersetzer, Anhänger und kleine Geschenke, und es gibt noch keine Berichte von Besitzern.",
   "mainObjective": "Sicheres, preiswertes Gravieren kleiner Gegenstände zu Hause",
   "primaryUse": "7,5-W-Version des geschlossenen Longer Ray2: preiswertes Gravieren kleiner Gegenstände zu Hause",
   "beginnerNotes": "Dieses Profil ist die 7,5-W-Version des Longer Ray2. Sie eignet sich als erster Laser zum Gravieren von Namen, Fotos und Logos auf kleinen Gegenständen aus Holz, Leder und Papier, mit gelegentlichen dünnen Schnitten. Vergleichen Sie die andere Ray2-Version über die Schaltflächen oben, wenn Ihnen das Schneiden wichtig ist.",
@@ -12,7 +12,7 @@
     "Knappe Budgets"
   ],
   "pros": [
-    "239,99 $ für einen Laser mit Gehäuse der Laserklasse 1, etwa der Preis eines Einsteiger-Diodenlasers mit offenem Rahmen",
+    "329,99 $ für einen Laser mit Gehäuse der Laserklasse 1 im Dezember 2026, einer der niedrigsten Preise unter den geschlossenen Maschinen, die wir führen",
     "Flammen- und Neigungsalarm, Deckelstopp und Not-Aus-Taster laut Sicherheitsblatt von Longer",
     "Vormontiert, mit Unterstützung für LightBurn und LaserGRBL neben LaserBurn von Longer"
   ],
@@ -48,7 +48,7 @@
     },
     {
       "question": "Ray2 7.5W oder 15W?",
-      "answer": "Der 15W kostet 80 $ mehr (319,99 $ gegenüber 239,99 $ im US-Shop von Longer, Oktober 2026), schneidet 10 mm Lindenholz in einem Durchgang statt 6 mm und hat einen feineren Spot von 0,06 mm. Box, Arbeitstisch und Geschwindigkeit sind gleich. Nehmen Sie den 7.5W, wenn Sie hauptsächlich gravieren, den 15W, wenn Sie schneiden wollen."
+      "answer": "Der 15W kostet 70 $ mehr (399,99 $ gegenüber 329,99 $ im US-Shop von Longer, Dezember 2026), schneidet 10 mm Lindenholz in einem Durchgang statt 6 mm und hat einen feineren Spot von 0,06 mm. Box, Arbeitstisch und Geschwindigkeit sind gleich. Nehmen Sie den 7.5W, wenn Sie hauptsächlich gravieren, den 15W, wenn Sie schneiden wollen."
     },
     {
       "question": "Ist der Ray2 in Innenräumen sicher zu benutzen?",
@@ -68,7 +68,7 @@
     }
   },
   "priceRange": {
-    "note": "Offizieller Longer-Shop, Okt. 2026: 239,99 $ Basic-Set"
+    "note": "Offizieller Longer-Shop, Dez. 2026: 329,99 $ Basic-Set (239,99 $ im Oktober)"
   },
   "images": [
     {
@@ -93,8 +93,8 @@
   },
   "standoutFeatures": [
     {
-      "title": "Mit Gehäuse für 239,99 $",
-      "body": "Das Basic-Set kostete im Oktober 2026 im US-Shop von Longer 239,99 $, einer der niedrigsten Preise, die wir für einen Diodenlaser mit Gehäuse der Laserklasse 1 gesehen haben."
+      "title": "Mit Gehäuse für 329,99 $",
+      "body": "Das Basic-Set kostet im Dezember 2026 im US-Shop von Longer 329,99 $, nach 239,99 $ zum Start im Oktober. Es bleibt einer der niedrigsten Preise, die wir für einen Diodenlaser mit Gehäuse der Laserklasse 1 führen."
     },
     {
       "title": "Sofort einsatzbereit",

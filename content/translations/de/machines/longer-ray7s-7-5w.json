@@ -1,6 +1,6 @@
 {
-  "tagline": "Der günstigste Ray7S: ein Gravierer mit Gehäuse der Laserklasse 1 und feiner 7,5-W-Diode für unter 300 $",
-  "tldr": "Der Ray7S 7.5W ist die Einstiegsversion des neuen geschlossenen Lasers von Longer: 279,99 $ für das Basic-Set im Shop von Longer im Oktober 2026. Er setzt eine Diode mit 0,06 × 0,06 mm in ein Gehäuse der Laserklasse 1 mit Klipper-Firmware, Bewegung mit 600 mm/s, WLAN und einem Arbeitstisch von 305 × 310 mm. Das ist doppelt so viel Arbeitstisch wie bei den kleinen geschlossenen Lasern zu diesem Preis, aber das Schneiden bleibt auf dünnes Holz und Karton beschränkt.",
+  "tagline": "Der günstigste Ray7S: ein Gravierer mit Gehäuse der Laserklasse 1 und feiner 7,5-W-Diode für 319,99 $",
+  "tldr": "Der Ray7S 7.5W ist die Einstiegsversion des neuen geschlossenen Lasers von Longer: 319,99 $ für das Basic-Set im Shop von Longer im Dezember 2026 (279,99 $ im Oktober). Er setzt eine Diode mit 0,06 × 0,06 mm in ein Gehäuse der Laserklasse 1 mit Klipper-Firmware, Bewegung mit 600 mm/s, WLAN und einem Arbeitstisch von 305 × 310 mm. Das ist doppelt so viel Arbeitstisch wie bei den kleinen geschlossenen Lasern zu diesem Preis, aber das Schneiden bleibt auf dünnes Holz und Karton beschränkt.",
   "mainObjective": "Sicheres, detailreiches Gravieren zu Hause oder in einem gemeinsam genutzten Raum, mit kleinem Budget",
   "primaryUse": "7,5-W-Modul · Longer Ray7S",
   "beginnerNotes": "Dieses Profil ist die 7,5-W-Version des Longer Ray7S. Wählen Sie sie, wenn Sie einen geschlossenen Laser der Laserklasse 1 zum Gravieren von Geschenken, Anhängern und Fotos zu Hause wollen und selten schneiden. Vergleichen Sie die anderen Ray7S-Versionen über die Schaltflächen oben, wenn das Schneiden wichtig ist: Gehäuse, Arbeitstisch und Klipper-Firmware sind gleich, nur das Modul ändert sich. Es gibt noch keinen unabhängigen Test.",
@@ -12,7 +12,7 @@
     "Knappes Budget"
   ],
   "pros": [
-    "Gehäuse der Laserklasse 1 für 279,99 $ (Oktober 2026), mit einem Arbeitstisch von 305 × 310 mm, weit größer als bei den geschlossenen Mini-Lasern",
+    "Gehäuse der Laserklasse 1 für 319,99 $ (Dezember 2026), mit einem Arbeitstisch von 305 × 310 mm, weit größer als bei den geschlossenen Mini-Lasern",
     "Feinster Spot der Serie mit 0,06 × 0,06 mm laut Longer, für scharfe Details unterstützt durch die Schwingungskompensation von Klipper",
     "Die niedrige Leistung erleichtert das Gravieren von Papier, Karton und dünnem Leder, ohne durchzubrennen"
   ],
@@ -49,7 +49,7 @@
     },
     {
       "question": "Ray7S 7.5W oder Ray7S 15W?",
-      "answer": "Der 15W kostet 369,99 $ gegenüber 279,99 $ für das Basic-Set des 7.5W (Longer-Shop, Oktober 2026). Die 90 $ Aufpreis verdoppeln die Schneidleistung etwa; bleiben Sie beim 7.5W, wenn Sie fast ausschließlich gravieren."
+      "answer": "Der 15W kostet 459,99 $ gegenüber 319,99 $ für das Basic-Set des 7.5W (Longer-Shop, Dezember 2026). Die 140 $ Aufpreis verdoppeln die Schneidleistung etwa; bleiben Sie beim 7.5W, wenn Sie fast ausschließlich gravieren."
     },
     {
       "question": "Was kann der Ray7S 7.5W schneiden?",
@@ -69,7 +69,7 @@
     }
   },
   "priceRange": {
-    "note": "Offizieller Longer-Shop, Okt. 2026: 279,99 $ Basic-Set (Listenpreis 399,99 $)"
+    "note": "Offizieller Longer-Shop, Dez. 2026: 319,99 $ Basic-Set (279,99 $ im Oktober)"
   },
   "images": [
     {
@@ -94,8 +94,8 @@
   },
   "standoutFeatures": [
     {
-      "title": "Laserklasse 1 unter 300 $",
-      "body": "Ein geschlossenes Gehäuse der Laserklasse 1 mit Arbeitstisch von 305 × 310 mm für 279,99 $ im Oktober 2026."
+      "title": "Laserklasse 1 für 319,99 $",
+      "body": "Ein geschlossenes Gehäuse der Laserklasse 1 mit Arbeitstisch von 305 × 310 mm für 319,99 $ im Dezember 2026."
     },
     {
       "title": "Spot von 0,06 × 0,06 mm",

@@ -1,6 +1,6 @@
 {
   "tagline": "Der Allrounder Ray7S: ein 20-W-Diodenlaser in einem Gehäuse der Laserklasse 1 zum Gravieren und für regelmäßige Sperrholzschnitte",
-  "tldr": "Der Ray7S 20W ist die Version für gemischten Einsatz des geschlossenen Lasers von Longer: 529,99 $ für das Basic-Set im Shop von Longer im Oktober 2026, etwa 770 $ weniger als der geschlossene S1 20W von xTool. Nach unserer Schätzung schneidet er 6–8 mm Lindenholz in einem Durchgang mit Air Assist, graviert mit bis zu 600 mm/s mit Schwingungskompensation durch Klipper und hält den Strahl in einem Gehäuse der Laserklasse 1. Der Arbeitstisch misst 305 × 305 mm, und die Luftpumpe ist bei dieser Leistung weiterhin eine Option.",
+  "tldr": "Der Ray7S 20W ist die Version für gemischten Einsatz des geschlossenen Lasers von Longer: 589,99 $ für das Basic-Set im Shop von Longer im Dezember 2026 (529,99 $ im Oktober), etwa 710 $ weniger, als der geschlossene S1 20W von xTool im Oktober 2026 kostete. Nach unserer Schätzung schneidet er 6–8 mm Lindenholz in einem Durchgang mit Air Assist, graviert mit bis zu 600 mm/s mit Schwingungskompensation durch Klipper und hält den Strahl in einem Gehäuse der Laserklasse 1. Der Arbeitstisch misst 305 × 305 mm, und die Luftpumpe ist bei dieser Leistung weiterhin eine Option.",
   "mainObjective": "Gravieren mit Gehäuse und regelmäßiges Schneiden von Sperrholz für ein Nebengewerbe zu Hause",
   "primaryUse": "20-W-Modul · Longer Ray7S",
   "beginnerNotes": "Dieses Profil ist die 20-W-Version des Longer Ray7S. Wählen Sie sie, wenn Sie etwa gleich viel gravieren und schneiden und den Strahl und den größten Teil des Rauchs in einem Gehäuse halten wollen. Vergleichen Sie die anderen Ray7S-Versionen über die Schaltflächen oben, wenn Sie meistens gravieren oder täglich dickes Material schneiden. Planen Sie Budget für die optionale Luftpumpe ein.",
@@ -13,11 +13,11 @@
   ],
   "pros": [
     "Schneidet nach unserer Schätzung 6–8 mm Lindenholz in einem Durchgang mit Air Assist, genug für die meisten Arbeiten an Boxen und Schildern mit Gehäuse",
-    "529,99 $ im Oktober 2026, etwa 770 $ weniger als der geschlossene S1 20W von xTool",
+    "589,99 $ im Dezember 2026, etwa 710 $ weniger, als der geschlossene S1 20W von xTool im Oktober 2026 kostete",
     "Schwingungskompensation durch Klipper und Bewegung mit 600 mm/s für schnellere, sauberere Füllungen bei größeren Gravuren"
   ],
   "cons": [
-    "Luftpumpe für 529,99 $ weiterhin optional, obwohl das Schneiden bei dieser Leistung ein Hauptzweck ist",
+    "Luftpumpe für 589,99 $ weiterhin optional, obwohl das Schneiden bei dieser Leistung ein Hauptzweck ist",
     "Der Arbeitstisch schrumpft mit diesem Modul auf 305 × 305 mm, gegenüber 498 × 319 mm beim xTool S1",
     "Breiterer Spot von 0,08 × 0,10 mm als bei den kleineren Ray7S-Modulen für feine Fotos"
   ],
@@ -50,11 +50,11 @@
     },
     {
       "question": "Ray7S 20W oder xTool S1 20W?",
-      "answer": "Der Ray7S 20W kostet 529,99 $ gegenüber etwa 1.299 $ für den xTool S1 20W (Oktober 2026). Der S1 hat einen größeren Arbeitstisch von 498 × 319 mm, ein ausgereiftes Software-Ökosystem und Jahre an Tests; der Ray7S ist weit günstiger, aber neu."
+      "answer": "Der Ray7S 20W kostet 589,99 $ (Dezember 2026) gegenüber etwa 1.299 $ für den xTool S1 20W (Oktober 2026). Der S1 hat einen größeren Arbeitstisch von 498 × 319 mm, ein ausgereiftes Software-Ökosystem und Jahre an Tests; der Ray7S ist weit günstiger, aber neu."
     },
     {
       "question": "Ray7S 20W oder Ray7S 40W?",
-      "answer": "Der 40W kostet 849,99 $, also 320 $ mehr, und enthält die Luftpumpe (Oktober 2026). Er halbiert die Schnittzeiten etwa und erschließt Holz ab 10 mm und dicker. Nehmen Sie den 20W, wenn Schneiden regelmäßig, aber nicht die Hauptaufgabe ist."
+      "answer": "Der 40W kostet 849,99 $, also 260 $ mehr, und enthält die Luftpumpe (Dezember 2026). Er halbiert die Schnittzeiten etwa und erschließt Holz ab 10 mm und dicker. Nehmen Sie den 20W, wenn Schneiden regelmäßig, aber nicht die Hauptaufgabe ist."
     }
   ],
   "specs": {
@@ -70,7 +70,7 @@
     }
   },
   "priceRange": {
-    "note": "Offizieller Longer-Shop, Okt. 2026: 529,99 $ Basic-Set (Listenpreis 699,99 $)"
+    "note": "Offizieller Longer-Shop, Dez. 2026: 589,99 $ Basic-Set (529,99 $ im Oktober)"
   },
   "images": [
     {
@@ -99,8 +99,8 @@
       "body": "Nach unserer Schätzung 6–8 mm Lindenholz in einem Durchgang mit Air Assist in einem Gehäuse der Laserklasse 1."
     },
     {
-      "title": "Etwa 770 $ unter dem xTool S1 20W",
-      "body": "529,99 $ im Oktober 2026, gegenüber etwa 1.299 $ für den geschlossenen 20W von xTool."
+      "title": "Etwa 710 $ unter dem xTool S1 20W",
+      "body": "589,99 $ im Dezember 2026, gegenüber etwa 1.299 $ für den geschlossenen 20W von xTool im Oktober 2026."
     }
   ]
 }

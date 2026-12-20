@@ -1,0 +1,109 @@
+{
+  "tagline": "Geschlossener 70-W-CO₂-Desktop-Laser mit 700 × 350 mm Arbeitstisch, integrierter Wasserkühlung, 8-MP-Kamera und Autofokus",
+  "tldr": "Der MEGAS ist Monports geschlossener 70-W-CO₂-Desktop-Laser, seit Januar 2026 im Shop. Monport gibt eine Arbeitsfläche von 700 × 350 mm an (690 × 350 mm empfohlen), eine Höchstgeschwindigkeit von 600 mm/s mit den besten Ergebnissen bei 300 mm/s oder weniger, einen Spot von 0,03–0,08 mm, Autofokus, eine 8-MP-Kamera, einen Touchscreen und eine integrierte Wasserkühlung, in einem 60 kg schweren Gehäuse der Laserklasse 1. Laut Monport schneidet er 20 mm Acryl und 18 mm Lindenholz, und er arbeitet mit Monports M-Design Hub oder mit LightBurn. Am 20. Dezember 2026 führte der Monport-Shop die Maschine als vorrätig für 2.978,70 $; die Bundles mit Förderband und Drehachse werden Mitte Februar 2027 verschickt. Alle Zahlen stammen von Monport, und wir zitieren keinen unabhängigen Test.",
+  "mainObjective": "Holz und Acryl in Kleinserien auf einem großen, geschlossenen CO₂-Desktop-Laser schneiden und gravieren",
+  "primaryUse": "Geschlossener 70-W-CO₂-Desktop-Laser zum Schneiden und Gravieren von Holz, Acryl und Leder in Kleinserien",
+  "beginnerNotes": "Der MEGAS ist geschlossen, fokussiert selbst und zeigt den Arbeitstisch über seine Kamera, daher sind die ersten Aufträge in M-Design Hub einfach. Er bleibt aber eine 60 kg schwere CO₂-Maschine: Planen Sie eine stabile Werkbank ein, einen Abluftschlauch zum Fenster oder eine Rauchabsaugung und Kühlflüssigkeit für den Wasserkreislauf. Wenn Sie die Maschine anheben, um hohe Gegenstände zu gravieren, ist der Boden offen, und Monport weist darauf hin, dass sie dann ein Laser der Laserklasse 4 ist: Tragen Sie in diesem Aufbau eine Laserschutzbrille für CO₂.",
+  "proTips": "Monports 600 mm/s sind ein Höchstwert: Für die beste Gravur empfiehlt der Hersteller 300 mm/s oder weniger. Das integrierte Air Assist liefert 50 kPa; Monport verkauft eine externe Pumpe (129,99 $ im Dezember 2026), die den Druck für dicke Schnitte auf 300 kPa erhöht. Vergleichen Sie vor dem Kauf den MEGAS mit dem günstigeren Angebot MEGAS Basic von Monport, und fragen Sie Monport nach den Unterschieden, denn beide Seiten zeigen denselben Arbeitstisch und dieselbe Leistung.",
+  "bestFor": [
+    "Kleines Unternehmen",
+    "Acrylschilder",
+    "Holzhandwerk",
+    "Seriengravur"
+  ],
+  "pros": [
+    "Arbeitsfläche von 700 × 350 mm in einem Gehäuse der Laserklasse 1, größer als die 600 × 308 mm eines xTool P2S",
+    "70-W-Röhre, laut Monport für 20 mm Acryl und 18 mm Lindenholz ausgelegt",
+    "Integrierte Wasserkühlung, 8-MP-Kamera, Autofokus und Touchscreen: kein separater Kühler anzuschließen",
+    "Funktioniert mit LightBurn und mit Monports kostenloser Software M-Design Hub"
+  ],
+  "cons": [
+    "60 kg und 1120 × 670 mm: Er braucht eine stabile Werkbank und zwei Personen zum Tragen",
+    "Laut Monport sind die Ergebnisse bei 300 mm/s oder weniger am besten, der Hälfte der beworbenen 600 mm/s",
+    "Die Bundles mit Förderband und Drehachse werden nicht vor Mitte Februar 2027 verschickt",
+    "Die zweijährige Garantie schließt die Laserröhre aus, und der Shoppreis ändert sich von Woche zu Woche"
+  ],
+  "materials": {
+    "engrave": [
+      "Holz & Sperrholz",
+      "Acryl",
+      "Leder",
+      "Glas",
+      "Stein",
+      "Eloxiertes Aluminium"
+    ],
+    "cut": [
+      "Acryl bis 20 mm (Angabe von Monport)",
+      "Lindenholz bis 18 mm (Angabe von Monport)",
+      "Sperrholz, Bambus & Kork",
+      "Leder & Karton"
+    ],
+    "cannot": [
+      "Blankes Metall",
+      "Betrieb ohne Abluft nach draußen",
+      "PVC und Vinyl (Chlordämpfe)"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Wie viel kostet der Monport MEGAS 70W?",
+      "answer": "Am 20. Dezember 2026 führte der Monport-Shop die Maschine für 2.978,70 $ als vorrätig, bei einem Listenpreis von 4.299,99 $. Mit LightBurn Core kostete sie 3.078,69 $, mit Drehachse 3.293,69 $ und mit Förderband 3.478,69 $; die beiden letzten waren mit Versand Mitte Februar 2027 gekennzeichnet. Dieselbe Maschine kostete am 13. Dezember 2.999,99 $, der Preis folgt also Monports Aktionen."
+    },
+    {
+      "question": "Was ist der Unterschied zwischen MEGAS und MEGAS Basic?",
+      "answer": "Monport erklärt ihn nicht. Am 20. Dezember 2026 hatte der Shop zwei Seiten für den MEGAS Basic zu 2.340,40 $, mit derselben Leistung von 70 W, derselben Arbeitsfläche von 700 × 350 mm, derselben 8-MP-Kamera und demselben Autofokus sowie laut ihren FAQ einem Wasserkühler. Die Basic-Seiten nennen ein Gewicht von 70 kg gegenüber 60 kg beim MEGAS. Dieses Profil beschreibt den MEGAS; fragen Sie Monport nach den genauen Unterschieden, bevor Sie das günstigere Angebot wählen."
+    },
+    {
+      "question": "Funktioniert der MEGAS mit LightBurn?",
+      "answer": "Ja. Monport nennt M-Design Hub, die eigene kostenlose Software, und LightBurn, und gibt an, dass LightBurn den Autofokus, die Kamera und die WLAN-Verbindung nutzen kann. Ein Bundle mit einer LightBurn-Core-Lizenz kostete am 20. Dezember 2026 100 $ mehr als die Maschine allein."
+    },
+    {
+      "question": "Monport MEGAS 70W oder OMTech Polar 2 70W?",
+      "answer": "Beide sind geschlossene 70-W-CO₂-Desktop-Laser mit einem Arbeitstisch von etwa 700 × 350 mm. Der MEGAS kostete am 20. Dezember 2026 im Monport-Shop 2.978,70 $, mit integrierter Wasserkühlung, 8-MP-Kamera und Autofokus. Der Polar 2 70W beginnt im OMTech-Shop bei 3.699,99 $. Vergleichen Sie vor der Entscheidung die aktuellen Preise und die Garantie auf die Laserröhre."
+    }
+  ],
+  "specs": {
+    "performance": {
+      "engraveExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      },
+      "cutExample": {
+        "description": "Noch nicht gemessen",
+        "time": "—"
+      }
+    }
+  },
+  "priceRange": {
+    "note": "Offizieller Monport-Shop, 20. Dez. 2026: 2.978,70 $ für die Maschine, vorrätig (Listenpreis 4.299,99 $), 3.078,69 $ mit LightBurn Core, 3.293,69 $ mit Drehachse und 3.478,69 $ mit Förderband (beide Versand Mitte Februar 2027); dieselbe Maschine kostete am 13. Dezember 2.999,99 $; ein separates Angebot MEGAS Basic kostet 2.340,40 $"
+  },
+  "images": [
+    {
+      "alt": "Monport MEGAS 70W, geschlossener CO₂-Desktop-Laser, Dreiviertelansicht: Monport"
+    },
+    {
+      "alt": "Abmessungen und Gewicht des Monport MEGAS 70W: Monport"
+    },
+    {
+      "alt": "Monport MEGAS 70W mit geöffnetem Deckel, Seriengravur auf dem Arbeitstisch: Monport"
+    }
+  ],
+  "editorialDepth": {
+    "advantages": "Der MEGAS gibt einer kleinen Werkstatt viel CO₂-Leistung auf dem Schreibtisch: 70 W, einen Arbeitstisch von 700 × 350 mm, Wasserkühlung im Gehäuse, eine Kamera, Autofokus und Unterstützung für LightBurn. Für unter 3.000 $ im Dezember 2026 kostet er weniger als der Polar 2 70W von OMTech und etwa so viel wie ein xTool P2S mit 55 W, bei größerer Arbeitsfläche als der P2S.",
+    "limitations": "Er ist schwer (60 kg), Monport selbst empfiehlt für die besten Ergebnisse die halbe beworbene Geschwindigkeit, und das Zubehör, das ihn zur Produktionsmaschine macht (Förderband, Drehachse), wird Mitte Februar 2027 verschickt. Die Garantie deckt die Laserröhre nicht ab, der Shoppreis von Monport ändert sich jede Woche, und das günstigere Angebot MEGAS Basic wird nicht erklärt. Alle Zahlen stammen von Monport."
+  },
+  "standoutFeatures": [
+    {
+      "title": "70 W auf 700 × 350 mm",
+      "body": "Monport kombiniert eine 70-W-CO₂-Röhre mit einer Arbeitsfläche von 700 × 350 mm in einem Desktop-Gehäuse und gibt 20 mm Acryl und 18 mm Lindenholz an."
+    },
+    {
+      "title": "Offener Boden für hohe Gegenstände",
+      "body": "Die Maschine lässt sich auf Stützen anheben, um Gegenstände zu gravieren, die höher sind als ihre Bearbeitungshöhe von 90 mm. Monport weist darauf hin, dass sich die Laserklasse in diesem Aufbau auf Klasse 4 ändert."
+    },
+    {
+      "title": "Seriengravur per Kamera und Förderband",
+      "body": "Die 8-MP-Kamera erkennt Rohlinge auf dem Arbeitstisch, und M-Design Hub wiederholt ein Motiv auf jedem davon; ein optionales Förderband führt lange Platten durch die Maschine."
+    }
+  ]
+}

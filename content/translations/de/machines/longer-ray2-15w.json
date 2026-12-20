@@ -1,6 +1,6 @@
 {
-  "tagline": "15-W-Diodenlaser in der kompakten Laserklasse-1-Box von Longer: 10 mm Lindenholz in einem Durchgang für 319,99 $",
-  "tldr": "Der Ray2 15W setzt eine 15-W-Diode in die geschlossene Ray2-Box, die Longer am 21. Oktober 2026 vorgestellt hat: vormontiertes Gehäuse der Laserklasse 1, Flammen- und Neigungsalarm, Not-Aus und eine Arbeitsfläche von 130 × 110 mm. Longer gibt ihn für 10 mm Lindenholz in einem Durchgang an, mit einem Spot von 0,06 × 0,06 mm und einer Höchstgeschwindigkeit von 12.000 mm/min. Mit 319,99 $ für das Basic-Set (Longer-US-Shop, Oktober 2026) ist er die richtige Version, wenn Sie nicht nur gravieren, sondern auch schneiden wollen; die kleine Arbeitsfläche und das Fehlen von Berichten von Besitzern sind die wichtigsten Vorbehalte.",
+  "tagline": "15-W-Diodenlaser in der kompakten Laserklasse-1-Box von Longer: 10 mm Lindenholz in einem Durchgang für 399,99 $",
+  "tldr": "Der Ray2 15W setzt eine 15-W-Diode in die geschlossene Ray2-Box, die Longer am 21. Oktober 2026 vorgestellt hat: vormontiertes Gehäuse der Laserklasse 1, Flammen- und Neigungsalarm, Not-Aus und eine Arbeitsfläche von 130 × 110 mm. Longer gibt ihn für 10 mm Lindenholz in einem Durchgang an, mit einem Spot von 0,06 × 0,06 mm und einer Höchstgeschwindigkeit von 12.000 mm/min. Mit 399,99 $ für das Basic-Set (Longer-US-Shop, Dezember 2026; 319,99 $ zum Start im Oktober) ist er die richtige Version, wenn Sie nicht nur gravieren, sondern auch schneiden wollen; die kleine Arbeitsfläche und das Fehlen von Berichten von Besitzern sind die wichtigsten Vorbehalte.",
   "mainObjective": "Gravieren mit Gehäuse plus echtes Schneiden von dünnem Holz für kleine Projekte zu Hause",
   "primaryUse": "15-W-Version des geschlossenen Longer Ray2: Gravieren und Schneiden von dünnem Holz für kleine Projekte zu Hause",
   "beginnerNotes": "Dieses Profil ist die 15-W-Version des Longer Ray2. Wählen Sie sie statt der Einstiegsversion, wenn Sie dünnes Holz für Anhänger, Puzzles oder kleine Boxen schneiden und nicht nur gravieren wollen. Vergleichen Sie beide Ray2-Versionen über die Schaltflächen oben: Box, Arbeitstisch und Software sind identisch.",
@@ -14,7 +14,7 @@
   "pros": [
     "10 mm Lindenholz in einem Durchgang (Angabe von Longer), genug für Anhänger, Puzzles und kleine Boxen",
     "Feinerer Spot von 0,06 × 0,06 mm hält kleine Schrift und Fotos scharf",
-    "Gehäuse der Laserklasse 1, Alarme und Not-Aus für 319,99 $, vormontiert"
+    "Gehäuse der Laserklasse 1, Alarme und Not-Aus für 399,99 $ (Dezember 2026), vormontiert"
   ],
   "cons": [
     "Der Arbeitstisch bleibt bei 130 × 110 mm: mehr Leistung bedeutet keine größeren Projekte",
@@ -47,8 +47,8 @@
       "answer": "Longer gibt ihn für 10 mm Lindenholz in einem Durchgang an. Das deckt Anhänger, Puzzles, kleine Boxen und Sperrholz von 3 bis 6 mm ab; dichtes Hartholz braucht mehrere Durchgänge, und transparentes Acryl ist wie bei jedem Diodenlaser außer Reichweite. Die Teile müssen in den Arbeitstisch von 130 × 110 mm passen."
     },
     {
-      "question": "Sind die 15 W 80 $ mehr gegenüber dem Einstiegs-Ray2 wert?",
-      "answer": "Wenn Sie schneiden wollen, ja: Er geht von 6 mm auf 10 mm Lindenholz in einem Durchgang und schneidet dünnes Material spürbar schneller. Wenn Sie nur kleine Gegenstände gravieren, erledigt die günstigere Version dieselbe Arbeit auf demselben Arbeitstisch. Preise im US-Shop von Longer im Oktober 2026: 319,99 $ und 239,99 $."
+      "question": "Sind die 15 W 70 $ mehr gegenüber dem Einstiegs-Ray2 wert?",
+      "answer": "Wenn Sie schneiden wollen, ja: Er geht von 6 mm auf 10 mm Lindenholz in einem Durchgang und schneidet dünnes Material spürbar schneller. Wenn Sie nur kleine Gegenstände gravieren, erledigt die günstigere Version dieselbe Arbeit auf demselben Arbeitstisch. Preise im US-Shop von Longer im Dezember 2026: 399,99 $ und 329,99 $."
     },
     {
       "question": "Hat der Ray2 15W eine Kamera?",
@@ -68,7 +68,7 @@
     }
   },
   "priceRange": {
-    "note": "Offizieller Longer-Shop, Okt. 2026: 319,99 $ Basic-Set"
+    "note": "Offizieller Longer-Shop, Dez. 2026: 399,99 $ Basic-Set (319,99 $ im Oktober)"
   },
   "images": [
     {
@@ -94,7 +94,7 @@
   "standoutFeatures": [
     {
       "title": "10 mm Lindenholz in einem Durchgang",
-      "body": "Longer gibt den Ray2 15W für 10 mm Lindenholz in einem einzigen Durchgang an, eine Schnitttiefe, die bei kompakten Diodenlasern mit Gehäuse um 300 $ ungewöhnlich ist."
+      "body": "Longer gibt den Ray2 15W für 10 mm Lindenholz in einem einzigen Durchgang an, eine Schnitttiefe, die bei kompakten Diodenlasern mit Gehäuse um 400 $ ungewöhnlich ist."
     },
     {
       "title": "Feinerer Spot von 0,06 mm",

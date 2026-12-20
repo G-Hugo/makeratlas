@@ -1,6 +1,6 @@
 {
-  "tagline": "Der Ray7 mit gutem Preis-Leistungs-Verhältnis: ein 15-W-Diodenlaser, der scharf graviert und dünnes Sperrholz schneidet, für unter 300 $",
-  "tldr": "Der Ray7 15W liegt eine Stufe über dem Einstiegsmodell, für 299,99 $ im Shop von Longer (Oktober 2026). Er behält einen feinen Spot von 0,06 × 0,08 mm für Details und schneidet nach unserer Schätzung 3 mm Lindenholz in einem einzigen Durchgang, auf demselben offenen Rahmen von 405 × 410 mm mit WLAN und 600 mm/s Bewegung. Für Hobby-Anwender, die meistens gravieren und ab und zu Boxen oder Anhänger schneiden, ist er der ausgewogenste Preis der Serie.",
+  "tagline": "Der Ray7 mit gutem Preis-Leistungs-Verhältnis: ein 15-W-Diodenlaser, der scharf graviert und dünnes Sperrholz schneidet, für 349,99 $",
+  "tldr": "Der Ray7 15W liegt eine Stufe über dem Einstiegsmodell, für 349,99 $ im Shop von Longer (Dezember 2026; 299,99 $ im Oktober). Er behält einen feinen Spot von 0,06 × 0,08 mm für Details und schneidet nach unserer Schätzung 3 mm Lindenholz in einem einzigen Durchgang, auf demselben offenen Rahmen von 405 × 410 mm mit WLAN und 600 mm/s Bewegung. Für Hobby-Anwender, die meistens gravieren und ab und zu Boxen oder Anhänger schneiden, ist er der ausgewogenste Preis der Serie.",
   "mainObjective": "Alltagsgravur mit leichtem Schneiden von 3–5 mm Holz, zum Hobby-Budget",
   "primaryUse": "15-W-Modul · Longer Ray7",
   "beginnerNotes": "Dieses Profil ist die 15-W-Version des Longer Ray7. Sie eignet sich für Käufer, die meistens gravieren und Anhänger, Untersetzer und kleine Boxen aus 3 mm Holz schneiden. Vergleichen Sie die anderen Ray7-Versionen über die Schaltflächen oben, wenn Sie regelmäßig Schnitte über 6 mm planen. Rahmen, Arbeitstisch und Software sind in der ganzen Serie gleich.",
@@ -14,7 +14,7 @@
   "pros": [
     "Weiterhin ein feiner Spot von 0,06 × 0,08 mm laut Longer, nah am Einstiegsmodul für Fotos",
     "Schneidet 3 mm Lindenholz in einem Durchgang und nach unserer Schätzung etwa 5 mm mit Air Assist",
-    "299,99 $ im Oktober 2026, nur 70 $ mehr als der Einstiegs-Ray7 für etwa die doppelte Schneidleistung"
+    "349,99 $ im Dezember 2026, nur 60 $ mehr als der Einstiegs-Ray7 für etwa die doppelte Schneidleistung"
   ],
   "cons": [
     "Sperrholz über etwa 6 mm braucht mehrere langsame Durchgänge",
@@ -49,7 +49,7 @@
     },
     {
       "question": "Ray7 15W oder Ray7 20W?",
-      "answer": "Der 20W kostet 429,99 $ gegenüber 299,99 $ für den 15W (Longer-Shop, Oktober 2026). Die 130 $ Aufpreis kaufen schnellere Schnitte und bessere Ergebnisse bei 5–8 mm Holz; wenn Sie meistens gravieren, behält der 15W einen feineren Spot, und die Ersparnis kann die Luftpumpe bezahlen."
+      "answer": "Der 20W kostet 459,99 $ gegenüber 349,99 $ für den 15W (Longer-Shop, Dezember 2026). Die 110 $ Aufpreis kaufen schnellere Schnitte und bessere Ergebnisse bei 5–8 mm Holz; wenn Sie meistens gravieren, behält der 15W einen feineren Spot, und die Ersparnis kann die Luftpumpe bezahlen."
     },
     {
       "question": "Braucht der Ray7 15W eine Luftpumpe?",
@@ -69,7 +69,7 @@
     }
   },
   "priceRange": {
-    "note": "Offizieller Longer-Shop, Okt. 2026: 299,99 $ (Listenpreis 399,99 $)"
+    "note": "Offizieller Longer-Shop, Dez. 2026: 349,99 $ (299,99 $ im Oktober)"
   },
   "images": [
     {
@@ -89,7 +89,7 @@
     }
   ],
   "editorialDepth": {
-    "advantages": "Der 15W ist beim Preis der Sweet Spot der Ray7-Serie: Er behält einen feinen Spot für detailreiche Gravuren und schneidet das 3-mm-Material, das die meisten Hobbyprojekte verwenden, für knapp unter 300 $ mit einem Arbeitstisch in voller Größe und WLAN.",
+    "advantages": "Der 15W ist beim Preis der Sweet Spot der Ray7-Serie: Er behält einen feinen Spot für detailreiche Gravuren und schneidet das 3-mm-Material, das die meisten Hobbyprojekte verwenden, für etwa 350 $ mit einem Arbeitstisch in voller Größe und WLAN.",
     "limitations": "Dickeres Sperrholz und dunkles Acryl brauchen viele Durchgänge; wer jede Woche schneidet, wächst aus ihm heraus. Offener Rahmen: Laserschutzbrille und Rauchabsaugung sind erforderlich. Noch keine unabhängigen Tests des Ray7, daher beruhen Angaben zu Geschwindigkeit und Zuverlässigkeit auf den Daten von Longer und unseren Schätzungen."
   },
   "standoutFeatures": [
@@ -98,8 +98,8 @@
       "body": "Ein Spot von 0,06 × 0,08 mm zum Gravieren und, nach unserer Schätzung, Schnitte in 3 mm Lindenholz in einem Durchgang."
     },
     {
-      "title": "70 $ über dem Einstiegsmodell",
-      "body": "Mit 299,99 $ im Oktober 2026 bringt der 15W echte Schneidfähigkeit für einen kleinen Preisaufschlag."
+      "title": "60 $ über dem Einstiegsmodell",
+      "body": "Mit 349,99 $ im Dezember 2026 bringt der 15W echte Schneidfähigkeit für einen kleinen Preisaufschlag."
     }
   ]
 }

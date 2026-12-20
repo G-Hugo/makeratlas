@@ -68,11 +68,13 @@ const PATTERNS_DE: Array<[RegExp, string]> = [
   [/ typical$/, " typisch"],
   [/ standard; larger with conveyor$/, ", Standard; mit Förderband größer"],
   [/, ([\d ×]+ mm) max$/, ", max. $1"],
+  [/ with extension bed$/, " mit Verlängerungstisch"],
   // Speeds
   [/ mm\/s fill\b/, " mm/s Füllgravur"],
   [/ mm\/s marking$/, " mm/s Markieren"],
   [/ claimed$/, " (Herstellerangabe)"],
   [/\(marketing, galvo\)/, "(Herstellerangabe, Galvo)"],
+  [/\(galvo, image modes\)/, "(Galvo, Bildmodi)"],
   [/\(marketing\)/, "(Herstellerangabe)"],
   [/ traverse$/, " Eilgang"],
   [/ mm\/s laser$/, " mm/s Laser"],
